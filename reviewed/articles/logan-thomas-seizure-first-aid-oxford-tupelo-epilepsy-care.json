@@ -1,0 +1,166 @@
+{
+  "title": "After his seizures returned, UMMC student Logan Thomas helped teach first aid in Oxford",
+  "excerpt": "Thomas hopes to treat children with epilepsy. For families in northeast Mississippi, Children\u2019s of Mississippi offers outpatient epilepsy care in Tupelo.",
+  "locality": "Oxford and Tupelo, Mississippi, with regional relevance to Pontotoc County.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ummc:2026-11-23:logan-thomas-oxford-seizure-first-aid"
+  ],
+  "sources": [
+    {
+      "id": "ummc-logan-verified",
+      "title": "UMMC\u2019s Nov. 23 interview with Logan Thomas, his wife and his physician",
+      "url": "https://www.umc.edu/news/News_Articles/2026/11/logan-thomas.html",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "event",
+      "verified_at": "2026-11-28T15:06:41.657173+00:00",
+      "verification_url": "https://www.umc.edu/news/News_Articles/2026/11/logan-thomas.html",
+      "published_at": null
+    },
+    {
+      "id": "cdc-confirmed",
+      "title": "CDC seizure first aid and when to call 911",
+      "url": "https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html",
+      "publisher": "Centers for Disease Control and Prevention",
+      "role": "background",
+      "verified_at": "2026-11-28T15:06:41.657173+00:00",
+      "verification_url": "https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html",
+      "published_at": null
+    },
+    {
+      "id": "child-clinic-verified",
+      "title": "Outpatient pediatric epilepsy clinics in Mississippi",
+      "url": "https://www.umc.edu/Childrens/Childrens%20Neurology/Epilepsy/outpatient-clinics.html",
+      "publisher": "Children\u2019s of Mississippi",
+      "role": "background",
+      "verified_at": "2026-11-28T15:06:41.657173+00:00",
+      "verification_url": "https://www.umc.edu/Childrens/Childrens%20Neurology/Epilepsy/outpatient-clinics.html",
+      "published_at": null
+    },
+    {
+      "id": "tupelo-clinic-verified",
+      "title": "Tupelo specialty clinic address and contact information",
+      "url": "https://www.umc.edu/Locations/Children_s_of_Mississippi_Tupelo_Specialty_Clinic/",
+      "publisher": "Children\u2019s of Mississippi",
+      "role": "background",
+      "verified_at": "2026-11-28T15:06:41.657173+00:00",
+      "verification_url": "https://www.umc.edu/Locations/Children_s_of_Mississippi_Tupelo_Specialty_Clinic/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "After seven years without a seizure, Logan Thomas had one at the Jackson airport in 2021 as he was preparing to propose to Anna Katherine Herrington. Now married and both in medical school, the two have taught seizure first aid in Oxford, where they attended college, and to their own friends and relatives, they told the University of Mississippi Medical Center.",
+      "source_ids": [
+        "ummc-logan-verified"
+      ],
+      "evidence": "UMMC\u2019s interviews recount the 2021 airport seizure, seven-year interval, relationship and training in Oxford and for relatives and friends.",
+      "statistics": "Seven years, 2021.",
+      "date_context": "UMMC interview published November 23, 2026 and shared November 27. Airport seizure in 2021.",
+      "locality": "Oxford and Tupelo, Mississippi, with regional relevance to Pontotoc County.",
+      "identities": "Logan Thomas and Anna Katherine Thomas, University of Mississippi Medical Center, Children\u2019s of Mississippi and CDC."
+    },
+    {
+      "id": "f2",
+      "statement": "Thomas, a third-year UMMC medical student from Ridgeland, was diagnosed with epilepsy at age 4. He earned his Eagle Scout rank in 2015 after being discouraged from pursuing it over concerns about the swimming requirement. A Mississippi camp gave him a chance to meet other children with epilepsy. He hopes to become a pediatric neurologist.",
+      "source_ids": [
+        "ummc-logan-verified"
+      ],
+      "evidence": "The university interview describes his diagnosis, the swimming merit badge, Eagle Scout rank, camp and career goal.",
+      "statistics": "Age 4, 2015, third year.",
+      "date_context": "UMMC interview published November 23, 2026 and shared November 27. Airport seizure in 2021.",
+      "locality": "Oxford and Tupelo, Mississippi, with regional relevance to Pontotoc County.",
+      "identities": "Logan Thomas and Anna Katherine Thomas, University of Mississippi Medical Center, Children\u2019s of Mississippi and CDC."
+    },
+    {
+      "id": "f3",
+      "statement": "A bystander can start by timing a seizure and clearing nearby objects that could hurt the person. The CDC advises staying with them and gently turning them onto their side if they are lying down. Call 911 for a first seizure, one that lasts more than five minutes, or if the person has trouble breathing or waking up afterward. The CDC lists additional situations that need emergency help in its first-aid guide.",
+      "source_ids": [
+        "cdc-confirmed"
+      ],
+      "evidence": "CDC public guide specifies staying, clearing hazards, positioning and timing, with the listed criteria for 911. The list here is explicitly partial.",
+      "statistics": "More than five minutes.",
+      "date_context": "UMMC interview published November 23, 2026 and shared November 27. Airport seizure in 2021.",
+      "locality": "Oxford and Tupelo, Mississippi, with regional relevance to Pontotoc County.",
+      "identities": "Logan Thomas and Anna Katherine Thomas, University of Mississippi Medical Center, Children\u2019s of Mississippi and CDC."
+    },
+    {
+      "id": "f4",
+      "statement": "For Pontotoc-area families seeking ongoing pediatric epilepsy care, Children\u2019s of Mississippi lists Tupelo among its outpatient locations. The specialty clinic is at 844 South Madison Street in Tupelo and lists 601-815-3575 as its contact number. The epilepsy clinic asks families to bring an up-to-date list of medications to a child\u2019s first appointment.",
+      "source_ids": [
+        "child-clinic-verified",
+        "tupelo-clinic-verified"
+      ],
+      "evidence": "Epilepsy service names Tupelo, links directly to the specialty listing, and requests a current medication record. The linked site gives the address and contact number.",
+      "statistics": "844 South Madison Street, 601-815-3575.",
+      "date_context": "UMMC interview published November 23, 2026 and shared November 27. Airport seizure in 2021.",
+      "locality": "Oxford and Tupelo, Mississippi, with regional relevance to Pontotoc County.",
+      "identities": "Logan Thomas and Anna Katherine Thomas, University of Mississippi Medical Center, Children\u2019s of Mississippi and CDC."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "After seven years without a seizure, Logan Thomas had one at the Jackson airport in 2021 as he was preparing to propose to Anna Katherine Herrington. Now married and both in medical school, the two have taught seizure first aid in Oxford, where they attended college, and to their own friends and relatives, they told the University of Mississippi Medical Center.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Thomas, a third-year UMMC medical student from Ridgeland, was diagnosed with epilepsy at age 4. He earned his Eagle Scout rank in 2015 after being discouraged from pursuing it over concerns about the swimming requirement. A Mississippi camp gave him a chance to meet other children with epilepsy. He hopes to become a pediatric neurologist.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "A bystander can start by timing a seizure and clearing nearby objects that could hurt the person. The CDC advises staying with them and gently turning them onto their side if they are lying down. Call 911 for a first seizure, one that lasts more than five minutes, or if the person has trouble breathing or waking up afterward. The CDC lists additional situations that need emergency help in its first-aid guide.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "For Pontotoc-area families seeking ongoing pediatric epilepsy care, Children\u2019s of Mississippi lists Tupelo among its outpatient locations. The specialty clinic is at 844 South Madison Street in Tupelo and lists 601-815-3575 as its contact number. The epilepsy clinic asks families to bring an up-to-date list of medications to a child\u2019s first appointment.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/logan-thomas-seizure-first-aid-oxford-tupelo-epilepsy-care.png",
+    "sha256": "08c2bde1f53a543f4e07eee8e99dda4315c8ab7cb76ae948cafbf355e28d5eeb",
+    "alt_text": "Children\u2019s of Mississippi in Tupelo is at 844 South Madison Street. The clinic lists 601-815-3575 and asks families to bring a current medication list.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-11-28T15:06:41.657173+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized November 28 morning editorial shift. Publish the exact reviewed article after authenticated preflight."
+  }
+}
