@@ -1,0 +1,197 @@
+{
+  "title": "Pontotoc County seeks bids for 8.94 miles of work on Benjamin, Longview, Kings and Robbs roads",
+  "excerpt": "The four-road project calls for 4,898 gallons of fog seal mixture and 523 reflective markers. Supervisors will open bids Jan. 15 in Pontotoc.",
+  "locality": "Four roads in Pontotoc County, Mississippi, with bid opening in Pontotoc.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc-county:sap-58-22m:2027-01-15:four-road-maintenance-bid"
+  ],
+  "sources": [
+    {
+      "id": "road-notice",
+      "title": "County supervisors\u2019 invitation to bid, including all four road names",
+      "url": "https://www.esiplans.com/projects/21377/details/p23-510-sap-5822m",
+      "publisher": "Pontotoc County Board of Supervisors, via Engineering Solutions",
+      "role": "event",
+      "verified_at": "2026-11-28T15:24:49.310925+00:00",
+      "verification_url": "https://www.esiplans.com/projects/21377/details/p23-510-sap-5822m",
+      "published_at": null
+    },
+    {
+      "id": "state-road-pdf",
+      "title": "State project sheet and item quantities (PDF)",
+      "url": "https://www.osarc.ms.gov/Docs/proj_info/SAP-58(22)M.pdf",
+      "publisher": "Mississippi Office of State Aid Road Construction",
+      "role": "event",
+      "verified_at": "2026-11-28T15:24:49.310925+00:00",
+      "verification_url": "https://www.osarc.ms.gov/Docs/proj_info/SAP-58(22)M.pdf",
+      "published_at": null
+    },
+    {
+      "id": "state-bids",
+      "title": "State bid calendar, updated Nov. 25",
+      "url": "https://www.osarc.ms.gov/bid-calendar-2/",
+      "publisher": "Mississippi Office of State Aid Road Construction",
+      "role": "background",
+      "verified_at": "2026-11-28T15:24:49.310925+00:00",
+      "verification_url": "https://www.osarc.ms.gov/bid-calendar-2/",
+      "published_at": null
+    },
+    {
+      "id": "fog-guide",
+      "title": "Federal Highway Administration guide to pavement surface treatments (PDF)",
+      "url": "https://www.fhwa.dot.gov/pavement/pubs/013685.pdf",
+      "publisher": "Federal Highway Administration",
+      "role": "background",
+      "verified_at": "2026-11-28T15:24:49.310925+00:00",
+      "verification_url": "https://www.fhwa.dot.gov/pavement/pubs/013685.pdf",
+      "published_at": null
+    },
+    {
+      "id": "map",
+      "title": "Census TIGERweb county boundaries and road locations",
+      "url": "https://tigerweb.geo.census.gov/tigerweb/",
+      "publisher": "U.S. Census Bureau",
+      "role": "background",
+      "verified_at": "2026-11-28T15:24:49.310925+00:00",
+      "verification_url": "https://tigerweb.geo.census.gov/tigerweb/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County is seeking bids to maintain 8.94 miles across Benjamin Road, Longview Road, Kings Highway and Robbs Road. The state lists the work as a fog seal project. The county will take bids until 10 a.m. Friday, Jan. 15, 2027, and open them shortly afterward in the supervisors\u2019 boardroom at 34 S. Liberty St. in Pontotoc.",
+      "source_ids": [
+        "road-notice",
+        "state-road-pdf",
+        "state-bids"
+      ],
+      "evidence": "The board invitation supplies all four road names, the combined distance, time and exact address. The first-page state project heading and the Nov. 25 state calendar confirm date, treatment, distance and project number.",
+      "statistics": "8.94 miles combined. 10 a.m. Jan. 15, 2027, 34 S. Liberty St.",
+      "date_context": "State project sheet dated November 19, 2026. State bid calendar updated November 25. Bid opening January 15, 2027.",
+      "locality": "Four roads in Pontotoc County, Mississippi, with bid opening in Pontotoc.",
+      "identities": "Pontotoc County Board of Supervisors, Engineering Solutions and Mississippi Office of State Aid Road Construction."
+    },
+    {
+      "id": "f2",
+      "statement": "A fog seal uses a light coating of diluted asphalt to seal the road surface. The state\u2019s quantity sheet calls for 4,898 gallons of fog seal mixture. It also lists 759 tons of leveling asphalt, reinforced concrete pipe in seven sizes and 523 raised yellow reflective markers. Those are bid quantities for the four roads combined.",
+      "source_ids": [
+        "state-road-pdf",
+        "fog-guide"
+      ],
+      "evidence": "First page of the state sheet with the SAP-58(22)M project heading gives quantities. The seven pipe sizes are 15, 18, 24, 36, 48, 60 and 72 inches. FHWA describes the treatment.",
+      "statistics": "4,898 gallons, 759 tons, seven pipe sizes, 523 markers.",
+      "date_context": "State project sheet dated November 19, 2026. State bid calendar updated November 25. Bid opening January 15, 2027.",
+      "locality": "Four roads in Pontotoc County, Mississippi, with bid opening in Pontotoc.",
+      "identities": "Pontotoc County Board of Supervisors, Engineering Solutions and Mississippi Office of State Aid Road Construction."
+    },
+    {
+      "id": "f3",
+      "statement": "The county allows 90 working days for the contract. January 15 is the bid deadline. The invitation gives no construction start date or lane-closure schedule. Supervisors say that if they award the job, they will select the lowest qualified bidder using the published quantities.",
+      "source_ids": [
+        "road-notice",
+        "state-road-pdf"
+      ],
+      "evidence": "The notice separates the contract time from the public bid opening and specifies the conditional award rule. Neither published document gives a construction start or closure schedule.",
+      "statistics": "90 working days.",
+      "date_context": "State project sheet dated November 19, 2026. State bid calendar updated November 25. Bid opening January 15, 2027.",
+      "locality": "Four roads in Pontotoc County, Mississippi, with bid opening in Pontotoc.",
+      "identities": "Pontotoc County Board of Supervisors, Engineering Solutions and Mississippi Office of State Aid Road Construction."
+    },
+    {
+      "id": "f4",
+      "statement": "Contractors can submit electronically through the Engineering Solutions planroom. The plans and proposal cost $50 apiece, and each bid must include a certified check or bid bond for 5% of the bid total. The planroom lists county engineer Mike Falkner at 662-489-1525 for project questions. The project number is SAP-58(22)M.",
+      "source_ids": [
+        "road-notice"
+      ],
+      "evidence": "Checked planroom contact, fees, security and project ID against the county\u2019s published invitation.",
+      "statistics": "Two $50 document fees, 5% bid security, 662-489-1525.",
+      "date_context": "State project sheet dated November 19, 2026. State bid calendar updated November 25. Bid opening January 15, 2027.",
+      "locality": "Four roads in Pontotoc County, Mississippi, with bid opening in Pontotoc.",
+      "identities": "Pontotoc County Board of Supervisors, Engineering Solutions and Mississippi Office of State Aid Road Construction."
+    },
+    {
+      "id": "f5",
+      "statement": "Benjamin Road runs near the county\u2019s northwest corner, and Robbs Road is in the southwest. Longview Road and Kings Highway are on the eastern side of the county. The accompanying map locates the four named roads. The bid notice gives one combined mileage for the work.",
+      "source_ids": [
+        "map",
+        "road-notice"
+      ],
+      "evidence": "Census TIGERweb local-roads layer, exact named road matches in the Pontotoc County 28115 boundary. The county notice identifies roads A through D but gives only one total mileage.",
+      "statistics": "Four named roads.",
+      "date_context": "State project sheet dated November 19, 2026. State bid calendar updated November 25. Bid opening January 15, 2027.",
+      "locality": "Four roads in Pontotoc County, Mississippi, with bid opening in Pontotoc.",
+      "identities": "Pontotoc County Board of Supervisors, Engineering Solutions and Mississippi Office of State Aid Road Construction."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County is seeking bids to maintain 8.94 miles across Benjamin Road, Longview Road, Kings Highway and Robbs Road. The state lists the work as a fog seal project. The county will take bids until 10 a.m. Friday, Jan. 15, 2027, and open them shortly afterward in the supervisors\u2019 boardroom at 34 S. Liberty St. in Pontotoc.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "A fog seal uses a light coating of diluted asphalt to seal the road surface. The state\u2019s quantity sheet calls for 4,898 gallons of fog seal mixture. It also lists 759 tons of leveling asphalt, reinforced concrete pipe in seven sizes and 523 raised yellow reflective markers. Those are bid quantities for the four roads combined.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The county allows 90 working days for the contract. January 15 is the bid deadline. The invitation gives no construction start date or lane-closure schedule. Supervisors say that if they award the job, they will select the lowest qualified bidder using the published quantities.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Contractors can submit electronically through the Engineering Solutions planroom. The plans and proposal cost $50 apiece, and each bid must include a certified check or bid bond for 5% of the bid total. The planroom lists county engineer Mike Falkner at 662-489-1525 for project questions. The project number is SAP-58(22)M.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Benjamin Road runs near the county\u2019s northwest corner, and Robbs Road is in the southwest. Longview Road and Kings Highway are on the eastern side of the county. The accompanying map locates the four named roads. The bid notice gives one combined mileage for the work.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-county-four-roads-fog-seal-benjamin-longview-kings-robbs.png",
+    "sha256": "76f97fa70e29a544ef065c8ef672af0525f8b92b9c324b00689d20893941100d",
+    "alt_text": "Map of four Pontotoc County roads in the bid. Benjamin Road is in the northwest, Robbs Road in the southwest, and Longview Road and Kings Highway in the east.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original newsroom locator map drawn from public U.S. Census Bureau TIGERweb road geometry and the county bid notice."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-11-28T15:24:49.310925+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized November 28 morning editorial shift. Publish the exact reviewed article after authenticated preflight."
+  }
+}
