@@ -1,0 +1,193 @@
+{
+  "title": "New charity guide shows how CREATE, home to Pontotoc\u2019s PACT Fund, spent $24.24 million",
+  "excerpt": "CREATE reported $21.93 million in charitable-purpose expenses in 2025. The state guide also lists contact information for Pontotoc\u2019s community garden and school boosters.",
+  "locality": "Pontotoc County, Mississippi, and regional CREATE Foundation in Tupelo.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:sos:2026-11-25:charity-guide-pontotoc-create-foundation"
+  ],
+  "sources": [
+    {
+      "id": "charities",
+      "title": "Nov. 25 release on how to check a charity",
+      "url": "https://www.sos.ms.gov/news/2026-report-charitable-organizations-released",
+      "publisher": "Mississippi Secretary of State",
+      "role": "event",
+      "verified_at": "2026-11-28T15:21:23.601616+00:00",
+      "verification_url": "https://www.sos.ms.gov/news/2026-report-charitable-organizations-released",
+      "published_at": null
+    },
+    {
+      "id": "state-report",
+      "title": "2026 state charity guide (PDF), including CREATE on page 373",
+      "url": "https://www.sos.ms.gov/content/documents/2026%20Charity%20Guide.pdf",
+      "publisher": "Mississippi Secretary of State",
+      "role": "event",
+      "verified_at": "2026-11-28T15:21:23.601616+00:00",
+      "verification_url": "https://www.sos.ms.gov/content/documents/2026%20Charity%20Guide.pdf",
+      "published_at": null
+    },
+    {
+      "id": "tax-main",
+      "title": "CREATE Foundation\u2019s 2025 IRS Form 990, including Part IX expenses",
+      "url": "https://projects.propublica.org/nonprofits/organizations/237248582/202641699349300734/full",
+      "publisher": "CREATE Foundation, public IRS filing",
+      "role": "background",
+      "verified_at": "2026-11-28T15:21:23.601616+00:00",
+      "verification_url": "https://projects.propublica.org/nonprofits/organizations/237248582/202641699349300734/full",
+      "published_at": null
+    },
+    {
+      "id": "pact",
+      "title": "Purpose and history of the Pontotoc County PACT Fund",
+      "url": "https://createfoundation.com/community-affiliates/pontotoc-county/",
+      "publisher": "CREATE Foundation",
+      "role": "background",
+      "verified_at": "2026-11-28T15:21:23.601616+00:00",
+      "verification_url": "https://createfoundation.com/community-affiliates/pontotoc-county/",
+      "published_at": null
+    },
+    {
+      "id": "state-char",
+      "title": "Official charity search and contact information",
+      "url": "https://www.sos.ms.gov/charities",
+      "publisher": "Mississippi Secretary of State",
+      "role": "background",
+      "verified_at": "2026-11-28T15:21:23.601616+00:00",
+      "verification_url": "https://www.sos.ms.gov/charities",
+      "published_at": null
+    },
+    {
+      "id": "giving-date",
+      "title": "2026 GivingTuesday date",
+      "url": "https://www.givingtuesday.org/about/faq/",
+      "publisher": "GivingTuesday",
+      "role": "background",
+      "verified_at": "2026-11-28T15:21:23.601616+00:00",
+      "verification_url": "https://www.givingtuesday.org/about/faq/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "A state guide released Wednesday gives Pontotoc donors a way to check the finances of the foundation behind the county\u2019s PACT Fund before GivingTuesday on Dec. 1. CREATE Foundation reported $21.93 million in charitable-purpose expenses for 2025, or 90.44% of its $24.24 million in total spending. Those figures cover the entire Tupelo-based foundation.",
+      "source_ids": [
+        "charities",
+        "state-report",
+        "tax-main",
+        "pact",
+        "giving-date"
+      ],
+      "evidence": "The Secretary of State\u2019s report released November 25 provides the 2025 CREATE row on PDF page 373. Cross-checked expenses with the original IRS filing. CREATE identifies PACT as its Pontotoc affiliate. GivingTuesday gives December 1.",
+      "statistics": "2025 program costs $21,926,670 of $24,244,940, 90.44%.",
+      "date_context": "November 25, 2026 state release, fiscal 2025 financials, December 1, 2026 GivingTuesday.",
+      "locality": "Pontotoc County, Mississippi, and regional CREATE Foundation in Tupelo.",
+      "identities": "Mississippi Secretary of State, CREATE Foundation, Pontotoc Achieving Community for Tomorrow Fund and GivingTuesday."
+    },
+    {
+      "id": "f2",
+      "statement": "The foundation\u2019s federal filing breaks the rest of its spending into $1.40 million for management and general expenses and $916,868 for fundraising. The percentage in the state guide uses total expenses as its denominator. CREATE reported $23.65 million in revenue for the same fiscal year.",
+      "source_ids": [
+        "tax-main",
+        "state-report"
+      ],
+      "evidence": "Part IX and the guide agree on functional expenses and the guide defines the expense ratio. Revenue is separately reported.",
+      "statistics": "Management $1,401,402, fundraising $916,868 and revenue $23,645,992.",
+      "date_context": "November 25, 2026 state release, fiscal 2025 financials, December 1, 2026 GivingTuesday.",
+      "locality": "Pontotoc County, Mississippi, and regional CREATE Foundation in Tupelo.",
+      "identities": "Mississippi Secretary of State, CREATE Foundation, Pontotoc Achieving Community for Tomorrow Fund and GivingTuesday."
+    },
+    {
+      "id": "f3",
+      "statement": "The Pontotoc Achieving Community for Tomorrow Fund, known as PACT, was founded in 2022. It supports organizations working on food insecurity, arts and entertainment, health, the environment and other quality-of-life projects in Pontotoc County. The state guide gives one set of figures for CREATE and does not break out what PACT spent locally.",
+      "source_ids": [
+        "pact",
+        "state-report"
+      ],
+      "evidence": "CREATE\u2019s affiliate description explains its mission and founding year. The CREATE row in the guide has no county or fund allocation.",
+      "statistics": "Founded 2022.",
+      "date_context": "November 25, 2026 state release, fiscal 2025 financials, December 1, 2026 GivingTuesday.",
+      "locality": "Pontotoc County, Mississippi, and regional CREATE Foundation in Tupelo.",
+      "identities": "Mississippi Secretary of State, CREATE Foundation, Pontotoc Achieving Community for Tomorrow Fund and GivingTuesday."
+    },
+    {
+      "id": "f4",
+      "statement": "Several local groups also appear by name in the guide\u2019s contact directory. In the PDF, North Pontotoc Archery Boosters is on page 2,427. Pontotoc Community Garden and Pontotoc High School Band Boosters are on page 2,433, and South Pontotoc Touchdown Club is on page 2,440. For the latest filing on a particular group, the Secretary of State directs donors to the online Charities Search. Its Charities Division takes questions at 601-359-1599.",
+      "source_ids": [
+        "state-report",
+        "charities",
+        "state-char"
+      ],
+      "evidence": "Checked the names against the corresponding PDF pages, separate from the tables of expenses. The release directs donors to the current search and lists the Charities Division phone.",
+      "statistics": "PDF pages 2427, 2433 and 2440, 601-359-1599.",
+      "date_context": "November 25, 2026 state release, fiscal 2025 financials, December 1, 2026 GivingTuesday.",
+      "locality": "Pontotoc County, Mississippi, and regional CREATE Foundation in Tupelo.",
+      "identities": "Mississippi Secretary of State, CREATE Foundation, Pontotoc Achieving Community for Tomorrow Fund and GivingTuesday."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "A state guide released Wednesday gives Pontotoc donors a way to check the finances of the foundation behind the county\u2019s PACT Fund before GivingTuesday on Dec. 1. CREATE Foundation reported $21.93 million in charitable-purpose expenses for 2025, or 90.44% of its $24.24 million in total spending. Those figures cover the entire Tupelo-based foundation.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The foundation\u2019s federal filing breaks the rest of its spending into $1.40 million for management and general expenses and $916,868 for fundraising. The percentage in the state guide uses total expenses as its denominator. CREATE reported $23.65 million in revenue for the same fiscal year.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The Pontotoc Achieving Community for Tomorrow Fund, known as PACT, was founded in 2022. It supports organizations working on food insecurity, arts and entertainment, health, the environment and other quality-of-life projects in Pontotoc County. The state guide gives one set of figures for CREATE and does not break out what PACT spent locally.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Several local groups also appear by name in the guide\u2019s contact directory. In the PDF, North Pontotoc Archery Boosters is on page 2,427. Pontotoc Community Garden and Pontotoc High School Band Boosters are on page 2,433, and South Pontotoc Touchdown Club is on page 2,440. For the latest filing on a particular group, the Secretary of State directs donors to the online Charities Search. Its Charities Division takes questions at 601-359-1599.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-charity-guide-create-foundation-pontotoc-giving-tuesday.png",
+    "sha256": "ab0b1fcc4957b95b2390d4353c988ee7c91b9c9dea687823fdfbcf0f7f1cfaaa",
+    "alt_text": "Of CREATE Foundation\u2019s fiscal 2025 expenses, 90.44% went to charitable purposes, 5.78% to management and general expenses, and 3.78% to fundraising.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-11-28T15:21:23.601616+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized November 28 morning editorial shift. Publish the exact reviewed article after authenticated preflight."
+  }
+}
