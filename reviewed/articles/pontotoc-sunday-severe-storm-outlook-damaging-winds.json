@@ -1,0 +1,168 @@
+{
+  "title": "Pontotoc enters Sunday severe-storm outlook as damaging winds become a concern",
+  "excerpt": "Saturday\u2019s outlook puts Pontotoc in a level 1 of 5 risk area. Sunday morning brings showers, a chance of thunderstorms and countywide gusts up to 35 mph.",
+  "locality": "City of Pontotoc and Pontotoc County in northeast Mississippi. Probability map check uses the city point.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:2026-11-28:spc-day-two-severe-outlook-november-29"
+  ],
+  "sources": [
+    {
+      "id": "spc",
+      "title": "Saturday storm outlook and separate wind and tornado maps for Sunday",
+      "url": "https://www.spc.noaa.gov/products/outlook/archive/2026/day2otlk_20261128_0700.html",
+      "publisher": "NOAA Storm Prediction Center",
+      "role": "event",
+      "verified_at": "2026-11-28T15:04:30.512582+00:00",
+      "verification_url": "https://www.spc.noaa.gov/products/outlook/archive/2026/day2otlk_20261128_0700.html",
+      "published_at": null
+    },
+    {
+      "id": "ZFP-8247d609-583b-45de-88a2-088be9011af4",
+      "title": "Saturday morning county forecast, Pontotoc zone MSZ015",
+      "url": "https://api.weather.gov/products/8247d609-583b-45de-88a2-088be9011af4",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-11-28T15:04:30.512582+00:00",
+      "verification_url": "https://api.weather.gov/products/8247d609-583b-45de-88a2-088be9011af4",
+      "published_at": null
+    },
+    {
+      "id": "AFD-a02e5b96-eef4-4e11-8293-52dd443bfa7e",
+      "title": "Saturday morning forecaster discussion",
+      "url": "https://api.weather.gov/products/a02e5b96-eef4-4e11-8293-52dd443bfa7e",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-11-28T15:04:30.512582+00:00",
+      "verification_url": "https://api.weather.gov/products/a02e5b96-eef4-4e11-8293-52dd443bfa7e",
+      "published_at": null
+    },
+    {
+      "id": "odds",
+      "title": "How to interpret severe-weather outlook probabilities",
+      "url": "https://www.spc.noaa.gov/misc/SPC_probotlk_info.html",
+      "publisher": "NOAA Storm Prediction Center",
+      "role": "background",
+      "verified_at": "2026-11-28T15:04:30.512582+00:00",
+      "verification_url": "https://www.spc.noaa.gov/misc/SPC_probotlk_info.html",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc is in a level 1 out of 5 severe-storm risk area for Sunday, Nov. 29. Damaging wind is the main concern as a cold front crosses northeast Mississippi. The National Weather Service\u2019s Saturday morning forecast calls for showers and a slight chance of thunderstorms Sunday morning, with gusts up to 35 mph in the county even outside the strongest storms.",
+      "source_ids": [
+        "spc",
+        "ZFP-8247d609-583b-45de-88a2-088be9011af4",
+        "AFD-a02e5b96-eef4-4e11-8293-52dd443bfa7e"
+      ],
+      "evidence": "Verified the city point inside the SPC marginal polygon and the local discussion identifying the damaging-wind threat. Pontotoc zone gives Sunday morning thunderstorms and general gusts to 35 mph.",
+      "statistics": "Level 1 of 5, Nov. 29 and general gusts up to 35 mph.",
+      "date_context": "Outlook issued November 28 at 1 a.m. Central. Hazard period November 29 at 6 a.m. to November 30 at 6 a.m. Central.",
+      "locality": "City of Pontotoc and Pontotoc County in northeast Mississippi. Probability map check uses the city point.",
+      "identities": "NOAA Storm Prediction Center and National Weather Service Memphis."
+    },
+    {
+      "id": "f2",
+      "statement": "On the Storm Prediction Center\u2019s maps issued at 1 a.m. Saturday, Pontotoc falls inside the 5% area for damaging thunderstorm winds and the 2% area for a tornado. Those percentages describe the chance of each hazard occurring within 25 miles of a point during the outlook period, which runs from 6 a.m. Sunday to 6 a.m. Monday Central.",
+      "source_ids": [
+        "spc",
+        "odds"
+      ],
+      "evidence": "Checked the wind and tornado GeoJSON polygons against central Pontotoc. Maps have the same 12Z-to-12Z validity period. SPC explains the 25-mile convention.",
+      "statistics": "5%, 2%, 25 miles, 6 a.m. Sunday to 6 a.m. Monday CST.",
+      "date_context": "Outlook issued November 28 at 1 a.m. Central. Hazard period November 29 at 6 a.m. to November 30 at 6 a.m. Central.",
+      "locality": "City of Pontotoc and Pontotoc County in northeast Mississippi. Probability map check uses the city point.",
+      "identities": "NOAA Storm Prediction Center and National Weather Service Memphis."
+    },
+    {
+      "id": "f3",
+      "statement": "Forecasters expect cloud cover to limit how much the air warms ahead of the front. Strong winds just above the surface could still reach the ground in a line of showers or storms. The Storm Prediction Center says the line could produce isolated damaging gusts even where there is little lightning.",
+      "source_ids": [
+        "spc",
+        "AFD-a02e5b96-eef4-4e11-8293-52dd443bfa7e"
+      ],
+      "evidence": "SPC discussion connects cloud cover and limited instability with low-topped convection, little lightning and potentially severe gusts. Memphis describes an organized line and identifies wind as the main threat.",
+      "statistics": "No quantitative claim.",
+      "date_context": "Outlook issued November 28 at 1 a.m. Central. Hazard period November 29 at 6 a.m. to November 30 at 6 a.m. Central.",
+      "locality": "City of Pontotoc and Pontotoc County in northeast Mississippi. Probability map check uses the city point.",
+      "identities": "NOAA Storm Prediction Center and National Weather Service Memphis."
+    },
+    {
+      "id": "f4",
+      "statement": "For people traveling home after Thanksgiving, the county forecast puts the chance of rain at 20% Saturday night and near 100% Sunday. Some sun may return Sunday afternoon, though showers could linger as winds turn west. By Sunday night, northwest winds could still gust to 30 mph before easing after midnight. Monday is expected to be sunny with a high in the mid-50s.",
+      "source_ids": [
+        "ZFP-8247d609-583b-45de-88a2-088be9011af4"
+      ],
+      "evidence": "Saturday 6:05 a.m. Central Pontotoc zone includes rain chances, Sunday wind shift, Sunday night gusts and Monday high.",
+      "statistics": "20% overnight, near 100% Sunday, 30 mph Sunday night, mid-50s Monday.",
+      "date_context": "Outlook issued November 28 at 1 a.m. Central. Hazard period November 29 at 6 a.m. to November 30 at 6 a.m. Central.",
+      "locality": "City of Pontotoc and Pontotoc County in northeast Mississippi. Probability map check uses the city point.",
+      "identities": "NOAA Storm Prediction Center and National Weather Service Memphis."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc is in a level 1 out of 5 severe-storm risk area for Sunday, Nov. 29. Damaging wind is the main concern as a cold front crosses northeast Mississippi. The National Weather Service\u2019s Saturday morning forecast calls for showers and a slight chance of thunderstorms Sunday morning, with gusts up to 35 mph in the county even outside the strongest storms.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "On the Storm Prediction Center\u2019s maps issued at 1 a.m. Saturday, Pontotoc falls inside the 5% area for damaging thunderstorm winds and the 2% area for a tornado. Those percentages describe the chance of each hazard occurring within 25 miles of a point during the outlook period, which runs from 6 a.m. Sunday to 6 a.m. Monday Central.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Forecasters expect cloud cover to limit how much the air warms ahead of the front. Strong winds just above the surface could still reach the ground in a line of showers or storms. The Storm Prediction Center says the line could produce isolated damaging gusts even where there is little lightning.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "For people traveling home after Thanksgiving, the county forecast puts the chance of rain at 20% Saturday night and near 100% Sunday. Some sun may return Sunday afternoon, though showers could linger as winds turn west. By Sunday night, northwest winds could still gust to 30 mph before easing after midnight. Monday is expected to be sunny with a high in the mid-50s.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-sunday-severe-storm-outlook-damaging-winds.png",
+    "sha256": "a4417960043db2090088cb50c6f0fc099dccc75783c4e296be4405a8e968e426",
+    "alt_text": "Sunday outlook for Pontotoc, level 1 of 5. Damaging thunderstorm winds have a 5% chance and a tornado a 2% chance within 25 miles.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-11-28T15:04:30.512582+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized November 28 morning editorial shift. Publish the exact reviewed article after authenticated preflight."
+  }
+}
