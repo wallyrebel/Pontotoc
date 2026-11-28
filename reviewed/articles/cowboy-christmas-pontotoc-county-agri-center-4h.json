@@ -1,0 +1,138 @@
+{
+  "title": "Free Cowboy Christmas market benefits Pontotoc County 4-H on Saturday",
+  "excerpt": "North MS Cowboy Christmas runs from 9 a.m. to 5 p.m. at the Agri Center on C.J. Hardin Jr. Drive. Visitors get in free, and concessions are available.",
+  "locality": "Pontotoc County Agri Center, Pontotoc, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:2026-11-28:north-ms-cowboy-christmas-4h"
+  ],
+  "sources": [
+    {
+      "id": "flyer",
+      "title": "Cowboy Christmas flyer and visitor information shared by the Town of Ecru",
+      "url": "https://www.facebook.com/1204361708550928/posts/1475674434752986",
+      "publisher": "Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-11-28T15:04:30.512425+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": null
+    },
+    {
+      "id": "ag-location",
+      "title": "State directory listing the Pontotoc Agri Center street address",
+      "url": "https://xnet2.mdwfp.com/CWDSampleLocation/SampleLocPublic/index",
+      "publisher": "Mississippi Department of Wildlife, Fisheries and Parks",
+      "role": "background",
+      "verified_at": "2026-11-28T15:04:30.512425+00:00",
+      "verification_url": "https://xnet2.mdwfp.com/CWDSampleLocation/SampleLocPublic/index",
+      "published_at": null
+    },
+    {
+      "id": "ext-county",
+      "title": "Pontotoc County 4-H agent and Extension office",
+      "url": "https://extension.msstate.edu/msu-extension-pontotoc-county",
+      "publisher": "Mississippi State University Extension Service",
+      "role": "background",
+      "verified_at": "2026-11-28T15:04:30.512425+00:00",
+      "verification_url": "https://extension.msstate.edu/msu-extension-pontotoc-county",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "North MS Cowboy Christmas runs from 9 a.m. to 5 p.m. Saturday, Nov. 28, at the Pontotoc County Agri Center, 430 C.J. Hardin Jr. Drive. Admission is free, and proceeds from the event benefit Pontotoc County 4-H, according to the flyer and announcement shared by the Town of Ecru.",
+      "source_ids": [
+        "flyer",
+        "ag-location"
+      ],
+      "evidence": "Read the date, hours, venue and beneficiary in the original illustrated flyer. The town\u2019s accompanying text confirms free entry. State venue directory confirms the address.",
+      "statistics": "November 28, 9 a.m. to 5 p.m., 430 C.J. Hardin Jr. Drive.",
+      "date_context": "Saturday, November 28, 2026. Event shared November 25.",
+      "locality": "Pontotoc County Agri Center, Pontotoc, Mississippi.",
+      "identities": "North MS Cowboy Christmas, Town of Ecru and Pontotoc County 4-H."
+    },
+    {
+      "id": "f2",
+      "statement": "The $20 price on the flyer is for a vendor space. The number listed for vendor reservations is 662-509-1000. Visitors can shop local vendors and buy concessions at the Agri Center during the event.",
+      "source_ids": [
+        "flyer"
+      ],
+      "evidence": "The red vendor note gives the price per space and reservation phone. Town caption invites shoppers and says concessions are available to buy.",
+      "statistics": "Vendor space $20, event contact 662-509-1000.",
+      "date_context": "Saturday, November 28, 2026. Event shared November 25.",
+      "locality": "Pontotoc County Agri Center, Pontotoc, Mississippi.",
+      "identities": "North MS Cowboy Christmas, Town of Ecru and Pontotoc County 4-H."
+    },
+    {
+      "id": "f3",
+      "statement": "Families interested in the 4-H program can reach Laura Reed, the county\u2019s 4-H youth development agent, through the Mississippi State University Extension office at 662-489-3910. The Extension office is at 402 C.J. Hardin Jr. Drive, on the same street as the Agri Center.",
+      "source_ids": [
+        "ext-county",
+        "ag-location"
+      ],
+      "evidence": "The Extension directory lists Reed, her youth development role, county office phone and physical address. Both sites are on C.J. Hardin Jr. Drive.",
+      "statistics": "402 for the Extension office, 430 for the event.",
+      "date_context": "Saturday, November 28, 2026. Event shared November 25.",
+      "locality": "Pontotoc County Agri Center, Pontotoc, Mississippi.",
+      "identities": "North MS Cowboy Christmas, Town of Ecru and Pontotoc County 4-H."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "North MS Cowboy Christmas runs from 9 a.m. to 5 p.m. Saturday, Nov. 28, at the Pontotoc County Agri Center, 430 C.J. Hardin Jr. Drive. Admission is free, and proceeds from the event benefit Pontotoc County 4-H, according to the flyer and announcement shared by the Town of Ecru.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The $20 price on the flyer is for a vendor space. The number listed for vendor reservations is 662-509-1000. Visitors can shop local vendors and buy concessions at the Agri Center during the event.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Families interested in the 4-H program can reach Laura Reed, the county\u2019s 4-H youth development agent, through the Mississippi State University Extension office at 662-489-3910. The Extension office is at 402 C.J. Hardin Jr. Drive, on the same street as the Agri Center.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/cowboy-christmas-pontotoc-county-agri-center-4h.png",
+    "sha256": "14d61ea50c989f473bd0c12e7f7a52c1a83727d6d0b8c31176035a684a9c391b",
+    "alt_text": "Cowboy Christmas is open 9 a.m. to 5 p.m. Nov. 28 with free admission at 430 C.J. Hardin Jr. Drive in Pontotoc.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-11-28T15:04:30.512425+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized November 28 morning editorial shift. Publish the exact reviewed article after authenticated preflight."
+  }
+}
