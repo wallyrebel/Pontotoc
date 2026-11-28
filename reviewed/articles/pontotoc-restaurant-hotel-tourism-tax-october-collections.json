@@ -1,0 +1,158 @@
+{
+  "title": "Pontotoc\u2019s restaurant and hotel tax falls in October, but four-month collections rise 5%",
+  "excerpt": "The state collected $53,866 in October. Pontotoc\u2019s July-through-October total remained $10,971 ahead of the same period last year.",
+  "locality": "City of Pontotoc, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:2026-10:municipal-special-levy-restaurant-lodging"
+  ],
+  "sources": [
+    {
+      "id": "oct-levy",
+      "title": "October collections from local special levies",
+      "url": "https://www.dor.ms.gov/sites/default/files/statistics/stats_special%20levy1026.pdf",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "event",
+      "verified_at": "2026-11-28T22:10:22.490795+00:00",
+      "verification_url": "https://www.dor.ms.gov/sites/default/files/statistics/stats_special%20levy1026.pdf",
+      "published_at": null
+    },
+    {
+      "id": "sept-levy",
+      "title": "September collections from local special levies",
+      "url": "https://www.dor.ms.gov/sites/default/files/statistics/stats_special%20levy0926_0.pdf",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "background",
+      "verified_at": "2026-11-28T22:10:22.490795+00:00",
+      "verification_url": "https://www.dor.ms.gov/sites/default/files/statistics/stats_special%20levy0926_0.pdf",
+      "published_at": null
+    },
+    {
+      "id": "levy-law",
+      "title": "How the Pontotoc tourism tax applies",
+      "url": "https://www.dor.ms.gov/node/272",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "background",
+      "verified_at": "2026-11-28T22:10:22.490795+00:00",
+      "verification_url": "https://www.dor.ms.gov/node/272",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Mississippi collected $53,866 in October from Pontotoc\u2019s 2% tax on restaurant sales and eligible hotel and motel rooms. That was $2,678 less than in October 2025, a drop of 4.7%. The city\u2019s four-month total still ran ahead of last year, according to the Mississippi Department of Revenue.",
+      "source_ids": [
+        "oct-levy",
+        "levy-law"
+      ],
+      "evidence": "Pontotoc Special Tax row, monthly and cumulative columns. Local tax defined by DOR.",
+      "statistics": "$53,866 versus $56,544. Difference $2,678, or 4.7%.",
+      "date_context": "State receipts October 2026, compared with October 2025 and cumulative July through October of each year.",
+      "locality": "City of Pontotoc, Mississippi.",
+      "identities": "Mississippi Department of Revenue and the City of Pontotoc."
+    },
+    {
+      "id": "f2",
+      "statement": "From July through October, collections totaled $231,859, up $10,971 from $220,888 in the same four months of 2025. That is a gain of about 5%. The year-to-date lead had been $13,649 at the end of September. October narrowed it after September brought in $63,074, compared with $57,675 the previous September.",
+      "source_ids": [
+        "oct-levy",
+        "sept-levy"
+      ],
+      "evidence": "October totals reconcile to September cumulative balances plus October collections in each year.",
+      "statistics": "$231,859 against $220,888. September cumulative totals $177,993 and $164,344.",
+      "date_context": "State receipts October 2026, compared with October 2025 and cumulative July through October of each year.",
+      "locality": "City of Pontotoc, Mississippi.",
+      "identities": "Mississippi Department of Revenue and the City of Pontotoc."
+    },
+    {
+      "id": "f3",
+      "statement": "The tax applies inside the city to prepared food and drinks, including takeout, and to room rentals at qualifying hotels and motels with at least six guest rooms. The state reports restaurants and lodging together, so its table cannot show which accounted for the October decline.",
+      "source_ids": [
+        "levy-law",
+        "oct-levy"
+      ],
+      "evidence": "State definition includes sales for consumption on or off premises and defines a qualifying lodging establishment. Monthly table has one city entry.",
+      "statistics": "2% rate, minimum six rooms.",
+      "date_context": "State receipts October 2026, compared with October 2025 and cumulative July through October of each year.",
+      "locality": "City of Pontotoc, Mississippi.",
+      "identities": "Mississippi Department of Revenue and the City of Pontotoc."
+    },
+    {
+      "id": "f4",
+      "statement": "The month on the report is the month the state received the money. Under the three-month cycle described in the report, a September customer sale would ordinarily be reported and paid to the state in October, then distributed to the city in November. Purchases made over Thanksgiving weekend fall outside the October figures.",
+      "source_ids": [
+        "oct-levy"
+      ],
+      "evidence": "DOR footnote describes retailer collection in month one, state payment in month two and local distribution in month three.",
+      "statistics": "September, October and November in the three-month illustration.",
+      "date_context": "State receipts October 2026, compared with October 2025 and cumulative July through October of each year.",
+      "locality": "City of Pontotoc, Mississippi.",
+      "identities": "Mississippi Department of Revenue and the City of Pontotoc."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Mississippi collected $53,866 in October from Pontotoc\u2019s 2% tax on restaurant sales and eligible hotel and motel rooms. That was $2,678 less than in October 2025, a drop of 4.7%. The city\u2019s four-month total still ran ahead of last year, according to the Mississippi Department of Revenue.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "From July through October, collections totaled $231,859, up $10,971 from $220,888 in the same four months of 2025. That is a gain of about 5%. The year-to-date lead had been $13,649 at the end of September. October narrowed it after September brought in $63,074, compared with $57,675 the previous September.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The tax applies inside the city to prepared food and drinks, including takeout, and to room rentals at qualifying hotels and motels with at least six guest rooms. The state reports restaurants and lodging together, so its table cannot show which accounted for the October decline.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The month on the report is the month the state received the money. Under the three-month cycle described in the report, a September customer sale would ordinarily be reported and paid to the state in October, then distributed to the city in November. Purchases made over Thanksgiving weekend fall outside the October figures.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-restaurant-hotel-tourism-tax-october-collections.png",
+    "sha256": "2a462907588d7dfd276f124e16b624462c5cbb30db92458492296994ad29c086",
+    "alt_text": "Pontotoc tourism tax collected by the state fell from $56,544 to $53,866 in October, while the July-through-October total increased $10,971.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-11-28T22:10:22.490795+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "November 28 afternoon edition. Publish this reviewed package after authenticated preflight."
+  }
+}
