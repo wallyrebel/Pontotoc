@@ -1,0 +1,170 @@
+{
+  "title": "ICC\u2019s full-term online finals run through Dec. 8. Here\u2019s when other classes test.",
+  "excerpt": "ICC asks students to book proctored lab tests 48 hours ahead. Traditional day and evening classes have separate exam schedules.",
+  "locality": "Pontotoc County, Mississippi, in ICC\u2019s five-county district, including testing services in Tupelo and Fulton.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:icc:2026-12:fall-final-exam-schedule"
+  ],
+  "sources": [
+    {
+      "id": "icc-fall",
+      "title": "Fall 2026 student calendar, revised August 4",
+      "url": "https://www.iccms.edu/Portals/0/Docs/Information/fall_2026_sac.pdf",
+      "publisher": "Itawamba Community College",
+      "role": "event",
+      "verified_at": "2026-11-28T22:06:32.117358+00:00",
+      "verification_url": "https://www.iccms.edu/Portals/0/Docs/Information/fall_2026_sac.pdf",
+      "published_at": null
+    },
+    {
+      "id": "timetable",
+      "title": "Individual exam times by regular class schedule",
+      "url": "https://www.iccms.edu/Portals/0/Docs/Information/fall_2026_exam.pdf",
+      "publisher": "Itawamba Community College",
+      "role": "event",
+      "verified_at": "2026-11-28T22:06:32.117358+00:00",
+      "verification_url": "https://www.iccms.edu/Portals/0/Docs/Information/fall_2026_exam.pdf",
+      "published_at": null
+    },
+    {
+      "id": "icc-online",
+      "title": "How to book an eLearning test",
+      "url": "https://www.iccms.edu/eLearning/Orientation",
+      "publisher": "Itawamba Community College",
+      "role": "background",
+      "verified_at": "2026-11-28T22:06:32.117358+00:00",
+      "verification_url": "https://www.iccms.edu/eLearning/Orientation",
+      "published_at": null
+    },
+    {
+      "id": "icc-district",
+      "title": "ICC service district and campus locations",
+      "url": "https://www.iccms.edu/Portals/0/Docs/Information/HR/EmployeeHandbook.pdf",
+      "publisher": "Itawamba Community College",
+      "role": "background",
+      "verified_at": "2026-11-28T22:06:32.117358+00:00",
+      "verification_url": "https://www.iccms.edu/Portals/0/Docs/Information/HR/EmployeeHandbook.pdf",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County students returning to Itawamba Community College after Thanksgiving have until Tuesday, Dec. 8, to finish exams for full-term online classes. Students who need a proctored test at an ICC lab should reserve their appointment at least 48 hours ahead. Online courses can have different testing requirements, which students can find in their own Canvas modules.",
+      "source_ids": [
+        "icc-fall",
+        "icc-online",
+        "icc-district"
+      ],
+      "evidence": "Live revised fall calendar, supporting district and college lab booking instructions.",
+      "statistics": "December 8, 48 hours.",
+      "date_context": "Fall 2026 final examination dates after Thanksgiving, Central time.",
+      "locality": "Pontotoc County, Mississippi, in ICC\u2019s five-county district, including testing services in Tupelo and Fulton.",
+      "identities": "Itawamba Community College."
+    },
+    {
+      "id": "f2",
+      "statement": "Shorter online courses follow a different calendar. Finals for the second eight-week term and the four-week term run Monday through Thursday, Dec. 7\u201310. Wednesday, Dec. 2, is the withdrawal deadline for the four-week courses. For traditional classes, the withdrawal deadline is Friday, Dec. 4.",
+      "source_ids": [
+        "icc-fall"
+      ],
+      "evidence": "College calendar separates full-term, second-eight-week, four-week and traditional deadlines.",
+      "statistics": "December 2, 4 and 7\u201310.",
+      "date_context": "Fall 2026 final examination dates after Thanksgiving, Central time.",
+      "locality": "Pontotoc County, Mississippi, in ICC\u2019s five-county district, including testing services in Tupelo and Fulton.",
+      "identities": "Itawamba Community College."
+    },
+    {
+      "id": "f3",
+      "statement": "For daytime classes that meet twice a week, the usual start time determines the exam slot. An 8 a.m. Tuesday\u2013Thursday class takes its final Tuesday, Dec. 8, from 8 to 10 a.m. An 8 a.m. Monday\u2013Wednesday class takes it at the same time Wednesday, Dec. 9. Both 10:50 a.m. groups test on Thursday, Dec. 10, but at different times. The Monday\u2013Wednesday group starts at 8 a.m. and the Tuesday\u2013Thursday group at 10:15 a.m.",
+      "source_ids": [
+        "timetable"
+      ],
+      "evidence": "Matched the four regular meeting patterns directly to the college final exam table.",
+      "statistics": "8, 10, 10:15 and 10:50 a.m., December 8\u201310.",
+      "date_context": "Fall 2026 final examination dates after Thanksgiving, Central time.",
+      "locality": "Pontotoc County, Mississippi, in ICC\u2019s five-county district, including testing services in Tupelo and Fulton.",
+      "identities": "Itawamba Community College."
+    },
+    {
+      "id": "f4",
+      "statement": "Night classes take finals on their regular meeting night from Dec. 7 through Dec. 10. The timetable lists Friday classes separately on Dec. 11, with the time still to be determined. For an online proctored test, students can book through SmarterProctoring in their course and must bring photo identification. ICC lists 662-620-5350 for eLearning questions in Tupelo and 662-862-8466 in Fulton.",
+      "source_ids": [
+        "timetable",
+        "icc-online"
+      ],
+      "evidence": "The separate night and Friday tables and the eLearning contact block support these details.",
+      "statistics": "December 7\u201311. Tupelo 662-620-5350, Fulton 662-862-8466.",
+      "date_context": "Fall 2026 final examination dates after Thanksgiving, Central time.",
+      "locality": "Pontotoc County, Mississippi, in ICC\u2019s five-county district, including testing services in Tupelo and Fulton.",
+      "identities": "Itawamba Community College."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County students returning to Itawamba Community College after Thanksgiving have until Tuesday, Dec. 8, to finish exams for full-term online classes. Students who need a proctored test at an ICC lab should reserve their appointment at least 48 hours ahead. Online courses can have different testing requirements, which students can find in their own Canvas modules.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Shorter online courses follow a different calendar. Finals for the second eight-week term and the four-week term run Monday through Thursday, Dec. 7\u201310. Wednesday, Dec. 2, is the withdrawal deadline for the four-week courses. For traditional classes, the withdrawal deadline is Friday, Dec. 4.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For daytime classes that meet twice a week, the usual start time determines the exam slot. An 8 a.m. Tuesday\u2013Thursday class takes its final Tuesday, Dec. 8, from 8 to 10 a.m. An 8 a.m. Monday\u2013Wednesday class takes it at the same time Wednesday, Dec. 9. Both 10:50 a.m. groups test on Thursday, Dec. 10, but at different times. The Monday\u2013Wednesday group starts at 8 a.m. and the Tuesday\u2013Thursday group at 10:15 a.m.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Night classes take finals on their regular meeting night from Dec. 7 through Dec. 10. The timetable lists Friday classes separately on Dec. 11, with the time still to be determined. For an online proctored test, students can book through SmarterProctoring in their course and must bring photo identification. ICC lists 662-620-5350 for eLearning questions in Tupelo and 662-862-8466 in Fulton.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/icc-fall-finals-online-exams-tupelo-testing-december.png",
+    "sha256": "c66728d4a8dba933804a3cfb369a0bee87f69dfcc5d8eed61ea85fd4d6e15035",
+    "alt_text": "ICC finals end Dec. 8 for full-term online courses and Dec. 10 for shorter online courses. Friday classes are listed for Dec. 11, time to be set.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-11-28T22:06:32.117358+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "November 28 afternoon edition. Publish this reviewed package after authenticated preflight."
+  }
+}
