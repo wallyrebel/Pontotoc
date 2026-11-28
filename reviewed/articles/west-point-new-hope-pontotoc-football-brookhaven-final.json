@@ -1,0 +1,207 @@
+{
+  "title": "West Point, winless when it left Pontotoc, beats New Hope for a spot in the 5A final",
+  "excerpt": "Pontotoc faced both North finalists in October. West Point won Friday\u2019s rematch 14\u201312 and will play unbeaten Brookhaven on Dec. 5 in Starkville.",
+  "locality": "Pontotoc and Region 1-5A in Mississippi. Final in Starkville.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:mhsaa:5a:2026-11-27:west-point-new-hope-north-final"
+  ],
+  "sources": [
+    {
+      "id": "greenwave-semi",
+      "title": "Friday\u2019s West Point\u2013New Hope scoring by quarter",
+      "url": "https://www.maxpreps.com/ms/football/game/new-hope-columbus-vs-west-point/11-27-2026/?c=36e5ff28-d1bf-4890-8432-90f7c7016cb9",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-11-28T15:01:36.473781+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/football/game/new-hope-columbus-vs-west-point/11-27-2026/?c=36e5ff28-d1bf-4890-8432-90f7c7016cb9",
+      "published_at": null
+    },
+    {
+      "id": "panthers-semi",
+      "title": "Friday\u2019s Brookhaven\u2013Wayne County scoring by quarter",
+      "url": "https://www.maxpreps.com/ms/football/game/brookhaven-vs-wayne-county-war-eagleslady-war-eagles-waynesboro/11-27-2026/?c=66bf3b31-1219-4634-a791-0aecbc0526a0",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-11-28T15:01:36.473781+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/football/game/brookhaven-vs-wayne-county-war-eagleslady-war-eagles-waynesboro/11-27-2026/?c=66bf3b31-1219-4634-a791-0aecbc0526a0",
+      "published_at": null
+    },
+    {
+      "id": "title-game",
+      "title": "West Point\u2013Brookhaven championship game listing",
+      "url": "https://www.maxpreps.com/ms/football/game/brookhaven-vs-west-point/12-5-2026/?c=5060193a-090d-4210-a551-48930196052e",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-11-28T15:01:36.473781+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/football/game/brookhaven-vs-west-point/12-5-2026/?c=5060193a-090d-4210-a551-48930196052e",
+      "published_at": null
+    },
+    {
+      "id": "greenwave",
+      "title": "West Point varsity season results",
+      "url": "https://www.maxpreps.com/ms/west-point/west-point-green-wave/football/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-11-28T15:01:36.473781+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/west-point/west-point-green-wave/football/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "warriors",
+      "title": "Pontotoc varsity season results",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/football/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-11-28T15:01:36.473781+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/football/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "panthers",
+      "title": "Brookhaven varsity season results",
+      "url": "https://www.maxpreps.com/ms/brookhaven/brookhaven-panthers/football/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-11-28T15:01:36.473781+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/brookhaven/brookhaven-panthers/football/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "champ",
+      "title": "State championship schedule, tickets and streaming",
+      "url": "https://www.misshsaa.com/2026/10/19/2026-mhsaa-football-championships/",
+      "publisher": "Mississippi High School Activities Association",
+      "role": "background",
+      "verified_at": "2026-11-28T15:01:36.473781+00:00",
+      "verification_url": "https://www.misshsaa.com/2026/10/19/2026-mhsaa-football-championships/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "When West Point left Pontotoc on Oct. 9, the Green Wave had just lost 23\u20136 and were still looking for their first win. Seven weeks later, they are headed to the Class 5A football final. West Point beat New Hope 14\u201312 on Friday to earn a game against unbeaten Brookhaven on Saturday, Dec. 5, in Starkville.",
+      "source_ids": [
+        "warriors",
+        "greenwave",
+        "greenwave-semi",
+        "panthers",
+        "title-game",
+        "champ"
+      ],
+      "evidence": "The two team schedules agree on Pontotoc\u2019s 23\u20136 win. West Point lost its first seven. Dated semifinal and final listings establish opponent and date.",
+      "statistics": "October 9, November 27 and December 5. Scores 23\u20136 and 14\u201312.",
+      "date_context": "October and November 2026 games. November 27 semifinal and December 5 championship.",
+      "locality": "Pontotoc and Region 1-5A in Mississippi. Final in Starkville.",
+      "identities": "Pontotoc Warriors, West Point Green Wave, New Hope Trojans and Brookhaven Panthers."
+    },
+    {
+      "id": "f2",
+      "statement": "Pontotoc played both North finalists in October. After beating West Point at home, the Warriors went to New Hope two weeks later and lost 35\u201328. West Point then beat New Hope twice, both times by two points. The first took overtime and finished 50\u201348. In Friday\u2019s rematch, the Green Wave led 7\u20130 at halftime. New Hope scored all 12 of its points in the third quarter and neither team scored in the fourth.",
+      "source_ids": [
+        "greenwave",
+        "warriors",
+        "greenwave-semi"
+      ],
+      "evidence": "Season schedule gives the October games and overtime notation. November box score records every quarter.",
+      "statistics": "Two two-point margins, 7\u20130 at half, 12 New Hope points in the third.",
+      "date_context": "October and November 2026 games. November 27 semifinal and December 5 championship.",
+      "locality": "Pontotoc and Region 1-5A in Mississippi. Final in Starkville.",
+      "identities": "Pontotoc Warriors, West Point Green Wave, New Hope Trojans and Brookhaven Panthers."
+    },
+    {
+      "id": "f3",
+      "statement": "West Point lost once more after the Pontotoc game, 31\u201330 at Lafayette, before putting together six straight wins. All three playoff wins came on the road. The second, 35\u201328 at Cleveland Central, came one week after Cleveland Central ended Pontotoc\u2019s season 22\u201316.",
+      "source_ids": [
+        "greenwave",
+        "warriors"
+      ],
+      "evidence": "Compare the Green Wave\u2019s sequence from October 9 to November 27 and Pontotoc\u2019s November 13 result.",
+      "statistics": "Six successive wins after an 0\u20137 start, three road playoff games.",
+      "date_context": "October and November 2026 games. November 27 semifinal and December 5 championship.",
+      "locality": "Pontotoc and Region 1-5A in Mississippi. Final in Starkville.",
+      "identities": "Pontotoc Warriors, West Point Green Wave, New Hope Trojans and Brookhaven Panthers."
+    },
+    {
+      "id": "f4",
+      "statement": "Brookhaven brings a 13\u20130 record to the final. The Panthers scored 30 points in the second quarter Friday to take a 44\u20137 halftime lead at Wayne County and won 51\u20137. The MHSAA lists the 5A kickoff for 7 p.m. Central at Mississippi State\u2019s Davis Wade Stadium, with tickets through GoFan and a stream on the NFHS Network.",
+      "source_ids": [
+        "panthers",
+        "panthers-semi",
+        "title-game",
+        "champ"
+      ],
+      "evidence": "Brookhaven results and box score establish 14 first-quarter and 30 second-quarter points. MHSAA provides venue, time and viewing details.",
+      "statistics": "13\u20130, 30 points in the second quarter, 44\u20137 at half, 51\u20137 final, 7 p.m.",
+      "date_context": "October and November 2026 games. November 27 semifinal and December 5 championship.",
+      "locality": "Pontotoc and Region 1-5A in Mississippi. Final in Starkville.",
+      "identities": "Pontotoc Warriors, West Point Green Wave, New Hope Trojans and Brookhaven Panthers."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "When West Point left Pontotoc on Oct. 9, the Green Wave had just lost 23\u20136 and were still looking for their first win. Seven weeks later, they are headed to the Class 5A football final. West Point beat New Hope 14\u201312 on Friday to earn a game against unbeaten Brookhaven on Saturday, Dec. 5, in Starkville.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Pontotoc played both North finalists in October. After beating West Point at home, the Warriors went to New Hope two weeks later and lost 35\u201328. West Point then beat New Hope twice, both times by two points. The first took overtime and finished 50\u201348. In Friday\u2019s rematch, the Green Wave led 7\u20130 at halftime. New Hope scored all 12 of its points in the third quarter and neither team scored in the fourth.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "West Point lost once more after the Pontotoc game, 31\u201330 at Lafayette, before putting together six straight wins. All three playoff wins came on the road. The second, 35\u201328 at Cleveland Central, came one week after Cleveland Central ended Pontotoc\u2019s season 22\u201316.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Brookhaven brings a 13\u20130 record to the final. The Panthers scored 30 points in the second quarter Friday to take a 44\u20137 halftime lead at Wayne County and won 51\u20137. The MHSAA lists the 5A kickoff for 7 p.m. Central at Mississippi State\u2019s Davis Wade Stadium, with tickets through GoFan and a stream on the NFHS Network.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/west-point-new-hope-pontotoc-football-brookhaven-final.png",
+    "sha256": "33a030595a6d6a8c94d8a82809fbb153948eb3353ccf240537ae6896f4549656",
+    "alt_text": "West Point lost 23\u20136 at Pontotoc before beating New Hope 50\u201348 in overtime in October and 14\u201312 in the November semifinal.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-11-28T15:01:36.473781+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized November 28 morning editorial shift. Publish the exact reviewed article after authenticated preflight."
+  }
+}
