@@ -1,0 +1,156 @@
+{
+  "title": "Bream pass bass as anglers\u2019 top pick at Trace State Park Lake",
+  "excerpt": "Pontotoc County supplied the largest share of anglers interviewed. A separate shoreline survey counted 117 bluegill and 99 largemouth bass.",
+  "locality": "Trace State Park Lake, Pontotoc County, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:trace-state-park:2026:reel-facts-spring-creel-bream-bass"
+  ],
+  "sources": [
+    {
+      "id": "fish-survey",
+      "title": "2026 Trace lake profile, with angler interviews and fisheries survey",
+      "url": "https://www.mdwfp.com/sites/default/files/2026-06/Trace%20SP%20Reel%20Facts%202026.pdf",
+      "publisher": "Mississippi Department of Wildlife, Fisheries, and Parks",
+      "role": "event",
+      "verified_at": "2026-11-28T22:06:32.117358+00:00",
+      "verification_url": "https://www.mdwfp.com/sites/default/files/2026-06/Trace%20SP%20Reel%20Facts%202026.pdf",
+      "published_at": null
+    },
+    {
+      "id": "lake",
+      "title": "State fishing report and lake information",
+      "url": "https://www.mdwfp.com/fishing-boating/lakes/trace-state-park-lake",
+      "publisher": "Mississippi Department of Wildlife, Fisheries, and Parks",
+      "role": "event",
+      "verified_at": "2026-11-28T22:06:32.117358+00:00",
+      "verification_url": "https://www.mdwfp.com/fishing-boating/lakes/trace-state-park-lake",
+      "published_at": null
+    },
+    {
+      "id": "trace-park",
+      "title": "Trace State Park visitor information",
+      "url": "https://www.mdwfp.com/parks-destinations/park/trace-state-park",
+      "publisher": "Mississippi Department of Wildlife, Fisheries, and Parks",
+      "role": "background",
+      "verified_at": "2026-11-28T22:06:32.117358+00:00",
+      "verification_url": "https://www.mdwfp.com/parks-destinations/park/trace-state-park",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Bream overtook bass as the fish anglers most often said they were after at Trace State Park Lake. In the state\u2019s 2025 spring survey, 43% of anglers interviewed named bream and 39% named bass. It was the first time bream led bass in the spring surveys shown in the state\u2019s 2026 lake profile. For anglers heading out as the water cools, the state\u2019s fishing report points bream fishermen toward the bottom along creek channels and bedding areas.",
+      "source_ids": [
+        "fish-survey",
+        "lake"
+      ],
+      "evidence": "2026 profile, page 3, identifies survey years 2021, 2023 and 2025 and first cross-over. Undated lake report describes cooling water.",
+      "statistics": "43% bream, 39% bass in 2025.",
+      "date_context": "2026 state lake profile summarizes spring and October 2025 data. The fishing page was checked Nov. 28, 2026.",
+      "locality": "Trace State Park Lake, Pontotoc County, Mississippi.",
+      "identities": "State fisheries staff and anglers interviewed at Trace State Park Lake."
+    },
+    {
+      "id": "f2",
+      "statement": "Pontotoc County accounted for 35% of the anglers interviewed, the largest share from any county. Lee County accounted for 30% and Union County 7%. The interviewers heard from anglers from 17 Mississippi counties. The figures describe the people interviewed at the lake and the fish they were targeting.",
+      "source_ids": [
+        "fish-survey"
+      ],
+      "evidence": "Residence and species tables on page 3.",
+      "statistics": "35%, 30%, 7%, and 17 counties.",
+      "date_context": "2026 state lake profile summarizes spring and October 2025 data. The fishing page was checked Nov. 28, 2026.",
+      "locality": "Trace State Park Lake, Pontotoc County, Mississippi.",
+      "identities": "State fisheries staff and anglers interviewed at Trace State Park Lake."
+    },
+    {
+      "id": "f3",
+      "statement": "A separate survey measured fish along 3.1 miles of shoreline in October 2025. State crews counted 117 bluegill and 99 largemouth bass. The bluegill averaged 3.5 inches, with one measuring 11.9 inches. The bass averaged 12.3 inches and reached 21.4 inches. Those are samples from the shoreline survey, using a boat equipped for electrofishing.",
+      "source_ids": [
+        "fish-survey"
+      ],
+      "evidence": "Page 2 gives date, sampling distance, counts, mean lengths and maximum lengths.",
+      "statistics": "3.1 miles, 117 bluegill, 99 largemouth bass, lengths in inches.",
+      "date_context": "2026 state lake profile summarizes spring and October 2025 data. The fishing page was checked Nov. 28, 2026.",
+      "locality": "Trace State Park Lake, Pontotoc County, Mississippi.",
+      "identities": "State fisheries staff and anglers interviewed at Trace State Park Lake."
+    },
+    {
+      "id": "f4",
+      "statement": "The 565-acre lake sits between Pontotoc and Tupelo at 2139 Faulkner Road in Belden. The state\u2019s fishing page lists a daily catfish limit of 10 per angler and links to the rules for other species. Its report describes the bream bite slowing in cooler water, but gives no observation date or water temperature. The park number is 662-489-2958.",
+      "source_ids": [
+        "lake",
+        "trace-park"
+      ],
+      "evidence": "Lake location, contact and catfish limit from the agency. Seasonal description is explicitly undated.",
+      "statistics": "565 acres, 10 catfish, 2139 Faulkner Road and 662-489-2958.",
+      "date_context": "2026 state lake profile summarizes spring and October 2025 data. The fishing page was checked Nov. 28, 2026.",
+      "locality": "Trace State Park Lake, Pontotoc County, Mississippi.",
+      "identities": "State fisheries staff and anglers interviewed at Trace State Park Lake."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Bream overtook bass as the fish anglers most often said they were after at Trace State Park Lake. In the state\u2019s 2025 spring survey, 43% of anglers interviewed named bream and 39% named bass. It was the first time bream led bass in the spring surveys shown in the state\u2019s 2026 lake profile. For anglers heading out as the water cools, the state\u2019s fishing report points bream fishermen toward the bottom along creek channels and bedding areas.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Pontotoc County accounted for 35% of the anglers interviewed, the largest share from any county. Lee County accounted for 30% and Union County 7%. The interviewers heard from anglers from 17 Mississippi counties. The figures describe the people interviewed at the lake and the fish they were targeting.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "A separate survey measured fish along 3.1 miles of shoreline in October 2025. State crews counted 117 bluegill and 99 largemouth bass. The bluegill averaged 3.5 inches, with one measuring 11.9 inches. The bass averaged 12.3 inches and reached 21.4 inches. Those are samples from the shoreline survey, using a boat equipped for electrofishing.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The 565-acre lake sits between Pontotoc and Tupelo at 2139 Faulkner Road in Belden. The state\u2019s fishing page lists a daily catfish limit of 10 per angler and links to the rules for other species. Its report describes the bream bite slowing in cooler water, but gives no observation date or water temperature. The park number is 662-489-2958.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/trace-state-park-lake-bream-bass-fishing-survey.png",
+    "sha256": "a55dfa1b97245c8f420102e2ca022cd4780c29f9718891f982fa0bc513487aa6",
+    "alt_text": "Among anglers interviewed at Trace State Park Lake in spring 2025, 43 percent targeted bream, 39 percent bass and 14 percent crappie.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-11-28T22:06:32.117358+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "November 28 afternoon edition. Publish this reviewed package after authenticated preflight."
+  }
+}
