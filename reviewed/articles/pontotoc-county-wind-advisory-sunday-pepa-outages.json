@@ -1,0 +1,167 @@
+{
+  "title": "Pontotoc County under Sunday wind advisory, with gusts up to 40 mph",
+  "excerpt": "The advisory runs from 9 a.m. to 6 p.m. Sunday. Pontotoc\u2019s hourly forecast still calls for strong winds after skies begin to clear.",
+  "locality": "Pontotoc County and city, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:2026-11-28:nws-meg-wi-y-0015-november-29"
+  ],
+  "sources": [
+    {
+      "id": "warning",
+      "title": "November 28 wind advisory for Pontotoc County",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2c705ce08f26ebea8ecc3605807f0eaa3b5621b2.001.1",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-11-28T19:48:41.182118+00:00",
+      "verification_url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2c705ce08f26ebea8ecc3605807f0eaa3b5621b2.001.1",
+      "published_at": "2026-11-28T11:40:00-06:00"
+    },
+    {
+      "id": "hour",
+      "title": "Hourly forecast for Pontotoc",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "publisher": "National Weather Service Memphis",
+      "role": "background",
+      "verified_at": "2026-11-28T19:48:41.182118+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "published_at": null
+    },
+    {
+      "id": "contact",
+      "title": "Weekend dispatch numbers",
+      "url": "https://pepa.com/contact/",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "background",
+      "verified_at": "2026-11-28T19:48:41.182118+00:00",
+      "verification_url": "https://pepa.com/contact/",
+      "published_at": null
+    },
+    {
+      "id": "report",
+      "title": "How to report an outage or a fallen line",
+      "url": "https://pepa.com/outages/",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "background",
+      "verified_at": "2026-11-28T19:48:41.182118+00:00",
+      "verification_url": "https://pepa.com/outages/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County will be under a wind advisory from 9 a.m. to 6 p.m. Sunday, Nov. 29. The National Weather Service in Memphis issued the advisory at 11:40 a.m. Saturday. It calls for southwest winds of 20 to 25 mph and gusts up to 40 mph.",
+      "source_ids": [
+        "warning"
+      ],
+      "evidence": "Official Saturday advisory lists Pontotoc and the Sunday window.",
+      "statistics": "9 a.m. to 6 p.m., 20\u201325 mph with gusts to 40 mph.",
+      "date_context": "Issued November 28, 2026, for Sunday, November 29, Central time.",
+      "locality": "Pontotoc County and city, Mississippi.",
+      "identities": "National Weather Service Memphis and Pontotoc Electric Power Association."
+    },
+    {
+      "id": "f2",
+      "statement": "Drivers returning home Sunday could still encounter strong crosswinds after the rain lets up. At 3 p.m., the hourly forecast for the city of Pontotoc calls for mostly sunny skies with a west-southwest wind around 25 mph. The weather service urges extra care in high-profile vehicles.",
+      "source_ids": [
+        "hour",
+        "warning"
+      ],
+      "evidence": "City forecast lists WSW at 25 mph and mostly sunny at 3 p.m. The alert singles out high-profile vehicles.",
+      "statistics": "3 p.m., 25 mph.",
+      "date_context": "Issued November 28, 2026, for Sunday, November 29, Central time.",
+      "locality": "Pontotoc County and city, Mississippi.",
+      "identities": "National Weather Service Memphis and Pontotoc Electric Power Association."
+    },
+    {
+      "id": "f3",
+      "statement": "The advisory says gusts could carry loose outdoor items, break tree limbs and cause scattered power interruptions. Pontotoc Electric Power Association members who lose service Sunday can call 662-489-6711 for the Pontotoc office\u2019s weekend dispatcher or 662-983-2727 for Bruce.",
+      "source_ids": [
+        "warning",
+        "report",
+        "contact"
+      ],
+      "evidence": "Advisory lists possible impacts. PEPA identifies weekend dispatch and the separate Bruce number.",
+      "statistics": "Pontotoc 662-489-6711, Bruce 662-983-2727.",
+      "date_context": "Issued November 28, 2026, for Sunday, November 29, Central time.",
+      "locality": "Pontotoc County and city, Mississippi.",
+      "identities": "National Weather Service Memphis and Pontotoc Electric Power Association."
+    },
+    {
+      "id": "f4",
+      "statement": "PEPA asks members to report the outage at their own address even if a neighbor has already called. Anyone who sees a fallen line should keep away from it and notify the utility immediately. PEPA\u2019s outage page also links to its customer outage map.",
+      "source_ids": [
+        "report"
+      ],
+      "evidence": "Utility FAQ covers reporting, downed lines and the map.",
+      "statistics": "None asserted.",
+      "date_context": "Issued November 28, 2026, for Sunday, November 29, Central time.",
+      "locality": "Pontotoc County and city, Mississippi.",
+      "identities": "National Weather Service Memphis and Pontotoc Electric Power Association."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County will be under a wind advisory from 9 a.m. to 6 p.m. Sunday, Nov. 29. The National Weather Service in Memphis issued the advisory at 11:40 a.m. Saturday. It calls for southwest winds of 20 to 25 mph and gusts up to 40 mph.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Drivers returning home Sunday could still encounter strong crosswinds after the rain lets up. At 3 p.m., the hourly forecast for the city of Pontotoc calls for mostly sunny skies with a west-southwest wind around 25 mph. The weather service urges extra care in high-profile vehicles.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The advisory says gusts could carry loose outdoor items, break tree limbs and cause scattered power interruptions. Pontotoc Electric Power Association members who lose service Sunday can call 662-489-6711 for the Pontotoc office\u2019s weekend dispatcher or 662-983-2727 for Bruce.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "PEPA asks members to report the outage at their own address even if a neighbor has already called. Anyone who sees a fallen line should keep away from it and notify the utility immediately. PEPA\u2019s outage page also links to its customer outage map.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-county-wind-advisory-sunday-pepa-outages.png",
+    "sha256": "9f6af29de3b8f03800fdbdb261c2208a3a4fdfe776352219cb798c0cb8b03e80",
+    "alt_text": "Sunday wind advisory in Pontotoc County from 9 a.m. to 6 p.m., with gusts up to 40 mph.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-11-28T19:48:41.182118+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "November 28 supplemental edition, reviewed for public release after authenticated preflight."
+  }
+}
