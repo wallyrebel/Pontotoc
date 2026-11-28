@@ -1,5 +1,5 @@
 {
-  "title": "Bream pass bass as anglers\u2019 top pick at Trace State Park Lake",
+  "title": "Bream edge out bass in Trace State Park Lake angler survey",
   "excerpt": "Pontotoc County supplied the largest share of anglers interviewed. A separate shoreline survey counted 117 bluegill and 99 largemouth bass.",
   "locality": "Trace State Park Lake, Pontotoc County, Mississippi.",
   "schema_version": 1,
@@ -19,10 +19,10 @@
     },
     {
       "id": "lake",
-      "title": "State fishing report and lake information",
+      "title": "State visitor information for Trace State Park Lake",
       "url": "https://www.mdwfp.com/fishing-boating/lakes/trace-state-park-lake",
       "publisher": "Mississippi Department of Wildlife, Fisheries, and Parks",
-      "role": "event",
+      "role": "background",
       "verified_at": "2026-11-28T22:06:32.117358+00:00",
       "verification_url": "https://www.mdwfp.com/fishing-boating/lakes/trace-state-park-lake",
       "published_at": null
@@ -41,14 +41,13 @@
   "facts": [
     {
       "id": "f1",
-      "statement": "Bream overtook bass as the fish anglers most often said they were after at Trace State Park Lake. In the state\u2019s 2025 spring survey, 43% of anglers interviewed named bream and 39% named bass. It was the first time bream led bass in the spring surveys shown in the state\u2019s 2026 lake profile. For anglers heading out as the water cools, the state\u2019s fishing report points bream fishermen toward the bottom along creek channels and bedding areas.",
+      "statement": "Bream overtook bass as the fish anglers most often said they were after at Trace State Park Lake. In the state\u2019s 2025 spring survey, 43% of anglers interviewed named bream and 39% named bass. It was the first time bream led bass in the spring surveys shown in the state\u2019s 2026 lake profile.",
       "source_ids": [
-        "fish-survey",
-        "lake"
+        "fish-survey"
       ],
-      "evidence": "2026 profile, page 3, identifies survey years 2021, 2023 and 2025 and first cross-over. Undated lake report describes cooling water.",
-      "statistics": "43% bream, 39% bass in 2025.",
-      "date_context": "2026 state lake profile summarizes spring and October 2025 data. The fishing page was checked Nov. 28, 2026.",
+      "evidence": "The spring angler-interview table and graph on page 3 identify the first crossover in 2025.",
+      "statistics": "43% bream and 39% bass.",
+      "date_context": "The 2026 state lake profile reports spring 2025 angler interviews and an October 2025 fisheries survey.",
       "locality": "Trace State Park Lake, Pontotoc County, Mississippi.",
       "identities": "State fisheries staff and anglers interviewed at Trace State Park Lake."
     },
@@ -60,7 +59,7 @@
       ],
       "evidence": "Residence and species tables on page 3.",
       "statistics": "35%, 30%, 7%, and 17 counties.",
-      "date_context": "2026 state lake profile summarizes spring and October 2025 data. The fishing page was checked Nov. 28, 2026.",
+      "date_context": "The 2026 state lake profile reports spring 2025 angler interviews and an October 2025 fisheries survey.",
       "locality": "Trace State Park Lake, Pontotoc County, Mississippi.",
       "identities": "State fisheries staff and anglers interviewed at Trace State Park Lake."
     },
@@ -72,27 +71,28 @@
       ],
       "evidence": "Page 2 gives date, sampling distance, counts, mean lengths and maximum lengths.",
       "statistics": "3.1 miles, 117 bluegill, 99 largemouth bass, lengths in inches.",
-      "date_context": "2026 state lake profile summarizes spring and October 2025 data. The fishing page was checked Nov. 28, 2026.",
+      "date_context": "The 2026 state lake profile reports spring 2025 angler interviews and an October 2025 fisheries survey.",
       "locality": "Trace State Park Lake, Pontotoc County, Mississippi.",
       "identities": "State fisheries staff and anglers interviewed at Trace State Park Lake."
     },
     {
       "id": "f4",
-      "statement": "The 565-acre lake sits between Pontotoc and Tupelo at 2139 Faulkner Road in Belden. The state\u2019s fishing page lists a daily catfish limit of 10 per angler and links to the rules for other species. Its report describes the bream bite slowing in cooler water, but gives no observation date or water temperature. The park number is 662-489-2958.",
+      "statement": "The state profile lists two public concrete boat ramps with courtesy piers and three accessible fishing piers at the 565-acre lake. The park is between Pontotoc and Tupelo, at 2139 Faulkner Road in Belden. The park office can be reached at 662-489-2958.",
       "source_ids": [
+        "fish-survey",
         "lake",
         "trace-park"
       ],
-      "evidence": "Lake location, contact and catfish limit from the agency. Seasonal description is explicitly undated.",
-      "statistics": "565 acres, 10 catfish, 2139 Faulkner Road and 662-489-2958.",
-      "date_context": "2026 state lake profile summarizes spring and October 2025 data. The fishing page was checked Nov. 28, 2026.",
+      "evidence": "Page 1 of the profile lists the piers, ramps, lake size and park phone. The state visitor guides give its location.",
+      "statistics": "565 acres, two ramps, three accessible piers, street address and park phone.",
+      "date_context": "The 2026 state lake profile reports spring 2025 angler interviews and an October 2025 fisheries survey.",
       "locality": "Trace State Park Lake, Pontotoc County, Mississippi.",
       "identities": "State fisheries staff and anglers interviewed at Trace State Park Lake."
     }
   ],
   "paragraphs": [
     {
-      "text": "Bream overtook bass as the fish anglers most often said they were after at Trace State Park Lake. In the state\u2019s 2025 spring survey, 43% of anglers interviewed named bream and 39% named bass. It was the first time bream led bass in the spring surveys shown in the state\u2019s 2026 lake profile. For anglers heading out as the water cools, the state\u2019s fishing report points bream fishermen toward the bottom along creek channels and bedding areas.",
+      "text": "Bream overtook bass as the fish anglers most often said they were after at Trace State Park Lake. In the state\u2019s 2025 spring survey, 43% of anglers interviewed named bream and 39% named bass. It was the first time bream led bass in the spring surveys shown in the state\u2019s 2026 lake profile.",
       "fact_ids": [
         "f1"
       ]
@@ -110,7 +110,7 @@
       ]
     },
     {
-      "text": "The 565-acre lake sits between Pontotoc and Tupelo at 2139 Faulkner Road in Belden. The state\u2019s fishing page lists a daily catfish limit of 10 per angler and links to the rules for other species. Its report describes the bream bite slowing in cooler water, but gives no observation date or water temperature. The park number is 662-489-2958.",
+      "text": "The state profile lists two public concrete boat ramps with courtesy piers and three accessible fishing piers at the 565-acre lake. The park is between Pontotoc and Tupelo, at 2139 Faulkner Road in Belden. The park office can be reached at 662-489-2958.",
       "fact_ids": [
         "f4"
       ]
@@ -126,7 +126,7 @@
   },
   "review": {
     "reviewer": "Pontotoc News afternoon desk",
-    "reviewed_at": "2026-11-28T22:06:32.117358+00:00",
+    "reviewed_at": "2026-11-28T22:32:43.970978+00:00",
     "decision": "publish",
     "checks": {
       "dates": true,
