@@ -1,0 +1,194 @@
+{
+  "title": "Madison Francis reaches 100 blocks in her 39th Mississippi State game",
+  "excerpt": "Against No. 15 TCU, Francis scored 26 points and set a career high with six assists. The Bulldogs return to Starkville on Thursday to face Virginia.",
+  "locality": "Mississippi State, Starkville, Mississippi. Game in Fort Myers, Florida.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:msstate:wbb:2026-11-28:tcu-fort-myers-francis-career-milestone"
+  ],
+  "sources": [
+    {
+      "id": "tcu-recap",
+      "title": "Mississippi State game report and career milestone",
+      "url": "https://hailstate.com/news/2026/11/28/womens-basketball-bulldogs-fall-to-nationally-ranked-tcu",
+      "publisher": "Mississippi State Athletics",
+      "role": "event",
+      "verified_at": "2026-11-28T22:10:22.490795+00:00",
+      "verification_url": "https://hailstate.com/news/2026/11/28/womens-basketball-bulldogs-fall-to-nationally-ranked-tcu",
+      "published_at": null
+    },
+    {
+      "id": "tcu-box",
+      "title": "Saturday box score",
+      "url": "https://hailstate.com/sports/womens-basketball/stats/2026-27/-15-tcu/boxscore/27751",
+      "publisher": "Mississippi State Athletics",
+      "role": "event",
+      "verified_at": "2026-11-28T22:10:22.490795+00:00",
+      "verification_url": "https://hailstate.com/sports/womens-basketball/stats/2026-27/-15-tcu/boxscore/27751",
+      "published_at": null
+    },
+    {
+      "id": "tcu-alt",
+      "title": "TCU\u2019s official box score",
+      "url": "https://gofrogs.com/sports/womens-basketball/stats/2026-27/mississippi-state/boxscore/20459",
+      "publisher": "TCU Athletics",
+      "role": "background",
+      "verified_at": "2026-11-28T22:10:22.490795+00:00",
+      "verification_url": "https://gofrogs.com/sports/womens-basketball/stats/2026-27/mississippi-state/boxscore/20459",
+      "published_at": null
+    },
+    {
+      "id": "tcu-story",
+      "title": "TCU\u2019s account of the game",
+      "url": "https://gofrogs.com/news/2026/11/28/womens-basketball-no-15-tcu-handles-mississippi-state-off-to-10-0-start",
+      "publisher": "TCU Athletics",
+      "role": "background",
+      "verified_at": "2026-11-28T22:10:22.490795+00:00",
+      "verification_url": "https://gofrogs.com/news/2026/11/28/womens-basketball-no-15-tcu-handles-mississippi-state-off-to-10-0-start",
+      "published_at": null
+    },
+    {
+      "id": "francis",
+      "title": "Madison Francis\u2019 Mississippi State career record",
+      "url": "https://hailstate.com/sports/womens-basketball/roster/madison-francis/13035",
+      "publisher": "Mississippi State Athletics",
+      "role": "background",
+      "verified_at": "2026-11-28T22:10:22.490795+00:00",
+      "verification_url": "https://hailstate.com/sports/womens-basketball/roster/madison-francis/13035",
+      "published_at": null
+    },
+    {
+      "id": "state-stat",
+      "title": "Mississippi State season totals",
+      "url": "https://hailstate.com/sports/womens-basketball/stats/2026-27",
+      "publisher": "Mississippi State Athletics",
+      "role": "background",
+      "verified_at": "2026-11-28T22:10:22.490795+00:00",
+      "verification_url": "https://hailstate.com/sports/womens-basketball/stats/2026-27",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Madison Francis reached 100 career blocks in her 39th game for Mississippi State on Saturday. The sophomore also scored a season-high 26 points and handed out a career-best six assists in an 89\u201374 loss to No. 15 TCU at the Fort Myers Tip-Off. She is the seventh player in school history to reach the blocks milestone.",
+      "source_ids": [
+        "tcu-recap",
+        "tcu-box",
+        "francis",
+        "state-stat"
+      ],
+      "evidence": "MSU credits the milestone in game 39. The season and freshman totals give 100 exactly.",
+      "statistics": "100, 39, 26, six, 89\u201374 and seventh player.",
+      "date_context": "November 28, 2026 with the December 3 home game and 2025\u201326 freshman season as context.",
+      "locality": "Mississippi State, Starkville, Mississippi. Game in Fort Myers, Florida.",
+      "identities": "Madison Francis, Mississippi State Bulldogs, TCU Horned Frogs and Clara Silva."
+    },
+    {
+      "id": "f2",
+      "statement": "Francis had 88 blocks as a freshman, a school freshman record. Saturday\u2019s block brought her to 12 through eight games this season. Against TCU she played 36 minutes, made 11 of 21 shots and collected six rebounds. She had a hand in at least 38 of the Bulldogs\u2019 74 points through her own scoring and the six baskets she set up.",
+      "source_ids": [
+        "francis",
+        "state-stat",
+        "tcu-box",
+        "tcu-alt"
+      ],
+      "evidence": "88 plus 12 equals 100. Eleven made field goals, six assists and 26 points. Lower bound assumes each assist produced a two-point field goal.",
+      "statistics": "88, 12, eight games, 36 minutes, 11 of 21, at least 38 points.",
+      "date_context": "November 28, 2026 with the December 3 home game and 2025\u201326 freshman season as context.",
+      "locality": "Mississippi State, Starkville, Mississippi. Game in Fort Myers, Florida.",
+      "identities": "Madison Francis, Mississippi State Bulldogs, TCU Horned Frogs and Clara Silva."
+    },
+    {
+      "id": "f3",
+      "statement": "The Horned Frogs led 43\u201332 at halftime. Mississippi State cut the gap to six during the third quarter, but the teams each scored 26 points in the period and TCU took the same 11-point lead into the fourth. Clara Silva led TCU with 23 points, seven rebounds and five blocks. TCU shot 31 of 55 and made 12 three-pointers.",
+      "source_ids": [
+        "tcu-box",
+        "tcu-story",
+        "tcu-recap"
+      ],
+      "evidence": "Official line score, Mississippi State\u2019s second-half account and TCU shooting totals.",
+      "statistics": "43\u201332, six points, 26\u201326, 23 points, seven rebounds, five blocks.",
+      "date_context": "November 28, 2026 with the December 3 home game and 2025\u201326 freshman season as context.",
+      "locality": "Mississippi State, Starkville, Mississippi. Game in Fort Myers, Florida.",
+      "identities": "Madison Francis, Mississippi State Bulldogs, TCU Horned Frogs and Clara Silva."
+    },
+    {
+      "id": "f4",
+      "statement": "Mississippi State leaves Florida 7\u20131 after beating Indiana 72\u201362 on Friday and taking its first loss Saturday. The Bulldogs return to Humphrey Coliseum in Starkville to play Virginia on Thursday, Dec. 3. ESPNU is scheduled to carry the 8 p.m. Central tipoff.",
+      "source_ids": [
+        "tcu-recap",
+        "state-stat"
+      ],
+      "evidence": "Team game report lists both weekend results and Virginia broadcast. Season statistics list eight completed games.",
+      "statistics": "7\u20131, 72\u201362, Dec. 3 at 8 p.m.",
+      "date_context": "November 28, 2026 with the December 3 home game and 2025\u201326 freshman season as context.",
+      "locality": "Mississippi State, Starkville, Mississippi. Game in Fort Myers, Florida.",
+      "identities": "Madison Francis, Mississippi State Bulldogs, TCU Horned Frogs and Clara Silva."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Madison Francis reached 100 career blocks in her 39th game for Mississippi State on Saturday. The sophomore also scored a season-high 26 points and handed out a career-best six assists in an 89\u201374 loss to No. 15 TCU at the Fort Myers Tip-Off. She is the seventh player in school history to reach the blocks milestone.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Francis had 88 blocks as a freshman, a school freshman record. Saturday\u2019s block brought her to 12 through eight games this season. Against TCU she played 36 minutes, made 11 of 21 shots and collected six rebounds. She had a hand in at least 38 of the Bulldogs\u2019 74 points through her own scoring and the six baskets she set up.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The Horned Frogs led 43\u201332 at halftime. Mississippi State cut the gap to six during the third quarter, but the teams each scored 26 points in the period and TCU took the same 11-point lead into the fourth. Clara Silva led TCU with 23 points, seven rebounds and five blocks. TCU shot 31 of 55 and made 12 three-pointers.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Mississippi State leaves Florida 7\u20131 after beating Indiana 72\u201362 on Friday and taking its first loss Saturday. The Bulldogs return to Humphrey Coliseum in Starkville to play Virginia on Thursday, Dec. 3. ESPNU is scheduled to carry the 8 p.m. Central tipoff.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/madison-francis-100-career-blocks-mississippi-state-tcu.png",
+    "sha256": "fac7984604a02f9d87be8e9bf58849ceacde5c2c38de1cf21a91c01ee7811c3d",
+    "alt_text": "Madison Francis blocked 88 shots as a freshman and 12 in her first eight games this season for 100 in 39 career games.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-11-28T22:10:22.490795+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "November 28 afternoon edition. Publish this reviewed package after authenticated preflight."
+  }
+}
