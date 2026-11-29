@@ -1,0 +1,117 @@
+{
+  "title": "North Pontotoc Elementary\u2019s 12 dress-up days start Thursday with red and green",
+  "excerpt": "The Ecru school\u2019s calendar runs Dec. 3\u201318. Holiday socks, festive hats and pajamas each have their own day.",
+  "locality": "North Pontotoc Elementary in Ecru, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ecru:north-pontotoc-elementary:2026-12-03-to-18:dress-up-calendar"
+  ],
+  "sources": [
+    {
+      "id": "flyer",
+      "title": "North Pontotoc Elementary dress-up calendar shared by the town",
+      "url": "https://www.facebook.com/1204361708550928/posts/1479505031036593",
+      "publisher": "Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-11-29T15:12:03.794329+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-11-29T13:38:02+00:00"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "North Pontotoc Elementary students can start their December dress-up days with clothes they may already have at home. The school\u2019s calendar calls for red and green on Thursday, Dec. 3. Friday, Dec. 4, is for dressing as a favorite Grinch character. The Town of Ecru shared the 12-day schedule Sunday morning.",
+      "source_ids": [
+        "flyer"
+      ],
+      "evidence": "Read the school name, dates and first two boxes on the original calendar. Checked the town\u2019s post date.",
+      "statistics": "December 3 and 4, 12 days.",
+      "date_context": "December 3\u201318, 2026, Central time.",
+      "locality": "North Pontotoc Elementary in Ecru, Mississippi.",
+      "identities": "North Pontotoc Elementary and the Town of Ecru."
+    },
+    {
+      "id": "f2",
+      "statement": "The first full week opens Monday, Dec. 7, with Rudolph and his red nose. Tuesday is a blue-and-white winter day. On Wednesday students can dress as a holiday movie character. Thursday calls for holiday socks, and Friday, Dec. 11, for candy-cane red and white, with stripes if students have them.",
+      "source_ids": [
+        "flyer"
+      ],
+      "evidence": "Transcribed the calendar entries for December 7 through 11 from the original graphic.",
+      "statistics": "December 7\u201311.",
+      "date_context": "December 3\u201318, 2026, Central time.",
+      "locality": "North Pontotoc Elementary in Ecru, Mississippi.",
+      "identities": "North Pontotoc Elementary and the Town of Ecru."
+    },
+    {
+      "id": "f3",
+      "statement": "The last week starts with something sparkly on Monday, Dec. 14, followed by an elf outfit on Tuesday. A festive hat is the theme Wednesday, Dec. 16. Thursday is pajama day, and the school closes the countdown Friday, Dec. 18, with ugly sweaters.",
+      "source_ids": [
+        "flyer"
+      ],
+      "evidence": "Checked the final five dates and their corresponding outfits individually on the flyer.",
+      "statistics": "December 14\u201318.",
+      "date_context": "December 3\u201318, 2026, Central time.",
+      "locality": "North Pontotoc Elementary in Ecru, Mississippi.",
+      "identities": "North Pontotoc Elementary and the Town of Ecru."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "North Pontotoc Elementary students can start their December dress-up days with clothes they may already have at home. The school\u2019s calendar calls for red and green on Thursday, Dec. 3. Friday, Dec. 4, is for dressing as a favorite Grinch character. The Town of Ecru shared the 12-day schedule Sunday morning.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The first full week opens Monday, Dec. 7, with Rudolph and his red nose. Tuesday is a blue-and-white winter day. On Wednesday students can dress as a holiday movie character. Thursday calls for holiday socks, and Friday, Dec. 11, for candy-cane red and white, with stripes if students have them.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The last week starts with something sparkly on Monday, Dec. 14, followed by an elf outfit on Tuesday. A festive hat is the theme Wednesday, Dec. 16. Thursday is pajama day, and the school closes the countdown Friday, Dec. 18, with ugly sweaters.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/north-pontotoc-elementary-december-dress-up-calendar.png",
+    "sha256": "1e74b51d96c1863c2008c825a7b5b8bd603b712d8761250281cfde5375f3c97d",
+    "alt_text": "Three Thursdays on the North Pontotoc Elementary calendar call for red and green on Dec. 3, holiday socks on Dec. 10 and pajamas on Dec. 17.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-11-29T15:12:03.794329+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "November 29 Pontotoc News morning edition. Publish after editorial review and authenticated read-only preflight."
+  }
+}
