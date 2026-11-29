@@ -1,0 +1,149 @@
+{
+  "title": "Pontotoc County\u2019s two-week circuit court term opens Monday, Nov. 30",
+  "excerpt": "The circuit clerk has a recorded line for jury reporting dates and times. The state calendar allotted three weeks each for the two earlier terms.",
+  "locality": "Pontotoc County Courthouse, Pontotoc, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:circuit-court:2026-11-30:final-two-week-term"
+  ],
+  "sources": [
+    {
+      "id": "terms",
+      "title": "First Circuit District terms in the 2026 state calendar",
+      "url": "https://www.sos.ms.gov/sites/default/files/publications/Circuit%20Court%20and%20Terms%202026.pdf",
+      "publisher": "Mississippi Secretary of State",
+      "role": "event",
+      "verified_at": "2026-11-29T15:14:44.552947+00:00",
+      "verification_url": "https://www.sos.ms.gov/sites/default/files/publications/Circuit%20Court%20and%20Terms%202026.pdf",
+      "published_at": null
+    },
+    {
+      "id": "jury",
+      "title": "County clerk\u2019s jury reporting instructions",
+      "url": "https://pontotocmscircuitclerk.com/jury.html",
+      "publisher": "Pontotoc County Circuit Clerk",
+      "role": "background",
+      "verified_at": "2026-11-29T15:14:44.552947+00:00",
+      "verification_url": "https://pontotocmscircuitclerk.com/jury.html",
+      "published_at": null
+    },
+    {
+      "id": "courthouse",
+      "title": "Pontotoc County courthouse address and office hours",
+      "url": "https://pontotocmscircuitclerk.com/",
+      "publisher": "Pontotoc County Circuit Clerk",
+      "role": "background",
+      "verified_at": "2026-11-29T15:14:44.552947+00:00",
+      "verification_url": "https://pontotocmscircuitclerk.com/",
+      "published_at": null
+    },
+    {
+      "id": "circuit",
+      "title": "First Circuit District jury response and excuse service",
+      "url": "https://www.firstcircuitcourt.ms.gov/",
+      "publisher": "First Circuit Court District of Mississippi",
+      "role": "background",
+      "verified_at": "2026-11-29T15:14:44.552947+00:00",
+      "verification_url": "https://www.firstcircuitcourt.ms.gov/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County\u2019s final circuit court term of 2026 is scheduled to open Monday, Nov. 30, and run for two weeks. For anyone called for jury duty, the date to appear is the one on the summons. The county circuit clerk directs jurors to its reporting announcements or a recorded message at 662-489-3908 for the day and time to come in.",
+      "source_ids": [
+        "terms",
+        "jury"
+      ],
+      "evidence": "Read the Pontotoc row in both copies currently linked by the state. Checked the recorded number and the mailed summons instructions on the county\u2019s jury page.",
+      "statistics": "Fifth Monday of November is Nov. 30 in 2026. Two weeks, 662-489-3908.",
+      "date_context": "2026 First Circuit District terms, local Central time.",
+      "locality": "Pontotoc County Courthouse, Pontotoc, Mississippi.",
+      "identities": "Mississippi Secretary of State, First Circuit Court District and Pontotoc County Circuit Clerk."
+    },
+    {
+      "id": "f2",
+      "statement": "This is the county\u2019s shortest scheduled circuit term of the year. The other two entries in the state calendar began on the fourth Monday of March and the third Monday of July, each for three weeks. The calendar sets aside time for the court as a whole. The clerk sends prospective jurors individual reporting dates by mail.",
+      "source_ids": [
+        "terms",
+        "jury"
+      ],
+      "evidence": "The county row lists exactly three terms of three, three and two weeks. The county clerk describes a randomly selected pool and a letter with a specific reporting day.",
+      "statistics": "Fourth Monday in March and third Monday in July, three weeks each.",
+      "date_context": "2026 First Circuit District terms, local Central time.",
+      "locality": "Pontotoc County Courthouse, Pontotoc, Mississippi.",
+      "identities": "Mississippi Secretary of State, First Circuit Court District and Pontotoc County Circuit Clerk."
+    },
+    {
+      "id": "f3",
+      "statement": "The Pontotoc County Courthouse is at 11 E. Washington St. The circuit clerk lists office hours of 8 a.m. to 5 p.m. Monday through Friday. Anyone who has received a summons and needs to respond or submit an excuse can use the jury service link on the First Circuit Court District website.",
+      "source_ids": [
+        "courthouse",
+        "circuit"
+      ],
+      "evidence": "The courthouse footer gives the street and weekday hours. The judicial district provides an online summons-response and excuse option.",
+      "statistics": "11 E. Washington St., 8 a.m.\u20135 p.m. weekdays.",
+      "date_context": "2026 First Circuit District terms, local Central time.",
+      "locality": "Pontotoc County Courthouse, Pontotoc, Mississippi.",
+      "identities": "Mississippi Secretary of State, First Circuit Court District and Pontotoc County Circuit Clerk."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County\u2019s final circuit court term of 2026 is scheduled to open Monday, Nov. 30, and run for two weeks. For anyone called for jury duty, the date to appear is the one on the summons. The county circuit clerk directs jurors to its reporting announcements or a recorded message at 662-489-3908 for the day and time to come in.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "This is the county\u2019s shortest scheduled circuit term of the year. The other two entries in the state calendar began on the fourth Monday of March and the third Monday of July, each for three weeks. The calendar sets aside time for the court as a whole. The clerk sends prospective jurors individual reporting dates by mail.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The Pontotoc County Courthouse is at 11 E. Washington St. The circuit clerk lists office hours of 8 a.m. to 5 p.m. Monday through Friday. Anyone who has received a summons and needs to respond or submit an excuse can use the jury service link on the First Circuit Court District website.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-county-circuit-court-november-term-jury-reporting.png",
+    "sha256": "57db3bc2c961d3e3281682208a48ff44c1ae45fdd1bca876e8aa03974378e77b",
+    "alt_text": "Pontotoc County\u2019s two-week circuit court term starts Nov. 30. The county\u2019s recorded jury reporting line is 662-489-3908.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-11-29T15:14:44.552947+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "November 29 Pontotoc News morning edition. Publish after editorial review and authenticated read-only preflight."
+  }
+}
