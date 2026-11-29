@@ -1,0 +1,155 @@
+{
+  "title": "Bring poinsettias inside before Pontotoc\u2019s cold Sunday and Monday nights",
+  "excerpt": "Pontotoc is forecast to reach 36 degrees Sunday night and 33 Monday night. Poinsettias can show cold stress below 50 degrees.",
+  "locality": "Pontotoc, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:2026-11-29:post-thanksgiving-poinsettia-cold-care"
+  ],
+  "sources": [
+    {
+      "id": "plants",
+      "title": "Selecting and maintaining poinsettias",
+      "url": "https://extension.msstate.edu/publications/selecting-and-maintaining-poinsettias",
+      "publisher": "Mississippi State University Extension Service",
+      "role": "event",
+      "verified_at": "2026-11-29T01:37:34.391886+00:00",
+      "verification_url": "https://extension.msstate.edu/publications/selecting-and-maintaining-poinsettias",
+      "published_at": null
+    },
+    {
+      "id": "forecast",
+      "title": "National Weather Service forecast for Pontotoc",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "publisher": "National Weather Service Memphis",
+      "role": "background",
+      "verified_at": "2026-11-29T01:37:34.391886+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "published_at": null
+    },
+    {
+      "id": "county",
+      "title": "Pontotoc County Extension address and telephone",
+      "url": "https://extension.msstate.edu/msu-extension-pontotoc-county",
+      "publisher": "Mississippi State University Extension Service",
+      "role": "background",
+      "verified_at": "2026-11-29T01:37:34.391886+00:00",
+      "verification_url": "https://extension.msstate.edu/msu-extension-pontotoc-county",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "A poinsettia on a Pontotoc porch would face temperatures well below its comfort range Sunday and Monday nights. The National Weather Service forecast on Saturday evening called for lows near 36 and 33 degrees, respectively. Mississippi State University Extension says poinsettias can show cold stress below 50 degrees. Bring them indoors before the evening cools, even if the forecast stays above freezing.",
+      "source_ids": [
+        "plants",
+        "forecast"
+      ],
+      "evidence": "State guide gives cold-stress threshold. NWS point forecast gives Sunday and Monday night lows.",
+      "statistics": "50, 36 and 33 degrees Fahrenheit.",
+      "date_context": "Forecast checked November 28, 2026, for November 29 and 30. Horticulture guidance is general.",
+      "locality": "Pontotoc, Mississippi.",
+      "identities": "Mississippi State University Extension and the National Weather Service in Memphis."
+    },
+    {
+      "id": "f2",
+      "statement": "For a plant that will hold its color, look closely at the center before buying. The small yellow flowers should still be closed or just beginning to open. The red or colored parts around them are bracts. Look lower on the stem, too. Extension recommends a plant with dark green leaves all the way down to the soil.",
+      "source_ids": [
+        "plants"
+      ],
+      "evidence": "Guide distinguishes flowers from bracts and lists purchasing criteria.",
+      "statistics": "None asserted.",
+      "date_context": "Forecast checked November 28, 2026, for November 29 and 30. Horticulture guidance is general.",
+      "locality": "Pontotoc, Mississippi.",
+      "identities": "Mississippi State University Extension and the National Weather Service in Memphis."
+    },
+    {
+      "id": "f3",
+      "statement": "At home, choose a bright spot with indirect light and leave room between the leaves and a cold windowpane. Keep the pot away from heating vents. A four-inch pot can dry out faster than a six- or eight-inch one, so check the soil before watering. If the pot came in decorative foil, remove the wrap or give it drainage holes. Water until it runs into the saucer, then empty the saucer.",
+      "source_ids": [
+        "plants"
+      ],
+      "evidence": "Home placement, container sizes and drainage instructions in the state guide.",
+      "statistics": "Four-, six- and eight-inch pots.",
+      "date_context": "Forecast checked November 28, 2026, for November 29 and 30. Horticulture guidance is general.",
+      "locality": "Pontotoc, Mississippi.",
+      "identities": "Mississippi State University Extension and the National Weather Service in Memphis."
+    },
+    {
+      "id": "f4",
+      "statement": "For a poinsettia in bloom, Extension recommends daytime room temperatures of 68 to 72 degrees and nights around 60 to 65. It advises holding off on fertilizer while the plant is flowering. Pontotoc County residents with questions can reach the local Extension office at 662-489-3910, at 402 C.J. Hardin Jr. Drive in Pontotoc.",
+      "source_ids": [
+        "plants",
+        "county"
+      ],
+      "evidence": "State plant-care guidance and official county directory.",
+      "statistics": "68\u201372 and 60\u201365 degrees, county office phone and address.",
+      "date_context": "Forecast checked November 28, 2026, for November 29 and 30. Horticulture guidance is general.",
+      "locality": "Pontotoc, Mississippi.",
+      "identities": "Mississippi State University Extension and the National Weather Service in Memphis."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "A poinsettia on a Pontotoc porch would face temperatures well below its comfort range Sunday and Monday nights. The National Weather Service forecast on Saturday evening called for lows near 36 and 33 degrees, respectively. Mississippi State University Extension says poinsettias can show cold stress below 50 degrees. Bring them indoors before the evening cools, even if the forecast stays above freezing.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "For a plant that will hold its color, look closely at the center before buying. The small yellow flowers should still be closed or just beginning to open. The red or colored parts around them are bracts. Look lower on the stem, too. Extension recommends a plant with dark green leaves all the way down to the soil.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "At home, choose a bright spot with indirect light and leave room between the leaves and a cold windowpane. Keep the pot away from heating vents. A four-inch pot can dry out faster than a six- or eight-inch one, so check the soil before watering. If the pot came in decorative foil, remove the wrap or give it drainage holes. Water until it runs into the saucer, then empty the saucer.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "For a poinsettia in bloom, Extension recommends daytime room temperatures of 68 to 72 degrees and nights around 60 to 65. It advises holding off on fertilizer while the plant is flowering. Pontotoc County residents with questions can reach the local Extension office at 662-489-3910, at 402 C.J. Hardin Jr. Drive in Pontotoc.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-poinsettias-cold-nights-indoor-care.png",
+    "sha256": "138dbc2e8b70f400feaaeae9558e6dc59204c42fe4c119d53a1c9c7755e92fc3",
+    "alt_text": "A poinsettia may show stress below 50 degrees. Forecast lows in Pontotoc are 36 Sunday night and 33 Monday night.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-11-29T01:37:34.391886+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "November 28 evening edition, reviewed for publication after authenticated preflight."
+  }
+}
