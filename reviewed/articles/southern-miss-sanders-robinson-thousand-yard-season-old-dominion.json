@@ -1,0 +1,162 @@
+{
+  "title": "Sanders and Robinson give Southern Miss its first 1,000-yard receiving and rushing pair since 2017",
+  "excerpt": "Mario Sanders reached 1,113 receiving yards and Steven Robinson finished with 1,020 rushing yards in Saturday\u2019s win at Old Dominion.",
+  "locality": "Mississippi statewide college sports. University of Southern Mississippi, Hattiesburg. Game played in Norfolk, Virginia.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:southern-miss:football:2026-11-28:old-dominion-season-finale"
+  ],
+  "sources": [
+    {
+      "id": "usm-game",
+      "title": "Nov. 28 box score and individual rushing and receiving lines",
+      "url": "https://southernmiss.com/sports/football/stats/2026/old-dominion/boxscore/12381",
+      "publisher": "Southern Miss Athletics",
+      "role": "event",
+      "verified_at": "2026-11-29T19:55:28.237531+00:00",
+      "verification_url": "https://southernmiss.com/sports/football/stats/2026/old-dominion/boxscore/12381",
+      "published_at": null
+    },
+    {
+      "id": "usm-final-notes",
+      "title": "Southern Miss postgame notes on Sanders and the program\u2019s previous 1,000-yard pairs (PDF)",
+      "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/southernmiss.com/documents/2026/11/28/2026_ODU_postgame_notes.pdf?timestamp=20261128103700",
+      "publisher": "Southern Miss Athletics",
+      "role": "event",
+      "verified_at": "2026-11-29T19:55:28.237531+00:00",
+      "verification_url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/southernmiss.com/documents/2026/11/28/2026_ODU_postgame_notes.pdf?timestamp=20261128103700",
+      "published_at": null
+    },
+    {
+      "id": "usm-final-totals",
+      "title": "Official Southern Miss season rushing and receiving totals (PDF)",
+      "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/southernmiss.com/stats/football/2026/pdf/cume.pdf",
+      "publisher": "Southern Miss Athletics",
+      "role": "background",
+      "verified_at": "2026-11-29T19:55:28.237531+00:00",
+      "verification_url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/southernmiss.com/stats/football/2026/pdf/cume.pdf",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Southern Miss had a 1,000-yard receiver and a 1,000-yard rusher in the same football season for the first time since 2017. Both players crossed the mark Saturday in a 27\u201310 win over Old Dominion in Norfolk, Virginia. Mario Sanders finished the season with 1,113 receiving yards. Steven Robinson finished with 1,020 rushing yards.",
+      "source_ids": [
+        "usm-game",
+        "usm-final-totals",
+        "usm-final-notes"
+      ],
+      "evidence": "Matched the rush and receiving columns to the correct players in the game box and season table. The notes list all seven seasons when the team produced the pair.",
+      "statistics": "1,113 receiving, 1,020 rushing, 27\u201310. Prior pair in 2017.",
+      "date_context": "November 28, 2026 regular-season finale and full 2026 season statistics.",
+      "locality": "Mississippi statewide college sports. University of Southern Mississippi, Hattiesburg. Game played in Norfolk, Virginia.",
+      "identities": "Southern Miss Golden Eagles, Old Dominion Monarchs, Mario Sanders and Steven Robinson."
+    },
+    {
+      "id": "f2",
+      "statement": "Sanders came to Norfolk with 960 receiving yards. A 40-yard catch in the second quarter took him to the milestone, and he finished the afternoon with seven catches for 153 yards, his best yardage total of the season. The Oyster Bowl\u2019s most valuable player finished the year with 72 catches and nine receiving touchdowns. He is the first Southern Miss receiver to reach 1,000 yards since Quez Watkins in 2019.",
+      "source_ids": [
+        "usm-final-notes",
+        "usm-final-totals",
+        "usm-game"
+      ],
+      "evidence": "Subtracted 153 from 1,113 and matched the 40-yard catch, honor, season high and prior receiver to the postgame notes. Cumulative PDF gives catches and touchdowns.",
+      "statistics": "960 entering, 153 on seven catches, 72 catches and nine touchdowns for the year.",
+      "date_context": "November 28, 2026 regular-season finale and full 2026 season statistics.",
+      "locality": "Mississippi statewide college sports. University of Southern Mississippi, Hattiesburg. Game played in Norfolk, Virginia.",
+      "identities": "Southern Miss Golden Eagles, Old Dominion Monarchs, Mario Sanders and Steven Robinson."
+    },
+    {
+      "id": "f3",
+      "statement": "Robinson needed 42 rushing yards coming into the game and gained 62 on 16 carries. He also caught four passes for 23 yards. His final rushing line was 201 carries and 11 touchdowns. Frank Gore Jr., who rushed for 1,131 yards in 2023, was the program\u2019s previous 1,000-yard back.",
+      "source_ids": [
+        "usm-final-totals",
+        "usm-game",
+        "usm-final-notes"
+      ],
+      "evidence": "1,020 minus 62 is 958 entering, 42 short of 1,000. The team notes misname the rusher in one sentence. Both the official individual game box and cumulative rushing table independently identify Steven Robinson. The notes give Gore\u2019s prior mark.",
+      "statistics": "62 on 16 carries, 4 catches for 23 yards, 201 season carries and 11 rushing touchdowns.",
+      "date_context": "November 28, 2026 regular-season finale and full 2026 season statistics.",
+      "locality": "Mississippi statewide college sports. University of Southern Mississippi, Hattiesburg. Game played in Norfolk, Virginia.",
+      "identities": "Southern Miss Golden Eagles, Old Dominion Monarchs, Mario Sanders and Steven Robinson."
+    },
+    {
+      "id": "f4",
+      "statement": "The Golden Eagles\u2019 defense scored first on Kolby Peavy\u2019s 55-yard interception return. Old Dominion tied it before the end of the first quarter. Quarterback John White found Davis Dalton for a 31-yard touchdown with 53 seconds left before halftime, putting Southern Miss ahead for good. The Golden Eagles finished 4\u20138.",
+      "source_ids": [
+        "usm-game",
+        "usm-final-totals"
+      ],
+      "evidence": "Read the scoring summary and quarterly scoring, season record and official spelling of each player.",
+      "statistics": "55-yard interception return, 31-yard touchdown pass with 53 seconds left in the second quarter, 4\u20138 season record.",
+      "date_context": "November 28, 2026 regular-season finale and full 2026 season statistics.",
+      "locality": "Mississippi statewide college sports. University of Southern Mississippi, Hattiesburg. Game played in Norfolk, Virginia.",
+      "identities": "Southern Miss Golden Eagles, Old Dominion Monarchs, Mario Sanders and Steven Robinson."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Southern Miss had a 1,000-yard receiver and a 1,000-yard rusher in the same football season for the first time since 2017. Both players crossed the mark Saturday in a 27\u201310 win over Old Dominion in Norfolk, Virginia. Mario Sanders finished the season with 1,113 receiving yards. Steven Robinson finished with 1,020 rushing yards.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Sanders came to Norfolk with 960 receiving yards. A 40-yard catch in the second quarter took him to the milestone, and he finished the afternoon with seven catches for 153 yards, his best yardage total of the season. The Oyster Bowl\u2019s most valuable player finished the year with 72 catches and nine receiving touchdowns. He is the first Southern Miss receiver to reach 1,000 yards since Quez Watkins in 2019.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Robinson needed 42 rushing yards coming into the game and gained 62 on 16 carries. He also caught four passes for 23 yards. His final rushing line was 201 carries and 11 touchdowns. Frank Gore Jr., who rushed for 1,131 yards in 2023, was the program\u2019s previous 1,000-yard back.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The Golden Eagles\u2019 defense scored first on Kolby Peavy\u2019s 55-yard interception return. Old Dominion tied it before the end of the first quarter. Quarterback John White found Davis Dalton for a 31-yard touchdown with 53 seconds left before halftime, putting Southern Miss ahead for good. The Golden Eagles finished 4\u20138.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/southern-miss-sanders-robinson-thousand-yard-season-old-dominion.png",
+    "sha256": "2d5f8dbdbd525460d348d1e10150f41d23d381c02e7d7b384a57b70eec05b070",
+    "alt_text": "Mario Sanders finished with 1,113 receiving yards and Steven Robinson with 1,020 rushing yards. Southern Miss last had a pair in 2017.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-11-29T19:55:28.237531+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "November 29 supplemental edition. Reviewed statewide Mississippi college athletics coverage."
+  }
+}
