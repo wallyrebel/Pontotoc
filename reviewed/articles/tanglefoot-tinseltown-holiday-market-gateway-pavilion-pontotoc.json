@@ -1,0 +1,127 @@
+{
+  "title": "Tanglefoot Tinseltown brings a seven-hour holiday market to Pontotoc on Dec. 5",
+  "excerpt": "Food trucks, live music and local vendors are on the program at the Gateway Pavilion. The Chamber also explains how its $25 giveaway works.",
+  "locality": "First Choice Gateway Pavilion, Pontotoc, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:gateway-pavilion:2026-12-05:tanglefoot-tinseltown-holiday-market"
+  ],
+  "sources": [
+    {
+      "id": "market",
+      "title": "Tanglefoot Tinseltown hours, address, program and promotion",
+      "url": "https://www.facebook.com/1162843435852264/posts/1797663939036874",
+      "publisher": "Pontotoc County Chamber Main Street",
+      "role": "event",
+      "verified_at": "2026-11-29T15:12:03.794329+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7lo1260by.rss",
+      "published_at": "2026-11-29T01:01:03+00:00"
+    },
+    {
+      "id": "calendar",
+      "title": "Chamber\u2019s December event calendar naming the pavilion",
+      "url": "https://www.facebook.com/1162843435852264/posts/1797406579062610",
+      "publisher": "Pontotoc County Chamber Main Street",
+      "role": "background",
+      "verified_at": "2026-11-29T15:12:03.794329+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7lo1260by.rss",
+      "published_at": "2026-11-28T19:08:18+00:00"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc\u2019s Tanglefoot Tinseltown Holiday Market will run from 10 a.m. to 5 p.m. Saturday, Dec. 5, at the First Choice Gateway Pavilion, 139 West Reynolds Street. The Pontotoc County Chamber Main Street flyer lists live music, food trucks and local goods for the seven-hour market.",
+      "source_ids": [
+        "market",
+        "calendar"
+      ],
+      "evidence": "Read start and end times, date, street address and activities on the market flyer. The separate December calendar gives the pavilion\u2019s full name and the same hours.",
+      "statistics": "December 5, 10 a.m.\u20135 p.m., 139 West Reynolds, seven hours.",
+      "date_context": "Saturday, December 5, 2026, Central time.",
+      "locality": "First Choice Gateway Pavilion, Pontotoc, Mississippi.",
+      "identities": "Pontotoc County Chamber Main Street"
+    },
+    {
+      "id": "f2",
+      "statement": "The Chamber is also offering three people $25 each to spend with any market vendor or food truck. Its announcement asks people to enter by tagging three friends in the comments on the original post and sharing it.",
+      "source_ids": [
+        "market"
+      ],
+      "evidence": "Checked the original announcement for the number of recipients, amount, eligible sellers and how to enter.",
+      "statistics": "Three recipients, $25 each, three friends.",
+      "date_context": "Saturday, December 5, 2026, Central time.",
+      "locality": "First Choice Gateway Pavilion, Pontotoc, Mississippi.",
+      "identities": "Pontotoc County Chamber Main Street"
+    },
+    {
+      "id": "f3",
+      "statement": "Anyone following the giveaway can use the Chamber\u2019s original market announcement linked below. The Chamber says it will never ask people to click a link, give additional information or send money as part of the promotion.",
+      "source_ids": [
+        "market"
+      ],
+      "evidence": "The closing paragraph of the original announcement describes the organizer\u2019s warning about impersonation.",
+      "statistics": "No payment requested.",
+      "date_context": "Saturday, December 5, 2026, Central time.",
+      "locality": "First Choice Gateway Pavilion, Pontotoc, Mississippi.",
+      "identities": "Pontotoc County Chamber Main Street"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc\u2019s Tanglefoot Tinseltown Holiday Market will run from 10 a.m. to 5 p.m. Saturday, Dec. 5, at the First Choice Gateway Pavilion, 139 West Reynolds Street. The Pontotoc County Chamber Main Street flyer lists live music, food trucks and local goods for the seven-hour market.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Chamber is also offering three people $25 each to spend with any market vendor or food truck. Its announcement asks people to enter by tagging three friends in the comments on the original post and sharing it.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Anyone following the giveaway can use the Chamber\u2019s original market announcement linked below. The Chamber says it will never ask people to click a link, give additional information or send money as part of the promotion.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/tanglefoot-tinseltown-holiday-market-gateway-pavilion-pontotoc.png",
+    "sha256": "ad79633dc9e6dc4dd8b66836707ebebbddbaa46834a096ee3fa31534d93ee22f",
+    "alt_text": "Market hours are 10 a.m. to 5 p.m. December 5 at the First Choice Gateway Pavilion, 139 West Reynolds Street in Pontotoc.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-11-29T15:12:03.794329+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "November 29 Pontotoc News morning edition. Publish after editorial review and authenticated read-only preflight."
+  }
+}
