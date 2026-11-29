@@ -1,0 +1,148 @@
+{
+  "title": "Pontotoc County furniture makers added 122 jobs in a year, reaching 4,660 in March",
+  "excerpt": "Furniture accounted for nearly 47% of private jobs in Pontotoc County in March. First-quarter furniture payroll rose to $49.34 million.",
+  "locality": "Pontotoc County, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:bls-qcew:2026-q1:furniture-employment-payroll"
+  ],
+  "sources": [
+    {
+      "id": "q126",
+      "title": "First-quarter 2026 employment and wages by industry for Pontotoc County (CSV)",
+      "url": "https://data.bls.gov/cew/data/api/2026/1/area/28115.csv",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "role": "event",
+      "verified_at": "2026-11-29T19:44:16.765460+00:00",
+      "verification_url": "https://data.bls.gov/cew/data/api/2026/1/area/28115.csv",
+      "published_at": null
+    },
+    {
+      "id": "q125",
+      "title": "First-quarter 2025 employment and wages for the same county and industries (CSV)",
+      "url": "https://data.bls.gov/cew/data/api/2025/1/area/28115.csv",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "role": "background",
+      "verified_at": "2026-11-29T19:44:16.765460+00:00",
+      "verification_url": "https://data.bls.gov/cew/data/api/2025/1/area/28115.csv",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Furniture and related product manufacturing accounted for 4,660 jobs in Pontotoc County this March, up 122 from March 2025. The industry supplied nearly 47 of every 100 private-sector jobs in the county, according to payroll records from the U.S. Bureau of Labor Statistics.",
+      "source_ids": [
+        "q126",
+        "q125"
+      ],
+      "evidence": "Compared unsuppressed private ownership rows for industry 337 and the all-industry total in county 28115. March jobs were 4,660 and 4,538. The current private total was 9,936.",
+      "statistics": "Increase of 122 jobs. Furniture accounted for 46.9% of private jobs.",
+      "date_context": "Employment in March 2025 and March 2026. Wages in January\u2013March of each year.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "U.S. Bureau of Labor Statistics and private furniture manufacturing establishments in Pontotoc County."
+    },
+    {
+      "id": "f2",
+      "statement": "Upholstered household furniture accounted for 4,336 of those jobs in March, more than nine out of every 10 jobs in the broader furniture industry. Other kinds of manufacturing in the county moved in the opposite direction. Outside furniture, manufacturers employed 327 people in March, down from 520 a year earlier. Across all manufacturing, the county lost 71 jobs over the year.",
+      "source_ids": [
+        "q126",
+        "q125"
+      ],
+      "evidence": "Private NAICS 337121 is included in 337. Subtracted furniture jobs from all manufacturing in each March, using 4,987 and 5,058 as the respective manufacturing totals.",
+      "statistics": "4,336 of 4,660, or 93%. Other manufacturing fell by 193, leaving a net decline of 71.",
+      "date_context": "Employment in March 2025 and March 2026. Wages in January\u2013March of each year.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "U.S. Bureau of Labor Statistics and private furniture manufacturing establishments in Pontotoc County."
+    },
+    {
+      "id": "f3",
+      "statement": "Furniture manufacturers paid $49.34 million in wages in the first quarter of 2026, up from $47.80 million in the same three months of 2025. The industry\u2019s average weekly wage rose from $790 to $809. Employers reported that payroll across 22 establishments, one fewer than a year earlier.",
+      "source_ids": [
+        "q126",
+        "q125"
+      ],
+      "evidence": "Used the first-quarter total wages, average weekly wage and quarterly establishments columns for private NAICS 337 in both years. Dollar amounts in millions rounded to two decimal places.",
+      "statistics": "$49,343,527 and $47,797,284. Weekly averages $809 and $790. Establishments 22 and 23.",
+      "date_context": "Employment in March 2025 and March 2026. Wages in January\u2013March of each year.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "U.S. Bureau of Labor Statistics and private furniture manufacturing establishments in Pontotoc County."
+    },
+    {
+      "id": "f4",
+      "statement": "The employment counts cover jobs at establishments in Pontotoc County, including jobs held by commuters. The wage totals cover January through March. The published county tables group employers by industry and give no payroll or employment figure for an individual furniture company.",
+      "source_ids": [
+        "q126",
+        "q125"
+      ],
+      "evidence": "The two tables identify the county, industry, private ownership, quarter, and month within the quarter. No company is named.",
+      "statistics": "Quarter 1 of 2026 and 2025.",
+      "date_context": "Employment in March 2025 and March 2026. Wages in January\u2013March of each year.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "U.S. Bureau of Labor Statistics and private furniture manufacturing establishments in Pontotoc County."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Furniture and related product manufacturing accounted for 4,660 jobs in Pontotoc County this March, up 122 from March 2025. The industry supplied nearly 47 of every 100 private-sector jobs in the county, according to payroll records from the U.S. Bureau of Labor Statistics.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Upholstered household furniture accounted for 4,336 of those jobs in March, more than nine out of every 10 jobs in the broader furniture industry. Other kinds of manufacturing in the county moved in the opposite direction. Outside furniture, manufacturers employed 327 people in March, down from 520 a year earlier. Across all manufacturing, the county lost 71 jobs over the year.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Furniture manufacturers paid $49.34 million in wages in the first quarter of 2026, up from $47.80 million in the same three months of 2025. The industry\u2019s average weekly wage rose from $790 to $809. Employers reported that payroll across 22 establishments, one fewer than a year earlier.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The employment counts cover jobs at establishments in Pontotoc County, including jobs held by commuters. The wage totals cover January through March. The published county tables group employers by industry and give no payroll or employment figure for an individual furniture company.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-county-furniture-manufacturing-march-jobs-first-quarter-payroll.png",
+    "sha256": "e2ee77ae6ef22423c3433cdd39acc9c53a1f3167fc37c5ff29782dfbdffab48c",
+    "alt_text": "Furniture manufacturing employment in Pontotoc County rose from 4,538 jobs in March 2025 to 4,660 in March 2026.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-11-29T19:44:16.765460+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "November 29 supplemental edition. Publish following editorial review and authenticated preflight."
+  }
+}
