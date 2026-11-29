@@ -1,0 +1,140 @@
+{
+  "title": "Ecru opens entries for a free tasting contest at Zuby\u2019s and a gingerbread competition",
+  "excerpt": "The Dec. 8 tasting is decided by the public. Gingerbread entries for Dec. 19 at the Community House require a $15 advance payment.",
+  "locality": "Zuby\u2019s and the Community House, Ecru, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ecru:2026-12-08:sweet-and-savory-competition",
+    "ms:ecru:2026-12-19:gingerbread-house-competition"
+  ],
+  "sources": [
+    {
+      "id": "invitation",
+      "title": "Town invitation, December calendar and registration links",
+      "url": "https://www.facebook.com/1204361708550928/posts/1478465651140531",
+      "publisher": "Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-11-29T15:12:03.794329+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-11-28T13:51:08+00:00"
+    },
+    {
+      "id": "savory",
+      "title": "Sweet and savory competition entry form",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSd2QsI1-MhE5Tz7efzLSv-dce3lpGUttXqnnCycnf5fgAiw2w/viewform?usp=send_form",
+      "publisher": "Christmas in Ecru organizers",
+      "role": "event",
+      "verified_at": "2026-11-29T15:12:03.794329+00:00",
+      "verification_url": "https://docs.google.com/forms/d/e/1FAIpQLSd2QsI1-MhE5Tz7efzLSv-dce3lpGUttXqnnCycnf5fgAiw2w/viewform?usp=send_form",
+      "published_at": null
+    },
+    {
+      "id": "ginger",
+      "title": "Gingerbread house competition entry form",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdUJjhuzxnBcE68kYGwOJVg4Tnh4XkLzRkN7bXcPfsk-JhYNw/viewform?usp=send_form",
+      "publisher": "Christmas in Ecru organizers",
+      "role": "event",
+      "verified_at": "2026-11-29T15:12:03.794329+00:00",
+      "verification_url": "https://docs.google.com/forms/d/e/1FAIpQLSdUJjhuzxnBcE68kYGwOJVg4Tnh4XkLzRkN7bXcPfsk-JhYNw/viewform?usp=send_form",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Ecru cooks can enter a sweet dish, a savory dish or one of each at Zuby\u2019s on Tuesday, Dec. 8. Entry is free, and the people who taste the dishes pick the winners. A second Christmas in Ecru competition on Saturday, Dec. 19, invites individuals, families and teams to decorate gingerbread houses at the Community House. That contest costs $15 per entry.",
+      "source_ids": [
+        "invitation",
+        "savory",
+        "ginger"
+      ],
+      "evidence": "Read both dates from the town calendar and verified the venues, fee rules and entry types in the two linked forms.",
+      "statistics": "December 8 and 19, $15.",
+      "date_context": "December 8 and 19, 2026, Central time.",
+      "locality": "Zuby\u2019s and the Community House, Ecru, Mississippi.",
+      "identities": "Christmas in Ecru organizers"
+    },
+    {
+      "id": "f2",
+      "statement": "For the event at Zuby\u2019s, bring each dish finished and ready to serve. The entry form asks for the name of each dish and whether it contains any common allergens. Entrants who list an allergen are asked to tell anyone who tries the food.",
+      "source_ids": [
+        "savory"
+      ],
+      "evidence": "Read the ready-to-serve acknowledgment and allergen question on the organizer\u2019s entry form.",
+      "statistics": "Two eligible categories.",
+      "date_context": "December 8 and 19, 2026, Central time.",
+      "locality": "Zuby\u2019s and the Community House, Ecru, Mississippi.",
+      "identities": "Christmas in Ecru organizers"
+    },
+    {
+      "id": "f3",
+      "statement": "For the gingerbread contest, the $15 must be paid in advance to secure an entry. Organizers will provide some decorating supplies and welcome extras from home. The separate gingerbread form asks how many people will work on the entry and whether they plan to bring supplies. Both contest forms are linked below.",
+      "source_ids": [
+        "ginger",
+        "savory"
+      ],
+      "evidence": "Verified the prepayment acknowledgment, organizer supply statement and participation questions on the gingerbread form.",
+      "statistics": "$15 per entry.",
+      "date_context": "December 8 and 19, 2026, Central time.",
+      "locality": "Zuby\u2019s and the Community House, Ecru, Mississippi.",
+      "identities": "Christmas in Ecru organizers"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Ecru cooks can enter a sweet dish, a savory dish or one of each at Zuby\u2019s on Tuesday, Dec. 8. Entry is free, and the people who taste the dishes pick the winners. A second Christmas in Ecru competition on Saturday, Dec. 19, invites individuals, families and teams to decorate gingerbread houses at the Community House. That contest costs $15 per entry.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "For the event at Zuby\u2019s, bring each dish finished and ready to serve. The entry form asks for the name of each dish and whether it contains any common allergens. Entrants who list an allergen are asked to tell anyone who tries the food.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For the gingerbread contest, the $15 must be paid in advance to secure an entry. Organizers will provide some decorating supplies and welcome extras from home. The separate gingerbread form asks how many people will work on the entry and whether they plan to bring supplies. Both contest forms are linked below.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ecru-sweet-savory-contest-gingerbread-house-entry-rules.png",
+    "sha256": "b266f8e9dda5f6bbb13a14d171305f2bf2b4dfb99833f3b25122e2fff329af56",
+    "alt_text": "The Dec. 8 tasting at Zuby\u2019s has free entry and people\u2019s choice voting. The gingerbread contest at the Community House on Dec. 19 costs $15 per entry.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-11-29T15:12:03.794329+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "November 29 Pontotoc News morning edition. Publish after editorial review and authenticated read-only preflight."
+  }
+}
