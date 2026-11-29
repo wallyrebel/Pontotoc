@@ -1,0 +1,217 @@
+{
+  "title": "Tupelo has allowed zero points after the first quarter in three playoff wins",
+  "excerpt": "The Golden Wave have outscored opponents 63\u20130 in the second quarter alone. They face Brandon on Dec. 4 for the Class 7A title in Starkville.",
+  "locality": "Neighboring Tupelo and Starkville, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:mhsaa:tupelo-brandon-7a-football-title:2026-12-04"
+  ],
+  "sources": [
+    {
+      "id": "wave",
+      "title": "Tupelo playoff schedule",
+      "url": "https://www.maxpreps.com/ms/tupelo/tupelo-golden-wave/football/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-11-29T01:46:54.813089+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/tupelo/tupelo-golden-wave/football/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "dogs",
+      "title": "Brandon playoff schedule",
+      "url": "https://www.maxpreps.com/ms/brandon/brandon-bulldogs/football/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-11-29T01:46:54.813089+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/brandon/brandon-bulldogs/football/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "final",
+      "title": "December 4 Class 7A matchup",
+      "url": "https://www.maxpreps.com/ms/football/game/brandon-vs-tupelo/12-4-2026/?c=caee5259-4b82-461e-8107-d5c72f1f9d12",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-11-29T01:46:54.813089+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/football/game/brandon-vs-tupelo/12-4-2026/?c=caee5259-4b82-461e-8107-d5c72f1f9d12",
+      "published_at": null
+    },
+    {
+      "id": "germ",
+      "title": "Tupelo\u2013Germantown line score",
+      "url": "https://www.maxpreps.com/ms/football/game/germantown-madison-vs-tupelo/11-27-2026/?c=ecf50399-372a-4e49-9938-c286fb4a69b8",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-11-29T01:46:54.813089+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/football/game/germantown-madison-vs-tupelo/11-27-2026/?c=ecf50399-372a-4e49-9938-c286fb4a69b8",
+      "published_at": null
+    },
+    {
+      "id": "mad",
+      "title": "Tupelo\u2013Madison Central line score",
+      "url": "https://www.maxpreps.com/ms/football/game/madison-central-vs-tupelo/11-20-2026/?c=4ffb67f7-8922-4cb7-89f0-25db034df492",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-11-29T01:46:54.813089+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/football/game/madison-central-vs-tupelo/11-20-2026/?c=4ffb67f7-8922-4cb7-89f0-25db034df492",
+      "published_at": null
+    },
+    {
+      "id": "stark",
+      "title": "Tupelo\u2013Starkville line score",
+      "url": "https://www.maxpreps.com/ms/football/game/starkville-vs-tupelo/11-13-2026/?c=77798906-f77e-4f45-8fc9-f6a878798fa6",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-11-29T01:46:54.813089+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/football/game/starkville-vs-tupelo/11-13-2026/?c=77798906-f77e-4f45-8fc9-f6a878798fa6",
+      "published_at": null
+    },
+    {
+      "id": "oak",
+      "title": "Brandon\u2013Oak Grove line score",
+      "url": "https://www.maxpreps.com/ms/football/game/brandon-vs-oak-grove-hattiesburg/11-27-2026/?c=3d46deb0-6f62-4887-aedd-2074541024ae",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-11-29T01:46:54.813089+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/football/game/brandon-vs-oak-grove-hattiesburg/11-27-2026/?c=3d46deb0-6f62-4887-aedd-2074541024ae",
+      "published_at": null
+    },
+    {
+      "id": "mhsaa",
+      "title": "Championship weekend schedule and spectator information",
+      "url": "https://www.misshsaa.com/2026/10/19/2026-mhsaa-football-championships/",
+      "publisher": "Mississippi High School Activities Association",
+      "role": "background",
+      "verified_at": "2026-11-29T01:46:54.813089+00:00",
+      "verification_url": "https://www.misshsaa.com/2026/10/19/2026-mhsaa-football-championships/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Tupelo has given up 10 points in three playoff games, all in the first quarter. Brandon needed nine points in the fourth quarter Friday to earn a meeting with the undefeated Golden Wave. The Class 7A state final kicks off at 7:30 p.m. Friday, Dec. 4, at Davis Wade Stadium in Starkville.",
+      "source_ids": [
+        "wave",
+        "final",
+        "germ",
+        "mad",
+        "stark",
+        "oak",
+        "mhsaa"
+      ],
+      "evidence": "Summed Q2, Q3 and Q4 from each of three complete, internally consistent line scores. Official championship page confirms neutral venue and time.",
+      "statistics": "Ten points allowed, nine fourth-quarter points for Brandon, 7:30 p.m.",
+      "date_context": "November 13, 20 and 27, 2026, playoff results and Friday, December 4, championship. All times Central.",
+      "locality": "Neighboring Tupelo and Starkville, Mississippi.",
+      "identities": "Tupelo Golden Wave and Brandon Bulldogs football teams."
+    },
+    {
+      "id": "f2",
+      "statement": "Germantown scored three points in the first quarter of Friday\u2019s North final. Tupelo led 7\u20133 at the end of that period and added 21 points in the second on the way to a 38\u20133 win. The week before, Madison Central scored seven in the first and finished with seven in a 42\u20137 loss. Starkville had been shut out 35\u20130 in the first round.",
+      "source_ids": [
+        "germ",
+        "mad",
+        "stark",
+        "wave"
+      ],
+      "evidence": "Dated game sheets, three opposing schedules and Tupelo\u2019s schedule agree on totals. Period scores add to finals.",
+      "statistics": "7\u20133, 21 second-quarter points and three finals.",
+      "date_context": "November 13, 20 and 27, 2026, playoff results and Friday, December 4, championship. All times Central.",
+      "locality": "Neighboring Tupelo and Starkville, Mississippi.",
+      "identities": "Tupelo Golden Wave and Brandon Bulldogs football teams."
+    },
+    {
+      "id": "f3",
+      "statement": "The second quarter alone has produced a 63\u20130 advantage for the Golden Wave. They scored 28 in that period against Starkville, 14 against Madison Central and 21 against Germantown. Their scoring margin over all three games is 115\u201310.",
+      "source_ids": [
+        "germ",
+        "mad",
+        "stark"
+      ],
+      "evidence": "Second quarter and combined final tallies calculated from all three line scores.",
+      "statistics": "28 + 14 + 21 = 63. Finals total 115\u201310.",
+      "date_context": "November 13, 20 and 27, 2026, playoff results and Friday, December 4, championship. All times Central.",
+      "locality": "Neighboring Tupelo and Starkville, Mississippi.",
+      "identities": "Tupelo Golden Wave and Brandon Bulldogs football teams."
+    },
+    {
+      "id": "f4",
+      "statement": "Brandon reached the title game by winning three times on the road. The Bulldogs beat Gulfport 21\u201313 and Meridian 39\u201321 before Friday\u2019s South final at Oak Grove. That game was tied at 14 at halftime. Oak Grove led 21\u201314 after three, but Brandon scored all nine points in the fourth to win 23\u201321. The Bulldogs head to Starkville at 10\u20133. The state association lists tickets on GoFan and live coverage on the NFHS Network.",
+      "source_ids": [
+        "oak",
+        "dogs",
+        "mhsaa"
+      ],
+      "evidence": "Brandon\u2019s bracket path, dated finals and three opposition schedules checked. South final line score gives 6+8+0+9 and 0+14+7+0.",
+      "statistics": "Three road wins, 14-all, 21\u201314, 23\u201321 and 10\u20133.",
+      "date_context": "November 13, 20 and 27, 2026, playoff results and Friday, December 4, championship. All times Central.",
+      "locality": "Neighboring Tupelo and Starkville, Mississippi.",
+      "identities": "Tupelo Golden Wave and Brandon Bulldogs football teams."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Tupelo has given up 10 points in three playoff games, all in the first quarter. Brandon needed nine points in the fourth quarter Friday to earn a meeting with the undefeated Golden Wave. The Class 7A state final kicks off at 7:30 p.m. Friday, Dec. 4, at Davis Wade Stadium in Starkville.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Germantown scored three points in the first quarter of Friday\u2019s North final. Tupelo led 7\u20133 at the end of that period and added 21 points in the second on the way to a 38\u20133 win. The week before, Madison Central scored seven in the first and finished with seven in a 42\u20137 loss. Starkville had been shut out 35\u20130 in the first round.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The second quarter alone has produced a 63\u20130 advantage for the Golden Wave. They scored 28 in that period against Starkville, 14 against Madison Central and 21 against Germantown. Their scoring margin over all three games is 115\u201310.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Brandon reached the title game by winning three times on the road. The Bulldogs beat Gulfport 21\u201313 and Meridian 39\u201321 before Friday\u2019s South final at Oak Grove. That game was tied at 14 at halftime. Oak Grove led 21\u201314 after three, but Brandon scored all nine points in the fourth to win 23\u201321. The Bulldogs head to Starkville at 10\u20133. The state association lists tickets on GoFan and live coverage on the NFHS Network.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/tupelo-brandon-seven-a-final-playoff-defense-second-quarter.png",
+    "sha256": "08f9cdd2213334e221e68ebf2ac63fc24079fc2f856397448248c9b1ef7100ae",
+    "alt_text": "Tupelo won the second quarter 28\u20130 against Starkville, 14\u20130 against Madison Central and 21\u20130 against Germantown.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-11-29T01:46:54.813089+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "November 28 evening edition, reviewed for publication after authenticated preflight."
+  }
+}
