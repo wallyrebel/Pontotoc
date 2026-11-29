@@ -1,0 +1,141 @@
+{
+  "title": "Tangle on the Trail starts at 10 a.m. Saturday. Pontotoc plays Ridgeland at 6:45 p.m.",
+  "excerpt": "Nettleton visits Thursday for four junior high games. Friday\u2019s four-game basketball slate moves to New Albany before the boys return home Saturday.",
+  "locality": "Pontotoc and New Albany, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:boys-basketball:2026-12-05:ridgeland-tangle-on-the-trail",
+    "ms:pontotoc:junior-high-basketball:2026-12-03:nettleton",
+    "ms:pontotoc:basketball:2026-12-04:new-albany"
+  ],
+  "sources": [
+    {
+      "id": "basketball",
+      "title": "Pontotoc Basketball\u2019s game-by-game schedule",
+      "url": "https://www.facebook.com/1409956404473934/posts/1711929867609918",
+      "publisher": "Pontotoc Athletics",
+      "role": "event",
+      "verified_at": "2026-11-29T15:12:03.794329+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7kh8MV2fT.rss",
+      "published_at": "2026-11-28T17:41:00+00:00"
+    },
+    {
+      "id": "weekly",
+      "title": "Pontotoc Athletics weekly schedule",
+      "url": "https://www.facebook.com/1409956404473934/posts/1712861814183390",
+      "publisher": "Pontotoc Athletics",
+      "role": "background",
+      "verified_at": "2026-11-29T15:12:03.794329+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7kh8MV2fT.rss",
+      "published_at": "2026-11-29T14:00:39+00:00"
+    },
+    {
+      "id": "ridgeland",
+      "title": "Ridgeland at Pontotoc varsity game listing",
+      "url": "https://www.maxpreps.com/ms/basketball/game/pontotoc-vs-ridgeland/12-5-2026/?c=36995251-a0d6-4122-ac82-fad69953b87e",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-11-29T15:12:03.794329+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/game/pontotoc-vs-ridgeland/12-5-2026/?c=36995251-a0d6-4122-ac82-fad69953b87e",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Tangle on the Trail starts at 10 a.m. Saturday, Dec. 5, but Pontotoc\u2019s boys play Ridgeland at 6:45 p.m. The Warriors\u2019 basketball schedule separates the event\u2019s opening time from their own tipoff. The varsity game listing also puts Ridgeland at Pontotoc at 6:45.",
+      "source_ids": [
+        "basketball",
+        "weekly",
+        "ridgeland"
+      ],
+      "evidence": "Read both school graphics and checked the evening time and home team on the varsity game sheet.",
+      "statistics": "December 5, 10 a.m. and 6:45 p.m.",
+      "date_context": "December 3\u20135, 2026, Central time.",
+      "locality": "Pontotoc and New Albany, Mississippi.",
+      "identities": "Pontotoc, Ridgeland, Nettleton and New Albany basketball teams."
+    },
+    {
+      "id": "f2",
+      "statement": "Fans can catch four junior high games at Pontotoc on Thursday, Dec. 3, when Nettleton visits. The seventh-grade girls start at 5 p.m., followed by the seventh-grade boys at 5:45. The eighth-grade girls play at 6:30 and the eighth-grade boys at 7:15.",
+      "source_ids": [
+        "basketball"
+      ],
+      "evidence": "Thursday row on the school basketball graphic identifies Nettleton as visitor and lists all four grades, teams and times.",
+      "statistics": "December 3, 5, 5:45, 6:30 and 7:15 p.m.",
+      "date_context": "December 3\u20135, 2026, Central time.",
+      "locality": "Pontotoc and New Albany, Mississippi.",
+      "identities": "Pontotoc, Ridgeland, Nettleton and New Albany basketball teams."
+    },
+    {
+      "id": "f3",
+      "statement": "Friday\u2019s games are in New Albany. The junior high girls open at 4 p.m. and the junior high boys follow at 4:45. The varsity girls are scheduled for 6 p.m. and the boys for 7:15, before the Warriors return home for Saturday\u2019s event.",
+      "source_ids": [
+        "basketball",
+        "ridgeland"
+      ],
+      "evidence": "Friday row lists four away games. The Saturday game sheet confirms Pontotoc as host.",
+      "statistics": "December 4, 4, 4:45, 6 and 7:15 p.m.",
+      "date_context": "December 3\u20135, 2026, Central time.",
+      "locality": "Pontotoc and New Albany, Mississippi.",
+      "identities": "Pontotoc, Ridgeland, Nettleton and New Albany basketball teams."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Tangle on the Trail starts at 10 a.m. Saturday, Dec. 5, but Pontotoc\u2019s boys play Ridgeland at 6:45 p.m. The Warriors\u2019 basketball schedule separates the event\u2019s opening time from their own tipoff. The varsity game listing also puts Ridgeland at Pontotoc at 6:45.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Fans can catch four junior high games at Pontotoc on Thursday, Dec. 3, when Nettleton visits. The seventh-grade girls start at 5 p.m., followed by the seventh-grade boys at 5:45. The eighth-grade girls play at 6:30 and the eighth-grade boys at 7:15.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Friday\u2019s games are in New Albany. The junior high girls open at 4 p.m. and the junior high boys follow at 4:45. The varsity girls are scheduled for 6 p.m. and the boys for 7:15, before the Warriors return home for Saturday\u2019s event.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-ridgeland-tangle-on-the-trail-basketball-week.png",
+    "sha256": "0f4302e51daae9c71fe3a8497ea128a0be6be9da320fa85d89e6dbb3fc43d3f6",
+    "alt_text": "Nettleton\u2019s junior high games start at 5 Thursday, Friday\u2019s games in New Albany at 4, and Pontotoc plays Ridgeland at 6:45 Saturday evening.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-11-29T15:12:03.794329+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "November 29 Pontotoc News morning edition. Publish after editorial review and authenticated read-only preflight."
+  }
+}
