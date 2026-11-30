@@ -1,0 +1,156 @@
+{
+  "title": "Shopping led Pontotoc County visitor spending at $8.2 million in 2025",
+  "excerpt": "Stores and places to eat and drink drew nearly half of the county\u2019s $34.4 million in visitor spending, according to Visit Mississippi.",
+  "locality": "Pontotoc County, Mississippi, with city of Pontotoc events for December context.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc-county:tourism-economics:2025:visitor-spending-by-category"
+  ],
+  "sources": [
+    {
+      "id": "tables",
+      "title": "Visit Mississippi\u2019s 2025 county tables, pages 3, 5 and 7",
+      "url": "https://visitmississippi.org/wp-content/uploads/2026/09/2025-Tourism-Economic-Impact-Report-by-County-9.25.26.pdf",
+      "publisher": "Visit Mississippi and Tourism Economics",
+      "role": "event",
+      "verified_at": "2026-11-30T20:41:59.575882+00:00",
+      "verification_url": "https://visitmississippi.org/wp-content/uploads/2026/09/2025-Tourism-Economic-Impact-Report-by-County-9.25.26.pdf",
+      "published_at": null
+    },
+    {
+      "id": "calendar",
+      "title": "Pontotoc Chamber of Commerce December events calendar",
+      "url": "https://pontotocchamber.com/event-page-in-progress/",
+      "publisher": "Pontotoc County Chamber of Commerce",
+      "role": "background",
+      "verified_at": "2026-11-30T20:41:59.575882+00:00",
+      "verification_url": "https://pontotocchamber.com/event-page-in-progress/",
+      "published_at": null
+    },
+    {
+      "id": "release",
+      "title": "September release of Mississippi\u2019s 2025 tourism estimates",
+      "url": "https://governorreeves.ms.gov/mississippi-welcomes-record-45-5-million-visitors-in-2025-generating-record-18-9-billion-in-economic-impact/",
+      "publisher": "Office of the Governor of Mississippi",
+      "role": "background",
+      "verified_at": "2026-11-30T20:41:59.575882+00:00",
+      "verification_url": "https://governorreeves.ms.gov/mississippi-welcomes-record-45-5-million-visitors-in-2025-generating-record-18-9-billion-in-economic-impact/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Shopping accounted for $8.2 million of the $34.4 million visitors spent in Pontotoc County in 2025, edging out food and drinks at $8 million. Retail was the largest of the five categories in Visit Mississippi\u2019s latest county report. Together, stores and places to eat and drink accounted for about 47 cents of each visitor dollar spent in the county.",
+      "source_ids": [
+        "tables",
+        "release"
+      ],
+      "evidence": "Read the Pontotoc County row under the category headers on page 3. The governor\u2019s September release identifies the report year. The combined share is based on the rounded figures.",
+      "statistics": "($8.2 million + $8.0 million) / $34.4 million = 47.1%.",
+      "date_context": "Calendar year 2025 visitor spending, reported September 2026. Local events December 3 and 10, 2026.",
+      "locality": "Pontotoc County, Mississippi, with city of Pontotoc events for December context.",
+      "identities": "Visit Mississippi, Tourism Economics and the Pontotoc County Chamber of Commerce."
+    },
+    {
+      "id": "f2",
+      "statement": "Transportation accounted for $7.5 million, followed by recreation at $5.8 million and lodging at $4.9 million. Statewide, food and beverages led the five categories. In Pontotoc County, visitors spent about $1.67 in stores for every dollar they spent on lodging.",
+      "source_ids": [
+        "tables"
+      ],
+      "evidence": "Compared the Pontotoc and statewide rows on page 3. The retail-to-lodging ratio uses the county estimates.",
+      "statistics": "$8.2 million / $4.9 million = $1.67 per dollar.",
+      "date_context": "Calendar year 2025 visitor spending, reported September 2026. Local events December 3 and 10, 2026.",
+      "locality": "Pontotoc County, Mississippi, with city of Pontotoc events for December context.",
+      "identities": "Visit Mississippi, Tourism Economics and the Pontotoc County Chamber of Commerce."
+    },
+    {
+      "id": "f3",
+      "statement": "Tourism Economics estimated that visitor spending directly supported 645 jobs in the county. It counted another 238 jobs supported indirectly or through workers spending their earnings, bringing the total to 883. The report puts personal income tied to those jobs at $20.7 million.",
+      "source_ids": [
+        "tables",
+        "release"
+      ],
+      "evidence": "Read the employment and personal income columns separately in the Pontotoc County row on page 7. The economic contribution release explains the broader effects.",
+      "statistics": "645 direct + 238 indirect and induced = 883. Total personal income $20.7 million.",
+      "date_context": "Calendar year 2025 visitor spending, reported September 2026. Local events December 3 and 10, 2026.",
+      "locality": "Pontotoc County, Mississippi, with city of Pontotoc events for December context.",
+      "identities": "Visit Mississippi, Tourism Economics and the Pontotoc County Chamber of Commerce."
+    },
+    {
+      "id": "f4",
+      "statement": "The figures offer a countywide baseline as Pontotoc enters its downtown shopping season. The Chamber lists the Jingle Bell Hop for Thursday, Dec. 3, from 4 to 7 p.m., and the Merry Little Christmas Party for Thursday, Dec. 10, from 5 to 7 p.m. This year\u2019s events fall outside the spending period covered by the report.",
+      "source_ids": [
+        "calendar",
+        "tables"
+      ],
+      "evidence": "Matched the two dates and times to the chamber calendar. The annual figures cover 2025, while the two events are in December 2026.",
+      "statistics": "Dec. 3, 4\u20137 p.m.; Dec. 10, 5\u20137 p.m.",
+      "date_context": "Calendar year 2025 visitor spending, reported September 2026. Local events December 3 and 10, 2026.",
+      "locality": "Pontotoc County, Mississippi, with city of Pontotoc events for December context.",
+      "identities": "Visit Mississippi, Tourism Economics and the Pontotoc County Chamber of Commerce."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Shopping accounted for $8.2 million of the $34.4 million visitors spent in Pontotoc County in 2025, edging out food and drinks at $8 million. Retail was the largest of the five categories in Visit Mississippi\u2019s latest county report. Together, stores and places to eat and drink accounted for about 47 cents of each visitor dollar spent in the county.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Transportation accounted for $7.5 million, followed by recreation at $5.8 million and lodging at $4.9 million. Statewide, food and beverages led the five categories. In Pontotoc County, visitors spent about $1.67 in stores for every dollar they spent on lodging.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Tourism Economics estimated that visitor spending directly supported 645 jobs in the county. It counted another 238 jobs supported indirectly or through workers spending their earnings, bringing the total to 883. The report puts personal income tied to those jobs at $20.7 million.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The figures offer a countywide baseline as Pontotoc enters its downtown shopping season. The Chamber lists the Jingle Bell Hop for Thursday, Dec. 3, from 4 to 7 p.m., and the Merry Little Christmas Party for Thursday, Dec. 10, from 5 to 7 p.m. This year\u2019s events fall outside the spending period covered by the report.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/shopping-leads-pontotoc-county-visitor-spending-tourism-report.png",
+    "sha256": "0bdc54d53e3d2dbe0458c566afc02b1ea3b8d5ed51df068c4725b68cf685ab74",
+    "alt_text": "Visitors spent $8.2 million on retail and $8 million on food and beverages in Pontotoc County, out of $34.4 million in 2025.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-11-30T20:41:59.575882+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "November 30 Pontotoc News editorial shift. Publish the reviewed story after an authenticated read-only preflight."
+  }
+}
