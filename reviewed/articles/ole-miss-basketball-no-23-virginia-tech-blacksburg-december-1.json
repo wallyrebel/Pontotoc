@@ -1,0 +1,147 @@
+{
+  "title": "No. 23 Ole Miss takes its first AP ranking since 2025 to Virginia Tech on Tuesday",
+  "excerpt": "Four of the Rebels\u2019 five meetings with the Hokies have come down to five points or fewer. Tipoff in Blacksburg is 8 p.m. Central.",
+  "locality": "Ole Miss in Oxford, Mississippi, travels to Blacksburg, Virginia.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ole-miss:mens-basketball:2026-11-30:ap-poll-virginia-tech"
+  ],
+  "sources": [
+    {
+      "id": "basketball-ap23",
+      "title": "Monday AP ranking and Maui results",
+      "url": "https://olemisssports.com/news/2026/11/30/mens-basketball-ranked-23rd-in-ap-poll",
+      "publisher": "Ole Miss Athletics",
+      "role": "event",
+      "verified_at": "2026-11-30T20:16:51.441432+00:00",
+      "verification_url": "https://olemisssports.com/news/2026/11/30/mens-basketball-ranked-23rd-in-ap-poll",
+      "published_at": null
+    },
+    {
+      "id": "ap-trip",
+      "title": "Virginia Tech trip, series history and broadcast information",
+      "url": "https://olemisssports.com/news/2026/11/29/mens-basketball-travel-to-virginia-tech-for-sec-acc-challenge",
+      "publisher": "Ole Miss Athletics",
+      "role": "background",
+      "verified_at": "2026-11-30T20:16:51.441432+00:00",
+      "verification_url": "https://olemisssports.com/news/2026/11/29/mens-basketball-travel-to-virginia-tech-for-sec-acc-challenge",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Ole Miss will take its first Associated Press men\u2019s basketball ranking since the final poll of 2024\u201325 to Blacksburg on Tuesday. The Rebels are No. 23 after a 2\u20131 trip to Maui. Their game at Virginia Tech tips off at 8 p.m. Central on ACC Network.",
+      "source_ids": [
+        "basketball-ap23",
+        "ap-trip"
+      ],
+      "evidence": "Checked the date of the prior ranking and Maui record in the November 30 poll announcement and the time and network in both school reports.",
+      "statistics": "No. 23, 2\u20131 in Maui, 8 p.m. Central Dec. 1.",
+      "date_context": "November 2026 Maui tournament and November 30 poll; December 1, 2026, in Blacksburg.",
+      "locality": "Ole Miss in Oxford, Mississippi, travels to Blacksburg, Virginia.",
+      "identities": "Ole Miss men\u2019s basketball, Budd Clark, Virginia Tech, BYU, Clemson and Arizona."
+    },
+    {
+      "id": "f2",
+      "statement": "The comeback that put Ole Miss in the Maui final began late in the first half against BYU. Down 40\u201322, the Rebels scored 21 straight points on the way to a 73\u201363 win. Budd Clark scored 20 and added five assists and five steals. BYU turned the ball over 23 times.",
+      "source_ids": [
+        "basketball-ap23",
+        "ap-trip"
+      ],
+      "evidence": "Read the BYU result and late first-half deficit against both releases and Clark's game figures against the preview.",
+      "statistics": "18-point deficit; 21 unanswered points; final 73\u201363; 20 points, five assists, five steals, 23 team turnovers.",
+      "date_context": "November 2026 Maui tournament and November 30 poll; December 1, 2026, in Blacksburg.",
+      "locality": "Ole Miss in Oxford, Mississippi, travels to Blacksburg, Virginia.",
+      "identities": "Ole Miss men\u2019s basketball, Budd Clark, Virginia Tech, BYU, Clemson and Arizona."
+    },
+    {
+      "id": "f3",
+      "statement": "The Rebels had beaten Clemson 82\u201362 in the opener. In the final, Arizona erased a seven-point Ole Miss halftime lead to win 84\u201373. That left the Rebels 6\u20131 going into their SEC/ACC Challenge game.",
+      "source_ids": [
+        "basketball-ap23",
+        "ap-trip"
+      ],
+      "evidence": "Verified the Clemson and Arizona results, Arizona halftime margin, team record and name of the interconference matchup.",
+      "statistics": "82\u201362, seven-point lead, 84\u201373, record 6\u20131.",
+      "date_context": "November 2026 Maui tournament and November 30 poll; December 1, 2026, in Blacksburg.",
+      "locality": "Ole Miss in Oxford, Mississippi, travels to Blacksburg, Virginia.",
+      "identities": "Ole Miss men\u2019s basketball, Budd Clark, Virginia Tech, BYU, Clemson and Arizona."
+    },
+    {
+      "id": "f4",
+      "statement": "Virginia Tech leads the series 3\u20132. Four of those five games ended with a margin of five points or fewer. The exception was the Rebels\u2019 only win in Blacksburg, 81\u201372 in March 2008. Tuesday\u2019s game will also air on the Ole Miss Radio Network.",
+      "source_ids": [
+        "ap-trip"
+      ],
+      "evidence": "Matched the series record, all-time count of close games, previous Blacksburg result and radio coverage to the university game notes.",
+      "statistics": "Five prior games; four within five; nine-point road win in March 2008.",
+      "date_context": "November 2026 Maui tournament and November 30 poll; December 1, 2026, in Blacksburg.",
+      "locality": "Ole Miss in Oxford, Mississippi, travels to Blacksburg, Virginia.",
+      "identities": "Ole Miss men\u2019s basketball, Budd Clark, Virginia Tech, BYU, Clemson and Arizona."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Ole Miss will take its first Associated Press men\u2019s basketball ranking since the final poll of 2024\u201325 to Blacksburg on Tuesday. The Rebels are No. 23 after a 2\u20131 trip to Maui. Their game at Virginia Tech tips off at 8 p.m. Central on ACC Network.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The comeback that put Ole Miss in the Maui final began late in the first half against BYU. Down 40\u201322, the Rebels scored 21 straight points on the way to a 73\u201363 win. Budd Clark scored 20 and added five assists and five steals. BYU turned the ball over 23 times.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The Rebels had beaten Clemson 82\u201362 in the opener. In the final, Arizona erased a seven-point Ole Miss halftime lead to win 84\u201373. That left the Rebels 6\u20131 going into their SEC/ACC Challenge game.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Virginia Tech leads the series 3\u20132. Four of those five games ended with a margin of five points or fewer. The exception was the Rebels\u2019 only win in Blacksburg, 81\u201372 in March 2008. Tuesday\u2019s game will also air on the Ole Miss Radio Network.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ole-miss-basketball-no-23-virginia-tech-blacksburg-december-1.png",
+    "sha256": "8962de611219eb3d73444de17b1824a57d20082ace94cbe81f269f715836cc7c",
+    "alt_text": "No. 23 Ole Miss takes a 6\u20131 record to Virginia Tech for an 8 p.m. Central tipoff Tuesday on ACC Network.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-11-30T20:16:51.441432+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "November 30 afternoon supplemental edition. Approved for the authenticated preflight and public release."
+  }
+}
