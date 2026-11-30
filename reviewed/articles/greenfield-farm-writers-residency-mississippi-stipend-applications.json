@@ -1,0 +1,159 @@
+{
+  "title": "Greenfield Farm plans $1,000 weekly stipends for writers on Faulkner\u2019s former farm",
+  "excerpt": "Construction began Monday between Oxford and New Albany. Applications for the fully funded writing residencies are expected to open in mid-2027.",
+  "locality": "Northeast Mississippi between Oxford and New Albany; opportunity for writers with Mississippi ties, including Pontotoc County.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:university-of-mississippi:2026-11-30:greenfield-farm-groundbreaking"
+  ],
+  "sources": [
+    {
+      "id": "writer-announcement",
+      "title": "November 30 groundbreaking and application plans",
+      "url": "https://olemiss.edu/news/2026/11/ole-miss-breaks-ground-on-greenfield-farm-writers-residency/index.html",
+      "publisher": "University of Mississippi",
+      "role": "event",
+      "verified_at": "2026-11-30T22:08:13.885438+00:00",
+      "verification_url": "https://olemiss.edu/news/2026/11/ole-miss-breaks-ground-on-greenfield-farm-writers-residency/index.html",
+      "published_at": null
+    },
+    {
+      "id": "writers",
+      "title": "Residency terms, weekly stipends and who can apply",
+      "url": "https://www.greenfieldfarmwriters.org/residencies",
+      "publisher": "Greenfield Farm Writers Residency",
+      "role": "background",
+      "verified_at": "2026-11-30T22:08:13.885438+00:00",
+      "verification_url": "https://www.greenfieldfarmwriters.org/residencies",
+      "published_at": null
+    },
+    {
+      "id": "writer-site",
+      "title": "Greenfield Farm site and history",
+      "url": "https://www.greenfieldfarmwriters.org/location",
+      "publisher": "Greenfield Farm Writers Residency",
+      "role": "background",
+      "verified_at": "2026-11-30T22:08:13.885438+00:00",
+      "verification_url": "https://www.greenfieldfarmwriters.org/location",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Writers from Pontotoc County and elsewhere in Mississippi will be able to apply for a paid stay at Greenfield Farm, where the University of Mississippi broke ground Monday. The residency plans to pay writers in its overnight studios $1,000 a week and charge no lodging fee. The farm lies between Oxford and New Albany.",
+      "source_ids": [
+        "writer-announcement",
+        "writers",
+        "writer-site"
+      ],
+      "evidence": "Checked which participants receive stipends, the fee policy, the site and the dated groundbreaking.",
+      "statistics": "$1,000 a week for overnight studio writers; Nov. 30.",
+      "date_context": "Nov. 30, 2026, groundbreaking. Application period projected for mid-2027.",
+      "locality": "Northeast Mississippi between Oxford and New Albany; opportunity for writers with Mississippi ties, including Pontotoc County.",
+      "identities": "University of Mississippi, Greenfield Farm Writers Residency, Mississippi Lab and William Faulkner."
+    },
+    {
+      "id": "f2",
+      "statement": "A stay is meant to last from one week to a month, with no requirement to give a reading or do community service. The project welcomes writers who have Mississippi roots, draw inspiration from the state or make it their subject. People who have left the state can also apply.",
+      "source_ids": [
+        "writers",
+        "writer-announcement"
+      ],
+      "evidence": "Checked length, no required performance or service, and the definition of Mississippi ties.",
+      "statistics": "One week to one month.",
+      "date_context": "Nov. 30, 2026, groundbreaking. Application period projected for mid-2027.",
+      "locality": "Northeast Mississippi between Oxford and New Albany; opportunity for writers with Mississippi ties, including Pontotoc County.",
+      "identities": "University of Mississippi, Greenfield Farm Writers Residency, Mississippi Lab and William Faulkner."
+    },
+    {
+      "id": "f3",
+      "statement": "The university expects applications to begin in mid-2027. Writers will be asked to explain how time at Greenfield Farm would benefit their work. That written response will be one part of the selection process.",
+      "source_ids": [
+        "writer-announcement"
+      ],
+      "evidence": "The university describes the projected application window, the narrative response and other factors.",
+      "statistics": "Mid-2027; no specific opening date announced.",
+      "date_context": "Nov. 30, 2026, groundbreaking. Application period projected for mid-2027.",
+      "locality": "Northeast Mississippi between Oxford and New Albany; opportunity for writers with Mississippi ties, including Pontotoc County.",
+      "identities": "University of Mississippi, Greenfield Farm Writers Residency, Mississippi Lab and William Faulkner."
+    },
+    {
+      "id": "f4",
+      "statement": "The 20.4-acre site is about 15 miles east of Oxford in the Holly Springs National Forest. William Faulkner once used it as a mule farm. At Monday\u2019s ceremony, organizers showed plans for six new buildings. Remnants of a corn crib will become part of the residency.",
+      "source_ids": [
+        "writer-site",
+        "writer-announcement"
+      ],
+      "evidence": "Checked acreage and distance on the project\u2019s location page and buildings and reused corn crib in the groundbreaking account.",
+      "statistics": "20.4 acres; 15 miles east of Oxford; six planned buildings.",
+      "date_context": "Nov. 30, 2026, groundbreaking. Application period projected for mid-2027.",
+      "locality": "Northeast Mississippi between Oxford and New Albany; opportunity for writers with Mississippi ties, including Pontotoc County.",
+      "identities": "University of Mississippi, Greenfield Farm Writers Residency, Mississippi Lab and William Faulkner."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Writers from Pontotoc County and elsewhere in Mississippi will be able to apply for a paid stay at Greenfield Farm, where the University of Mississippi broke ground Monday. The residency plans to pay writers in its overnight studios $1,000 a week and charge no lodging fee. The farm lies between Oxford and New Albany.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "A stay is meant to last from one week to a month, with no requirement to give a reading or do community service. The project welcomes writers who have Mississippi roots, draw inspiration from the state or make it their subject. People who have left the state can also apply.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The university expects applications to begin in mid-2027. Writers will be asked to explain how time at Greenfield Farm would benefit their work. That written response will be one part of the selection process.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The 20.4-acre site is about 15 miles east of Oxford in the Holly Springs National Forest. William Faulkner once used it as a mule farm. At Monday\u2019s ceremony, organizers showed plans for six new buildings. Remnants of a corn crib will become part of the residency.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/greenfield-farm-writers-residency-mississippi-stipend-applications.png",
+    "sha256": "67e859b412cb5f84e142ffab204f9bdd8bd1aa2232211e51e43d3376af50a0e3",
+    "alt_text": "Greenfield Farm plans $1,000 weekly stipends for overnight writers. Stays last a week to a month. Applications are expected in mid-2027.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-11-30T22:08:13.885438+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f4"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "November 30 scheduled afternoon edition. Publish the reviewed article after the authenticated read-only preflight."
+  }
+}
