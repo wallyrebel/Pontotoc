@@ -1,0 +1,168 @@
+{
+  "title": "Ole Miss transfer scholarship opens Tuesday for Oxford. Tupelo applicants have a different timeline",
+  "excerpt": "The Oxford application opens Dec. 1 for fall 2027. The regional campus application opens Jan. 15, and individual awards have their own deadlines.",
+  "locality": "Pontotoc-area community college students considering Oxford or the Tupelo regional campus.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:university-of-mississippi:2026-12-01:community-college-transfer-scholarships"
+  ],
+  "sources": [
+    {
+      "id": "transfer",
+      "title": "2027\u201328 financial aid calendar",
+      "url": "https://olemiss.edu/finaid/financial-aid-timeline/",
+      "publisher": "University of Mississippi",
+      "role": "event",
+      "verified_at": "2026-11-30T22:08:13.885438+00:00",
+      "verification_url": "https://olemiss.edu/finaid/financial-aid-timeline/",
+      "published_at": null
+    },
+    {
+      "id": "admissions",
+      "title": "Fall 2027 admissions dates and Oxford campus priority deadline",
+      "url": "https://olemiss.edu/admissions/request-information/",
+      "publisher": "University of Mississippi",
+      "role": "background",
+      "verified_at": "2026-11-30T22:08:13.885438+00:00",
+      "verification_url": "https://olemiss.edu/admissions/request-information/",
+      "published_at": null
+    },
+    {
+      "id": "apply",
+      "title": "Application links and instructions for transfer students",
+      "url": "https://olemiss.edu/info/apply-now/",
+      "publisher": "University of Mississippi",
+      "role": "background",
+      "verified_at": "2026-11-30T22:08:13.885438+00:00",
+      "verification_url": "https://olemiss.edu/info/apply-now/",
+      "published_at": null
+    },
+    {
+      "id": "tupelo",
+      "title": "Tupelo scholarships, eligibility and award-specific priority dates",
+      "url": "https://www.outreach.olemiss.edu/tupelo/scholarships-grants.html",
+      "publisher": "University of Mississippi Tupelo",
+      "role": "background",
+      "verified_at": "2026-11-30T22:08:13.885438+00:00",
+      "verification_url": "https://www.outreach.olemiss.edu/tupelo/scholarships-grants.html",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc-area community college students planning to transfer to Ole Miss next fall have two dates to watch. The scholarship application for the Oxford campus opens Tuesday, Dec. 1. Students planning to study at the university\u2019s Tupelo campus use the regional campus application, which opens Jan. 15.",
+      "source_ids": [
+        "transfer",
+        "admissions",
+        "tupelo"
+      ],
+      "evidence": "Compared the two opening dates on the university aid timeline with the Oxford campus limitation on the fall 2027 admissions calendar.",
+      "statistics": "Dec. 1, 2026; Jan. 15, 2027.",
+      "date_context": "November 30 advance for the 2027\u201328 aid year; Dec. 1, 2026, and dates in 2027.",
+      "locality": "Pontotoc-area community college students considering Oxford or the Tupelo regional campus.",
+      "identities": "University of Mississippi admissions, financial aid and Tupelo regional campus."
+    },
+    {
+      "id": "f2",
+      "statement": "For Oxford, admissions lists March 1, 2027, as the priority deadline. Students must first apply for admission to the university and pay the applicable admissions fee. The university\u2019s application page directs new transfer students to sign in with their admissions application number. Current students use myOleMiss.",
+      "source_ids": [
+        "admissions",
+        "apply"
+      ],
+      "evidence": "Read the Oxford-only priority date and the prerequisites and different sign-in paths on Apply Now.",
+      "statistics": "March 1, 2027.",
+      "date_context": "November 30 advance for the 2027\u201328 aid year; Dec. 1, 2026, and dates in 2027.",
+      "locality": "Pontotoc-area community college students considering Oxford or the Tupelo regional campus.",
+      "identities": "University of Mississippi admissions, financial aid and Tupelo regional campus."
+    },
+    {
+      "id": "f3",
+      "statement": "Tupelo\u2019s Community College Leadership Scholarship is worth $3,000 a year for two years. The regional campus lists a transfer grade-point average of at least 3.0, at least 30 transferable college credit hours and a record of leadership and service among its requirements. Its priority deadline is April 1.",
+      "source_ids": [
+        "tupelo"
+      ],
+      "evidence": "Matched the award, two-year term, eligibility and priority date to the leadership scholarship entry, not adjoining awards.",
+      "statistics": "$6,000 total; 3.0 GPA; 30 hours; April 1.",
+      "date_context": "November 30 advance for the 2027\u201328 aid year; Dec. 1, 2026, and dates in 2027.",
+      "locality": "Pontotoc-area community college students considering Oxford or the Tupelo regional campus.",
+      "identities": "University of Mississippi admissions, financial aid and Tupelo regional campus."
+    },
+    {
+      "id": "f4",
+      "statement": "Regional applicants should check the listing for the particular award they want. Tupelo\u2019s scholarship page gives different priority dates for different awards, even when they use the same regional application. The financial aid calendar links to the scholarship portal for both campuses.",
+      "source_ids": [
+        "transfer",
+        "tupelo"
+      ],
+      "evidence": "Checked distinct March 1 and April 1 priority dates on individual Tupelo entries and the regional portal link on the university timeline.",
+      "statistics": "Priority dates vary by award.",
+      "date_context": "November 30 advance for the 2027\u201328 aid year; Dec. 1, 2026, and dates in 2027.",
+      "locality": "Pontotoc-area community college students considering Oxford or the Tupelo regional campus.",
+      "identities": "University of Mississippi admissions, financial aid and Tupelo regional campus."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc-area community college students planning to transfer to Ole Miss next fall have two dates to watch. The scholarship application for the Oxford campus opens Tuesday, Dec. 1. Students planning to study at the university\u2019s Tupelo campus use the regional campus application, which opens Jan. 15.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "For Oxford, admissions lists March 1, 2027, as the priority deadline. Students must first apply for admission to the university and pay the applicable admissions fee. The university\u2019s application page directs new transfer students to sign in with their admissions application number. Current students use myOleMiss.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Tupelo\u2019s Community College Leadership Scholarship is worth $3,000 a year for two years. The regional campus lists a transfer grade-point average of at least 3.0, at least 30 transferable college credit hours and a record of leadership and service among its requirements. Its priority deadline is April 1.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Regional applicants should check the listing for the particular award they want. Tupelo\u2019s scholarship page gives different priority dates for different awards, even when they use the same regional application. The financial aid calendar links to the scholarship portal for both campuses.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ole-miss-transfer-scholarship-oxford-tupelo-application-dates.png",
+    "sha256": "a30686c8ec24dddd98c64f96a2d702c11c056fa73ac09ea8c7bbc10275b81d51",
+    "alt_text": "Oxford transfer scholarship applications open Dec. 1. The regional campus form opens Jan. 15. Oxford\u2019s priority deadline is March 1.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-11-30T22:08:13.885438+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "November 30 scheduled afternoon edition. Publish the reviewed article after the authenticated read-only preflight."
+  }
+}
