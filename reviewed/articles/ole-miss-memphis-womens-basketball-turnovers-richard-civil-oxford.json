@@ -1,0 +1,173 @@
+{
+  "title": "Ole Miss turns 15 Memphis turnovers into 21 points to hand Tigers their first loss",
+  "excerpt": "Jada Richard had 20 points and six steals in the 72\u201365 win in Oxford. Jaida Civil added 13 points, 12 rebounds and six assists.",
+  "locality": "SJB Pavilion in Oxford, Mississippi. Regional college basketball for Pontotoc County.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:oxford:ole-miss-memphis-womens-basketball:2026-11-29:final"
+  ],
+  "sources": [
+    {
+      "id": "ole-box-score",
+      "title": "Nov. 29 final box score and quarter totals",
+      "url": "https://olemisssports.com/sports/womens-basketball/stats/2026-27/memphis/boxscore/16572",
+      "publisher": "Ole Miss Athletics",
+      "role": "event",
+      "verified_at": "2026-11-30T18:57:07.020638+00:00",
+      "verification_url": "https://olemisssports.com/sports/womens-basketball/stats/2026-27/memphis/boxscore/16572",
+      "published_at": null
+    },
+    {
+      "id": "memphis-box-score",
+      "title": "Memphis\u2019 official individual and team box score",
+      "url": "https://gotigersgo.com/sports/womens-basketball/stats/2026-27/ole-miss/boxscore/20306",
+      "publisher": "Memphis Athletics",
+      "role": "background",
+      "verified_at": "2026-11-30T18:57:07.020638+00:00",
+      "verification_url": "https://gotigersgo.com/sports/womens-basketball/stats/2026-27/ole-miss/boxscore/20306",
+      "published_at": null
+    },
+    {
+      "id": "ole-recap",
+      "title": "Ole Miss game notes and Dec. 2 tipoff",
+      "url": "https://olemisssports.com/news/2026/11/29/womens-basketball-womens-basketball-picks-up-gritty-win-over-memphis",
+      "publisher": "Ole Miss Athletics",
+      "role": "background",
+      "verified_at": "2026-11-30T18:57:07.020638+00:00",
+      "verification_url": "https://olemisssports.com/news/2026/11/29/womens-basketball-womens-basketball-picks-up-gritty-win-over-memphis",
+      "published_at": null
+    },
+    {
+      "id": "memphis-recap",
+      "title": "Memphis game report and opening streak",
+      "url": "https://gotigersgo.com/news/2026/11/29/womens-basketball-memphis-suffers-first-loss-of-the-season-in-72-65-battle-at-no-21-ole-miss",
+      "publisher": "Memphis Athletics",
+      "role": "background",
+      "verified_at": "2026-11-30T18:57:07.020638+00:00",
+      "verification_url": "https://gotigersgo.com/news/2026/11/29/womens-basketball-memphis-suffers-first-loss-of-the-season-in-72-65-battle-at-no-21-ole-miss",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Ole Miss scored 21 points off turnovers Sunday in Oxford to hand Memphis its first loss, 72\u201365. The Tigers came in 7\u20130 and finished the game with more rebounds and a better shooting percentage than the Rebels. Ole Miss made up the difference by giving the ball away only six times and forcing 15 turnovers.",
+      "source_ids": [
+        "ole-box-score",
+        "memphis-box-score",
+        "ole-recap",
+        "memphis-recap"
+      ],
+      "evidence": "Both schools report a 72\u201365 final. Memphis shot 25 of 55 to Ole Miss\u2019 29 of 68 and outrebounded the Rebels 39\u201331. The team notes give 21 points from 15 turnovers.",
+      "statistics": "21 points off turnovers, 15 Memphis turnovers, six Ole Miss turnovers.",
+      "date_context": "Game Sunday, November 29, 2026. Next home game December 2, Central time.",
+      "locality": "SJB Pavilion in Oxford, Mississippi. Regional college basketball for Pontotoc County.",
+      "identities": "Ole Miss Rebels, Memphis Tigers, Jada Richard, Jaida Civil and Tierney Kelsey."
+    },
+    {
+      "id": "f2",
+      "statement": "Jada Richard had six steals of her own, a career high, and led the Rebels with 20 points. She made four free throws in the final minute. Tierney Kelsey scored 20 points off the bench for Memphis. She made all six of her free throws and two of her four 3-point attempts.",
+      "source_ids": [
+        "ole-box-score",
+        "ole-recap",
+        "memphis-recap"
+      ],
+      "evidence": "Read Richard\u2019s game line and career-high note, final-minute scoring and Kelsey\u2019s shooting line in the Memphis report.",
+      "statistics": "20 points each. Six steals for Richard. Kelsey shot 6 of 6 at the line.",
+      "date_context": "Game Sunday, November 29, 2026. Next home game December 2, Central time.",
+      "locality": "SJB Pavilion in Oxford, Mississippi. Regional college basketball for Pontotoc County.",
+      "identities": "Ole Miss Rebels, Memphis Tigers, Jada Richard, Jaida Civil and Tierney Kelsey."
+    },
+    {
+      "id": "f3",
+      "statement": "Memphis led 18\u201317 after one quarter. Ole Miss won the second 19\u201312 and went into halftime ahead 36\u201330. Jaida Civil finished with 13 points, 12 rebounds and six assists. Five of her rebounds came at the offensive end. Doneelah Washington made two of the Rebels\u2019 five 3-pointers and scored 12 points.",
+      "source_ids": [
+        "ole-box-score",
+        "memphis-box-score",
+        "ole-recap"
+      ],
+      "evidence": "The two final box scores and the Ole Miss individual notes agree on 12 rebounds (five offensive, seven defensive). Used those totals over an inconsistent figure in the recap introduction. Quarter totals add to final.",
+      "statistics": "18\u201317, 19\u201312 and 36\u201330. Civil 13 points, 12 rebounds, six assists. Washington 12 points.",
+      "date_context": "Game Sunday, November 29, 2026. Next home game December 2, Central time.",
+      "locality": "SJB Pavilion in Oxford, Mississippi. Regional college basketball for Pontotoc County.",
+      "identities": "Ole Miss Rebels, Memphis Tigers, Jada Richard, Jaida Civil and Tierney Kelsey."
+    },
+    {
+      "id": "f4",
+      "statement": "Ole Miss is 6\u20131 and has won all six of its games in Oxford. Memphis is 7\u20131 after its best season-opening run since 1976\u201377. The Rebels play at the SJB Pavilion again Wednesday, Dec. 2, when NC State visits for a 6:15 p.m. tipoff on ESPNU.",
+      "source_ids": [
+        "ole-recap",
+        "memphis-recap"
+      ],
+      "evidence": "Checked both records, home mark, historical season, opponent, time and channel in the two schools\u2019 game notes.",
+      "statistics": "6\u20131, 6\u20130 at home and 7\u20131. Dec. 2 at 6:15 p.m. Central.",
+      "date_context": "Game Sunday, November 29, 2026. Next home game December 2, Central time.",
+      "locality": "SJB Pavilion in Oxford, Mississippi. Regional college basketball for Pontotoc County.",
+      "identities": "Ole Miss Rebels, Memphis Tigers, Jada Richard, Jaida Civil and Tierney Kelsey."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Ole Miss scored 21 points off turnovers Sunday in Oxford to hand Memphis its first loss, 72\u201365. The Tigers came in 7\u20130 and finished the game with more rebounds and a better shooting percentage than the Rebels. Ole Miss made up the difference by giving the ball away only six times and forcing 15 turnovers.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Jada Richard had six steals of her own, a career high, and led the Rebels with 20 points. She made four free throws in the final minute. Tierney Kelsey scored 20 points off the bench for Memphis. She made all six of her free throws and two of her four 3-point attempts.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Memphis led 18\u201317 after one quarter. Ole Miss won the second 19\u201312 and went into halftime ahead 36\u201330. Jaida Civil finished with 13 points, 12 rebounds and six assists. Five of her rebounds came at the offensive end. Doneelah Washington made two of the Rebels\u2019 five 3-pointers and scored 12 points.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Ole Miss is 6\u20131 and has won all six of its games in Oxford. Memphis is 7\u20131 after its best season-opening run since 1976\u201377. The Rebels play at the SJB Pavilion again Wednesday, Dec. 2, when NC State visits for a 6:15 p.m. tipoff on ESPNU.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ole-miss-memphis-womens-basketball-turnovers-richard-civil-oxford.png",
+    "sha256": "48019d325546784a8209d9982ae3e4a577e34c9ea1aa91267367609090b54214",
+    "alt_text": "Ole Miss scored 21 points off 15 Memphis turnovers. Jada Richard had 20 points and six steals in the Rebels\u2019 72\u201365 win.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-11-30T18:57:07.020638+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "November 30 supplemental edition. Publish following editorial sign-off and an authenticated read-only preflight."
+  }
+}
