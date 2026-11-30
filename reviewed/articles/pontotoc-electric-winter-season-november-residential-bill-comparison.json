@@ -1,0 +1,159 @@
+{
+  "title": "As Pontotoc Electric heads into winter, 1,000 kWh cost $5.97 more in November than in October",
+  "excerpt": "The customer charge stayed at $25.41. November\u2019s higher price per kilowatt-hour brought the 1,000-kWh example to $143.39 before tax.",
+  "locality": "Pontotoc Electric Power Association service area in northeast Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:pepa:2026-11:residential-tariff-before-winter"
+  ],
+  "sources": [
+    {
+      "id": "rate-nov",
+      "title": "Effective November 2026 retail rate sheet (PDF)",
+      "url": "https://pepa.com/wp-content/uploads/2026/11/RATES-FOR-WEB-NOV-2026.pdf",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "event",
+      "verified_at": "2026-11-30T18:53:28.296324+00:00",
+      "verification_url": "https://pepa.com/wp-content/uploads/2026/11/RATES-FOR-WEB-NOV-2026.pdf",
+      "published_at": null
+    },
+    {
+      "id": "rate-oct",
+      "title": "October 2026 retail rate sheet (PDF)",
+      "url": "https://pepa.com/wp-content/uploads/2026/09/RATES-FOR-WEB-OCT-2026.pdf",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "background",
+      "verified_at": "2026-11-30T18:53:28.296324+00:00",
+      "verification_url": "https://pepa.com/wp-content/uploads/2026/09/RATES-FOR-WEB-OCT-2026.pdf",
+      "published_at": null
+    },
+    {
+      "id": "pepa-rates",
+      "title": "Seasonal calendar and monthly rate sheets",
+      "url": "https://pepa.com/rates/",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "background",
+      "verified_at": "2026-11-30T18:53:28.296324+00:00",
+      "verification_url": "https://pepa.com/rates/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "A Pontotoc Electric household using 1,000 kilowatt-hours in November would owe $143.39 for residential customer and energy charges before any applicable tax. In October, the same amount of electricity came to $137.42. As the cooperative heads into its winter rate season on Dec. 1, its two most recent posted rate sheets show what drove that $5.97 difference.",
+      "source_ids": [
+        "rate-nov",
+        "rate-oct",
+        "pepa-rates"
+      ],
+      "evidence": "Calculated the same 1,000 kWh example from the two monthly residential tariffs. Its $25.41 customer charge was identical. Rates exclude applicable tax. The public index ended with November at review.",
+      "statistics": "$143.39 November, $137.42 October, $5.97 difference.",
+      "date_context": "October and November 2026 tariffs and December 1 seasonal transition.",
+      "locality": "Pontotoc Electric Power Association service area in northeast Mississippi.",
+      "identities": "Pontotoc Electric Power Association residential customers."
+    },
+    {
+      "id": "f2",
+      "statement": "The monthly customer charge held at $25.41. What changed was the price per kilowatt-hour. For the first 2,000 kilowatt-hours, the November rate was 11.798 cents, up from 11.201 cents in October. In the 1,000-kilowatt-hour example, that puts the November energy charge at $117.98 before the fixed charge is added.",
+      "source_ids": [
+        "rate-nov",
+        "rate-oct"
+      ],
+      "evidence": "Converted dollars per kWh to cents without additional rounding. Multiplied 1,000 by $0.11798 and preserved the separate customer charge.",
+      "statistics": "First 2,000 kWh, 11.798 cents vs. 11.201 cents.",
+      "date_context": "October and November 2026 tariffs and December 1 seasonal transition.",
+      "locality": "Pontotoc Electric Power Association service area in northeast Mississippi.",
+      "identities": "Pontotoc Electric Power Association residential customers."
+    },
+    {
+      "id": "f3",
+      "statement": "Homes that used more than 2,000 kilowatt-hours paid a separate rate for electricity above that threshold. November\u2019s price for those additional units was 10.827 cents per kilowatt-hour, compared with 10.230 cents in October. For both tiers the increase was 0.597 cent per kilowatt-hour.",
+      "source_ids": [
+        "rate-nov",
+        "rate-oct"
+      ],
+      "evidence": "Both effective-month sheets label this row Additional kWh. Calculated both tier differences directly.",
+      "statistics": "10.827 and 10.230 cents. Both differences 0.597 cent.",
+      "date_context": "October and November 2026 tariffs and December 1 seasonal transition.",
+      "locality": "Pontotoc Electric Power Association service area in northeast Mississippi.",
+      "identities": "Pontotoc Electric Power Association residential customers."
+    },
+    {
+      "id": "f4",
+      "statement": "Pontotoc Electric buys power from the Tennessee Valley Authority. Its rate calendar groups October and November with the spring transition months. December through March make up the winter period. At midday Monday, Nov. 30, November was the latest 2026 sheet posted on the cooperative\u2019s rates page. Customers can use the monthly list linked below to check the applicable rate when their winter bills arrive.",
+      "source_ids": [
+        "pepa-rates",
+        "rate-nov"
+      ],
+      "evidence": "Read the winter and transition month definitions and indexed 2026 files. The examples above are explicitly for November and October; no December charge estimated.",
+      "statistics": "Winter covers December, January, February and March.",
+      "date_context": "October and November 2026 tariffs and December 1 seasonal transition.",
+      "locality": "Pontotoc Electric Power Association service area in northeast Mississippi.",
+      "identities": "Pontotoc Electric Power Association residential customers."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "A Pontotoc Electric household using 1,000 kilowatt-hours in November would owe $143.39 for residential customer and energy charges before any applicable tax. In October, the same amount of electricity came to $137.42. As the cooperative heads into its winter rate season on Dec. 1, its two most recent posted rate sheets show what drove that $5.97 difference.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The monthly customer charge held at $25.41. What changed was the price per kilowatt-hour. For the first 2,000 kilowatt-hours, the November rate was 11.798 cents, up from 11.201 cents in October. In the 1,000-kilowatt-hour example, that puts the November energy charge at $117.98 before the fixed charge is added.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Homes that used more than 2,000 kilowatt-hours paid a separate rate for electricity above that threshold. November\u2019s price for those additional units was 10.827 cents per kilowatt-hour, compared with 10.230 cents in October. For both tiers the increase was 0.597 cent per kilowatt-hour.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Pontotoc Electric buys power from the Tennessee Valley Authority. Its rate calendar groups October and November with the spring transition months. December through March make up the winter period. At midday Monday, Nov. 30, November was the latest 2026 sheet posted on the cooperative\u2019s rates page. Customers can use the monthly list linked below to check the applicable rate when their winter bills arrive.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-electric-winter-season-november-residential-bill-comparison.png",
+    "sha256": "59b4a89831631a9ba8aac21a812bf25f1376d62b70b40d25301f23d75aeb2bfe",
+    "alt_text": "At 1,000 kilowatt-hours, the October customer and energy charges were $137.42 and November\u2019s were $143.39, before applicable tax.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-11-30T18:53:28.296324+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "November 30 supplemental edition. Publish following editorial sign-off and an authenticated read-only preflight."
+  }
+}
