@@ -1,0 +1,171 @@
+{
+  "title": "Where to watch Tupelo and West Point in the state football finals, and where fans can park",
+  "excerpt": "The 7A final kicks off Friday at 7:30 p.m. and the 5A final Saturday at 7 p.m. Both air on northeast Mississippi television, with radio and streaming options.",
+  "locality": "Northeast Mississippi listeners and viewers, including Pontotoc County. Games in Starkville, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:mhsaa:2026-12-03-05:football-finals-broadcast-parking-guide"
+  ],
+  "sources": [
+    {
+      "id": "guide",
+      "title": "November 30 championship schedule and broadcast listings",
+      "url": "https://www.misshsaa.com/2026/11/30/2026-mhsaa-football-championships/",
+      "publisher": "Mississippi High School Activities Association",
+      "role": "event",
+      "verified_at": "2026-11-30T20:46:45.787197+00:00",
+      "verification_url": "https://www.misshsaa.com/2026/11/30/2026-mhsaa-football-championships/",
+      "published_at": null
+    },
+    {
+      "id": "parking",
+      "title": "Championship parking maps, street closures and accessible parking",
+      "url": "https://www.transportation.msstate.edu/news/2026/11/mhsaa-football-state-championship",
+      "publisher": "Mississippi State University Transportation",
+      "role": "event",
+      "verified_at": "2026-11-30T20:46:45.787197+00:00",
+      "verification_url": "https://www.transportation.msstate.edu/news/2026/11/mhsaa-football-state-championship",
+      "published_at": null
+    },
+    {
+      "id": "seven",
+      "title": "Brandon\u2013Tupelo Class 7A final",
+      "url": "https://www.maxpreps.com/ms/football/game/brandon-vs-tupelo/12-4-2026/?c=caee5259-4b82-461e-8107-d5c72f1f9d12",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-11-30T20:46:45.787197+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/football/game/brandon-vs-tupelo/12-4-2026/?c=caee5259-4b82-461e-8107-d5c72f1f9d12",
+      "published_at": null
+    },
+    {
+      "id": "five",
+      "title": "Brookhaven\u2013West Point Class 5A final",
+      "url": "https://www.maxpreps.com/ms/football/game/brookhaven-vs-west-point/12-5-2026/?c=5060193a-090d-4210-a551-48930196052e",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-11-30T20:46:45.787197+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/football/game/brookhaven-vs-west-point/12-5-2026/?c=5060193a-090d-4210-a551-48930196052e",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc-area fans can follow Tupelo on Friday and West Point on Saturday on WLEE-FM 95.1 or WCBI\u2019s My MS channel 4.2. The Mississippi High School Activities Association listed the Sherman\u2013Tupelo radio station and the northeast Mississippi TV channel in its Monday guide to the state football finals. The association says the broadcast lineups are subject to change.",
+      "source_ids": [
+        "guide",
+        "seven",
+        "five"
+      ],
+      "evidence": "Read the radio frequency, call letters and northeast Mississippi television listing under How to Watch & Listen. Compared the games against their dated matchup sheets.",
+      "statistics": "95.1 FM and digital channel 4.2. Listings may change.",
+      "date_context": "November 30 guide for the December 3\u20135, 2026, football finals. Central time.",
+      "locality": "Northeast Mississippi listeners and viewers, including Pontotoc County. Games in Starkville, Mississippi.",
+      "identities": "MHSAA, Mississippi State University Transportation, Tupelo, Brandon, West Point and Brookhaven football."
+    },
+    {
+      "id": "f2",
+      "statement": "Tupelo plays Brandon for the Class 7A title Friday, Dec. 4, at 7:30 p.m. Central. West Point faces Brookhaven for the 5A title Saturday, Dec. 5, at 7 p.m. Both games are at Davis Wade Stadium in Starkville. The NFHS Network will stream all seven championships, starting with the 4A game at 4 p.m. Thursday.",
+      "source_ids": [
+        "guide",
+        "seven",
+        "five"
+      ],
+      "evidence": "Compared the state schedule by classification with both dated matchup sheets. The association lists streaming for every final.",
+      "statistics": "Dec. 3 at 4 p.m., Dec. 4 at 7:30 p.m., Dec. 5 at 7 p.m. Central.",
+      "date_context": "November 30 guide for the December 3\u20135, 2026, football finals. Central time.",
+      "locality": "Northeast Mississippi listeners and viewers, including Pontotoc County. Games in Starkville, Mississippi.",
+      "identities": "MHSAA, Mississippi State University Transportation, Tupelo, Brandon, West Point and Brookhaven football."
+    },
+    {
+      "id": "f3",
+      "statement": "Fans going to Starkville can buy tickets through GoFan from the association\u2019s championship page. Mississippi State has one parking map for Thursday and a second for Friday and Saturday. Maroon lots on the event maps are open to fans. The university designates a portion of the Barnes & Noble lot for visitors with a valid accessible parking credential, with access from Bost Drive.",
+      "source_ids": [
+        "guide",
+        "parking"
+      ],
+      "evidence": "Checked the ticket link, the event-specific map labels and the university\u2019s accessible parking instructions.",
+      "statistics": "Separate maps for Dec. 3 and Dec. 4\u20135.",
+      "date_context": "November 30 guide for the December 3\u20135, 2026, football finals. Central time.",
+      "locality": "Northeast Mississippi listeners and viewers, including Pontotoc County. Games in Starkville, Mississippi.",
+      "identities": "MHSAA, Mississippi State University Transportation, Tupelo, Brandon, West Point and Brookhaven football."
+    },
+    {
+      "id": "f4",
+      "statement": "On Thursday and Friday, two streets near the stadium close at 2 p.m. The university lists the same stretches for closure Saturday. They cover Barr Avenue between College View Street and George Perry Street, and B.S. Hood Drive between Barr Avenue and Stone Boulevard. Campus buses will keep their usual schedules and stops during the games.",
+      "source_ids": [
+        "parking"
+      ],
+      "evidence": "Read the Thursday/Friday and Saturday closure sections and the transit notice separately. The Saturday section lists the roads with no start time.",
+      "statistics": "2 p.m. Thursday and Friday.",
+      "date_context": "November 30 guide for the December 3\u20135, 2026, football finals. Central time.",
+      "locality": "Northeast Mississippi listeners and viewers, including Pontotoc County. Games in Starkville, Mississippi.",
+      "identities": "MHSAA, Mississippi State University Transportation, Tupelo, Brandon, West Point and Brookhaven football."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc-area fans can follow Tupelo on Friday and West Point on Saturday on WLEE-FM 95.1 or WCBI\u2019s My MS channel 4.2. The Mississippi High School Activities Association listed the Sherman\u2013Tupelo radio station and the northeast Mississippi TV channel in its Monday guide to the state football finals. The association says the broadcast lineups are subject to change.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Tupelo plays Brandon for the Class 7A title Friday, Dec. 4, at 7:30 p.m. Central. West Point faces Brookhaven for the 5A title Saturday, Dec. 5, at 7 p.m. Both games are at Davis Wade Stadium in Starkville. The NFHS Network will stream all seven championships, starting with the 4A game at 4 p.m. Thursday.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Fans going to Starkville can buy tickets through GoFan from the association\u2019s championship page. Mississippi State has one parking map for Thursday and a second for Friday and Saturday. Maroon lots on the event maps are open to fans. The university designates a portion of the Barnes & Noble lot for visitors with a valid accessible parking credential, with access from Bost Drive.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "On Thursday and Friday, two streets near the stadium close at 2 p.m. The university lists the same stretches for closure Saturday. They cover Barr Avenue between College View Street and George Perry Street, and B.S. Hood Drive between Barr Avenue and Stone Boulevard. Campus buses will keep their usual schedules and stops during the games.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/tupelo-west-point-state-football-finals-broadcast-parking-starkville.png",
+    "sha256": "52d9cb058fa632d90791954cce2dace8216078197d32feabf3623ba123da6efe",
+    "alt_text": "Tupelo plays Brandon on Friday at 7:30 p.m. West Point plays Brookhaven on Saturday at 7 p.m. MHSAA lists 95.1 FM and TV channel 4.2.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-11-30T20:46:45.787197+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "November 30 Pontotoc News editorial shift. Publish the reviewed story after an authenticated read-only preflight."
+  }
+}
