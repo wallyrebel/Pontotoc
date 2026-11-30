@@ -1,0 +1,159 @@
+{
+  "title": "USDA sets harvest fuel aid at $7.47 an acre for soybeans and seeks sweet potato growers\u2019 fuel data",
+  "excerpt": "Corn is set at $11.70 per eligible acre. Specialty crop growers have until Dec. 10 to send USDA field fuel figures.",
+  "locality": "Pontotoc County sweet potato and row-crop country; nationwide federal program.",
+  "schema_version": 1,
+  "event_keys": [
+    "us:usda:fsa:2026-11-30:harvest-fuel-relief-rates"
+  ],
+  "sources": [
+    {
+      "id": "fuel",
+      "title": "USDA\u2019s November 30 payment rates and specialty crop data deadline",
+      "url": "https://www.fsa.usda.gov/news-events/news/11-30-2026/usda-announces-payment-rates-harvest-fuel-relief-program",
+      "publisher": "USDA Farm Service Agency",
+      "role": "event",
+      "verified_at": "2026-11-30T22:08:13.885438+00:00",
+      "verification_url": "https://www.fsa.usda.gov/news-events/news/11-30-2026/usda-announces-payment-rates-harvest-fuel-relief-program",
+      "published_at": null
+    },
+    {
+      "id": "fuel-rules",
+      "title": "Harvest Fuel Relief eligibility and fuel-use reporting guidance",
+      "url": "https://www.fsa.usda.gov/hfr",
+      "publisher": "USDA Farm Service Agency",
+      "role": "background",
+      "verified_at": "2026-11-30T22:08:13.885438+00:00",
+      "verification_url": "https://www.fsa.usda.gov/hfr",
+      "published_at": null
+    },
+    {
+      "id": "farmstation",
+      "title": "How the Pontotoc research station serves sweet potato growers",
+      "url": "https://www.msstate.edu/newsroom/article/2026/11/keeping-thanksgiving-sweet-msus-mafes-pontotoc-experiment-station-receives",
+      "publisher": "Mississippi State University",
+      "role": "background",
+      "verified_at": "2026-11-30T22:08:13.885438+00:00",
+      "verification_url": "https://www.msstate.edu/newsroom/article/2026/11/keeping-thanksgiving-sweet-msus-mafes-pontotoc-experiment-station-receives",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "For Pontotoc County growers who planted soybeans or corn, USDA\u2019s new harvest fuel relief rates are $7.47 and $11.70 per eligible acre, respectively. Sweet potatoes, a crop supported by Mississippi State\u2019s research station in Pontotoc, have no rate in Monday\u2019s announcement. Their growers can help USDA calculate fuel needs by submitting field-use figures by Dec. 10.",
+      "source_ids": [
+        "fuel",
+        "fuel-rules",
+        "farmstation"
+      ],
+      "evidence": "Matched both rates and reporting deadline to the November 30 announcement. The station describes its local work with sweet potato growers.",
+      "statistics": "Soybeans $7.47, corn $11.70 per acre; Dec. 10.",
+      "date_context": "Rates announced November 30, 2026, for the 2026 crop. December data deadline and expected January 2027 application window.",
+      "locality": "Pontotoc County sweet potato and row-crop country; nationwide federal program.",
+      "identities": "USDA Farm Service Agency, Mississippi State University and producers in Pontotoc County."
+    },
+    {
+      "id": "f2",
+      "statement": "At those rates, 100 eligible acres of soybeans would come to $747, compared with $1,170 for 100 eligible acres of corn. USDA also set cotton at $19.54 an acre. The agency will use 2026 planted acreage that producers reported to the Farm Service Agency by Oct. 16.",
+      "source_ids": [
+        "fuel",
+        "fuel-rules"
+      ],
+      "evidence": "Multiplied each published rate by 100 for the illustration and checked the acreage reporting cutoff.",
+      "statistics": "100 x $7.47 = $747; 100 x $11.70 = $1,170; cotton $19.54.",
+      "date_context": "Rates announced November 30, 2026, for the 2026 crop. December data deadline and expected January 2027 application window.",
+      "locality": "Pontotoc County sweet potato and row-crop country; nationwide federal program.",
+      "identities": "USDA Farm Service Agency, Mississippi State University and producers in Pontotoc County."
+    },
+    {
+      "id": "f3",
+      "statement": "USDA expects applications to open in January 2027. Eligible producers with a Login.gov account linked to USDA will be able to access a prefilled application online. Farmers who have questions can also contact their county Farm Service Agency office.",
+      "source_ids": [
+        "fuel"
+      ],
+      "evidence": "Checked the application section and distinguished the expected sign-up window from the December data deadline.",
+      "statistics": "January 2027; no opening day specified.",
+      "date_context": "Rates announced November 30, 2026, for the 2026 crop. December data deadline and expected January 2027 application window.",
+      "locality": "Pontotoc County sweet potato and row-crop country; nationwide federal program.",
+      "identities": "USDA Farm Service Agency, Mississippi State University and producers in Pontotoc County."
+    },
+    {
+      "id": "f4",
+      "statement": "For sweet potato growers and other specialty crop producers, the Dec. 10 request is for data about fuel used in the field. USDA prefers figures pooled across an industry. Its guidance excludes fuel used to process a crop or truck it to market. Producers and grower groups can send their figures to HarvestFuel@usda.gov.",
+      "source_ids": [
+        "fuel",
+        "fuel-rules"
+      ],
+      "evidence": "Compared the release\u2019s deadline and inbox with the program\u2019s instructions on aggregate data and off-field costs.",
+      "statistics": "Dec. 10, 2026.",
+      "date_context": "Rates announced November 30, 2026, for the 2026 crop. December data deadline and expected January 2027 application window.",
+      "locality": "Pontotoc County sweet potato and row-crop country; nationwide federal program.",
+      "identities": "USDA Farm Service Agency, Mississippi State University and producers in Pontotoc County."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "For Pontotoc County growers who planted soybeans or corn, USDA\u2019s new harvest fuel relief rates are $7.47 and $11.70 per eligible acre, respectively. Sweet potatoes, a crop supported by Mississippi State\u2019s research station in Pontotoc, have no rate in Monday\u2019s announcement. Their growers can help USDA calculate fuel needs by submitting field-use figures by Dec. 10.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "At those rates, 100 eligible acres of soybeans would come to $747, compared with $1,170 for 100 eligible acres of corn. USDA also set cotton at $19.54 an acre. The agency will use 2026 planted acreage that producers reported to the Farm Service Agency by Oct. 16.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "USDA expects applications to open in January 2027. Eligible producers with a Login.gov account linked to USDA will be able to access a prefilled application online. Farmers who have questions can also contact their county Farm Service Agency office.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "For sweet potato growers and other specialty crop producers, the Dec. 10 request is for data about fuel used in the field. USDA prefers figures pooled across an industry. Its guidance excludes fuel used to process a crop or truck it to market. Producers and grower groups can send their figures to HarvestFuel@usda.gov.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-harvest-fuel-relief-soybeans-corn-sweet-potato-data.png",
+    "sha256": "4ee5eaec806a17a082b51263c758b98a9ebd62ed6ebea7e9b1e6167d1977dbc4",
+    "alt_text": "USDA harvest fuel relief rates per eligible acre are $7.47 for soybeans, $11.70 for corn and $19.54 for cotton.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-11-30T22:08:13.885438+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "November 30 scheduled afternoon edition. Publish the reviewed article after the authenticated read-only preflight."
+  }
+}
