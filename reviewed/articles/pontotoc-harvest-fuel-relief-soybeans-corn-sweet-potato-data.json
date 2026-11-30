@@ -9,22 +9,22 @@
   "sources": [
     {
       "id": "fuel",
-      "title": "USDA\u2019s November 30 payment rates and specialty crop data deadline",
-      "url": "https://www.fsa.usda.gov/news-events/news/11-30-2026/usda-announces-payment-rates-harvest-fuel-relief-program",
-      "publisher": "USDA Farm Service Agency",
+      "title": "Commodity Credit Corporation payment notice, filed November 30; rates and deadlines on page 2",
+      "url": "https://public-inspection.federalregister.gov/2026-24365.pdf",
+      "publisher": "USDA Commodity Credit Corporation, Office of the Federal Register",
       "role": "event",
-      "verified_at": "2026-11-30T22:08:13.885438+00:00",
-      "verification_url": "https://www.fsa.usda.gov/news-events/news/11-30-2026/usda-announces-payment-rates-harvest-fuel-relief-program",
+      "verified_at": "2026-11-30T22:19:51.337378+00:00",
+      "verification_url": "https://public-inspection.federalregister.gov/2026-24365.pdf",
       "published_at": null
     },
     {
       "id": "fuel-rules",
-      "title": "Harvest Fuel Relief eligibility and fuel-use reporting guidance",
-      "url": "https://www.fsa.usda.gov/hfr",
-      "publisher": "USDA Farm Service Agency",
+      "title": "USDA\u2019s October program announcement and specialty crop reporting instructions",
+      "url": "https://content.govdelivery.com/accounts/USDAOC/bulletins/42fb90a",
+      "publisher": "USDA Office of Communications",
       "role": "background",
-      "verified_at": "2026-11-30T22:08:13.885438+00:00",
-      "verification_url": "https://www.fsa.usda.gov/hfr",
+      "verified_at": "2026-11-30T22:19:51.337378+00:00",
+      "verification_url": "https://content.govdelivery.com/accounts/USDAOC/bulletins/42fb90a",
       "published_at": null
     },
     {
@@ -33,7 +33,7 @@
       "url": "https://www.msstate.edu/newsroom/article/2026/11/keeping-thanksgiving-sweet-msus-mafes-pontotoc-experiment-station-receives",
       "publisher": "Mississippi State University",
       "role": "background",
-      "verified_at": "2026-11-30T22:08:13.885438+00:00",
+      "verified_at": "2026-11-30T22:19:51.337378+00:00",
       "verification_url": "https://www.msstate.edu/newsroom/article/2026/11/keeping-thanksgiving-sweet-msus-mafes-pontotoc-experiment-station-receives",
       "published_at": null
     }
@@ -47,7 +47,7 @@
         "fuel-rules",
         "farmstation"
       ],
-      "evidence": "Matched both rates and reporting deadline to the November 30 announcement. The station describes its local work with sweet potato growers.",
+      "evidence": "Compared the Nov. 30 filing date on the signed notice with the crop rates, sweet potato omission and field data deadline on page 2. Mississippi State identifies the Pontotoc station and the growers it serves.",
       "statistics": "Soybeans $7.47, corn $11.70 per acre; Dec. 10.",
       "date_context": "Rates announced November 30, 2026, for the 2026 crop. December data deadline and expected January 2027 application window.",
       "locality": "Pontotoc County sweet potato and row-crop country; nationwide federal program.",
@@ -57,10 +57,9 @@
       "id": "f2",
       "statement": "At those rates, 100 eligible acres of soybeans would come to $747, compared with $1,170 for 100 eligible acres of corn. USDA also set cotton at $19.54 an acre. The agency will use 2026 planted acreage that producers reported to the Farm Service Agency by Oct. 16.",
       "source_ids": [
-        "fuel",
-        "fuel-rules"
+        "fuel"
       ],
-      "evidence": "Multiplied each published rate by 100 for the illustration and checked the acreage reporting cutoff.",
+      "evidence": "Read corn, cotton, soybeans and the October acreage reporting cutoff on page 2 of the federal notice. Multiplied rates by 100 acres.",
       "statistics": "100 x $7.47 = $747; 100 x $11.70 = $1,170; cotton $19.54.",
       "date_context": "Rates announced November 30, 2026, for the 2026 crop. December data deadline and expected January 2027 application window.",
       "locality": "Pontotoc County sweet potato and row-crop country; nationwide federal program.",
@@ -72,7 +71,7 @@
       "source_ids": [
         "fuel"
       ],
-      "evidence": "Checked the application section and distinguished the expected sign-up window from the December data deadline.",
+      "evidence": "The second page of the notice gives the expected January application window and the linked Login.gov requirement. Page 3 points farmers to their county offices.",
       "statistics": "January 2027; no opening day specified.",
       "date_context": "Rates announced November 30, 2026, for the 2026 crop. December data deadline and expected January 2027 application window.",
       "locality": "Pontotoc County sweet potato and row-crop country; nationwide federal program.",
@@ -80,12 +79,12 @@
     },
     {
       "id": "f4",
-      "statement": "For sweet potato growers and other specialty crop producers, the Dec. 10 request is for data about fuel used in the field. USDA prefers figures pooled across an industry. Its guidance excludes fuel used to process a crop or truck it to market. Producers and grower groups can send their figures to HarvestFuel@usda.gov.",
+      "statement": "Sweet potato growers can email information about fuel used in the field to HarvestFuel@usda.gov by Dec. 10. That date is for submitting fuel data. USDA says it will announce separate rules for specialty crops later. The agency\u2019s October program announcement describes the aid as a one-time payment.",
       "source_ids": [
         "fuel",
         "fuel-rules"
       ],
-      "evidence": "Compared the release\u2019s deadline and inbox with the program\u2019s instructions on aggregate data and off-field costs.",
+      "evidence": "Read the Dec. 10 request, its email address and the separate timing of specialty crop provisions on page 2, and the description of the one-time payment in USDA\u2019s October announcement.",
       "statistics": "Dec. 10, 2026.",
       "date_context": "Rates announced November 30, 2026, for the 2026 crop. December data deadline and expected January 2027 application window.",
       "locality": "Pontotoc County sweet potato and row-crop country; nationwide federal program.",
@@ -112,7 +111,7 @@
       ]
     },
     {
-      "text": "For sweet potato growers and other specialty crop producers, the Dec. 10 request is for data about fuel used in the field. USDA prefers figures pooled across an industry. Its guidance excludes fuel used to process a crop or truck it to market. Producers and grower groups can send their figures to HarvestFuel@usda.gov.",
+      "text": "Sweet potato growers can email information about fuel used in the field to HarvestFuel@usda.gov by Dec. 10. That date is for submitting fuel data. USDA says it will announce separate rules for specialty crops later. The agency\u2019s October program announcement describes the aid as a one-time payment.",
       "fact_ids": [
         "f4"
       ]
@@ -128,7 +127,7 @@
   },
   "review": {
     "reviewer": "Pontotoc News afternoon desk",
-    "reviewed_at": "2026-11-30T22:08:13.885438+00:00",
+    "reviewed_at": "2026-11-30T22:19:51.337378+00:00",
     "decision": "publish",
     "checks": {
       "dates": true,
