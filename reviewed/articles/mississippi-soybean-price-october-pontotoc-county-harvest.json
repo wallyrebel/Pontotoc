@@ -1,0 +1,145 @@
+{
+  "title": "Mississippi soybean growers averaged $12 a bushel in October, up $1.90 from a year earlier",
+  "excerpt": "The state price fell 20 cents from September. In Pontotoc County, 101 farms harvested soybeans in the last agricultural census.",
+  "locality": "Pontotoc County, Mississippi, with statewide producer price comparisons.",
+  "schema_version": 1,
+  "event_keys": [
+    "us:usda:nass:agricultural-prices:2026-11-30:mississippi-october-soybeans"
+  ],
+  "sources": [
+    {
+      "id": "prices",
+      "title": "November 30 Agricultural Prices report, soybean table on page 14",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/796170/agpr1126.pdf",
+      "publisher": "USDA National Agricultural Statistics Service",
+      "role": "event",
+      "verified_at": "2026-11-30T20:52:04.437616+00:00",
+      "verification_url": "https://esmis.nal.usda.gov/sites/default/release-files/796170/agpr1126.pdf",
+      "published_at": null
+    },
+    {
+      "id": "county",
+      "title": "2022 Census of Agriculture, Mississippi county Table 24, printed pages 495 and 509",
+      "url": "https://data.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Mississippi/st28_2_024_024.pdf",
+      "publisher": "USDA National Agricultural Statistics Service",
+      "role": "background",
+      "verified_at": "2026-11-30T20:52:04.437616+00:00",
+      "verification_url": "https://data.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Mississippi/st28_2_024_024.pdf",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Mississippi growers received an average of $12 a bushel for soybeans in October, $1.90 more than a year earlier. Soybeans account for a large share of Pontotoc County farming. The last federal agriculture census recorded 42,516 acres of soybeans harvested here. USDA\u2019s November 30 price report gives a statewide average.",
+      "source_ids": [
+        "prices",
+        "county"
+      ],
+      "evidence": "Read Mississippi\u2019s October 2025 and 2026 values on page 14 and the Pontotoc soybean acres under the county heading on printed page 509 of census Table 24.",
+      "statistics": "$12.00 minus $10.10 = $1.90; 42,516 acres in 2022.",
+      "date_context": "Monthly prices in October 2025, September 2026 and October 2026; released Nov. 30, 2026. County crop figures are from the 2022 census.",
+      "locality": "Pontotoc County, Mississippi, with statewide producer price comparisons.",
+      "identities": "USDA National Agricultural Statistics Service and Pontotoc County farms reporting soybeans."
+    },
+    {
+      "id": "f2",
+      "statement": "The year-over-year gain was nearly 19%, even after prices slipped from September\u2019s $12.20 a bushel. The national average was also $12.20 in September but fell twice as far, to $11.80 in October. That left Mississippi growers 20 cents above the national average for the month.",
+      "source_ids": [
+        "prices"
+      ],
+      "evidence": "Checked both month columns for Mississippi and the United States. Computed the difference and annual change from the published prices.",
+      "statistics": "$1.90 / $10.10 = 18.81%. State decline 20 cents, national decline 40 cents, October difference 20 cents.",
+      "date_context": "Monthly prices in October 2025, September 2026 and October 2026; released Nov. 30, 2026. County crop figures are from the 2022 census.",
+      "locality": "Pontotoc County, Mississippi, with statewide producer price comparisons.",
+      "identities": "USDA National Agricultural Statistics Service and Pontotoc County farms reporting soybeans."
+    },
+    {
+      "id": "f3",
+      "statement": "Among neighboring states in the report, Arkansas matched Mississippi at $12 a bushel in October. Tennessee averaged $12.20, while Louisiana brought $12.30, the same as in September. The table reports prices farmers received across each state. An individual sale in Pontotoc County can differ from those averages.",
+      "source_ids": [
+        "prices"
+      ],
+      "evidence": "Compared the Arkansas, Tennessee and Louisiana rows, including Louisiana\u2019s September price, in the same soybean table.",
+      "statistics": "$12.00, $12.20 and $12.30 per bushel respectively.",
+      "date_context": "Monthly prices in October 2025, September 2026 and October 2026; released Nov. 30, 2026. County crop figures are from the 2022 census.",
+      "locality": "Pontotoc County, Mississippi, with statewide producer price comparisons.",
+      "identities": "USDA National Agricultural Statistics Service and Pontotoc County farms reporting soybeans."
+    },
+    {
+      "id": "f4",
+      "statement": "In the 2022 census, 101 Pontotoc County farms harvested soybeans for beans. The county had 64,466 acres of harvested cropland in all, so soybean acreage was equivalent to about two-thirds of that area. Those farms reported more than 1.34 million bushels of soybeans that year.",
+      "source_ids": [
+        "county"
+      ],
+      "evidence": "Compared total harvested cropland on printed page 495 with soybean farms, acreage and production on printed page 509. Used the census year for all four county figures.",
+      "statistics": "101 farms; 42,516 / 64,466 = 65.95%; 1,344,414 bushels in 2022.",
+      "date_context": "Monthly prices in October 2025, September 2026 and October 2026; released Nov. 30, 2026. County crop figures are from the 2022 census.",
+      "locality": "Pontotoc County, Mississippi, with statewide producer price comparisons.",
+      "identities": "USDA National Agricultural Statistics Service and Pontotoc County farms reporting soybeans."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Mississippi growers received an average of $12 a bushel for soybeans in October, $1.90 more than a year earlier. Soybeans account for a large share of Pontotoc County farming. The last federal agriculture census recorded 42,516 acres of soybeans harvested here. USDA\u2019s November 30 price report gives a statewide average.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The year-over-year gain was nearly 19%, even after prices slipped from September\u2019s $12.20 a bushel. The national average was also $12.20 in September but fell twice as far, to $11.80 in October. That left Mississippi growers 20 cents above the national average for the month.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Among neighboring states in the report, Arkansas matched Mississippi at $12 a bushel in October. Tennessee averaged $12.20, while Louisiana brought $12.30, the same as in September. The table reports prices farmers received across each state. An individual sale in Pontotoc County can differ from those averages.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "In the 2022 census, 101 Pontotoc County farms harvested soybeans for beans. The county had 64,466 acres of harvested cropland in all, so soybean acreage was equivalent to about two-thirds of that area. Those farms reported more than 1.34 million bushels of soybeans that year.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-soybean-price-october-pontotoc-county-harvest.png",
+    "sha256": "db46c1d63bd81fecd84cf87b02c24658f71647d01d27849926e7b7ba6a802a43",
+    "alt_text": "Mississippi soybean prices averaged $10.10 per bushel in October 2025, $12.20 in September 2026 and $12 in October 2026.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-11-30T20:52:04.437616+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "November 30 Pontotoc News editorial shift. Publish the reviewed story after an authenticated read-only preflight."
+  }
+}
