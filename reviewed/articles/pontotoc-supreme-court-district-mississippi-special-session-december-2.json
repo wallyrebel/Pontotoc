@@ -1,0 +1,231 @@
+{
+  "title": "Pontotoc is in Supreme Court District 3. Lawmakers meet Wednesday to redraw the lines",
+  "excerpt": "Gov. Tate Reeves called the Dec. 2 session for 11 a.m. The current northern district includes Pontotoc, Lee, Union and Lafayette counties.",
+  "locality": "Pontotoc County, Mississippi, in the Third Supreme Court District. Legislature meets in Jackson.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:legislature:2026-12-02:supreme-court-redistricting-special-session-call"
+  ],
+  "sources": [
+    {
+      "id": "radio-report",
+      "title": "Gov. Tate Reeves\u2019s November 30 announcement, embedded in SuperTalk Mississippi\u2019s report",
+      "url": "https://www.supertalk.fm/gov-tate-reeves-calls-special-session-on-state-supreme-court-redistricting/",
+      "publisher": "SuperTalk Mississippi",
+      "role": "event",
+      "verified_at": "2026-11-30T20:24:33.612948+00:00",
+      "verification_url": "https://www.supertalk.fm/gov-tate-reeves-calls-special-session-on-state-supreme-court-redistricting/",
+      "published_at": null
+    },
+    {
+      "id": "j-court-map",
+      "title": "State Supreme Court district map",
+      "url": "https://courts.ms.gov/appellatecourts/sc/scdistricts.php",
+      "publisher": "Mississippi Judiciary",
+      "role": "background",
+      "verified_at": "2026-11-30T20:24:33.612948+00:00",
+      "verification_url": "https://courts.ms.gov/appellatecourts/sc/scdistricts.php",
+      "published_at": null
+    },
+    {
+      "id": "law-text",
+      "title": "Mississippi Code Section 9-3-1 as reproduced in 2026 legislative records, Section 1",
+      "url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYvaHRtbC9IQi8xNzAwLTE3OTkvSEIxNzQ5UFMuaHRt",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-11-30T20:24:33.612948+00:00",
+      "verification_url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYvaHRtbC9IQi8xNzAwLTE3OTkvSEIxNzQ5UFMuaHRt",
+      "published_at": null
+    },
+    {
+      "id": "court-official",
+      "title": "Supreme Court elections, terms and statewide jurisdiction",
+      "url": "https://courts.ms.gov/appellatecourts/sc/sc.php",
+      "publisher": "Mississippi Judiciary",
+      "role": "background",
+      "verified_at": "2026-11-30T20:24:33.612948+00:00",
+      "verification_url": "https://courts.ms.gov/appellatecourts/sc/sc.php",
+      "published_at": null
+    },
+    {
+      "id": "house-watch",
+      "title": "Mississippi House public webcast",
+      "url": "https://www.legislature.ms.gov/webcastmenu/house-webcast/",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-11-30T20:24:33.612948+00:00",
+      "verification_url": "https://www.legislature.ms.gov/webcastmenu/house-webcast/",
+      "published_at": null
+    },
+    {
+      "id": "senate-watch",
+      "title": "Mississippi Senate public webcast",
+      "url": "https://www.legislature.ms.gov/webcastmenu/senate-webcast/",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-11-30T20:24:33.612948+00:00",
+      "verification_url": "https://www.legislature.ms.gov/webcastmenu/senate-webcast/",
+      "published_at": null
+    },
+    {
+      "id": "voters",
+      "title": "Plaintiffs\u2019 November 2 pretrial brief in White v. State Board of Election Commissioners",
+      "url": "https://www.democracydocket.com/wp-content/uploads/2023/06/2026-11-02-Plaintiffs-Post-Callais-Pre-Trial-Brief.pdf",
+      "publisher": "Counsel for the plaintiffs",
+      "role": "background",
+      "verified_at": "2026-11-30T20:24:33.612948+00:00",
+      "verification_url": "https://www.democracydocket.com/wp-content/uploads/2023/06/2026-11-02-Plaintiffs-Post-Callais-Pre-Trial-Brief.pdf",
+      "published_at": null
+    },
+    {
+      "id": "state",
+      "title": "Defendants\u2019 November 2 pretrial brief in White v. State Board of Election Commissioners",
+      "url": "https://www.democracydocket.com/wp-content/uploads/2023/06/2026-11-02-Defendants-Post-Callais-Pre-Trial-Brief.pdf",
+      "publisher": "Counsel for the state defendants",
+      "role": "background",
+      "verified_at": "2026-11-30T20:24:33.612948+00:00",
+      "verification_url": "https://www.democracydocket.com/wp-content/uploads/2023/06/2026-11-02-Defendants-Post-Callais-Pre-Trial-Brief.pdf",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County voters elect state Supreme Court justices from the same district as voters in Lee, Union and Lafayette counties. Those district lines are the subject of a special legislative session Gov. Tate Reeves called for 11 a.m. Wednesday, Dec. 2, in Jackson.",
+      "source_ids": [
+        "radio-report",
+        "law-text",
+        "j-court-map"
+      ],
+      "evidence": "Read the governor\u2019s dated announcement embedded in SuperTalk\u2019s report. Compared the current court map with the Legislature\u2019s transcription of Section 9-3-1, which names all four counties in the Third District.",
+      "statistics": "The call is for 11 a.m. Dec. 2, 2026. All four counties are in District 3 on the current map.",
+      "date_context": "Announcement Monday, November 30, 2026; session Wednesday, December 2, 2026, Central time.",
+      "locality": "Pontotoc County, Mississippi, in the Third Supreme Court District. Legislature meets in Jackson.",
+      "identities": "Gov. Tate Reeves, Mississippi Legislature, Mississippi Supreme Court, Pontotoc, Lee, Union and Lafayette counties."
+    },
+    {
+      "id": "f2",
+      "statement": "Mississippi elects nine justices from three districts. Pontotoc falls in the northernmost one, District 3. The district determines which voters choose a justice. Once on the court, a justice helps decide appeals from across Mississippi, including cases that began outside the district that elected the justice.",
+      "source_ids": [
+        "court-official",
+        "j-court-map",
+        "law-text"
+      ],
+      "evidence": "The judiciary distinguishes the three election districts from the statewide work of each justice. The map and county list identify Pontotoc's current district.",
+      "statistics": "Nine justices; three districts; Pontotoc in District 3.",
+      "date_context": "Announcement Monday, November 30, 2026; session Wednesday, December 2, 2026, Central time.",
+      "locality": "Pontotoc County, Mississippi, in the Third Supreme Court District. Legislature meets in Jackson.",
+      "identities": "Gov. Tate Reeves, Mississippi Legislature, Mississippi Supreme Court, Pontotoc, Lee, Union and Lafayette counties."
+    },
+    {
+      "id": "f3",
+      "statement": "The central district, District 1, is at the heart of a federal lawsuit over the map. In a Nov. 2 filing, the voters who sued argued that the lines dilute Black voting strength there. State officials disputed that claim in their filing the same day, arguing that the voters had not shown the voting patterns could be explained by race independently of party affiliation.",
+      "source_ids": [
+        "voters",
+        "state"
+      ],
+      "evidence": "Checked the opposing pretrial briefs in White v. State Board of Election Commissioners, filings 367 and 368, pages 7\u20138 and 15\u201316 of the PDFs. Both positions are attributed to the parties.",
+      "statistics": "District 1, case 4:22-cv-00062, briefs filed Nov. 2, 2026.",
+      "date_context": "Announcement Monday, November 30, 2026; session Wednesday, December 2, 2026, Central time.",
+      "locality": "Pontotoc County, Mississippi, in the Third Supreme Court District. Legislature meets in Jackson.",
+      "identities": "Gov. Tate Reeves, Mississippi Legislature, Mississippi Supreme Court, Pontotoc, Lee, Union and Lafayette counties."
+    },
+    {
+      "id": "f4",
+      "statement": "Supreme Court elections are nonpartisan, and the justices serve staggered eight-year terms. Reeves\u2019s Monday announcement set a meeting time for lawmakers. It did not name any county that would move, so the announcement alone does not tell Pontotoc voters whether their district will change.",
+      "source_ids": [
+        "court-official",
+        "radio-report"
+      ],
+      "evidence": "Confirmed terms and nonpartisan staggered elections with the judiciary. The governor\u2019s embedded announcement specifies the session\u2019s purpose and time and makes no county assignments.",
+      "statistics": "Eight-year terms. Announcement Nov. 30, session Dec. 2.",
+      "date_context": "Announcement Monday, November 30, 2026; session Wednesday, December 2, 2026, Central time.",
+      "locality": "Pontotoc County, Mississippi, in the Third Supreme Court District. Legislature meets in Jackson.",
+      "identities": "Gov. Tate Reeves, Mississippi Legislature, Mississippi Supreme Court, Pontotoc, Lee, Union and Lafayette counties."
+    },
+    {
+      "id": "f5",
+      "statement": "Readers can follow the proceedings from home. The Mississippi Legislature has separate public webcast pages for the House and Senate, linked below. The judiciary\u2019s district map is also linked for comparison as lawmakers take up the boundaries.",
+      "source_ids": [
+        "house-watch",
+        "senate-watch",
+        "j-court-map"
+      ],
+      "evidence": "Opened both official webcast pages and the judiciary\u2019s map. This is viewing information, with no prediction of a vote or schedule for passage.",
+      "statistics": "Two legislative chamber webcast pages.",
+      "date_context": "Announcement Monday, November 30, 2026; session Wednesday, December 2, 2026, Central time.",
+      "locality": "Pontotoc County, Mississippi, in the Third Supreme Court District. Legislature meets in Jackson.",
+      "identities": "Gov. Tate Reeves, Mississippi Legislature, Mississippi Supreme Court, Pontotoc, Lee, Union and Lafayette counties."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County voters elect state Supreme Court justices from the same district as voters in Lee, Union and Lafayette counties. Those district lines are the subject of a special legislative session Gov. Tate Reeves called for 11 a.m. Wednesday, Dec. 2, in Jackson.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Mississippi elects nine justices from three districts. Pontotoc falls in the northernmost one, District 3. The district determines which voters choose a justice. Once on the court, a justice helps decide appeals from across Mississippi, including cases that began outside the district that elected the justice.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The central district, District 1, is at the heart of a federal lawsuit over the map. In a Nov. 2 filing, the voters who sued argued that the lines dilute Black voting strength there. State officials disputed that claim in their filing the same day, arguing that the voters had not shown the voting patterns could be explained by race independently of party affiliation.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Supreme Court elections are nonpartisan, and the justices serve staggered eight-year terms. Reeves\u2019s Monday announcement set a meeting time for lawmakers. It did not name any county that would move, so the announcement alone does not tell Pontotoc voters whether their district will change.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Readers can follow the proceedings from home. The Mississippi Legislature has separate public webcast pages for the House and Senate, linked below. The judiciary\u2019s district map is also linked for comparison as lawmakers take up the boundaries.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-supreme-court-district-mississippi-special-session-december-2.png",
+    "sha256": "b919a086dadad8ebd27901defcfa6dad341f0a80e8f844ec199ad5d526d4ab10",
+    "alt_text": "Pontotoc is currently in District 3. The special legislative session on state Supreme Court districts is set for 11 a.m. Central Wednesday, December 2.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-11-30T20:24:33.612948+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "November 30 afternoon supplemental edition. Approved for the authenticated preflight and public release."
+  }
+}
