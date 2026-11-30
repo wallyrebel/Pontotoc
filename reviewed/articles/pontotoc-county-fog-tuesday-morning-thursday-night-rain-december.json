@@ -1,0 +1,148 @@
+{
+  "title": "Fog expected in Pontotoc County Tuesday morning, with rain likely Thursday night",
+  "excerpt": "The county forecast warms from the lower 30s Monday night to the mid-70s Friday. Saturday looks mostly sunny.",
+  "locality": "Pontotoc County and city of Pontotoc, Mississippi, forecast zone MSZ015.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:nws:2026-11-30:midday-fog-and-december-frontal-rain"
+  ],
+  "sources": [
+    {
+      "id": "zone",
+      "title": "Monday midday county forecast, Pontotoc section MSZ015",
+      "url": "https://api.weather.gov/products/550b5f3d-d96b-400f-9944-970c2e059394",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-11-30T18:50:39.309336+00:00",
+      "verification_url": "https://api.weather.gov/products/550b5f3d-d96b-400f-9944-970c2e059394",
+      "published_at": null
+    },
+    {
+      "id": "discussion",
+      "title": "Monday midday forecasters\u2019 discussion of fog and the late-week front",
+      "url": "https://api.weather.gov/products/1e052b1b-341b-405d-ba18-6c9b314d42ff",
+      "publisher": "National Weather Service Memphis",
+      "role": "background",
+      "verified_at": "2026-11-30T18:50:39.309336+00:00",
+      "verification_url": "https://api.weather.gov/products/1e052b1b-341b-405d-ba18-6c9b314d42ff",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Fog is forecast in Pontotoc County Monday evening and again around the Tuesday morning commute, with overnight lows in the lower 30s. The National Weather Service\u2019s midday forecast has sunshine returning Tuesday, Dec. 1, with a high around 60. The week\u2019s strongest rain chances come Thursday night into Friday.",
+      "source_ids": [
+        "zone",
+        "discussion"
+      ],
+      "evidence": "Read the 12:26 p.m. Central Monday forecast for Pontotoc County and the Memphis forecast discussion. The fog forecast covers Monday evening, after midnight and Tuesday morning.",
+      "statistics": "Lower 30s overnight. Around 60 Tuesday.",
+      "date_context": "Monday, Nov. 30 through Sunday, Dec. 6, 2026, Central time.",
+      "locality": "Pontotoc County and city of Pontotoc, Mississippi, forecast zone MSZ015.",
+      "identities": "National Weather Service Memphis."
+    },
+    {
+      "id": "f2",
+      "statement": "Tuesday night brings another chance of patchy fog after midnight, but temperatures should stay in the upper 30s. Wednesday looks partly sunny with a high in the mid-60s. By Thursday afternoon the county forecast calls for upper 60s and a 20% chance of showers.",
+      "source_ids": [
+        "zone"
+      ],
+      "evidence": "Matched the Tuesday night, Wednesday and Thursday periods in MSZ015.",
+      "statistics": "Upper 30s, mid-60s and upper 60s. Thursday afternoon rain chance 20%.",
+      "date_context": "Monday, Nov. 30 through Sunday, Dec. 6, 2026, Central time.",
+      "locality": "Pontotoc County and city of Pontotoc, Mississippi, forecast zone MSZ015.",
+      "identities": "National Weather Service Memphis."
+    },
+    {
+      "id": "f3",
+      "statement": "The change comes Thursday night, when the Weather Service puts the chance of rain near 100% and includes a chance of thunderstorms. Friday\u2019s rain chance is 80%, with showers most likely in the morning. The afternoon could turn partly sunny as temperatures reach the mid-70s.",
+      "source_ids": [
+        "zone",
+        "discussion"
+      ],
+      "evidence": "Thursday night and Friday values are for the county. The discussion supports the timing of the next widespread rainfall.",
+      "statistics": "Near 100% Thursday night and 80% Friday. Mid-70s Friday.",
+      "date_context": "Monday, Nov. 30 through Sunday, Dec. 6, 2026, Central time.",
+      "locality": "Pontotoc County and city of Pontotoc, Mississippi, forecast zone MSZ015.",
+      "identities": "National Weather Service Memphis."
+    },
+    {
+      "id": "f4",
+      "statement": "For Saturday, Dec. 5, the county forecast calls for mostly sunny skies and highs in the mid-60s. The next chance of showers in the forecast begins Saturday night at 20% and rises to 60% on Sunday.",
+      "source_ids": [
+        "zone"
+      ],
+      "evidence": "Read Saturday, Saturday night and Sunday in the same forecast. Percentages are precipitation probabilities.",
+      "statistics": "Mid-60s Saturday, 20% Saturday night, 60% Sunday.",
+      "date_context": "Monday, Nov. 30 through Sunday, Dec. 6, 2026, Central time.",
+      "locality": "Pontotoc County and city of Pontotoc, Mississippi, forecast zone MSZ015.",
+      "identities": "National Weather Service Memphis."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Fog is forecast in Pontotoc County Monday evening and again around the Tuesday morning commute, with overnight lows in the lower 30s. The National Weather Service\u2019s midday forecast has sunshine returning Tuesday, Dec. 1, with a high around 60. The week\u2019s strongest rain chances come Thursday night into Friday.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Tuesday night brings another chance of patchy fog after midnight, but temperatures should stay in the upper 30s. Wednesday looks partly sunny with a high in the mid-60s. By Thursday afternoon the county forecast calls for upper 60s and a 20% chance of showers.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The change comes Thursday night, when the Weather Service puts the chance of rain near 100% and includes a chance of thunderstorms. Friday\u2019s rain chance is 80%, with showers most likely in the morning. The afternoon could turn partly sunny as temperatures reach the mid-70s.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "For Saturday, Dec. 5, the county forecast calls for mostly sunny skies and highs in the mid-60s. The next chance of showers in the forecast begins Saturday night at 20% and rises to 60% on Sunday.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-county-fog-tuesday-morning-thursday-night-rain-december.png",
+    "sha256": "1eca84b4f0eacc86a205cedc6b11c26af41580a9920b7e7254b4eda54f3af678",
+    "alt_text": "Patchy fog is forecast Tuesday morning. The chance of rain is near 100 percent Thursday night. Saturday is forecast to be mostly sunny.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-11-30T18:50:39.309336+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "November 30 supplemental edition. Publish following editorial sign-off and an authenticated read-only preflight."
+  }
+}
