@@ -1,0 +1,127 @@
+{
+  "title": "Pontotoc City powerlifting meet draws eight schools for two days in December",
+  "excerpt": "Girls lift Dec. 17 and boys Dec. 18 at the county Agri-Center. South Pontotoc, Myrtle and Tupelo are among the teams listed.",
+  "locality": "Pontotoc County Agri-Center, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:city-powerlifting-invitational:2026-12-17-18"
+  ],
+  "sources": [
+    {
+      "id": "host",
+      "title": "Pontotoc Athletics announcement and eight-school meet poster",
+      "url": "https://www.facebook.com/1409956404473934/posts/1713324484137123",
+      "publisher": "Pontotoc Athletics",
+      "role": "event",
+      "verified_at": "2026-11-30T18:50:39.309336+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7kh8MV2fT.rss",
+      "published_at": "2026-11-29T23:36:32+00:00"
+    },
+    {
+      "id": "county",
+      "title": "Earlier reporting on the separate three-school county meet",
+      "url": "https://pontotocnews.com/pontotoc-news/pontotoc-county-powerlifting-invitational-december-11-2026/",
+      "publisher": "Pontotoc News",
+      "role": "background",
+      "verified_at": "2026-11-30T18:50:39.309336+00:00",
+      "verification_url": "https://pontotocnews.com/pontotoc-news/pontotoc-county-powerlifting-invitational-december-11-2026/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc and South Pontotoc will be part of an eight-school field at the Pontotoc City Powerlifting Invitational in December. Girls lift Thursday, Dec. 17, and boys lift Friday, Dec. 18, at the Pontotoc County Agri-Center. Pontotoc Athletics announced a 9 a.m. start for lifting.",
+      "source_ids": [
+        "host"
+      ],
+      "evidence": "Read the host announcement for both dates, starting time and venue. The eight team names appear on the original meet poster.",
+      "statistics": "Eight schools. Dec. 17 and 18, 9 a.m. Central.",
+      "date_context": "December 11, 17 and 18, 2026, Central time.",
+      "locality": "Pontotoc County Agri-Center, Mississippi.",
+      "identities": "Pontotoc Athletics and eight listed Mississippi schools."
+    },
+    {
+      "id": "f2",
+      "statement": "Lafayette, Saltillo, Myrtle, Water Valley, Tupelo and Smithville join the two Pontotoc County teams on the poster. The host lists the same field for the invitational without breaking down entries by team, individual lifter or weight class.",
+      "source_ids": [
+        "host"
+      ],
+      "evidence": "Transcribed the eight school names in the two bottom lines of the host\u2019s graphic. The post gives the girls and boys sessions separately.",
+      "statistics": "Six visiting schools in addition to Pontotoc and South Pontotoc.",
+      "date_context": "December 11, 17 and 18, 2026, Central time.",
+      "locality": "Pontotoc County Agri-Center, Mississippi.",
+      "identities": "Pontotoc Athletics and eight listed Mississippi schools."
+    },
+    {
+      "id": "f3",
+      "statement": "The Agri-Center is also the site of the county\u2019s Strongest Powerlifting Invitational on Friday, Dec. 11. That earlier meet brings together Pontotoc, North Pontotoc and South Pontotoc. The eight-school city meet starts six days later, and it is the meet with separate girls\u2019 and boys\u2019 dates.",
+      "source_ids": [
+        "host",
+        "county"
+      ],
+      "evidence": "Compared the two different meet names, fields and dates. The Dec. 11 meet names the three county schools.",
+      "statistics": "Dec. 11 to Dec. 17 is six days.",
+      "date_context": "December 11, 17 and 18, 2026, Central time.",
+      "locality": "Pontotoc County Agri-Center, Mississippi.",
+      "identities": "Pontotoc Athletics and eight listed Mississippi schools."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc and South Pontotoc will be part of an eight-school field at the Pontotoc City Powerlifting Invitational in December. Girls lift Thursday, Dec. 17, and boys lift Friday, Dec. 18, at the Pontotoc County Agri-Center. Pontotoc Athletics announced a 9 a.m. start for lifting.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Lafayette, Saltillo, Myrtle, Water Valley, Tupelo and Smithville join the two Pontotoc County teams on the poster. The host lists the same field for the invitational without breaking down entries by team, individual lifter or weight class.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The Agri-Center is also the site of the county\u2019s Strongest Powerlifting Invitational on Friday, Dec. 11. That earlier meet brings together Pontotoc, North Pontotoc and South Pontotoc. The eight-school city meet starts six days later, and it is the meet with separate girls\u2019 and boys\u2019 dates.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-city-powerlifting-invitational-eight-schools-december-17-18.png",
+    "sha256": "8b55f318c4a39279d7abc69f9b312656b6d942324bc9dbf678327c279afa40e9",
+    "alt_text": "Girls lift December 17 and boys lift December 18 at the Pontotoc County Agri-Center. The announced start is 9 a.m.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-11-30T18:50:39.309336+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "November 30 supplemental edition. Publish following editorial sign-off and an authenticated read-only preflight."
+  }
+}
