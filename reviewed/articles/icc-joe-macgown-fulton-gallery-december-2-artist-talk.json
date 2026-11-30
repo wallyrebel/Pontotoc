@@ -1,0 +1,148 @@
+{
+  "title": "Joe MacGown closes ICC\u2019s Fulton gallery show with a Dec. 2 artist talk",
+  "excerpt": "More than 20 works are on view at the W.O. Benjamin Fine Arts Gallery. The reception and artist presentation are scheduled for Wednesday.",
+  "locality": "W.O. Benjamin Fine Arts Gallery in Fulton, Mississippi. Pontotoc County is part of the Itawamba Community College district.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:fulton:icc:joe-macgown:2026-12-02:gallery-closing"
+  ],
+  "sources": [
+    {
+      "id": "icc-show",
+      "title": "College exhibition and reception announcement",
+      "url": "https://www.iccms.edu/news/icc-closes-fall-art-exhibition-schedule-with-works-by-joe-macgown",
+      "publisher": "Itawamba Community College",
+      "role": "event",
+      "verified_at": "2026-11-30T19:03:10.464767+00:00",
+      "verification_url": "https://www.iccms.edu/news/icc-closes-fall-art-exhibition-schedule-with-works-by-joe-macgown",
+      "published_at": null
+    },
+    {
+      "id": "map",
+      "title": "Fulton campus map and building index",
+      "url": "https://www.iccms.edu/Portals/0/Docs/Information/ICC%20Map-Fulton.pdf",
+      "publisher": "Itawamba Community College",
+      "role": "background",
+      "verified_at": "2026-11-30T19:03:10.464767+00:00",
+      "verification_url": "https://www.iccms.edu/Portals/0/Docs/Information/ICC%20Map-Fulton.pdf",
+      "published_at": null
+    },
+    {
+      "id": "method",
+      "title": "Joe MacGown on drawing insects from specimens",
+      "url": "https://mississippientomologicalmuseum.org.msstate.edu/Illustration.photography/scientific.illust.htm",
+      "publisher": "Mississippi Entomological Museum",
+      "role": "background",
+      "verified_at": "2026-11-30T19:03:10.464767+00:00",
+      "verification_url": "https://mississippientomologicalmuseum.org.msstate.edu/Illustration.photography/scientific.illust.htm",
+      "published_at": null
+    },
+    {
+      "id": "district",
+      "title": "ICC district and locations",
+      "url": "https://www.iccms.edu/Information",
+      "publisher": "Itawamba Community College",
+      "role": "background",
+      "verified_at": "2026-11-30T19:03:10.464767+00:00",
+      "verification_url": "https://www.iccms.edu/Information",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Visitors to Itawamba Community College in Fulton have through Wednesday, Dec. 2, to see more than 20 works by Starkville artist Joe MacGown. He is scheduled to give a presentation that day at the W.O. Benjamin Fine Arts Gallery, where the college will also hold a closing reception.",
+      "source_ids": [
+        "icc-show"
+      ],
+      "evidence": "The college identifies the artist, closing date, gallery, talk, reception and number of works.",
+      "statistics": "More than 20 works. Wednesday, Dec. 2.",
+      "date_context": "Monday, November 30, 2026. Closing talk and reception Wednesday, December 2, 2026, Central time.",
+      "locality": "W.O. Benjamin Fine Arts Gallery in Fulton, Mississippi. Pontotoc County is part of the Itawamba Community College district.",
+      "identities": "Joe MacGown, Eric Shawn Whittington, Itawamba Community College and the Mississippi Entomological Museum."
+    },
+    {
+      "id": "f2",
+      "statement": "MacGown\u2019s scientific drawings start with an actual insect. In a guide he wrote for the Mississippi Entomological Museum, he describes using a drawing tube attached to a microscope to outline a specimen, then adding details in ink. In his imaginative work, the starting point can be a random pattern. The Fulton show, \u201cWeird Stuff I See When Other People Are Asleep,\u201d brings together drawings and paintings of creatures and landscapes in pen, colored ink and acrylic.",
+      "source_ids": [
+        "method",
+        "icc-show"
+      ],
+      "evidence": "Read MacGown\u2019s illustrated account of using a drawing tube, from plotting a specimen\u2019s outline to inking the drawing. ICC identifies the title, materials, subjects and role of random patterns in his gallery work.",
+      "statistics": "The methods described by the artist and the materials listed by the gallery are attributed separately.",
+      "date_context": "Monday, November 30, 2026. Closing talk and reception Wednesday, December 2, 2026, Central time.",
+      "locality": "W.O. Benjamin Fine Arts Gallery in Fulton, Mississippi. Pontotoc County is part of the Itawamba Community College district.",
+      "identities": "Joe MacGown, Eric Shawn Whittington, Itawamba Community College and the Mississippi Entomological Museum."
+    },
+    {
+      "id": "f3",
+      "statement": "For visitors coming from Pontotoc County, one of five counties in ICC\u2019s district, the Fulton campus address is 602 W. Hill St. The Fine Arts Center is building 12 on the college\u2019s campus map. For the presentation time or gallery hours, the college lists Eric Shawn Whittington at 662-862-8301.",
+      "source_ids": [
+        "icc-show",
+        "map",
+        "district"
+      ],
+      "evidence": "Confirmed the event contact and Fulton address on the college website, building 12 in the campus map key and Pontotoc in ICC\u2019s five-county district. The announcement gives the day without an hour.",
+      "statistics": "Building 12, 602 W. Hill St., five counties and 662-862-8301.",
+      "date_context": "Monday, November 30, 2026. Closing talk and reception Wednesday, December 2, 2026, Central time.",
+      "locality": "W.O. Benjamin Fine Arts Gallery in Fulton, Mississippi. Pontotoc County is part of the Itawamba Community College district.",
+      "identities": "Joe MacGown, Eric Shawn Whittington, Itawamba Community College and the Mississippi Entomological Museum."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Visitors to Itawamba Community College in Fulton have through Wednesday, Dec. 2, to see more than 20 works by Starkville artist Joe MacGown. He is scheduled to give a presentation that day at the W.O. Benjamin Fine Arts Gallery, where the college will also hold a closing reception.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "MacGown\u2019s scientific drawings start with an actual insect. In a guide he wrote for the Mississippi Entomological Museum, he describes using a drawing tube attached to a microscope to outline a specimen, then adding details in ink. In his imaginative work, the starting point can be a random pattern. The Fulton show, \u201cWeird Stuff I See When Other People Are Asleep,\u201d brings together drawings and paintings of creatures and landscapes in pen, colored ink and acrylic.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For visitors coming from Pontotoc County, one of five counties in ICC\u2019s district, the Fulton campus address is 602 W. Hill St. The Fine Arts Center is building 12 on the college\u2019s campus map. For the presentation time or gallery hours, the college lists Eric Shawn Whittington at 662-862-8301.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/icc-joe-macgown-fulton-gallery-december-2-artist-talk.png",
+    "sha256": "86b565e92936c12a58c365705273c84f08e0bc2e33df334efd81d455aec88048",
+    "alt_text": "Joe MacGown\u2019s artist talk and reception are Wednesday, Dec. 2, at building 12 on ICC\u2019s Fulton campus. The gallery contact is 662-862-8301.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-11-30T19:03:10.464767+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "November 30 supplemental edition. Publish following editorial sign-off and an authenticated read-only preflight."
+  }
+}
