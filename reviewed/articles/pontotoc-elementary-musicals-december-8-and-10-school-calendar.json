@@ -1,0 +1,207 @@
+{
+  "title": "Pontotoc\u2019s second graders take the stage on two mornings, third graders on Tuesday evening",
+  "excerpt": "The school calendar puts three musical performances on Dec. 8 and 10. The high school Christmas concert comes first, on Dec. 3.",
+  "locality": "Pontotoc City School District, Pontotoc County, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc-city-schools:2026-12-03:phs-christmas-concert",
+    "ms:pontotoc-city-schools:2026-12-07:sensory-santa",
+    "ms:pontotoc-city-schools:2026-12-08:second-grade-musical-pod-1",
+    "ms:pontotoc-city-schools:2026-12-08:third-grade-musical",
+    "ms:pontotoc-city-schools:2026-12-10:second-grade-musical-pod-2"
+  ],
+  "sources": [
+    {
+      "id": "concert",
+      "title": "PHS Christmas Concert",
+      "url": "https://www.pontotoc.school/apps/events/2026/12/3/60745295/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-11-30T20:11:37.216540+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/3/60745295/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "santa",
+      "title": "Sensory Santa (PES & D.T. Cox)",
+      "url": "https://www.pontotoc.school/apps/events/2026/12/7/57306130/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-11-30T20:11:37.216540+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/7/57306130/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "pod1",
+      "title": "2nd grade Musical Pod 1",
+      "url": "https://www.pontotoc.school/apps/events/2026/12/8/56072195/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-11-30T20:11:37.216540+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/8/56072195/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "third",
+      "title": "3rd grade musical",
+      "url": "https://www.pontotoc.school/apps/events/2026/12/8/49883568/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-11-30T20:11:37.216540+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/8/49883568/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "pod2",
+      "title": "2nd Grade Musical Pod 2",
+      "url": "https://www.pontotoc.school/apps/events/2026/12/10/56072196/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-11-30T20:11:37.216540+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/10/56072196/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "pes",
+      "title": "Pontotoc Elementary School office contact information",
+      "url": "https://pes.pontotoc.school/",
+      "publisher": "Pontotoc Elementary School",
+      "role": "background",
+      "verified_at": "2026-11-30T20:11:37.216540+00:00",
+      "verification_url": "https://pes.pontotoc.school/",
+      "published_at": null
+    },
+    {
+      "id": "phs",
+      "title": "Pontotoc High School office contact information",
+      "url": "https://phs.pontotoc.school/",
+      "publisher": "Pontotoc High School",
+      "role": "background",
+      "verified_at": "2026-11-30T20:11:37.216540+00:00",
+      "verification_url": "https://phs.pontotoc.school/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Second graders in Pontotoc will perform their December musical on two different mornings. The city school district lists Pod 1 for Tuesday, Dec. 8, and Pod 2 for Thursday, Dec. 10. Both performances run from 9 to 10 a.m.",
+      "source_ids": [
+        "pod1",
+        "pod2"
+      ],
+      "evidence": "Compared each second-grade group's own district event entry and confirmed the weekdays.",
+      "statistics": "Dec. 8 and 10, 9 to 10 a.m.",
+      "date_context": "December 3, 7, 8 and 10, 2026, Central time.",
+      "locality": "Pontotoc City School District, Pontotoc County, Mississippi.",
+      "identities": "Pontotoc students in second and third grade, Pontotoc High School, Pontotoc Elementary and D.T. Cox."
+    },
+    {
+      "id": "f2",
+      "statement": "Third graders have the evening performance on Tuesday, Dec. 8, from 6 to 7 p.m. Families checking which morning to set aside for a second grader can call Pontotoc Elementary at 662-489-4973. The calendar identifies the groups by pod and lists no class rosters.",
+      "source_ids": [
+        "third",
+        "pod1",
+        "pod2",
+        "pes"
+      ],
+      "evidence": "The separate third-grade entry gives the evening hour. The elementary school contact is its published front-office number.",
+      "statistics": "Dec. 8, 6 to 7 p.m.; 662-489-4973.",
+      "date_context": "December 3, 7, 8 and 10, 2026, Central time.",
+      "locality": "Pontotoc City School District, Pontotoc County, Mississippi.",
+      "identities": "Pontotoc students in second and third grade, Pontotoc High School, Pontotoc Elementary and D.T. Cox."
+    },
+    {
+      "id": "f3",
+      "statement": "Two other dates come before the musicals. Pontotoc High School\u2019s Christmas concert is Thursday, Dec. 3. The district calendar gives the date only. The high school office can be reached at 662-489-1275 for the time and location.",
+      "source_ids": [
+        "concert",
+        "phs"
+      ],
+      "evidence": "The concert entry gives no time or room. Checked the phone number on the high school's own website.",
+      "statistics": "Dec. 3; 662-489-1275.",
+      "date_context": "December 3, 7, 8 and 10, 2026, Central time.",
+      "locality": "Pontotoc City School District, Pontotoc County, Mississippi.",
+      "identities": "Pontotoc students in second and third grade, Pontotoc High School, Pontotoc Elementary and D.T. Cox."
+    },
+    {
+      "id": "f4",
+      "statement": "On Monday, Dec. 7, the district lists Sensory Santa for Pontotoc Elementary and D.T. Cox from 9 to 11 a.m. That event is the day before the first two musical performances.",
+      "source_ids": [
+        "santa",
+        "third",
+        "pod1"
+      ],
+      "evidence": "The event heading names both schools and the entry provides start and end times.",
+      "statistics": "Dec. 7, 9 to 11 a.m.; first two performances Dec. 8.",
+      "date_context": "December 3, 7, 8 and 10, 2026, Central time.",
+      "locality": "Pontotoc City School District, Pontotoc County, Mississippi.",
+      "identities": "Pontotoc students in second and third grade, Pontotoc High School, Pontotoc Elementary and D.T. Cox."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Second graders in Pontotoc will perform their December musical on two different mornings. The city school district lists Pod 1 for Tuesday, Dec. 8, and Pod 2 for Thursday, Dec. 10. Both performances run from 9 to 10 a.m.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Third graders have the evening performance on Tuesday, Dec. 8, from 6 to 7 p.m. Families checking which morning to set aside for a second grader can call Pontotoc Elementary at 662-489-4973. The calendar identifies the groups by pod and lists no class rosters.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Two other dates come before the musicals. Pontotoc High School\u2019s Christmas concert is Thursday, Dec. 3. The district calendar gives the date only. The high school office can be reached at 662-489-1275 for the time and location.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "On Monday, Dec. 7, the district lists Sensory Santa for Pontotoc Elementary and D.T. Cox from 9 to 11 a.m. That event is the day before the first two musical performances.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-elementary-musicals-december-8-and-10-school-calendar.png",
+    "sha256": "5fd5604b314f0a9ce0bdcd5a4bc3237850c7ce923d13a02fb377eb3d4eb1c919",
+    "alt_text": "Second-grade Pod 1 performs Dec. 8 at 9 a.m., third grade Dec. 8 at 6 p.m., and second-grade Pod 2 Dec. 10 at 9 a.m.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-11-30T20:11:37.216540+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "November 30 afternoon supplemental edition. Approved for the authenticated preflight and public release."
+  }
+}
