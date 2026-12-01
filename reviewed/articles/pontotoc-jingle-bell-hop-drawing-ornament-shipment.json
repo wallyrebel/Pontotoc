@@ -1,0 +1,139 @@
+{
+  "title": "Find a bell Thursday in Pontotoc to enter the Chamber gift card drawing",
+  "excerpt": "The Jingle Bell Hop runs from 4 to 7 p.m. Dec. 3. The Chamber also expects another shipment of its sold-out Christmas ornament around Dec. 18.",
+  "locality": "Pontotoc, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc-chamber:2026-11-30:jingle-bell-drawing-rules",
+    "ms:pontotoc-chamber:2026-11-30:ornament-restock"
+  ],
+  "sources": [
+    {
+      "id": "jingle",
+      "title": "Chamber\u2019s drawing instructions and Jingle Bell Hop flyer",
+      "url": "https://www.facebook.com/1162843435852264/posts/1797375965732338",
+      "publisher": "Pontotoc County Chamber of Commerce",
+      "role": "event",
+      "verified_at": "2026-12-01T15:12:43.367778+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7lo1260by.rss",
+      "published_at": "2026-11-30T17:30:38+00:00"
+    },
+    {
+      "id": "ornament",
+      "title": "Chamber\u2019s update on the first and second ornament shipments",
+      "url": "https://www.facebook.com/1162843435852264/posts/1797369842399617",
+      "publisher": "Pontotoc County Chamber of Commerce",
+      "role": "event",
+      "verified_at": "2026-12-01T15:12:43.367778+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7lo1260by.rss",
+      "published_at": "2026-11-30T15:30:21+00:00"
+    },
+    {
+      "id": "chamber",
+      "title": "December calendar with the date and hours of the Jingle Bell Hop",
+      "url": "https://pontotocchamber.com/event-page-in-progress/",
+      "publisher": "Pontotoc County Chamber of Commerce",
+      "role": "background",
+      "verified_at": "2026-12-01T15:12:43.367778+00:00",
+      "verification_url": "https://pontotocchamber.com/event-page-in-progress/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Shoppers who find a jingle bell in a participating Pontotoc store Thursday can enter a drawing for up to $750 in Chamber gift cards. The Pontotoc County Chamber of Commerce released the entry instructions Monday ahead of the Dec. 3 Jingle Bell Hop, which runs from 4 to 7 p.m.",
+      "source_ids": [
+        "jingle",
+        "chamber"
+      ],
+      "evidence": "Matched the amount and drawing to the Chamber post and the date and hours to its flyer and calendar.",
+      "statistics": "Up to $750. Dec. 3, 4\u20137 p.m.",
+      "date_context": "November 30 updates. Jingle Bell Hop on December 3, 2026. Estimated ornament delivery around December 18.",
+      "locality": "Pontotoc, Mississippi.",
+      "identities": "Pontotoc County Chamber of Commerce, participating stores and Tombigbee Fiber."
+    },
+    {
+      "id": "f2",
+      "statement": "The Chamber asks finders to take a picture with the bell and post it on Facebook. Tag both the Pontotoc Chamber and the store where the bell turned up, then hand the bell in at that store\u2019s register. Tombigbee Fiber sponsors the bells.",
+      "source_ids": [
+        "jingle"
+      ],
+      "evidence": "Checked the order of the instructions, both required tags, where the bell goes and the sponsor.",
+      "statistics": "Two tags.",
+      "date_context": "November 30 updates. Jingle Bell Hop on December 3, 2026. Estimated ornament delivery around December 18.",
+      "locality": "Pontotoc, Mississippi.",
+      "identities": "Pontotoc County Chamber of Commerce, participating stores and Tombigbee Fiber."
+    },
+    {
+      "id": "f3",
+      "statement": "For shoppers looking for the 2026 Pontotoc Christmas ornament, the Chamber says its first shipment has sold out. It expects a second shipment around Dec. 18 and suggests checking with the Chamber a few days beforehand. The date is an estimate.",
+      "source_ids": [
+        "ornament"
+      ],
+      "evidence": "Read the sellout notice and the estimated arrival, and checked the year on the pictured ornament.",
+      "statistics": "2026 ornament. Estimated second delivery around Dec. 18.",
+      "date_context": "November 30 updates. Jingle Bell Hop on December 3, 2026. Estimated ornament delivery around December 18.",
+      "locality": "Pontotoc, Mississippi.",
+      "identities": "Pontotoc County Chamber of Commerce, participating stores and Tombigbee Fiber."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Shoppers who find a jingle bell in a participating Pontotoc store Thursday can enter a drawing for up to $750 in Chamber gift cards. The Pontotoc County Chamber of Commerce released the entry instructions Monday ahead of the Dec. 3 Jingle Bell Hop, which runs from 4 to 7 p.m.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Chamber asks finders to take a picture with the bell and post it on Facebook. Tag both the Pontotoc Chamber and the store where the bell turned up, then hand the bell in at that store\u2019s register. Tombigbee Fiber sponsors the bells.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For shoppers looking for the 2026 Pontotoc Christmas ornament, the Chamber says its first shipment has sold out. It expects a second shipment around Dec. 18 and suggests checking with the Chamber a few days beforehand. The date is an estimate.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-jingle-bell-hop-drawing-ornament-shipment.png",
+    "sha256": "8681dd81d549ebad86419dff5c34cf770dc1d63e1fe7ff18175665513da14d68",
+    "alt_text": "Entry steps are to take a photo with the bell, tag the Chamber and store on Facebook, and return the bell to the register.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-01T15:12:43.367778+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 1 authorized morning editorial shift. Reviewed for authenticated preflight and public release."
+  }
+}
