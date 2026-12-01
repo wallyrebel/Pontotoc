@@ -1,0 +1,149 @@
+{
+  "title": "Pontotoc Electric members can address the board Dec. 9 on South Main Street",
+  "excerpt": "The 9 a.m. meeting is the last on the cooperative\u2019s 2026 calendar. The guest register sets the speaking order, and each member has up to five minutes.",
+  "locality": "12 South Main Street, Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:pepa:2026-12-09:board-meeting-member-participation"
+  ],
+  "sources": [
+    {
+      "id": "pepa-schedule",
+      "title": "2026 board dates, time, location and member speaking rules",
+      "url": "https://pepa.com/my-cooperative/upcoming-board-meeting-schedule/",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "event",
+      "verified_at": "2026-12-01T22:09:02.781356+00:00",
+      "verification_url": "https://pepa.com/my-cooperative/upcoming-board-meeting-schedule/",
+      "published_at": null
+    },
+    {
+      "id": "pepa-board",
+      "title": "Board officers and the areas they represent",
+      "url": "https://pepa.com/my-cooperative/board-of-directors/",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "background",
+      "verified_at": "2026-12-01T22:09:02.781356+00:00",
+      "verification_url": "https://pepa.com/my-cooperative/board-of-directors/",
+      "published_at": null
+    },
+    {
+      "id": "pepa-contact",
+      "title": "Pontotoc office address and telephone",
+      "url": "https://pepa.com/contact/",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "background",
+      "verified_at": "2026-12-01T22:09:02.781356+00:00",
+      "verification_url": "https://pepa.com/contact/",
+      "published_at": null
+    },
+    {
+      "id": "pepa-map",
+      "title": "Map of board districts",
+      "url": "https://pepa.com/board-districts-map/",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "background",
+      "verified_at": "2026-12-01T22:09:02.781356+00:00",
+      "verification_url": "https://pepa.com/board-districts-map/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc Electric Power Association members who want to address the board at its last scheduled meeting of 2026 should sign the guest register when they arrive. The directors meet Wednesday, Dec. 9, at 9 a.m. in the board room at 12 South Main Street in Pontotoc. The cooperative uses the order of names on the register to ask members whether they wish to speak.",
+      "source_ids": [
+        "pepa-schedule",
+        "pepa-contact"
+      ],
+      "evidence": "Verified December 9 is the last entry on the 2026 meeting list, 9 a.m. is the posted time, and the address also appears in the office directory.",
+      "statistics": "Dec. 9, 2026, 9 a.m.; 12 South Main Street.",
+      "date_context": "Wednesday, Dec. 9, 2026, Central time.",
+      "locality": "12 South Main Street, Pontotoc, Mississippi",
+      "identities": "Pontotoc Electric Power Association"
+    },
+    {
+      "id": "f2",
+      "statement": "The cooperative reserves speaking time for members. A speaker gets up to five minutes and receives a reminder with one minute left. Ordinarily, two members may speak on a given subject. When members take opposing positions, the guidelines allow two people to speak in favor and two against.",
+      "source_ids": [
+        "pepa-schedule"
+      ],
+      "evidence": "Read the membership, speaker limit, opposing positions and time provisions in the board\u2019s meeting guidelines.",
+      "statistics": "Five minutes per speaker, one-minute warning, up to two on each side.",
+      "date_context": "Wednesday, Dec. 9, 2026, Central time.",
+      "locality": "12 South Main Street, Pontotoc, Mississippi",
+      "identities": "Pontotoc Electric Power Association"
+    },
+    {
+      "id": "f3",
+      "statement": "The cooperative\u2019s board directory lists nine members by area. Terry Chunn represents Area 6 and serves as president. Randy Heard represents Area 2 and serves as vice president. Members can use the cooperative\u2019s district map to find their own area and the directory to identify its representative. The Pontotoc office number is 662-489-3211.",
+      "source_ids": [
+        "pepa-board",
+        "pepa-map",
+        "pepa-contact"
+      ],
+      "evidence": "Matched the nine listed area numbers, both officers\u2019 names and roles, the board map and the daytime phone at the Pontotoc office.",
+      "statistics": "Nine areas; president Area 6, vice president Area 2; office 662-489-3211.",
+      "date_context": "Wednesday, Dec. 9, 2026, Central time.",
+      "locality": "12 South Main Street, Pontotoc, Mississippi",
+      "identities": "Pontotoc Electric Power Association"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc Electric Power Association members who want to address the board at its last scheduled meeting of 2026 should sign the guest register when they arrive. The directors meet Wednesday, Dec. 9, at 9 a.m. in the board room at 12 South Main Street in Pontotoc. The cooperative uses the order of names on the register to ask members whether they wish to speak.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The cooperative reserves speaking time for members. A speaker gets up to five minutes and receives a reminder with one minute left. Ordinarily, two members may speak on a given subject. When members take opposing positions, the guidelines allow two people to speak in favor and two against.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The cooperative\u2019s board directory lists nine members by area. Terry Chunn represents Area 6 and serves as president. Randy Heard represents Area 2 and serves as vice president. Members can use the cooperative\u2019s district map to find their own area and the directory to identify its representative. The Pontotoc office number is 662-489-3211.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-electric-december-board-meeting-member-speaking-rules.png",
+    "sha256": "abf89aee61ce13df2ae2be12cb77f7d67a83777ec12112ee300925b45c5e9532",
+    "alt_text": "Pontotoc Electric\u2019s board meets Dec. 9 at 9 a.m. at 12 South Main Street. Members may speak for up to five minutes.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-01T22:09:02.781356+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Scheduled December 1 Pontotoc News afternoon edition. Reviewed for authenticated preflight and public publication."
+  }
+}
