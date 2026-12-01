@@ -1,0 +1,169 @@
+{
+  "title": "Pontotoc leaves Thursday\u2019s marginal severe-storm risk area. Overnight rain is still likely",
+  "excerpt": "Tuesday afternoon\u2019s outlook shifts the severe risk southwest. Pontotoc County\u2019s Thursday night rain chance remains near 100%.",
+  "locality": "City of Pontotoc and Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:spc:2026-12-01:december-3-afternoon-outlook"
+  ],
+  "sources": [
+    {
+      "id": "spc-1930",
+      "title": "Tuesday afternoon severe-weather outlook for Dec. 3\u20134",
+      "url": "https://www.spc.noaa.gov/products/outlook/archive/2026/day3otlk_20261201_1930.html",
+      "publisher": "National Weather Service Storm Prediction Center",
+      "role": "event",
+      "verified_at": "2026-12-01T19:51:55.589057+00:00",
+      "verification_url": "https://www.spc.noaa.gov/products/outlook/archive/2026/day3otlk_20261201_1930.html",
+      "published_at": null
+    },
+    {
+      "id": "spc",
+      "title": "Tuesday morning outlook for the same period",
+      "url": "https://www.spc.noaa.gov/products/outlook/archive/2026/day3otlk_20261201_0830.html",
+      "publisher": "National Weather Service Storm Prediction Center",
+      "role": "background",
+      "verified_at": "2026-12-01T19:51:55.589057+00:00",
+      "verification_url": "https://www.spc.noaa.gov/products/outlook/archive/2026/day3otlk_20261201_0830.html",
+      "published_at": null
+    },
+    {
+      "id": "zfp-dec01",
+      "title": "December 1 county forecasts, Pontotoc section",
+      "url": "https://api.weather.gov/products/69937593-ca95-4843-90ed-93c0d79f0907",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-01T19:51:55.589057+00:00",
+      "verification_url": "https://api.weather.gov/products/69937593-ca95-4843-90ed-93c0d79f0907",
+      "published_at": null
+    },
+    {
+      "id": "afd-dec01",
+      "title": "Tuesday afternoon forecast discussion",
+      "url": "https://api.weather.gov/products/a18e7adb-c01a-41b8-a5f8-86f0a7ef8cb7",
+      "publisher": "National Weather Service Memphis",
+      "role": "background",
+      "verified_at": "2026-12-01T19:51:55.589057+00:00",
+      "verification_url": "https://api.weather.gov/products/a18e7adb-c01a-41b8-a5f8-86f0a7ef8cb7",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The city of Pontotoc moved out of the marginal severe-storm risk area in Tuesday afternoon\u2019s national outlook for Thursday. The chance of rain remains near 100% in Pontotoc County on Thursday night, according to the National Weather Service in Memphis. Thunderstorms are still possible.",
+      "source_ids": [
+        "spc-1930",
+        "spc",
+        "zfp-dec01"
+      ],
+      "evidence": "Compared both dated categorical maps at the city center. The county zone forecast gives near 100 percent Thursday night.",
+      "statistics": "Near 100% rain chance.",
+      "date_context": "Dec. 1 forecast for Dec. 3\u20134, 2026, Central time.",
+      "locality": "City of Pontotoc and Pontotoc County, Mississippi",
+      "identities": "Storm Prediction Center and NWS Memphis"
+    },
+    {
+      "id": "f2",
+      "statement": "The Storm Prediction Center\u2019s 2:29 a.m. map Tuesday included Pontotoc in the marginal category. Its 1:28 p.m. update places the same location in the general thunderstorm area. Both maps cover 6 a.m. Thursday, Dec. 3, through 6 a.m. Friday, Dec. 4, Central time. The afternoon outlook concentrates the higher severe-weather risk farther southwest, across parts of eastern Texas and Louisiana.",
+      "source_ids": [
+        "spc-1930",
+        "spc"
+      ],
+      "evidence": "Checked the city point against each polygon including its interior holes. Both outlooks are valid 031200Z\u2013041200Z. Compared issuance and categorical labels.",
+      "statistics": "2:29 a.m., 1:28 p.m., 6 a.m. Thursday to 6 a.m. Friday.",
+      "date_context": "Dec. 1 forecast for Dec. 3\u20134, 2026, Central time.",
+      "locality": "City of Pontotoc and Pontotoc County, Mississippi",
+      "identities": "Storm Prediction Center and NWS Memphis"
+    },
+    {
+      "id": "f3",
+      "statement": "For Pontotoc County, the Memphis office puts Thursday\u2019s daytime rain chance at 40%, with a slight chance of thunderstorms in the afternoon and highs in the upper 60s. Rain becomes much more likely overnight, with temperatures holding around 60. On Friday the rain chance drops to 60%, with most of the wet weather expected in the morning and mostly sunny skies forecast for the afternoon.",
+      "source_ids": [
+        "zfp-dec01"
+      ],
+      "evidence": "Read only the county zone headed Pontotoc, including the city of Pontotoc, in the 12:36 p.m. bulletin.",
+      "statistics": "40% Thursday, near 100% Thursday night, 60% Friday.",
+      "date_context": "Dec. 1 forecast for Dec. 3\u20134, 2026, Central time.",
+      "locality": "City of Pontotoc and Pontotoc County, Mississippi",
+      "identities": "Storm Prediction Center and NWS Memphis"
+    },
+    {
+      "id": "f4",
+      "statement": "There is a quieter stretch before the front arrives. Patchy fog is possible after midnight Tuesday night, and Wednesday\u2019s high is expected to reach the mid-60s. The Memphis office expects the wind to pick up ahead of the front Thursday afternoon. Its regional discussion calls for southerly gusts of 25 to 30 mph.",
+      "source_ids": [
+        "zfp-dec01",
+        "afd-dec01"
+      ],
+      "evidence": "Read the county overnight and Wednesday forecast and the separate regional discussion issued at 1:25 p.m.",
+      "statistics": "Regional gusts of 25 to 30 mph.",
+      "date_context": "Dec. 1 forecast for Dec. 3\u20134, 2026, Central time.",
+      "locality": "City of Pontotoc and Pontotoc County, Mississippi",
+      "identities": "Storm Prediction Center and NWS Memphis"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The city of Pontotoc moved out of the marginal severe-storm risk area in Tuesday afternoon\u2019s national outlook for Thursday. The chance of rain remains near 100% in Pontotoc County on Thursday night, according to the National Weather Service in Memphis. Thunderstorms are still possible.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Storm Prediction Center\u2019s 2:29 a.m. map Tuesday included Pontotoc in the marginal category. Its 1:28 p.m. update places the same location in the general thunderstorm area. Both maps cover 6 a.m. Thursday, Dec. 3, through 6 a.m. Friday, Dec. 4, Central time. The afternoon outlook concentrates the higher severe-weather risk farther southwest, across parts of eastern Texas and Louisiana.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For Pontotoc County, the Memphis office puts Thursday\u2019s daytime rain chance at 40%, with a slight chance of thunderstorms in the afternoon and highs in the upper 60s. Rain becomes much more likely overnight, with temperatures holding around 60. On Friday the rain chance drops to 60%, with most of the wet weather expected in the morning and mostly sunny skies forecast for the afternoon.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "There is a quieter stretch before the front arrives. Patchy fog is possible after midnight Tuesday night, and Wednesday\u2019s high is expected to reach the mid-60s. The Memphis office expects the wind to pick up ahead of the front Thursday afternoon. Its regional discussion calls for southerly gusts of 25 to 30 mph.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-thursday-night-rain-december-3-severe-outlook-update.png",
+    "sha256": "7ab8862b136bee293070b4bc78366eee5efe57a03a50282ad93e785fd0a97ce2",
+    "alt_text": "Pontotoc County rain chances are 40 percent Thursday, near 100 percent Thursday night and 60 percent Friday.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-01T19:51:55.589057+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 1 afternoon supplemental editorial shift. Reviewed for authenticated preflight and public release."
+  }
+}
