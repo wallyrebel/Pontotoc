@@ -1,0 +1,192 @@
+{
+  "title": "North Pontotoc girls win fourth straight at Hamilton as boys fall by two",
+  "excerpt": "The girls won 43\u201326 to reach 8\u20132. Hamilton beat the boys 60\u201358. Both North Pontotoc teams host Tishomingo County on Friday.",
+  "locality": "North Pontotoc High School in Ecru and Hamilton High School in Hamilton, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:north-pontotoc-hamilton-varsity-basketball:2026-11-30"
+  ],
+  "sources": [
+    {
+      "id": "nmsn-girls",
+      "title": "North Mississippi Sports Network girls\u2019 final at Hamilton",
+      "url": "https://www.watchnmsn.com/games/mp-b7e9d76f-bd8e-47a2-b9ec-6947df2959dd",
+      "publisher": "North Mississippi Sports Network",
+      "role": "event",
+      "verified_at": "2026-12-01T15:15:16.772545+00:00",
+      "verification_url": "https://www.watchnmsn.com/games/mp-b7e9d76f-bd8e-47a2-b9ec-6947df2959dd",
+      "published_at": null
+    },
+    {
+      "id": "nmsn-boys",
+      "title": "North Mississippi Sports Network boys\u2019 final at Hamilton",
+      "url": "https://www.watchnmsn.com/games/mp-5a4ad613-a617-4a46-b2b8-9e5c663f7bcd",
+      "publisher": "North Mississippi Sports Network",
+      "role": "event",
+      "verified_at": "2026-12-01T15:15:16.772545+00:00",
+      "verification_url": "https://www.watchnmsn.com/games/mp-5a4ad613-a617-4a46-b2b8-9e5c663f7bcd",
+      "published_at": null
+    },
+    {
+      "id": "girls-recap",
+      "title": "November 30 postgame report and girls\u2019 record",
+      "url": "https://www.maxpreps.com/news/LtKjhN7IbkiLRM1MRZJ54Q/basketball-recap-north-pontotoc-rolls-to-its-fourth-straight-win.htm",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-01T15:15:16.772545+00:00",
+      "verification_url": "https://www.maxpreps.com/news/LtKjhN7IbkiLRM1MRZJ54Q/basketball-recap-north-pontotoc-rolls-to-its-fourth-straight-win.htm",
+      "published_at": null
+    },
+    {
+      "id": "north-basketball-game",
+      "title": "Boys\u2019 final and team records",
+      "url": "https://www.maxpreps.com/ms/basketball/game/hamilton-vs-north-pontotoc-ecru/11-30-2026/?c=5a4ad613-a617-4a46-b2b8-9e5c663f7bcd",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-01T15:15:16.772545+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/game/hamilton-vs-north-pontotoc-ecru/11-30-2026/?c=5a4ad613-a617-4a46-b2b8-9e5c663f7bcd",
+      "published_at": null
+    },
+    {
+      "id": "north-basketball-girls",
+      "title": "North Pontotoc girls\u2019 season schedule",
+      "url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-01T15:15:16.772545+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "north-basketball",
+      "title": "North Pontotoc boys\u2019 season schedule",
+      "url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-01T15:15:16.772545+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/basketball/schedule/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "North Pontotoc\u2019s girls held Hamilton to 26 points Monday night and won 43\u201326 for their fourth straight victory. The boys finished two points short in the second game, losing 60\u201358. The teams split the varsity doubleheader at Hamilton High School.",
+      "source_ids": [
+        "nmsn-girls",
+        "nmsn-boys",
+        "girls-recap",
+        "north-basketball-game"
+      ],
+      "evidence": "Matched the winner and score to the dated final for each team at Hamilton. Home and away team schedules also agreed.",
+      "statistics": "Girls 43\u201326, boys 58\u201360 on Nov. 30.",
+      "date_context": "Monday, November 30, 2026, final scores and Friday, December 4, home schedule.",
+      "locality": "North Pontotoc High School in Ecru and Hamilton High School in Hamilton, Mississippi.",
+      "identities": "North Pontotoc Vikings, Hamilton Lions and Tishomingo County."
+    },
+    {
+      "id": "f2",
+      "statement": "The girls are 8\u20132 heading into December. Three of their four wins in this stretch came on the road, at Alcorn Central, Water Valley and Hamilton. The home win was a 54\u201349 game against Biggersville on Nov. 20.",
+      "source_ids": [
+        "north-basketball-girls",
+        "girls-recap"
+      ],
+      "evidence": "Counted results and checked venue on all four dated rows. The postgame report confirms the record and streak.",
+      "statistics": "8 wins and 2 losses. Three away wins in the four-game streak.",
+      "date_context": "Monday, November 30, 2026, final scores and Friday, December 4, home schedule.",
+      "locality": "North Pontotoc High School in Ecru and Hamilton High School in Hamilton, Mississippi.",
+      "identities": "North Pontotoc Vikings, Hamilton Lions and Tishomingo County."
+    },
+    {
+      "id": "f3",
+      "statement": "The North Pontotoc boys are 6\u20134. Hamilton was their third straight loss by five points or fewer. Biggersville beat them by two in Ecru and Saltillo by five on the road before Monday\u2019s two-point loss.",
+      "source_ids": [
+        "north-basketball",
+        "north-basketball-game",
+        "nmsn-boys"
+      ],
+      "evidence": "Compared the three consecutive posted results 56\u201354, 62\u201357 and 60\u201358. The boys\u2019 box score gives a 6\u20134 record.",
+      "statistics": "Margins of 2, 5 and 2 points.",
+      "date_context": "Monday, November 30, 2026, final scores and Friday, December 4, home schedule.",
+      "locality": "North Pontotoc High School in Ecru and Hamilton High School in Hamilton, Mississippi.",
+      "identities": "North Pontotoc Vikings, Hamilton Lions and Tishomingo County."
+    },
+    {
+      "id": "f4",
+      "statement": "Both teams return to Ecru on Friday, Dec. 4, for their first region games of the season against Tishomingo County. The girls are scheduled for 6 p.m. and the boys for 7:30 p.m.",
+      "source_ids": [
+        "north-basketball",
+        "north-basketball-girls"
+      ],
+      "evidence": "Checked the first starred conference game, venue, date and time on each team schedule.",
+      "statistics": "Dec. 4 at 6 p.m. and 7:30 p.m.",
+      "date_context": "Monday, November 30, 2026, final scores and Friday, December 4, home schedule.",
+      "locality": "North Pontotoc High School in Ecru and Hamilton High School in Hamilton, Mississippi.",
+      "identities": "North Pontotoc Vikings, Hamilton Lions and Tishomingo County."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "North Pontotoc\u2019s girls held Hamilton to 26 points Monday night and won 43\u201326 for their fourth straight victory. The boys finished two points short in the second game, losing 60\u201358. The teams split the varsity doubleheader at Hamilton High School.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The girls are 8\u20132 heading into December. Three of their four wins in this stretch came on the road, at Alcorn Central, Water Valley and Hamilton. The home win was a 54\u201349 game against Biggersville on Nov. 20.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The North Pontotoc boys are 6\u20134. Hamilton was their third straight loss by five points or fewer. Biggersville beat them by two in Ecru and Saltillo by five on the road before Monday\u2019s two-point loss.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Both teams return to Ecru on Friday, Dec. 4, for their first region games of the season against Tishomingo County. The girls are scheduled for 6 p.m. and the boys for 7:30 p.m.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/north-pontotoc-hamilton-basketball-girls-boys-split.png",
+    "sha256": "7437f53275114aed82556246ad422a882e8219468a5f0731aed04a7b3f249d3c",
+    "alt_text": "North Pontotoc girls won 43\u201326. Hamilton boys won 60\u201358. North Pontotoc hosts Tishomingo County on Dec. 4.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-01T15:15:16.772545+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 1 authorized morning editorial shift. Reviewed for authenticated preflight and public release."
+  }
+}
