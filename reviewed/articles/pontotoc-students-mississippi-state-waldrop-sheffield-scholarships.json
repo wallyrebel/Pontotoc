@@ -1,0 +1,168 @@
+{
+  "title": "Two Mississippi State scholarships give Pontotoc County students a preference",
+  "excerpt": "MSU\u2019s freshman priority date is Dec. 1. Education and engineering awards with Pontotoc County preferences list March 1 deadlines.",
+  "locality": "Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:msu:2026-12-01:waldrop-sheffield-2027-scholarships"
+  ],
+  "sources": [
+    {
+      "id": "waldrop",
+      "title": "Mary Jane Schoonmaker Waldrop scholarship requirements",
+      "url": "https://msstate.academicworks.com/opportunities/95971",
+      "publisher": "Mississippi State University",
+      "role": "event",
+      "verified_at": "2026-12-01T22:01:29.016085+00:00",
+      "verification_url": "https://msstate.academicworks.com/opportunities/95971",
+      "published_at": null
+    },
+    {
+      "id": "sheffield",
+      "title": "Robert Maxwell Sheffield scholarship preferences",
+      "url": "https://msstate.academicworks.com/opportunities/93768",
+      "publisher": "Mississippi State University",
+      "role": "event",
+      "verified_at": "2026-12-01T22:01:29.016085+00:00",
+      "verification_url": "https://msstate.academicworks.com/opportunities/93768",
+      "published_at": null
+    },
+    {
+      "id": "msu-resident",
+      "title": "Fall 2027 and spring 2028 freshman scholarship dates",
+      "url": "https://www.sfa.msstate.edu/state-freshman-scholarships",
+      "publisher": "Mississippi State University",
+      "role": "event",
+      "verified_at": "2026-12-01T22:01:29.016085+00:00",
+      "verification_url": "https://www.sfa.msstate.edu/state-freshman-scholarships",
+      "published_at": null
+    },
+    {
+      "id": "msu-portal",
+      "title": "General scholarship application and March 1 dates",
+      "url": "https://msstate.academicworks.com/",
+      "publisher": "Mississippi State University",
+      "role": "background",
+      "verified_at": "2026-12-01T22:01:29.016085+00:00",
+      "verification_url": "https://msstate.academicworks.com/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Two Mississippi State University scholarships give Pontotoc County students a preference, one for future English teachers and one for engineers. Both list March 1, 2027, as their deadline. High school seniors planning to enter MSU next fall have an earlier date to act on. Tuesday, Dec. 1, is the university\u2019s priority date for incoming freshmen to submit the general scholarship application for 2027\u201328.",
+      "source_ids": [
+        "waldrop",
+        "sheffield",
+        "msu-resident",
+        "msu-portal"
+      ],
+      "evidence": "Checked both county preferences, the award-specific deadlines and the separate freshman priority date.",
+      "statistics": "March 1, 2027 and Dec. 1, 2026.",
+      "date_context": "Dec. 1, 2026, and March 1, 2027, for the 2027\u201328 scholarship cycle.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Mississippi State University and Pontotoc County applicants"
+    },
+    {
+      "id": "f2",
+      "statement": "The Mary Jane Schoonmaker Waldrop Endowed Scholarship gives preference to Pontotoc County students studying secondary education with an English or language arts concentration. Applicants must attend full time, have at least a 3.0 grade-point average on a four-point scale and show leadership. The essay asks why they chose the major and why they should receive the award. Its value varies.",
+      "source_ids": [
+        "waldrop"
+      ],
+      "evidence": "Read the award\u2019s major, concentration, enrollment, grades, leadership and essay requirements and variable amount.",
+      "statistics": "Minimum 3.0 GPA on a 4.0 scale.",
+      "date_context": "Dec. 1, 2026, and March 1, 2027, for the 2027\u201328 scholarship cycle.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Mississippi State University and Pontotoc County applicants"
+    },
+    {
+      "id": "f3",
+      "statement": "The Robert Maxwell \u201cMax\u201d Sheffield Endowed Scholarship is for students enrolled in the Bagley College of Engineering. Union and Lee county applicants have first geographic preference. Pontotoc is in the second group, alongside Chickasaw, Monroe, Itawamba, Tishomingo, Prentiss and Alcorn counties. The selection criteria consider high school grades and ACT or SAT scores. The listing also gives preference to students pursuing an energy certificate or endorsement.",
+      "source_ids": [
+        "sheffield"
+      ],
+      "evidence": "Compared first and second geographic preferences, college, grades and energy criterion directly with the listing.",
+      "statistics": "Two first-preference counties and seven second-preference counties.",
+      "date_context": "Dec. 1, 2026, and March 1, 2027, for the 2027\u201328 scholarship cycle.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Mississippi State University and Pontotoc County applicants"
+    },
+    {
+      "id": "f4",
+      "statement": "Students can sign in to the MSU scholarship portal with their university NetID and password. After the general application, the Recommended list shows additional opportunities. An award marked \u201cApply\u201d requires a separate application. \u201cNone\u201d in the action column means the university can consider the student automatically. For entering transfers and current MSU students, the general application\u2019s priority date is March 1.",
+      "source_ids": [
+        "msu-portal"
+      ],
+      "evidence": "Checked the portal instructions for sign-in, recommended awards, automatic matching and the separate transfer/current-student priority date.",
+      "statistics": "March 1.",
+      "date_context": "Dec. 1, 2026, and March 1, 2027, for the 2027\u201328 scholarship cycle.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Mississippi State University and Pontotoc County applicants"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Two Mississippi State University scholarships give Pontotoc County students a preference, one for future English teachers and one for engineers. Both list March 1, 2027, as their deadline. High school seniors planning to enter MSU next fall have an earlier date to act on. Tuesday, Dec. 1, is the university\u2019s priority date for incoming freshmen to submit the general scholarship application for 2027\u201328.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Mary Jane Schoonmaker Waldrop Endowed Scholarship gives preference to Pontotoc County students studying secondary education with an English or language arts concentration. Applicants must attend full time, have at least a 3.0 grade-point average on a four-point scale and show leadership. The essay asks why they chose the major and why they should receive the award. Its value varies.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The Robert Maxwell \u201cMax\u201d Sheffield Endowed Scholarship is for students enrolled in the Bagley College of Engineering. Union and Lee county applicants have first geographic preference. Pontotoc is in the second group, alongside Chickasaw, Monroe, Itawamba, Tishomingo, Prentiss and Alcorn counties. The selection criteria consider high school grades and ACT or SAT scores. The listing also gives preference to students pursuing an energy certificate or endorsement.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Students can sign in to the MSU scholarship portal with their university NetID and password. After the general application, the Recommended list shows additional opportunities. An award marked \u201cApply\u201d requires a separate application. \u201cNone\u201d in the action column means the university can consider the student automatically. For entering transfers and current MSU students, the general application\u2019s priority date is March 1.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-students-mississippi-state-waldrop-sheffield-scholarships.png",
+    "sha256": "92766aabb9dd92ae656d1f11ca72458f93c1e18b2eebf91157dcf93a98090c98",
+    "alt_text": "Dec. 1 is MSU\u2019s freshman priority date. The Waldrop and Sheffield scholarships list March 1 deadlines.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-01T22:01:29.016085+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Scheduled December 1 Pontotoc News afternoon edition. Reviewed for authenticated preflight and public publication."
+  }
+}
