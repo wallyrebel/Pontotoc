@@ -1,0 +1,117 @@
+{
+  "title": "UMMC uses 3D printing to fit radiation devices to the contours of a patient\u2019s skin",
+  "excerpt": "A medical physics resident designed the Jackson center\u2019s first 3D-printed bolus used in patient care. A custom fit can help the radiation team treat areas such as a nose or an ear.",
+  "locality": "University of Mississippi Medical Center in Jackson, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ummc:2026-11-30:clinical-use-printed-bolus"
+  ],
+  "sources": [
+    {
+      "id": "ummc",
+      "title": "UMMC medical physicists and clinicians explain clinical use of the device",
+      "url": "https://umc.edu/news/News_Articles/2026/11/3D-Printing.html",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "event",
+      "verified_at": "2026-12-01T15:15:16.772545+00:00",
+      "verification_url": "https://umc.edu/news/News_Articles/2026/11/3D-Printing.html",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "At the University of Mississippi Medical Center in Jackson, a radiation team can now print a device shaped to an individual patient\u2019s skin. Called a bolus, it sits over the area being treated and helps bring the prescribed radiation dose closer to the surface. Medical physics resident Tristan Irons created the first printed bolus used in patient care at UMMC, the center reported Monday.",
+      "source_ids": [
+        "ummc"
+      ],
+      "evidence": "UMMC identifies the resident, the first clinical use at its center and the purpose of the bolus.",
+      "statistics": "3D printing. First clinical use at UMMC.",
+      "date_context": "Clinical use described in UMMC\u2019s November 30, 2026, announcement.",
+      "locality": "University of Mississippi Medical Center in Jackson, Mississippi.",
+      "identities": "University of Mississippi Medical Center, medical physics resident Tristan Irons and radiation oncologist Dr. Sreenija Yarlagadda."
+    },
+    {
+      "id": "f2",
+      "statement": "A nose or an ear can be hard to cover evenly, radiation oncologist Dr. Sreenija Yarlagadda explained in the center\u2019s account. Gaps between the skin and a bolus can change how radiation reaches the target. The team can use the contours from a patient\u2019s scan to shape the device and choose its thickness for the treatment plan.",
+      "source_ids": [
+        "ummc"
+      ],
+      "evidence": "The center explains air gaps, CT contours, adjustable thickness and Yarlagadda\u2019s examples.",
+      "statistics": "No dose or efficacy estimate.",
+      "date_context": "Clinical use described in UMMC\u2019s November 30, 2026, announcement.",
+      "locality": "University of Mississippi Medical Center in Jackson, Mississippi.",
+      "identities": "University of Mississippi Medical Center, medical physics resident Tristan Irons and radiation oncologist Dr. Sreenija Yarlagadda."
+    },
+    {
+      "id": "f3",
+      "statement": "A printed device is one option. The physician and physicist examine the treatment site and decide whether a silicone bolus or a custom one will work better. When they choose a printed one, the physicists use diagnostic images to design it in time for the CT simulation that helps the team plan treatment.",
+      "source_ids": [
+        "ummc"
+      ],
+      "evidence": "Checked the alternative already in use, how the choice is made and when the printed device is ready.",
+      "statistics": "No numerical claim.",
+      "date_context": "Clinical use described in UMMC\u2019s November 30, 2026, announcement.",
+      "locality": "University of Mississippi Medical Center in Jackson, Mississippi.",
+      "identities": "University of Mississippi Medical Center, medical physics resident Tristan Irons and radiation oncologist Dr. Sreenija Yarlagadda."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "At the University of Mississippi Medical Center in Jackson, a radiation team can now print a device shaped to an individual patient\u2019s skin. Called a bolus, it sits over the area being treated and helps bring the prescribed radiation dose closer to the surface. Medical physics resident Tristan Irons created the first printed bolus used in patient care at UMMC, the center reported Monday.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "A nose or an ear can be hard to cover evenly, radiation oncologist Dr. Sreenija Yarlagadda explained in the center\u2019s account. Gaps between the skin and a bolus can change how radiation reaches the target. The team can use the contours from a patient\u2019s scan to shape the device and choose its thickness for the treatment plan.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "A printed device is one option. The physician and physicist examine the treatment site and decide whether a silicone bolus or a custom one will work better. When they choose a printed one, the physicists use diagnostic images to design it in time for the CT simulation that helps the team plan treatment.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ummc-prints-custom-bolus-radiation-treatment-skin.png",
+    "sha256": "cbbb6a2157ce2d5d1ed05d0c3a86bbbada84e88f3992e728c5911a200cc592eb",
+    "alt_text": "A UMMC team assesses the treatment site, designs a bolus using diagnostic images, and prints it for the patient\u2019s CT simulation.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-01T15:15:16.772545+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 1 authorized morning editorial shift. Reviewed for authenticated preflight and public release."
+  }
+}
