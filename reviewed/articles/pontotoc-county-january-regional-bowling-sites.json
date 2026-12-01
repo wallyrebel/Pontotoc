@@ -1,0 +1,172 @@
+{
+  "title": "North Pontotoc bowls at Plaza Lanes Jan. 19, Pontotoc at Premier Lanes Jan. 20",
+  "excerpt": "Mantachie hosts the Vikings\u2019 Tuesday regional. Lafayette hosts Pontotoc\u2019s tournament on Wednesday.",
+  "locality": "North Pontotoc and Pontotoc high schools, Pontotoc County, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:2026-11-30:mhsaa-january-2027-regional-bowling-sites"
+  ],
+  "sources": [
+    {
+      "id": "sites",
+      "title": "January regional bowling dates, hosts and lanes",
+      "url": "https://www.misshsaa.com/2026/11/30/2027-regional-bowling-sites/",
+      "publisher": "Mississippi High School Activities Association",
+      "role": "event",
+      "verified_at": "2026-12-01T01:38:31.168459+00:00",
+      "verification_url": "https://www.misshsaa.com/2026/11/30/2027-regional-bowling-sites/",
+      "published_at": "2026-12-01T00:31:30Z"
+    },
+    {
+      "id": "oldb",
+      "title": "Current boys bowling regions",
+      "url": "https://www.misshsaa.com/2024/11/20/2025-27-boys-bowling-regions/",
+      "publisher": "Mississippi High School Activities Association",
+      "role": "background",
+      "verified_at": "2026-12-01T01:38:31.168459+00:00",
+      "verification_url": "https://www.misshsaa.com/2024/11/20/2025-27-boys-bowling-regions/",
+      "published_at": null
+    },
+    {
+      "id": "oldg",
+      "title": "Current girls bowling regions",
+      "url": "https://www.misshsaa.com/2024/11/20/2025-27-girls-bowling-regions/",
+      "publisher": "Mississippi High School Activities Association",
+      "role": "background",
+      "verified_at": "2026-12-01T01:38:31.168459+00:00",
+      "verification_url": "https://www.misshsaa.com/2024/11/20/2025-27-girls-bowling-regions/",
+      "published_at": null
+    },
+    {
+      "id": "results",
+      "title": "January 2026 regional bowling results",
+      "url": "https://www.misshsaa.com/2026/01/24/2026-mhsaa-bowling-region-champions/",
+      "publisher": "Mississippi High School Activities Association",
+      "role": "background",
+      "verified_at": "2026-12-01T01:38:31.168459+00:00",
+      "verification_url": "https://www.misshsaa.com/2026/01/24/2026-mhsaa-bowling-region-champions/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "North Pontotoc\u2019s bowling regional is set for Tuesday, Jan. 19, at Plaza Lanes in Corinth. Pontotoc High\u2019s regional follows Wednesday, Jan. 20, at Premier Lanes. The Mississippi High School Activities Association posted the host schools and venues Monday evening.",
+      "source_ids": [
+        "sites",
+        "oldb",
+        "oldg"
+      ],
+      "evidence": "Matched this season\u2019s boys and girls region tables to the association\u2019s Nov. 30 host and date table. Plaza Lanes is in Corinth, the named North host at that same facility.",
+      "statistics": "Jan. 19 and 20, 2027.",
+      "date_context": "January 19\u201320, 2027, with January 2026 results as background.",
+      "locality": "North Pontotoc and Pontotoc high schools, Pontotoc County, Mississippi.",
+      "identities": "North Pontotoc Vikings, Pontotoc High School, Mantachie and Lafayette."
+    },
+    {
+      "id": "f2",
+      "statement": "Mantachie will host North Pontotoc\u2019s Class 1 Central tournament. Plaza Lanes also has two dates for Class 1 North that week, one for girls and one for boys. Neither is North Pontotoc\u2019s date. The Vikings appear in Region 2 on both school lists, alongside Mantachie.",
+      "source_ids": [
+        "sites",
+        "oldb",
+        "oldg"
+      ],
+      "evidence": "North Pontotoc and Mantachie each appear under Class I, Region 2. The host table lists the Central event on Tuesday and separate North dates Wednesday and Friday.",
+      "statistics": "Class 1 Central, Region 2.",
+      "date_context": "January 19\u201320, 2027, with January 2026 results as background.",
+      "locality": "North Pontotoc and Pontotoc high schools, Pontotoc County, Mississippi.",
+      "identities": "North Pontotoc Vikings, Pontotoc High School, Mantachie and Lafayette."
+    },
+    {
+      "id": "f3",
+      "statement": "Lafayette will host Pontotoc\u2019s Class 2 North tournament. Its field draws from a region that includes Cleveland Central, which won both North titles last January. Lafayette took second in the girls standings with 2,551 pins. Center Hill finished second among the boys with 3,255.",
+      "source_ids": [
+        "sites",
+        "oldb",
+        "oldg",
+        "results"
+      ],
+      "evidence": "Read the Class II North girls and boys columns separately. The placings are from January 2026, distinct from the upcoming tournament.",
+      "statistics": "2,551 and 3,255 pins in January 2026.",
+      "date_context": "January 19\u201320, 2027, with January 2026 results as background.",
+      "locality": "North Pontotoc and Pontotoc high schools, Pontotoc County, Mississippi.",
+      "identities": "North Pontotoc Vikings, Pontotoc High School, Mantachie and Lafayette."
+    },
+    {
+      "id": "f4",
+      "statement": "For families planning the trip, the association gives one date each for Class 1 Central and Class 2 North. The announcement lists no start times for either site and names no individual bowlers.",
+      "source_ids": [
+        "sites"
+      ],
+      "evidence": "Checked the date, location, division and host columns in the published schedule.",
+      "statistics": "One date per regional relevant to Pontotoc County.",
+      "date_context": "January 19\u201320, 2027, with January 2026 results as background.",
+      "locality": "North Pontotoc and Pontotoc high schools, Pontotoc County, Mississippi.",
+      "identities": "North Pontotoc Vikings, Pontotoc High School, Mantachie and Lafayette."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "North Pontotoc\u2019s bowling regional is set for Tuesday, Jan. 19, at Plaza Lanes in Corinth. Pontotoc High\u2019s regional follows Wednesday, Jan. 20, at Premier Lanes. The Mississippi High School Activities Association posted the host schools and venues Monday evening.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Mantachie will host North Pontotoc\u2019s Class 1 Central tournament. Plaza Lanes also has two dates for Class 1 North that week, one for girls and one for boys. Neither is North Pontotoc\u2019s date. The Vikings appear in Region 2 on both school lists, alongside Mantachie.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Lafayette will host Pontotoc\u2019s Class 2 North tournament. Its field draws from a region that includes Cleveland Central, which won both North titles last January. Lafayette took second in the girls standings with 2,551 pins. Center Hill finished second among the boys with 3,255.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "For families planning the trip, the association gives one date each for Class 1 Central and Class 2 North. The announcement lists no start times for either site and names no individual bowlers.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-county-january-regional-bowling-sites.png",
+    "sha256": "c7a64e73598b9a8e3ab667afcc7cb23822796297994a96becd70e33827c75e1f",
+    "alt_text": "North Pontotoc\u2019s regional is Jan. 19 at Plaza Lanes. Pontotoc\u2019s regional is Jan. 20 at Premier Lanes.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-01T01:38:31.168459+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "November 30 evening supplemental edition. Reviewed for the authenticated preflight and public release."
+  }
+}
