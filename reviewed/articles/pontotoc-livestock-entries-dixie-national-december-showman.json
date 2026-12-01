@@ -1,0 +1,160 @@
+{
+  "title": "Pontotoc livestock exhibitors face a Tuesday county deadline and a Friday Showman deadline",
+  "excerpt": "MSU Extension lists the local office, the $10 new-animal nomination fee and a December collection date in Oxford.",
+  "locality": "Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:msu-extension:2026-12-01:dixie-national-livestock-nominations"
+  ],
+  "sources": [
+    {
+      "id": "dixie-sheep",
+      "title": "2026\u201327 youth livestock calendar and sheep division rules",
+      "url": "https://extension.msstate.edu/publications/2026-mississippi-state-fair-and-2027-dixie-national-junior-round-up-sheep-division",
+      "publisher": "Mississippi State University Extension Service",
+      "role": "event",
+      "verified_at": "2026-12-01T20:02:37.329516+00:00",
+      "verification_url": "https://extension.msstate.edu/publications/2026-mississippi-state-fair-and-2027-dixie-national-junior-round-up-sheep-division",
+      "published_at": null
+    },
+    {
+      "id": "dixie-goats",
+      "title": "Dairy goat division and December nomination calendar",
+      "url": "https://extension.msstate.edu/publications/2026-mississippi-state-fair-and-2027-dixie-national-junior-round-up-dairy-goat-division",
+      "publisher": "Mississippi State University Extension Service",
+      "role": "event",
+      "verified_at": "2026-12-01T20:02:37.329516+00:00",
+      "verification_url": "https://extension.msstate.edu/publications/2026-mississippi-state-fair-and-2027-dixie-national-junior-round-up-dairy-goat-division",
+      "published_at": null
+    },
+    {
+      "id": "county-extension",
+      "title": "Pontotoc County Extension office and contact information",
+      "url": "https://extension.msstate.edu/msu-extension-pontotoc-county",
+      "publisher": "Mississippi State University Extension Service",
+      "role": "event",
+      "verified_at": "2026-12-01T20:02:37.329516+00:00",
+      "verification_url": "https://extension.msstate.edu/msu-extension-pontotoc-county",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County families entering breeding livestock or market hogs in the 2027 Dixie National Junior Round-Up have two deadlines this week. Mississippi State University Extension lists Tuesday, Dec. 1, as the ownership and county-office entry deadline for those animals. Exhibitors then have through Friday, Dec. 4, to enter them in the Showman app. The Pontotoc County Extension office is at 402 C.J. Hardin Jr. Drive in Pontotoc and can be reached at 662-489-3910.",
+      "source_ids": [
+        "dixie-sheep",
+        "dixie-goats",
+        "county-extension"
+      ],
+      "evidence": "Read the December ownership and submission requirements and confirmed the county office\u2019s physical address and phone.",
+      "statistics": "Dec. 1 and Dec. 4.",
+      "date_context": "Dec. 1\u201317, 2026, and Jan. 5 and Feb. 1\u201311, 2027.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Pontotoc County Extension and Dixie National Junior Round-Up exhibitors"
+    },
+    {
+      "id": "f2",
+      "statement": "For a family showing sheep, the class determines which date applies. Wether dams and breeding hair sheep fall under the December deadline. Market lambs and market hair sheep had a Sept. 1 ownership deadline for the same show. The December group also includes commercial beef heifers, commercial gilts, Mississippi-bred barrows, and commercial and registered dairy goats. The nomination fee for a newly nominated animal is $10 per head.",
+      "source_ids": [
+        "dixie-sheep",
+        "dixie-goats"
+      ],
+      "evidence": "Compared the September market-animal list with the December breeding and hog lists and the new-nomination fee.",
+      "statistics": "Sept. 1. $10 per new nomination.",
+      "date_context": "Dec. 1\u201317, 2026, and Jan. 5 and Feb. 1\u201311, 2027.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Pontotoc County Extension and Dixie National Junior Round-Up exhibitors"
+    },
+    {
+      "id": "f3",
+      "statement": "The December classification and DNA hair collection calendar gives north Mississippi exhibitors a stop in Oxford on Thursday, Dec. 17, from 8 a.m. to noon. The list also includes Hattiesburg on Dec. 14, Raymond on Dec. 15 and Greenwood on Dec. 16. Pontotoc hosted a collection session in September. Oxford is the northern stop on the December list.",
+      "source_ids": [
+        "dixie-sheep",
+        "dixie-goats"
+      ],
+      "evidence": "Matched the four December stops and the earlier Pontotoc session across the two division calendars.",
+      "statistics": "Dec. 14\u201317. Oxford 8 a.m. to noon.",
+      "date_context": "Dec. 1\u201317, 2026, and Jan. 5 and Feb. 1\u201311, 2027.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Pontotoc County Extension and Dixie National Junior Round-Up exhibitors"
+    },
+    {
+      "id": "f4",
+      "statement": "Families who nominate animals this week also have a show entry to complete. The deadline to enter livestock in Showman for the district shows and the Dixie National Junior Round-Up is Jan. 5. The Round-Up entry costs $5 per head, and each district sets its own fee. The state calendar lists Feb. 1\u201311 for the Round-Up.",
+      "source_ids": [
+        "dixie-sheep",
+        "dixie-goats"
+      ],
+      "evidence": "The later show entry deadline and fee are separately listed after the December nomination calendar.",
+      "statistics": "Jan. 5, 2027. $5 per head. Feb. 1\u201311.",
+      "date_context": "Dec. 1\u201317, 2026, and Jan. 5 and Feb. 1\u201311, 2027.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Pontotoc County Extension and Dixie National Junior Round-Up exhibitors"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County families entering breeding livestock or market hogs in the 2027 Dixie National Junior Round-Up have two deadlines this week. Mississippi State University Extension lists Tuesday, Dec. 1, as the ownership and county-office entry deadline for those animals. Exhibitors then have through Friday, Dec. 4, to enter them in the Showman app. The Pontotoc County Extension office is at 402 C.J. Hardin Jr. Drive in Pontotoc and can be reached at 662-489-3910.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "For a family showing sheep, the class determines which date applies. Wether dams and breeding hair sheep fall under the December deadline. Market lambs and market hair sheep had a Sept. 1 ownership deadline for the same show. The December group also includes commercial beef heifers, commercial gilts, Mississippi-bred barrows, and commercial and registered dairy goats. The nomination fee for a newly nominated animal is $10 per head.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The December classification and DNA hair collection calendar gives north Mississippi exhibitors a stop in Oxford on Thursday, Dec. 17, from 8 a.m. to noon. The list also includes Hattiesburg on Dec. 14, Raymond on Dec. 15 and Greenwood on Dec. 16. Pontotoc hosted a collection session in September. Oxford is the northern stop on the December list.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Families who nominate animals this week also have a show entry to complete. The deadline to enter livestock in Showman for the district shows and the Dixie National Junior Round-Up is Jan. 5. The Round-Up entry costs $5 per head, and each district sets its own fee. The state calendar lists Feb. 1\u201311 for the Round-Up.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-livestock-entries-dixie-national-december-showman.png",
+    "sha256": "a718cc33ca186a84b7a646585c338e3a4e34a24bbd484aba0a6bc1cbb4fbb971",
+    "alt_text": "Qualifying livestock entries go to the county office by Dec. 1 and into Showman by Dec. 4. Oxford collection is Dec. 17.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-01T20:02:37.329516+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 1 afternoon supplemental editorial shift. Reviewed for authenticated preflight and public release."
+  }
+}
