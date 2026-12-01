@@ -1,0 +1,158 @@
+{
+  "title": "Arella Farm opens its Waldo Road store for a free Christmas market with alpacas",
+  "excerpt": "The Dec. 19 market runs from 10 a.m. to 4 p.m. with hot cocoa and photos with Santa and the alpacas.",
+  "locality": "4552 Waldo Road, Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:arella-farm:2026-12-19:alpaca-christmas-market"
+  ],
+  "sources": [
+    {
+      "id": "arella",
+      "title": "The farm\u2019s Christmas market announcement",
+      "url": "https://www.arellafarm.com/",
+      "publisher": "Arella Farm LLC",
+      "role": "event",
+      "verified_at": "2026-12-01T22:05:09.188742+00:00",
+      "verification_url": "https://www.arellafarm.com/",
+      "published_at": null
+    },
+    {
+      "id": "arella-contact",
+      "title": "Farm address, directions and contact numbers",
+      "url": "https://www.arellafarm.com/contact",
+      "publisher": "Arella Farm LLC",
+      "role": "background",
+      "verified_at": "2026-12-01T22:05:09.188742+00:00",
+      "verification_url": "https://www.arellafarm.com/contact",
+      "published_at": null
+    },
+    {
+      "id": "arella-store",
+      "title": "Farm store pickup location",
+      "url": "https://www.arellafarm.com/store/",
+      "publisher": "Arella Farm LLC",
+      "role": "background",
+      "verified_at": "2026-12-01T22:05:09.188742+00:00",
+      "verification_url": "https://www.arellafarm.com/store/",
+      "published_at": null
+    },
+    {
+      "id": "arella-alpacas",
+      "title": "Arella\u2019s herd listing",
+      "url": "https://www.arellafarm.com/animals",
+      "publisher": "Arella Farm LLC",
+      "role": "background",
+      "verified_at": "2026-12-01T22:05:09.188742+00:00",
+      "verification_url": "https://www.arellafarm.com/animals",
+      "published_at": null
+    },
+    {
+      "id": "farm-fiber",
+      "title": "How the farm describes its alpacas and spring shearing",
+      "url": "https://www.arellafarm.com/page/9501/alpaca-info",
+      "publisher": "Arella Farm LLC",
+      "role": "background",
+      "verified_at": "2026-12-01T22:05:09.188742+00:00",
+      "verification_url": "https://www.arellafarm.com/page/9501/alpaca-info",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Arella Farm will open its store on Waldo Road for a free Christmas market on Saturday, Dec. 19. Visitors can shop, have hot cocoa and take pictures with Santa and the farm\u2019s alpacas. The six-hour event runs from 10 a.m. to 4 p.m. at 4552 Waldo Road, Pontotoc.",
+      "source_ids": [
+        "arella",
+        "arella-contact"
+      ],
+      "evidence": "The organizer specifies December 19, 10:00\u20134:00, free admission, hot cocoa and photos. Confirmed the street address on its contact page and checked the 2026 weekday.",
+      "statistics": "Dec. 19, 10 a.m.\u20134 p.m.",
+      "date_context": "Saturday, Dec. 19, 2026, Central time.",
+      "locality": "4552 Waldo Road, Pontotoc, Mississippi",
+      "identities": "Arella Farm LLC"
+    },
+    {
+      "id": "f2",
+      "statement": "The farm raises Huacaya alpacas, whose dense fleece grows outward in waves. Its herd listing includes animals in colors ranging from fawn to silver gray. December visitors will see the animals well after their spring shearing. In its guide to the herd, Arella says it typically shears in late March or April.",
+      "source_ids": [
+        "arella-alpacas",
+        "farm-fiber"
+      ],
+      "evidence": "Checked the Huacaya herd listing, color descriptions and the farm\u2019s account of when it usually shears. No particular animal is promised at the market.",
+      "statistics": "Typical shearing in late March or April.",
+      "date_context": "Saturday, Dec. 19, 2026, Central time.",
+      "locality": "4552 Waldo Road, Pontotoc, Mississippi",
+      "identities": "Arella Farm LLC"
+    },
+    {
+      "id": "f3",
+      "statement": "For anyone trying to check what the store carries before the trip, its online catalog shows only part of the selection. Arella says it removed some products from the online store because of demand. The farm lists the same Waldo Road address for store pickup and gives 901-485-6582 and 901-438-8228 as its public contact numbers.",
+      "source_ids": [
+        "arella-store",
+        "arella-contact"
+      ],
+      "evidence": "Verified the store\u2019s notice about online availability and cross-checked the contact page against the store address.",
+      "statistics": "Public business numbers 901-485-6582 and 901-438-8228.",
+      "date_context": "Saturday, Dec. 19, 2026, Central time.",
+      "locality": "4552 Waldo Road, Pontotoc, Mississippi",
+      "identities": "Arella Farm LLC"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Arella Farm will open its store on Waldo Road for a free Christmas market on Saturday, Dec. 19. Visitors can shop, have hot cocoa and take pictures with Santa and the farm\u2019s alpacas. The six-hour event runs from 10 a.m. to 4 p.m. at 4552 Waldo Road, Pontotoc.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The farm raises Huacaya alpacas, whose dense fleece grows outward in waves. Its herd listing includes animals in colors ranging from fawn to silver gray. December visitors will see the animals well after their spring shearing. In its guide to the herd, Arella says it typically shears in late March or April.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For anyone trying to check what the store carries before the trip, its online catalog shows only part of the selection. Arella says it removed some products from the online store because of demand. The farm lists the same Waldo Road address for store pickup and gives 901-485-6582 and 901-438-8228 as its public contact numbers.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/arella-farm-alpaca-christmas-market-waldo-road-pontotoc.png",
+    "sha256": "2df1d75950b31ca64cb4f7a165c8b116f6da4b473bbe7203684edd65feaace60",
+    "alt_text": "Arella Farm\u2019s Christmas market is free on Dec. 19 from 10 a.m. to 4 p.m. at 4552 Waldo Road.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-01T22:05:09.188742+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Scheduled December 1 Pontotoc News afternoon edition. Reviewed for authenticated preflight and public publication."
+  }
+}
