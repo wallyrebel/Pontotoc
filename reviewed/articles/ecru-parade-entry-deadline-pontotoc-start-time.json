@@ -1,0 +1,159 @@
+{
+  "title": "Ecru parade entries close Wednesday at noon. Pontotoc sets its Monday start for 6:30",
+  "excerpt": "Ecru\u2019s free parade entries are due Dec. 2 ahead of Saturday\u2019s parade on Main Street. The Chamber confirmed the evening start time for Pontotoc\u2019s Dec. 7 parade.",
+  "locality": "Ecru and Pontotoc, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ecru:2026-11-30:parade-last-call",
+    "ms:pontotoc-chamber:2026-11-30:parade-time-confirmation"
+  ],
+  "sources": [
+    {
+      "id": "ecru-entry",
+      "title": "Town of Ecru\u2019s last call for entries and Main Street parade flyer",
+      "url": "https://www.facebook.com/1204361708550928/posts/1480752617578501",
+      "publisher": "Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-12-01T15:12:43.367778+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-11-30T17:49:21+00:00"
+    },
+    {
+      "id": "parade",
+      "title": "Chamber\u2019s November 30 start-time announcement and parade flyer",
+      "url": "https://www.facebook.com/1162843435852264/posts/1797365859066682",
+      "publisher": "Pontotoc County Chamber of Commerce",
+      "role": "event",
+      "verified_at": "2026-12-01T15:12:43.367778+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7lo1260by.rss",
+      "published_at": "2026-11-30T14:30:38+00:00"
+    },
+    {
+      "id": "chamber",
+      "title": "December community calendar and parade contact",
+      "url": "https://pontotocchamber.com/event-page-in-progress/",
+      "publisher": "Pontotoc County Chamber of Commerce",
+      "role": "background",
+      "verified_at": "2026-12-01T15:12:43.367778+00:00",
+      "verification_url": "https://pontotocchamber.com/event-page-in-progress/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Anyone entering Ecru\u2019s Christmas parade has until noon Wednesday, Dec. 2, to turn in a form. The town set the deadline Monday for its Saturday parade on Main Street. In Pontotoc, the Chamber has confirmed that the city\u2019s separate parade starts at 6:30 p.m. Monday, Dec. 7.",
+      "source_ids": [
+        "ecru-entry",
+        "parade",
+        "chamber"
+      ],
+      "evidence": "Read both original notices and flyers. The Wednesday following the Ecru notice is Dec. 2. The Chamber calendar confirms the Monday date.",
+      "statistics": "Noon Dec. 2 and 6:30 p.m. Dec. 7.",
+      "date_context": "Notices posted Monday, Nov. 30, 2026. Deadline Dec. 2. Parades Dec. 5 and 7.",
+      "locality": "Ecru and Pontotoc, Mississippi.",
+      "identities": "Town of Ecru and Pontotoc County Chamber of Commerce."
+    },
+    {
+      "id": "f2",
+      "statement": "Ecru charges no entry fee. Groups can sign up at Town Hall or ask the town to email a form. The town is inviting bands and walking groups along with floats, antique vehicles and horses.",
+      "source_ids": [
+        "ecru-entry"
+      ],
+      "evidence": "Checked the signup methods and participant examples in the town notice.",
+      "statistics": "No entry fee.",
+      "date_context": "Notices posted Monday, Nov. 30, 2026. Deadline Dec. 2. Parades Dec. 5 and 7.",
+      "locality": "Ecru and Pontotoc, Mississippi.",
+      "identities": "Town of Ecru and Pontotoc County Chamber of Commerce."
+    },
+    {
+      "id": "f3",
+      "statement": "Ecru\u2019s flyer gives participants an hour to line up. Lineup begins at 5 p.m. Saturday, Dec. 5, and the parade starts on Main Street at 6 p.m.",
+      "source_ids": [
+        "ecru-entry"
+      ],
+      "evidence": "Read the lineup time, start time, street and date on the original Ecru flyer.",
+      "statistics": "Dec. 5, 5 p.m. to 6 p.m.",
+      "date_context": "Notices posted Monday, Nov. 30, 2026. Deadline Dec. 2. Parades Dec. 5 and 7.",
+      "locality": "Ecru and Pontotoc, Mississippi.",
+      "identities": "Town of Ecru and Pontotoc County Chamber of Commerce."
+    },
+    {
+      "id": "f4",
+      "statement": "For anyone planning to watch in Pontotoc, the Chamber\u2019s Monday announcement and its illustrated flyer both give the 6:30 p.m. start. The Chamber lists 662-489-5042 for additional parade information.",
+      "source_ids": [
+        "parade",
+        "chamber"
+      ],
+      "evidence": "Matched the time in the post to the flyer and the phone number on the flyer to the Chamber calendar.",
+      "statistics": "6:30 p.m. on Dec. 7. 662-489-5042.",
+      "date_context": "Notices posted Monday, Nov. 30, 2026. Deadline Dec. 2. Parades Dec. 5 and 7.",
+      "locality": "Ecru and Pontotoc, Mississippi.",
+      "identities": "Town of Ecru and Pontotoc County Chamber of Commerce."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Anyone entering Ecru\u2019s Christmas parade has until noon Wednesday, Dec. 2, to turn in a form. The town set the deadline Monday for its Saturday parade on Main Street. In Pontotoc, the Chamber has confirmed that the city\u2019s separate parade starts at 6:30 p.m. Monday, Dec. 7.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Ecru charges no entry fee. Groups can sign up at Town Hall or ask the town to email a form. The town is inviting bands and walking groups along with floats, antique vehicles and horses.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Ecru\u2019s flyer gives participants an hour to line up. Lineup begins at 5 p.m. Saturday, Dec. 5, and the parade starts on Main Street at 6 p.m.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "For anyone planning to watch in Pontotoc, the Chamber\u2019s Monday announcement and its illustrated flyer both give the 6:30 p.m. start. The Chamber lists 662-489-5042 for additional parade information.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ecru-parade-entry-deadline-pontotoc-start-time.png",
+    "sha256": "a9e52e1a457f3bc310e58cb065db2d122db85b99f4f4759fa77b1e6f9010bb33",
+    "alt_text": "Ecru entries close Dec. 2 at noon. Ecru\u2019s parade starts Dec. 5 at 6 p.m. and Pontotoc\u2019s starts Dec. 7 at 6:30 p.m.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-01T15:12:43.367778+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 1 authorized morning editorial shift. Reviewed for authenticated preflight and public release."
+  }
+}
