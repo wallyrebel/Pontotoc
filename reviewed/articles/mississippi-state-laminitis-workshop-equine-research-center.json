@@ -1,0 +1,170 @@
+{
+  "title": "Horse researchers gather at Mississippi State to study how to prevent laminitis",
+  "excerpt": "The Dec. 2\u20136 workshop comes as MSU builds a hoof-disease research center. The last farm census counted 1,118 horses and ponies in Pontotoc County.",
+  "locality": "Starkville and Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:starkville:msu:2026-12-02:havemeyer-laminitis-workshop"
+  ],
+  "sources": [
+    {
+      "id": "msu-laminitis",
+      "title": "MSU\u2019s Dec. 1 workshop announcement",
+      "url": "https://www.msstate.edu/newsroom/article/2026/12/worlds-top-equine-laminitis-researchers-visit-msu-week",
+      "publisher": "Mississippi State University",
+      "role": "event",
+      "verified_at": "2026-12-01T22:05:09.188742+00:00",
+      "verification_url": "https://www.msstate.edu/newsroom/article/2026/12/worlds-top-equine-laminitis-researchers-visit-msu-week",
+      "published_at": null
+    },
+    {
+      "id": "havemeyer",
+      "title": "Havemeyer workshop schedule and format",
+      "url": "https://havemeyerfoundation.org/services/",
+      "publisher": "Dorothy R. Havemeyer Foundation",
+      "role": "event",
+      "verified_at": "2026-12-01T22:05:09.188742+00:00",
+      "verification_url": "https://havemeyerfoundation.org/services/",
+      "published_at": null
+    },
+    {
+      "id": "equine-ground",
+      "title": "Research center groundbreaking and facility plans",
+      "url": "https://www.msstate.edu/newsroom/article/2025/11/mississippi-state-breaks-ground-nancy-fair-link-laminitis-research-center",
+      "publisher": "Mississippi State University",
+      "role": "background",
+      "verified_at": "2026-12-01T22:05:09.188742+00:00",
+      "verification_url": "https://www.msstate.edu/newsroom/article/2025/11/mississippi-state-breaks-ground-nancy-fair-link-laminitis-research-center",
+      "published_at": null
+    },
+    {
+      "id": "county-equine",
+      "title": "Pontotoc County agricultural census, livestock inventory on page 2",
+      "url": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/County_Profiles/Mississippi/cp28115.pdf",
+      "publisher": "USDA National Agricultural Statistics Service",
+      "role": "background",
+      "verified_at": "2026-12-01T22:05:09.188742+00:00",
+      "verification_url": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/County_Profiles/Mississippi/cp28115.pdf",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Horse researchers will meet in Starkville from Dec. 2 through Dec. 6 to tackle a question with consequences for Mississippi horse owners: how to recognize the risk of laminitis before it does lasting damage. Mississippi State calls the painful hoof disease the second most common cause of euthanasia in U.S. horses. In Pontotoc County, the last federal agricultural census counted 1,118 horses and ponies on farms as of Dec. 31, 2022.",
+      "source_ids": [
+        "msu-laminitis",
+        "havemeyer",
+        "county-equine"
+      ],
+      "evidence": "Verified workshop dates with host and university, national attribution with university, and USDA county livestock inventory, separate from sales or illness counts.",
+      "statistics": "Dec. 2\u20136, 2026. 1,118 horses and ponies in the Dec. 31, 2022 farm inventory.",
+      "date_context": "Dec. 2\u20136, 2026. County inventory dated Dec. 31, 2022.",
+      "locality": "Starkville and Pontotoc County, Mississippi",
+      "identities": "Dorothy R. Havemeyer Foundation, Mississippi State University and Pontotoc County horse owners"
+    },
+    {
+      "id": "f2",
+      "statement": "The Dorothy R. Havemeyer Foundation is hosting the workshop at The Mill at MSU Conference Center. Its three co-chairs are Fran\u00e7ois-Ren\u00e9 Bertin of Mississippi State, Andrew van Eps of the University of Pennsylvania and Pat Harris of Mars Horsecare. The foundation convenes small groups of invited presenters. This week\u2019s group will compare findings and identify priorities for predicting, preventing and managing laminitis.",
+      "source_ids": [
+        "msu-laminitis",
+        "havemeyer"
+      ],
+      "evidence": "Verified venue and full list of co-chairs from MSU and format from the foundation.",
+      "statistics": "Three co-chairs.",
+      "date_context": "Dec. 2\u20136, 2026. County inventory dated Dec. 31, 2022.",
+      "locality": "Starkville and Pontotoc County, Mississippi",
+      "identities": "Dorothy R. Havemeyer Foundation, Mississippi State University and Pontotoc County horse owners"
+    },
+    {
+      "id": "f3",
+      "statement": "For now, the meeting takes place at the conference center while Mississippi State builds a facility devoted to the disease. The university broke ground on the Nancy Fair Link Laminitis Research Center in November 2025. Bertin directs the center, which the university expects to open in fall 2027.",
+      "source_ids": [
+        "msu-laminitis",
+        "equine-ground"
+      ],
+      "evidence": "Cross-checked the November 2025 groundbreaking and expected opening with the original and current announcements.",
+      "statistics": "November 2025 groundbreaking and expected fall 2027 opening.",
+      "date_context": "Dec. 2\u20136, 2026. County inventory dated Dec. 31, 2022.",
+      "locality": "Starkville and Pontotoc County, Mississippi",
+      "identities": "Dorothy R. Havemeyer Foundation, Mississippi State University and Pontotoc County horse owners"
+    },
+    {
+      "id": "f4",
+      "statement": "Plans for the 12,500-square-foot building bring farriers and researchers into the same facility. The design includes space for hoof care, clinical research and laboratory work, as well as PET and CT scanners. A 24-stall research barn is planned alongside it. The center\u2019s research is intended for horses kept for both work and pleasure.",
+      "source_ids": [
+        "msu-laminitis",
+        "equine-ground"
+      ],
+      "evidence": "Checked the building footprint, farrier work area, scanners, adjacent barn and intended horse populations.",
+      "statistics": "12,500 square feet and 24 stalls.",
+      "date_context": "Dec. 2\u20136, 2026. County inventory dated Dec. 31, 2022.",
+      "locality": "Starkville and Pontotoc County, Mississippi",
+      "identities": "Dorothy R. Havemeyer Foundation, Mississippi State University and Pontotoc County horse owners"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Horse researchers will meet in Starkville from Dec. 2 through Dec. 6 to tackle a question with consequences for Mississippi horse owners: how to recognize the risk of laminitis before it does lasting damage. Mississippi State calls the painful hoof disease the second most common cause of euthanasia in U.S. horses. In Pontotoc County, the last federal agricultural census counted 1,118 horses and ponies on farms as of Dec. 31, 2022.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Dorothy R. Havemeyer Foundation is hosting the workshop at The Mill at MSU Conference Center. Its three co-chairs are Fran\u00e7ois-Ren\u00e9 Bertin of Mississippi State, Andrew van Eps of the University of Pennsylvania and Pat Harris of Mars Horsecare. The foundation convenes small groups of invited presenters. This week\u2019s group will compare findings and identify priorities for predicting, preventing and managing laminitis.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For now, the meeting takes place at the conference center while Mississippi State builds a facility devoted to the disease. The university broke ground on the Nancy Fair Link Laminitis Research Center in November 2025. Bertin directs the center, which the university expects to open in fall 2027.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Plans for the 12,500-square-foot building bring farriers and researchers into the same facility. The design includes space for hoof care, clinical research and laboratory work, as well as PET and CT scanners. A 24-stall research barn is planned alongside it. The center\u2019s research is intended for horses kept for both work and pleasure.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-state-laminitis-workshop-equine-research-center.png",
+    "sha256": "0132594722d000884bf217b5727eaad15c1ae0e0f9e4425bb8a758f598543f56",
+    "alt_text": "The Starkville laminitis workshop runs Dec. 2\u20136, 2026. MSU expects the research center to open in fall 2027.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-01T22:05:09.188742+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Scheduled December 1 Pontotoc News afternoon edition. Reviewed for authenticated preflight and public publication."
+  }
+}
