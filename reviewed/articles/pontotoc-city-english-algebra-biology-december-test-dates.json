@@ -1,0 +1,210 @@
+{
+  "title": "Pontotoc City sets English II testing for Dec. 7\u20138, followed by Algebra and Biology",
+  "excerpt": "Four subject-testing days run Dec. 7\u201310. Junior high and high school semester exams follow the next week, alongside benchmarks for grades 3\u201312.",
+  "locality": "Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:city-schools:2026-12-07:december-subject-testing"
+  ],
+  "sources": [
+    {
+      "id": "english1",
+      "title": "English II, first test date",
+      "url": "https://www.pontotoc.school/apps/events/2026/12/7/63589703/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-12-02T01:38:00.513781+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/7/63589703/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "english2",
+      "title": "English II, second test date",
+      "url": "https://www.pontotoc.school/apps/events/2026/12/8/63589705/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-12-02T01:38:00.513781+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/8/63589705/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "algebra",
+      "title": "Algebra end-of-course date",
+      "url": "https://www.pontotoc.school/apps/events/2026/12/9/63589712/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-12-02T01:38:00.513781+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/9/63589712/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "biology",
+      "title": "Biology I date",
+      "url": "https://www.pontotoc.school/apps/events/2026/12/10/63589723/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-12-02T01:38:00.513781+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/10/63589723/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "bench",
+      "title": "Grades 3\u201312 benchmark week",
+      "url": "https://www.pontotoc.school/apps/events/2026/12/14/51058407/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-12-02T01:38:00.513781+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/14/51058407/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "exams",
+      "title": "Junior high and high school semester exams",
+      "url": "https://www.pontotoc.school/apps/events/2026/12/14/51058406/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-12-02T01:38:00.513781+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/14/51058406/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "school-dec",
+      "title": "District December calendar and contact information",
+      "url": "https://www.pontotoc.school/apps/events/2026/12/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "background",
+      "verified_at": "2026-12-02T01:38:00.513781+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "state",
+      "title": "Mississippi Academic Assessment Program subjects and resources",
+      "url": "https://mdek12.org/studentassessment/maap/",
+      "publisher": "Mississippi Department of Education",
+      "role": "background",
+      "verified_at": "2026-12-02T01:38:00.513781+00:00",
+      "verification_url": "https://mdek12.org/studentassessment/maap/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc City School District has set aside four consecutive days next week for English II, Algebra and Biology I testing. English II students have two dates to mark. The first part is Monday, Dec. 7, and the second is Tuesday, Dec. 8. The district lists the Algebra end-of-course test for Wednesday, Dec. 9, and Biology I for Thursday, Dec. 10.",
+      "source_ids": [
+        "english1",
+        "english2",
+        "algebra",
+        "biology"
+      ],
+      "evidence": "Compared individual dated listings with the district\u2019s December grid.",
+      "statistics": "Dec. 7, 8, 9 and 10, 2026.",
+      "date_context": "December 7\u201318, 2026",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc City School District"
+    },
+    {
+      "id": "f2",
+      "statement": "English II, Algebra I and Biology I are the three high school subjects the Mississippi Department of Education lists under its Mississippi Academic Assessment Program. Families looking for practice with the online test tools can find the Online Tools Training link on the state program page, along with resources for English, math and science.",
+      "source_ids": [
+        "state"
+      ],
+      "evidence": "Read the state assessment program\u2019s listed subjects, content resources and Online Tools Training link.",
+      "statistics": "Three high school subjects.",
+      "date_context": "December 7\u201318, 2026",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc City School District"
+    },
+    {
+      "id": "f3",
+      "statement": "A second week of testing starts Monday, Dec. 14. The city district has scheduled its second benchmark for grades 3 through 12 from Dec. 14 to 18. Pontotoc Junior High and Pontotoc High School also list their semester exams for that same Monday-through-Friday period.",
+      "source_ids": [
+        "bench",
+        "exams"
+      ],
+      "evidence": "Compared the independently dated benchmark and semester exam entries.",
+      "statistics": "Grades 3\u201312. Dec. 14\u201318, 2026.",
+      "date_context": "December 7\u201318, 2026",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc City School District"
+    },
+    {
+      "id": "f4",
+      "statement": "The district calendar gives dates for each of next week\u2019s three subjects. For the following week, it gives a five-day exam period. Families who need the time of an individual exam can check with their school. The city district\u2019s main office is at 140 Education Drive in Pontotoc and can be reached at 662-489-3336.",
+      "source_ids": [
+        "school-dec",
+        "exams",
+        "bench"
+      ],
+      "evidence": "Checked scope of the weeklong listings, contact number and district address.",
+      "statistics": "140 Education Drive. 662-489-3336.",
+      "date_context": "December 7\u201318, 2026",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc City School District"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc City School District has set aside four consecutive days next week for English II, Algebra and Biology I testing. English II students have two dates to mark. The first part is Monday, Dec. 7, and the second is Tuesday, Dec. 8. The district lists the Algebra end-of-course test for Wednesday, Dec. 9, and Biology I for Thursday, Dec. 10.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "English II, Algebra I and Biology I are the three high school subjects the Mississippi Department of Education lists under its Mississippi Academic Assessment Program. Families looking for practice with the online test tools can find the Online Tools Training link on the state program page, along with resources for English, math and science.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "A second week of testing starts Monday, Dec. 14. The city district has scheduled its second benchmark for grades 3 through 12 from Dec. 14 to 18. Pontotoc Junior High and Pontotoc High School also list their semester exams for that same Monday-through-Friday period.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The district calendar gives dates for each of next week\u2019s three subjects. For the following week, it gives a five-day exam period. Families who need the time of an individual exam can check with their school. The city district\u2019s main office is at 140 Education Drive in Pontotoc and can be reached at 662-489-3336.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-city-english-algebra-biology-december-test-dates.png",
+    "sha256": "d522d45ace112ae8e3bf4be20655a07fbace89e0b8c96cccb8e1e655c26adc24",
+    "alt_text": "Pontotoc City testing dates are Dec. 7 and 8 for English II, Dec. 9 for Algebra and Dec. 10 for Biology I.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-02T01:38:00.513781+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 1 evening edition. Source and factual review for authenticated preflight and public publication."
+  }
+}
