@@ -1,0 +1,167 @@
+{
+  "title": "House map would keep Pontotoc in the Third Supreme Court District and change three counties",
+  "excerpt": "Sunflower would join the northern district. Attala and Winston would move to the First District under the House bill introduced Dec. 2.",
+  "locality": "Pontotoc County and Mississippi Supreme Court districts",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:legislature:2026-12-02:hb1-introduced-pontotoc-district-three-county-transfers"
+  ],
+  "sources": [
+    {
+      "id": "house",
+      "title": "House Bill 1 and action history",
+      "url": "https://billstatus.lbo.ms.gov/sessions/20262E/measures/HB/1",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2026-12-02T19:37:12.234729+00:00",
+      "verification_url": "https://billstatus.lbo.ms.gov/sessions/20262E/measures/HB/1",
+      "published_at": null
+    },
+    {
+      "id": "map",
+      "title": "House Bill 1 as introduced, sections 1 and 2",
+      "url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYyRS9odG1sL0hCLzAwMDEtMDA5OS9IQjAwMDFJTi5odG0",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2026-12-02T19:37:12.234729+00:00",
+      "verification_url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYyRS9odG1sL0hCLzAwMDEtMDA5OS9IQjAwMDFJTi5odG0",
+      "published_at": null
+    },
+    {
+      "id": "senate",
+      "title": "Senate Bill 2001 and action history",
+      "url": "https://billstatus.lbo.ms.gov/sessions/20262E/measures/SB/2001",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2026-12-02T19:37:12.234729+00:00",
+      "verification_url": "https://billstatus.lbo.ms.gov/sessions/20262E/measures/SB/2001",
+      "published_at": null
+    },
+    {
+      "id": "election",
+      "title": "Senate Bill 2001 as introduced, section 1",
+      "url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYyRS9odG1sL1NCLzIwMDEtMjA5OS9TQjIwMDFJTi5odG0",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2026-12-02T19:37:12.234729+00:00",
+      "verification_url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYyRS9odG1sL1NCLzIwMDEtMjA5OS9TQjIwMDFJTi5odG0",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County would stay in Mississippi\u2019s Third Supreme Court District under House Bill 1, introduced Wednesday during the Legislature\u2019s special session in Jackson. The proposal changes which other counties would vote alongside Pontotoc. Sunflower County would join the Third District, and Attala and Winston counties would leave it for the First District.",
+      "source_ids": [
+        "house",
+        "map"
+      ],
+      "evidence": "Checked the dated House record, county transfers and the complete proposed Third District list in section 2.",
+      "statistics": "House Bill 1 and three counties changing their relationship to the Third District.",
+      "date_context": "Bills introduced December 2, 2026. Senate election and filing dates are proposals for 2027.",
+      "locality": "Pontotoc County and Mississippi Supreme Court districts",
+      "identities": "Mississippi Legislature and voters in the affected districts"
+    },
+    {
+      "id": "f2",
+      "statement": "Lee, Union, Lafayette, Chickasaw and Calhoun counties are on the proposed Third District list with Pontotoc. All would remain whole. The House bill says districts should be compact and contiguous and sets a population limit of 5 percent above or below the ideal district size.",
+      "source_ids": [
+        "map"
+      ],
+      "evidence": "Read the named counties in the proposed statutory list and the contiguity, whole-county and population criteria.",
+      "statistics": "5 percent above or below the ideal district population.",
+      "date_context": "Bills introduced December 2, 2026. Senate election and filing dates are proposals for 2027.",
+      "locality": "Pontotoc County and Mississippi Supreme Court districts",
+      "identities": "Mississippi Legislature and voters in the affected districts"
+    },
+    {
+      "id": "f3",
+      "statement": "The map criteria also call for keeping three incumbent justices in each district, drawing boundaries without using racial demographic data and maximizing Republican voters\u2019 ability to elect their preferred candidates to the greatest extent possible. The House\u2019s action history recorded a favorable Judiciary B committee recommendation on Dec. 2.",
+      "source_ids": [
+        "house",
+        "map"
+      ],
+      "evidence": "Compared the criteria as introduced with the House action history entry Title Suff Do Pass following referral to Judiciary B.",
+      "statistics": "Three incumbent justices per district. Committee action Dec. 2.",
+      "date_context": "Bills introduced December 2, 2026. Senate election and filing dates are proposals for 2027.",
+      "locality": "Pontotoc County and Mississippi Supreme Court districts",
+      "identities": "Mississippi Legislature and voters in the affected districts"
+    },
+    {
+      "id": "f4",
+      "statement": "A separate Senate bill deals with a different district. Senate Bill 2001 would set a special election for Position 1 in the Second District on the first Tuesday in November 2027. Under the introduced text, candidates for that seat could begin filing Jan. 1 and would have until 5 p.m. Jan. 29. Pontotoc is listed in the Third District in the House map, so the proposed special election concerns voters elsewhere.",
+      "source_ids": [
+        "senate",
+        "election",
+        "map"
+      ],
+      "evidence": "Verified exact seat, district, filing window and election month against the Senate text and Pontotoc\u2019s placement in the House text.",
+      "statistics": "Position 1, District 2, November 2027, Jan. 1\u201329, 2027, 5 p.m.",
+      "date_context": "Bills introduced December 2, 2026. Senate election and filing dates are proposals for 2027.",
+      "locality": "Pontotoc County and Mississippi Supreme Court districts",
+      "identities": "Mississippi Legislature and voters in the affected districts"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County would stay in Mississippi\u2019s Third Supreme Court District under House Bill 1, introduced Wednesday during the Legislature\u2019s special session in Jackson. The proposal changes which other counties would vote alongside Pontotoc. Sunflower County would join the Third District, and Attala and Winston counties would leave it for the First District.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Lee, Union, Lafayette, Chickasaw and Calhoun counties are on the proposed Third District list with Pontotoc. All would remain whole. The House bill says districts should be compact and contiguous and sets a population limit of 5 percent above or below the ideal district size.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The map criteria also call for keeping three incumbent justices in each district, drawing boundaries without using racial demographic data and maximizing Republican voters\u2019 ability to elect their preferred candidates to the greatest extent possible. The House\u2019s action history recorded a favorable Judiciary B committee recommendation on Dec. 2.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "A separate Senate bill deals with a different district. Senate Bill 2001 would set a special election for Position 1 in the Second District on the first Tuesday in November 2027. Under the introduced text, candidates for that seat could begin filing Jan. 1 and would have until 5 p.m. Jan. 29. Pontotoc is listed in the Third District in the House map, so the proposed special election concerns voters elsewhere.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-third-district-house-map-sunflower-attala-winston.png",
+    "sha256": "18245887751aa6f036312becf4676e2e08b3b8241035cff0a68ed7b27afa0b15",
+    "alt_text": "Under the House proposal Pontotoc stays in District 3, Sunflower joins it, and Attala and Winston move to District 1.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-02T19:37:12.234729+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Dec. 2 afternoon supplemental shift, with publication after authenticated review."
+  }
+}
