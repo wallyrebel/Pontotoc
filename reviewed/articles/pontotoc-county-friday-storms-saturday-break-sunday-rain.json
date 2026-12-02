@@ -1,0 +1,172 @@
+{
+  "title": "Pontotoc County faces two rounds of rain, with a break forecast for Saturday",
+  "excerpt": "Rain is likely during Thursday\u2019s Jingle Bell Hop. Forecasters are watching northeast Mississippi for damaging winds Friday and a second storm system Sunday.",
+  "locality": "Pontotoc County, Mississippi, and the wider northeast Mississippi forecast area",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc-county:nws-memphis:2026-12-02:1505-forecast-friday-and-sunday-storms"
+  ],
+  "sources": [
+    {
+      "id": "zone",
+      "title": "Dec. 2 afternoon county forecast, under Pontotoc (MSZ015)",
+      "url": "https://api.weather.gov/products/81f77558-42b2-447f-985a-26283b78a1cd",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-02T22:04:27.376279+00:00",
+      "verification_url": "https://api.weather.gov/products/81f77558-42b2-447f-985a-26283b78a1cd",
+      "published_at": null
+    },
+    {
+      "id": "discussion",
+      "title": "Dec. 2 Memphis forecast discussion on both storm systems",
+      "url": "https://api.weather.gov/products/c226c7fc-0586-497c-9517-8ae5fd4e7b5d",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-02T22:04:27.376279+00:00",
+      "verification_url": "https://api.weather.gov/products/c226c7fc-0586-497c-9517-8ae5fd4e7b5d",
+      "published_at": null
+    },
+    {
+      "id": "local",
+      "title": "Current forecast for the city of Pontotoc",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=34.2479&lon=-88.9987",
+      "publisher": "National Weather Service Memphis",
+      "role": "background",
+      "verified_at": "2026-12-02T22:04:27.376279+00:00",
+      "verification_url": "https://forecast.weather.gov/MapClick.php?lat=34.2479&lon=-88.9987",
+      "published_at": null
+    },
+    {
+      "id": "events",
+      "title": "Pontotoc Chamber December community calendar",
+      "url": "https://pontotocchamber.com/event-page-in-progress/",
+      "publisher": "Pontotoc County Chamber Main Street",
+      "role": "background",
+      "verified_at": "2026-12-02T22:04:27.376279+00:00",
+      "verification_url": "https://pontotocchamber.com/event-page-in-progress/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County\u2019s best break between two rounds of rain is expected during the day Saturday. In its 3:05 p.m. Wednesday forecast, the National Weather Service in Memphis put the county\u2019s Thursday night rain chance near 100 percent and Friday\u2019s at 90 percent. Showers are likely again late Saturday night, with the chance back near 100 percent Sunday.",
+      "source_ids": [
+        "zone",
+        "discussion"
+      ],
+      "evidence": "Read the Pontotoc subsection of the Dec. 2 zone product, plus the discussion of the two systems and intervening lull.",
+      "statistics": "3:05 p.m., near 100 percent Thursday night, 90 percent Friday, near 100 percent Sunday.",
+      "date_context": "3:05 p.m. Central Dec. 2, 2026 county forecast for Dec. 3\u20136.",
+      "locality": "Pontotoc County, Mississippi, and the wider northeast Mississippi forecast area",
+      "identities": "National Weather Service Memphis and Pontotoc County Chamber Main Street"
+    },
+    {
+      "id": "f2",
+      "statement": "For downtown shoppers, the first round could arrive during Thursday\u2019s Jingle Bell Hop, scheduled for 4 to 7 p.m. The county forecast calls for showers to become likely Thursday afternoon, with a chance of thunderstorms. Southeast winds could gust to 25 mph Thursday night. The city forecast calls for about half to three-quarters of an inch of rain that night.",
+      "source_ids": [
+        "zone",
+        "local",
+        "events"
+      ],
+      "evidence": "Confirmed the event hours on the Chamber\u2019s December calendar and feed, afternoon shower timing, overnight gusts, and city rainfall range.",
+      "statistics": "4\u20137 p.m. Thursday. Gusts up to 25 mph and 0.5\u20130.75 inch possible overnight.",
+      "date_context": "3:05 p.m. Central Dec. 2, 2026 county forecast for Dec. 3\u20136.",
+      "locality": "Pontotoc County, Mississippi, and the wider northeast Mississippi forecast area",
+      "identities": "National Weather Service Memphis and Pontotoc County Chamber Main Street"
+    },
+    {
+      "id": "f3",
+      "statement": "The Memphis forecast office is watching northeast Mississippi for a few potentially severe storms Friday. Damaging winds are the main concern. The county forecast puts the better chance of thunderstorms in the morning, with some sunshine and a chance of showers in the afternoon.",
+      "source_ids": [
+        "discussion",
+        "zone"
+      ],
+      "evidence": "The forecast discussion identifies a regional wind risk into early afternoon. The Pontotoc zone wording puts a slight chance of storms in the morning.",
+      "statistics": "Friday, Dec. 4.",
+      "date_context": "3:05 p.m. Central Dec. 2, 2026 county forecast for Dec. 3\u20136.",
+      "locality": "Pontotoc County, Mississippi, and the wider northeast Mississippi forecast area",
+      "identities": "National Weather Service Memphis and Pontotoc County Chamber Main Street"
+    },
+    {
+      "id": "f4",
+      "statement": "Saturday\u2019s daytime forecast for Pontotoc is mostly cloudy with a high near 75. The county\u2019s rain chance rises to 70 percent Saturday night. Forecasters are also watching for the possibility of severe storms Sunday, mainly south of Interstate 40, but Wednesday\u2019s discussion said the position of the warm front was still uncertain.",
+      "source_ids": [
+        "local",
+        "zone",
+        "discussion"
+      ],
+      "evidence": "Compared city daytime conditions, the county overnight probability, and Sunday uncertainty described in the Memphis weather discussion.",
+      "statistics": "High near 75; 70 percent Saturday night.",
+      "date_context": "3:05 p.m. Central Dec. 2, 2026 county forecast for Dec. 3\u20136.",
+      "locality": "Pontotoc County, Mississippi, and the wider northeast Mississippi forecast area",
+      "identities": "National Weather Service Memphis and Pontotoc County Chamber Main Street"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County\u2019s best break between two rounds of rain is expected during the day Saturday. In its 3:05 p.m. Wednesday forecast, the National Weather Service in Memphis put the county\u2019s Thursday night rain chance near 100 percent and Friday\u2019s at 90 percent. Showers are likely again late Saturday night, with the chance back near 100 percent Sunday.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "For downtown shoppers, the first round could arrive during Thursday\u2019s Jingle Bell Hop, scheduled for 4 to 7 p.m. The county forecast calls for showers to become likely Thursday afternoon, with a chance of thunderstorms. Southeast winds could gust to 25 mph Thursday night. The city forecast calls for about half to three-quarters of an inch of rain that night.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The Memphis forecast office is watching northeast Mississippi for a few potentially severe storms Friday. Damaging winds are the main concern. The county forecast puts the better chance of thunderstorms in the morning, with some sunshine and a chance of showers in the afternoon.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Saturday\u2019s daytime forecast for Pontotoc is mostly cloudy with a high near 75. The county\u2019s rain chance rises to 70 percent Saturday night. Forecasters are also watching for the possibility of severe storms Sunday, mainly south of Interstate 40, but Wednesday\u2019s discussion said the position of the warm front was still uncertain.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-county-friday-storms-saturday-break-sunday-rain.png",
+    "sha256": "199ee2826eeeaf354f6eec58e28dcdcba0b6c6c1d3b388f0e97807736bb2af65",
+    "alt_text": "The Pontotoc County rain chance is near 100 percent Thursday night, 90 percent Friday and near 100 percent Sunday.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-02T22:04:27.376279+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f4"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Dec. 2 Pontotoc News afternoon edition, after source, image and authenticated preflight review."
+  }
+}
