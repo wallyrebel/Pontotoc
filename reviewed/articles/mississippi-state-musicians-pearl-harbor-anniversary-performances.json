@@ -1,0 +1,146 @@
+{
+  "title": "Six Mississippi State musicians to perform at Pearl Harbor\u2019s 85th anniversary",
+  "excerpt": "Five students and a Maroon Band graduate will play at the USS Missouri on Sunday and in the Honolulu parade Monday. Both performances fall in the evening in Mississippi.",
+  "locality": "Starkville and Maben, Mississippi, and Oahu, Hawaii",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:msu:maroon-band:2026-12-06-07:pearl-harbor-anniversary"
+  ],
+  "sources": [
+    {
+      "id": "band",
+      "title": "Mississippi State names the performers and lists both appearances",
+      "url": "https://www.msstate.edu/newsroom/article/2026/12/msu-famous-maroon-band-members-travel-perform-pearl-harbor-85th",
+      "publisher": "Mississippi State University",
+      "role": "event",
+      "verified_at": "2026-12-02T15:25:24.113518+00:00",
+      "verification_url": "https://www.msstate.edu/newsroom/article/2026/12/msu-famous-maroon-band-members-travel-perform-pearl-harbor-85th",
+      "published_at": "2026-12-01T16:19:12-06:00"
+    },
+    {
+      "id": "parade",
+      "title": "Parade route and preliminary event schedule",
+      "url": "https://www.pearlharborparade.org/the-parade",
+      "publisher": "Pearl Harbor Memorial Parade",
+      "role": "background",
+      "verified_at": "2026-12-02T15:25:24.113518+00:00",
+      "verification_url": "https://www.pearlharborparade.org/the-parade",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Five Mississippi State students and a Maroon Band graduate will perform in Hawaii for the 85th anniversary of the attack on Pearl Harbor. Their first appearance is a tribute to veterans on the dock of the USS Missouri on Sunday, Dec. 6, at 1:30 p.m. in Hawaii, or 5:30 p.m. in Mississippi.",
+      "source_ids": [
+        "band"
+      ],
+      "evidence": "Compared the two public dates, hometown roster and identical local-to-Central offset for December.",
+      "statistics": "Five students, one alumna, 85th anniversary, Dec. 6 at 1:30 p.m. Hawaii and 5:30 p.m. Central.",
+      "date_context": "Sunday, Dec. 6 and Monday, Dec. 7, 2026. Hawaii is four hours behind Mississippi in December.",
+      "locality": "Starkville and Maben, Mississippi, and Oahu, Hawaii",
+      "identities": "Famous Maroon Band performers and assistant director Craig Aarhus"
+    },
+    {
+      "id": "f2",
+      "statement": "Wilson Garton of Maben will play alongside two students from Starkville, Jack Aarhus and Lucy Jennings. The other student performers are Christopher Powell of Sandy Springs, Georgia, and Veronica Walker of Trussville, Alabama. Lori Burt, a 1987 Mississippi State graduate from Saginaw, Texas, rounds out the group.",
+      "source_ids": [
+        "band"
+      ],
+      "evidence": "Verified spelling, student versus graduate status, hometowns and graduation year against the roster.",
+      "statistics": "Six performers, one 1987 graduate.",
+      "date_context": "Sunday, Dec. 6 and Monday, Dec. 7, 2026. Hawaii is four hours behind Mississippi in December.",
+      "locality": "Starkville and Maben, Mississippi, and Oahu, Hawaii",
+      "identities": "Famous Maroon Band performers and assistant director Craig Aarhus"
+    },
+    {
+      "id": "f3",
+      "statement": "The six will join college musicians and alumni from around the country in the anniversary mass band. Craig Aarhus, Mississippi State\u2019s senior associate director of bands, will serve as an assistant director for the combined ensemble.",
+      "source_ids": [
+        "band"
+      ],
+      "evidence": "The university identifies the ensemble and Aarhus\u2019s leadership role separately from the six-person roster.",
+      "statistics": "Six Mississippi State performers.",
+      "date_context": "Sunday, Dec. 6 and Monday, Dec. 7, 2026. Hawaii is four hours behind Mississippi in December.",
+      "locality": "Starkville and Maben, Mississippi, and Oahu, Hawaii",
+      "identities": "Famous Maroon Band performers and assistant director Craig Aarhus"
+    },
+    {
+      "id": "f4",
+      "statement": "On Monday, Dec. 7, the musicians will take part in the Pearl Harbor Memorial Parade in Honolulu. Organizers list a 6 p.m. start on Kalakaua Avenue in Waikiki, which puts the start at 10 p.m. Central for Mississippi families following the event.",
+      "source_ids": [
+        "band",
+        "parade"
+      ],
+      "evidence": "Confirmed band participation with MSU and parade date, time and street with the organizer.",
+      "statistics": "Dec. 7, 6 p.m. Hawaii and 10 p.m. Central.",
+      "date_context": "Sunday, Dec. 6 and Monday, Dec. 7, 2026. Hawaii is four hours behind Mississippi in December.",
+      "locality": "Starkville and Maben, Mississippi, and Oahu, Hawaii",
+      "identities": "Famous Maroon Band performers and assistant director Craig Aarhus"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Five Mississippi State students and a Maroon Band graduate will perform in Hawaii for the 85th anniversary of the attack on Pearl Harbor. Their first appearance is a tribute to veterans on the dock of the USS Missouri on Sunday, Dec. 6, at 1:30 p.m. in Hawaii, or 5:30 p.m. in Mississippi.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Wilson Garton of Maben will play alongside two students from Starkville, Jack Aarhus and Lucy Jennings. The other student performers are Christopher Powell of Sandy Springs, Georgia, and Veronica Walker of Trussville, Alabama. Lori Burt, a 1987 Mississippi State graduate from Saginaw, Texas, rounds out the group.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The six will join college musicians and alumni from around the country in the anniversary mass band. Craig Aarhus, Mississippi State\u2019s senior associate director of bands, will serve as an assistant director for the combined ensemble.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "On Monday, Dec. 7, the musicians will take part in the Pearl Harbor Memorial Parade in Honolulu. Organizers list a 6 p.m. start on Kalakaua Avenue in Waikiki, which puts the start at 10 p.m. Central for Mississippi families following the event.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-state-musicians-pearl-harbor-anniversary-performances.png",
+    "sha256": "6fda76bea183979cf53ae453ae4d0223afa5598c26c10b5a98466279025cda29",
+    "alt_text": "The USS Missouri tribute is at 5:30 p.m. Central Dec. 6. The Honolulu parade is at 10 p.m. Central Dec. 7.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-02T15:25:24.113518+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Scheduled December 2, 2026 Pontotoc News morning editorial shift, authorized for reviewed public publication after authenticated preflight."
+  }
+}
