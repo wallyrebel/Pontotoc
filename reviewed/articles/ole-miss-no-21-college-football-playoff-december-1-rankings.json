@@ -1,0 +1,146 @@
+{
+  "title": "Ole Miss rises to No. 21 in the last CFP rankings before Selection Sunday",
+  "excerpt": "The 8\u20134 Rebels sit between Ohio State and Washington after their Egg Bowl win. The 12-team field will be announced Sunday at 11 a.m. Central.",
+  "locality": "Oxford, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:oxford:ole-miss:2026-12-01:cfp-penultimate-rankings"
+  ],
+  "sources": [
+    {
+      "id": "cfp-release",
+      "title": "Dec. 1 selection committee rankings and next release",
+      "url": "https://collegefootballplayoff.com/news/2026/12/1/rankings",
+      "publisher": "College Football Playoff",
+      "role": "event",
+      "verified_at": "2026-12-02T01:45:39.499796+00:00",
+      "verification_url": "https://collegefootballplayoff.com/news/2026/12/1/rankings",
+      "published_at": null
+    },
+    {
+      "id": "rebel-bowl",
+      "title": "Ole Miss on its Egg Bowl victory",
+      "url": "https://olemisssports.com/news/2026/11/28/football-vs-mississippi-state-fresh-off-the-field",
+      "publisher": "Ole Miss Athletics",
+      "role": "background",
+      "verified_at": "2026-12-02T01:45:39.499796+00:00",
+      "verification_url": "https://olemisssports.com/news/2026/11/28/football-vs-mississippi-state-fresh-off-the-field",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Ole Miss moved up one spot to No. 21 in the College Football Playoff rankings Tuesday after closing the regular season with a 41\u201317 Egg Bowl win. The Rebels are 8\u20134 heading into selection weekend. Ohio State is one spot ahead of them and Washington is one spot behind. All three finished with the same record.",
+      "source_ids": [
+        "cfp-release",
+        "rebel-bowl"
+      ],
+      "evidence": "Verified each position, record and change on the committee table and the final score in the university report.",
+      "statistics": "No. 21, previously No. 22. Score 41\u201317. Records 8\u20134.",
+      "date_context": "Dec. 1, 2026 rankings through Nov. 28, with selection scheduled Dec. 6.",
+      "locality": "Oxford, Mississippi",
+      "identities": "Ole Miss football and the College Football Playoff Selection Committee"
+    },
+    {
+      "id": "f2",
+      "statement": "Auburn and Kentucky joined the rankings at Nos. 23 and 24. Florida moved up one spot to No. 19. The seven teams from Florida through No. 25 Wisconsin all have 8\u20134 records. The highest-ranked four-loss team is another SEC school, Oklahoma, at No. 15.",
+      "source_ids": [
+        "cfp-release"
+      ],
+      "evidence": "Compared ranks and records in all 25 rows, including Oklahoma and the seven consecutive 8\u20134 teams.",
+      "statistics": "Nos. 19 through 25 are 8\u20134. Oklahoma is No. 15.",
+      "date_context": "Dec. 1, 2026 rankings through Nov. 28, with selection scheduled Dec. 6.",
+      "locality": "Oxford, Mississippi",
+      "identities": "Ole Miss football and the College Football Playoff Selection Committee"
+    },
+    {
+      "id": "f3",
+      "statement": "Friday\u2019s win in Oxford was the fourth straight Egg Bowl for Ole Miss, its longest winning streak in the series since 1983\u201386. The Rebels outscored Mississippi State 35\u20137 after halftime. Running back Joshua Dye scored twice on the ground, the first time he has run for two touchdowns in a game for Ole Miss.",
+      "source_ids": [
+        "rebel-bowl"
+      ],
+      "evidence": "Checked the series history, second-half scoring split and Dye\u2019s career high as a Rebel in the Ole Miss postgame report.",
+      "statistics": "Four consecutive wins. Second half 35\u20137. Two rushing touchdowns.",
+      "date_context": "Dec. 1, 2026 rankings through Nov. 28, with selection scheduled Dec. 6.",
+      "locality": "Oxford, Mississippi",
+      "identities": "Ole Miss football and the College Football Playoff Selection Committee"
+    },
+    {
+      "id": "f4",
+      "statement": "Georgia still leads the rankings, followed by unbeaten Utah, Texas and Notre Dame. The committee will meet again Dec. 4\u20136. ESPN and the ESPN app will carry the final rankings and the announcement of the 12-team field starting at 11 a.m. Central on Sunday, Dec. 6.",
+      "source_ids": [
+        "cfp-release"
+      ],
+      "evidence": "Read the top four, field size and scheduled noon Eastern announcement and converted to Central time.",
+      "statistics": "12-team field. Dec. 6, 11 a.m. Central.",
+      "date_context": "Dec. 1, 2026 rankings through Nov. 28, with selection scheduled Dec. 6.",
+      "locality": "Oxford, Mississippi",
+      "identities": "Ole Miss football and the College Football Playoff Selection Committee"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Ole Miss moved up one spot to No. 21 in the College Football Playoff rankings Tuesday after closing the regular season with a 41\u201317 Egg Bowl win. The Rebels are 8\u20134 heading into selection weekend. Ohio State is one spot ahead of them and Washington is one spot behind. All three finished with the same record.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Auburn and Kentucky joined the rankings at Nos. 23 and 24. Florida moved up one spot to No. 19. The seven teams from Florida through No. 25 Wisconsin all have 8\u20134 records. The highest-ranked four-loss team is another SEC school, Oklahoma, at No. 15.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Friday\u2019s win in Oxford was the fourth straight Egg Bowl for Ole Miss, its longest winning streak in the series since 1983\u201386. The Rebels outscored Mississippi State 35\u20137 after halftime. Running back Joshua Dye scored twice on the ground, the first time he has run for two touchdowns in a game for Ole Miss.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Georgia still leads the rankings, followed by unbeaten Utah, Texas and Notre Dame. The committee will meet again Dec. 4\u20136. ESPN and the ESPN app will carry the final rankings and the announcement of the 12-team field starting at 11 a.m. Central on Sunday, Dec. 6.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ole-miss-no-21-college-football-playoff-december-1-rankings.png",
+    "sha256": "1a26ae3a919e78d15c36de2f769b246e1e71f5451c6602eba65f9092140e7455",
+    "alt_text": "Ole Miss rises from No. 22 to No. 21 at 8\u20134. Selection Sunday begins Dec. 6 at 11 a.m. Central.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-02T01:45:39.499796+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f4"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 1 evening edition. Source and factual review for authenticated preflight and public publication."
+  }
+}
