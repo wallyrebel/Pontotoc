@@ -1,0 +1,192 @@
+{
+  "title": "Pontotoc hands Houston its first loss as South Pontotoc beats Oxford to reach 9\u20130",
+  "excerpt": "The Warriors held Houston to 36 after six games of 62 or more. South Pontotoc beat Oxford by 10 for its ninth consecutive win.",
+  "locality": "Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:warriors-houston-girls:2026-12-01:final",
+    "ms:pontotoc:south-pontotoc-oxford-girls:2026-12-01:final"
+  ],
+  "sources": [
+    {
+      "id": "pont-basketball-girls-game",
+      "title": "Houston at Pontotoc final",
+      "url": "https://www.maxpreps.com/ms/basketball/girls/game/houston-vs-pontotoc/12-1-2026/?c=fee3b8d0-68dc-4903-b78f-64c8a11ad251",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-02T01:54:21.784869+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/girls/game/houston-vs-pontotoc/12-1-2026/?c=fee3b8d0-68dc-4903-b78f-64c8a11ad251",
+      "published_at": null
+    },
+    {
+      "id": "south-basketball-girls-game",
+      "title": "Oxford at South Pontotoc final",
+      "url": "https://www.maxpreps.com/ms/basketball/girls/game/oxford-vs-south-pontotoc/12-1-2026/?c=ecca3ce7-f9ed-471a-b469-3c825d95c702",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-02T01:54:21.784869+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/girls/game/oxford-vs-south-pontotoc/12-1-2026/?c=ecca3ce7-f9ed-471a-b469-3c825d95c702",
+      "published_at": null
+    },
+    {
+      "id": "pont-basketball-girls",
+      "title": "Pontotoc results",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-02T01:54:21.784869+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "pont-basketball-girls-opp",
+      "title": "Houston results",
+      "url": "https://www.maxpreps.com/ms/houston/houston-hilltoppers/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-02T01:54:21.784869+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/houston/houston-hilltoppers/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "south-basketball-girls",
+      "title": "South Pontotoc results",
+      "url": "https://www.maxpreps.com/ms/pontotoc/south-pontotoc-cougars/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-02T01:54:21.784869+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/south-pontotoc-cougars/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "south-basketball-girls-opp",
+      "title": "Oxford results",
+      "url": "https://www.maxpreps.com/ms/oxford/oxford-chargers/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-02T01:54:21.784869+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/oxford/oxford-chargers/basketball/girls/schedule/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc held previously unbeaten Houston to 36 points Tuesday, handing the Hilltoppers a 50\u201336 loss. South Pontotoc protected an unbeaten record of its own with a 55\u201345 home win over Oxford. The Lady Cougars are 9\u20130. Pontotoc and Houston both finished the night 6\u20131.",
+      "source_ids": [
+        "pont-basketball-girls-game",
+        "south-basketball-girls-game",
+        "pont-basketball-girls-opp"
+      ],
+      "evidence": "Matched each final with the game sheet and both teams\u2019 schedules. Checked records on the final boards.",
+      "statistics": "50\u201336, 55\u201345, 9\u20130, 6\u20131.",
+      "date_context": "December 1, 2026, with November game context.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc, Houston, South Pontotoc and Oxford girls basketball"
+    },
+    {
+      "id": "f2",
+      "statement": "Houston had scored at least 62 in each of its six wins, including 69 against North Pontotoc. Its season low before Tuesday was a 62\u201345 win over New Hope. The Warriors held the Hilltoppers 26 points below that mark and earned their fourth straight win since a four-point loss to Decatur on Nov. 14.",
+      "source_ids": [
+        "pont-basketball-girls-game",
+        "pont-basketball-girls-opp",
+        "pont-basketball-girls"
+      ],
+      "evidence": "Compared all six prior Houston scorelines, calculated the difference and reviewed the Pontotoc streak.",
+      "statistics": "62 minus 36 equals 26. Four consecutive victories.",
+      "date_context": "December 1, 2026, with November game context.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc, Houston, South Pontotoc and Oxford girls basketball"
+    },
+    {
+      "id": "f3",
+      "statement": "South Pontotoc\u2019s last two games have been its closest of the season. Mooreville finished within nine, 60\u201351, on Nov. 24, and Oxford finished within 10 on Tuesday. Each of the Lady Cougars\u2019 first seven wins came by at least 20 points.",
+      "source_ids": [
+        "south-basketball-girls",
+        "south-basketball-girls-game"
+      ],
+      "evidence": "Checked margins in all nine posted results.",
+      "statistics": "Nine- and 10-point margins after seven wins by at least 20.",
+      "date_context": "December 1, 2026, with November game context.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc, Houston, South Pontotoc and Oxford girls basketball"
+    },
+    {
+      "id": "f4",
+      "statement": "Oxford fell to 7\u20132. Both losses came in the last three games. Jackson Prep beat the Lady Chargers 43\u201335 on Nov. 23 before Oxford scored 62 against Bayou Academy the next day. Tuesday was the first time since Nov. 19 that Oxford played on the road.",
+      "source_ids": [
+        "south-basketball-girls-opp",
+        "south-basketball-girls-game"
+      ],
+      "evidence": "Checked the Thanksgiving tournament results and away dates on Oxford\u2019s schedule.",
+      "statistics": "7\u20132. Nov. 19, 23 and 24.",
+      "date_context": "December 1, 2026, with November game context.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc, Houston, South Pontotoc and Oxford girls basketball"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc held previously unbeaten Houston to 36 points Tuesday, handing the Hilltoppers a 50\u201336 loss. South Pontotoc protected an unbeaten record of its own with a 55\u201345 home win over Oxford. The Lady Cougars are 9\u20130. Pontotoc and Houston both finished the night 6\u20131.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Houston had scored at least 62 in each of its six wins, including 69 against North Pontotoc. Its season low before Tuesday was a 62\u201345 win over New Hope. The Warriors held the Hilltoppers 26 points below that mark and earned their fourth straight win since a four-point loss to Decatur on Nov. 14.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "South Pontotoc\u2019s last two games have been its closest of the season. Mooreville finished within nine, 60\u201351, on Nov. 24, and Oxford finished within 10 on Tuesday. Each of the Lady Cougars\u2019 first seven wins came by at least 20 points.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Oxford fell to 7\u20132. Both losses came in the last three games. Jackson Prep beat the Lady Chargers 43\u201335 on Nov. 23 before Oxford scored 62 against Bayou Academy the next day. Tuesday was the first time since Nov. 19 that Oxford played on the road.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-girls-basketball-houston-oxford-december-finals.png",
+    "sha256": "7ac290a0d8f9baf6638e7326443de3e922c01f004b5710adec150f7ea96aacf7",
+    "alt_text": "Pontotoc beat Houston 50\u201336. South Pontotoc beat Oxford 55\u201345 to reach 9\u20130.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-02T01:54:21.784869+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 1 evening edition. Source and factual review for authenticated preflight and public publication."
+  }
+}
