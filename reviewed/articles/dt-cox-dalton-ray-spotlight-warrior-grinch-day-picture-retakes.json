@@ -1,0 +1,151 @@
+{
+  "title": "D.T. Cox honors Dalton Ray and sets Dec. 8 for school picture retakes",
+  "excerpt": "The Warrior Club named its November honoree, and Ms. Spicer\u2019s students used Grinch Day for a two-text reading lesson. Make-up pictures start at 8 a.m. Tuesday.",
+  "locality": "D.T. Cox Elementary School, Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:dt-cox:2026-11:warrior-club-dalton-ray",
+    "ms:pontotoc:dt-cox:2026-12-01:grinch-day-paired-reading",
+    "ms:pontotoc:dt-cox:2026-12-08:make-up-pictures"
+  ],
+  "sources": [
+    {
+      "id": "spotlight",
+      "title": "November Spotlight Warrior announcement",
+      "url": "https://dtc.pontotoc.school/apps/news/article/2260444?categoryId=17397",
+      "publisher": "D.T. Cox Elementary School",
+      "role": "event",
+      "verified_at": "2026-12-02T15:22:13.045921+00:00",
+      "verification_url": "https://dtc.pontotoc.school/apps/news/article/2260444?categoryId=17397",
+      "published_at": "2026-12-01T08:44:00-06:00"
+    },
+    {
+      "id": "grinch",
+      "title": "Ms. Spicer\u2019s Grinch Day reading activity",
+      "url": "https://dtc.pontotoc.school/apps/news/article/2260879?categoryId=17397",
+      "publisher": "D.T. Cox Elementary School",
+      "role": "event",
+      "verified_at": "2026-12-02T15:22:13.045921+00:00",
+      "verification_url": "https://dtc.pontotoc.school/apps/news/article/2260879?categoryId=17397",
+      "published_at": "2026-12-01T14:37:00-06:00"
+    },
+    {
+      "id": "pictures",
+      "title": "Dec. 8 make-up school pictures",
+      "url": "https://www.pontotoc.school/apps/events/2026/12/8/60794936/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-12-02T15:22:13.045921+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/8/60794936/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "dtc-office",
+      "title": "D.T. Cox Elementary School office",
+      "url": "https://dtc.pontotoc.school/",
+      "publisher": "D.T. Cox Elementary School",
+      "role": "background",
+      "verified_at": "2026-12-02T15:22:13.045921+00:00",
+      "verification_url": "https://dtc.pontotoc.school/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The Warrior Club at D.T. Cox Elementary School has named Dalton Ray its November Spotlight Warrior. In its Dec. 1 announcement, the Pontotoc school said the club chose Ray for representing three qualities it values in students \u2014 integrity, service and respect.",
+      "source_ids": [
+        "spotlight"
+      ],
+      "evidence": "Confirmed honoree, month and reasons with the school\u2019s announcement and dated news feed.",
+      "statistics": "November award, announced Dec. 1.",
+      "date_context": "December 1, 2026 school announcements and December 8, 2026 district calendar. Times are Central.",
+      "locality": "D.T. Cox Elementary School, Pontotoc, Mississippi",
+      "identities": "Dalton Ray, the D.T. Cox Warrior Club and Ms. Spicer\u2019s class"
+    },
+    {
+      "id": "f2",
+      "statement": "In the classroom, Ms. Spicer\u2019s students marked the district\u2019s Grinch Day with a reading activity. The class worked with two passages about the Grinch, then created Grinch selfies of their own, the school reported Tuesday.",
+      "source_ids": [
+        "grinch"
+      ],
+      "evidence": "The classroom report describes paired passages, the districtwide theme and the students\u2019 selfies.",
+      "statistics": "Two texts; Tuesday, Dec. 1.",
+      "date_context": "December 1, 2026 school announcements and December 8, 2026 district calendar. Times are Central.",
+      "locality": "D.T. Cox Elementary School, Pontotoc, Mississippi",
+      "identities": "Dalton Ray, the D.T. Cox Warrior Club and Ms. Spicer\u2019s class"
+    },
+    {
+      "id": "f3",
+      "statement": "Families have an early appointment on the school calendar next week. D.T. Cox make-up pictures are scheduled for Tuesday, Dec. 8, from 8 to 9 a.m. Families with questions about retakes can reach the school office at 662-489-2454.",
+      "source_ids": [
+        "pictures",
+        "dtc-office"
+      ],
+      "evidence": "Checked exact date and one-hour window against the event listing and number against the school office.",
+      "statistics": "Dec. 8, 8\u20139 a.m.; 662-489-2454.",
+      "date_context": "December 1, 2026 school announcements and December 8, 2026 district calendar. Times are Central.",
+      "locality": "D.T. Cox Elementary School, Pontotoc, Mississippi",
+      "identities": "Dalton Ray, the D.T. Cox Warrior Club and Ms. Spicer\u2019s class"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The Warrior Club at D.T. Cox Elementary School has named Dalton Ray its November Spotlight Warrior. In its Dec. 1 announcement, the Pontotoc school said the club chose Ray for representing three qualities it values in students \u2014 integrity, service and respect.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "In the classroom, Ms. Spicer\u2019s students marked the district\u2019s Grinch Day with a reading activity. The class worked with two passages about the Grinch, then created Grinch selfies of their own, the school reported Tuesday.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Families have an early appointment on the school calendar next week. D.T. Cox make-up pictures are scheduled for Tuesday, Dec. 8, from 8 to 9 a.m. Families with questions about retakes can reach the school office at 662-489-2454.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/dt-cox-dalton-ray-spotlight-warrior-grinch-day-picture-retakes.png",
+    "sha256": "5d739e157177be0d4e4c9baae5fe6e953d8272a30f5696a5566007a721194fe2",
+    "alt_text": "D.T. Cox recognized Dalton Ray as its November Spotlight Warrior. Make-up school pictures are Dec. 8 from 8 to 9 a.m.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-02T15:22:13.045921+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Scheduled December 2, 2026 Pontotoc News morning editorial shift, authorized for reviewed public publication after authenticated preflight."
+  }
+}
