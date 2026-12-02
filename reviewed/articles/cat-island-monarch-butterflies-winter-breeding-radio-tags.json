@@ -1,0 +1,155 @@
+{
+  "title": "On Cat Island, breeding monarchs give Mississippi researchers a winter mystery",
+  "excerpt": "A Mississippi State scientist is tagging coastal monarchs and plans round-the-clock monitoring to learn how long they stay.",
+  "locality": "Cat Island in the Mississippi Sound, Mississippi Gulf Coast",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:msu:2026-12-02:cat-island-monarch-breeding-winter-tracking-update"
+  ],
+  "sources": [
+    {
+      "id": "field",
+      "title": "Mississippi State report from Cat Island",
+      "url": "https://www.msstate.edu/newsroom/article/2026/12/msu-researcher-investigates-surprising-monarch-butterfly-migration",
+      "publisher": "Mississippi State University",
+      "role": "event",
+      "verified_at": "2026-12-02T22:01:48.388719+00:00",
+      "verification_url": "https://www.msstate.edu/newsroom/article/2026/12/msu-researcher-investigates-surprising-monarch-butterfly-migration",
+      "published_at": null
+    },
+    {
+      "id": "permit",
+      "title": "Marine Resources permits for Cat Island tagging",
+      "url": "https://dmr.ms.gov/special-permits/",
+      "publisher": "Mississippi Department of Marine Resources",
+      "role": "background",
+      "verified_at": "2026-12-02T22:01:48.388719+00:00",
+      "verification_url": "https://dmr.ms.gov/special-permits/",
+      "published_at": null
+    },
+    {
+      "id": "chapter",
+      "title": "Coastal Chapter monarch monitoring project",
+      "url": "https://masternaturalist.extension.msstate.edu/node/346",
+      "publisher": "Mississippi State University Extension",
+      "role": "background",
+      "verified_at": "2026-12-02T22:01:48.388719+00:00",
+      "verification_url": "https://masternaturalist.extension.msstate.edu/node/346",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "On Cat Island off the Mississippi coast, researcher Holley Muraco has observed monarch butterflies breeding during the season when eastern monarchs usually head to Mexico. She is testing whether conditions on Mississippi\u2019s barrier islands allow some butterflies to stay through the winter. How long individual monarchs remain is still an open question.",
+      "source_ids": [
+        "field"
+      ],
+      "evidence": "Muraco describes breeding observations and explicitly frames winter residency as a research question.",
+      "statistics": "None asserted.",
+      "date_context": "Research update Dec. 2, 2026. Receiver boxes planned for 2027.",
+      "locality": "Cat Island in the Mississippi Sound, Mississippi Gulf Coast",
+      "identities": "Holley Muraco and Mississippi State\u2019s coastal monarch project"
+    },
+    {
+      "id": "f2",
+      "statement": "One clue grows in the island\u2019s sandy marshes. Groundsel trees provide nectar for monarchs on the way south, and the butterflies can roost in their branches. Muraco, a Mississippi State animal and dairy sciences assistant professor based at the Coastal Research and Extension Center, has been examining butterflies on Cat Island during October and November.",
+      "source_ids": [
+        "field"
+      ],
+      "evidence": "Checked the habitat, the two functions of the shrub, the field months and the researcher\u2019s affiliation against her account.",
+      "statistics": "October and November.",
+      "date_context": "Research update Dec. 2, 2026. Receiver boxes planned for 2027.",
+      "locality": "Cat Island in the Mississippi Sound, Mississippi Gulf Coast",
+      "identities": "Holley Muraco and Mississippi State\u2019s coastal monarch project"
+    },
+    {
+      "id": "f3",
+      "statement": "Muraco checks the butterflies\u2019 wingspans and condition. The largest, healthiest-looking individuals can carry small Bluetooth transmitters. A nearby smartphone can pick up a tag signal, giving researchers a location for that butterfly. For 2027, she plans to add receivers on Cat Island so detections there can continue around the clock.",
+      "source_ids": [
+        "field"
+      ],
+      "evidence": "Reviewed the field assessment, selection for telemetry and planned fixed receivers. The study concerns individual detections, not a population estimate.",
+      "statistics": "Receivers planned for 2027.",
+      "date_context": "Research update Dec. 2, 2026. Receiver boxes planned for 2027.",
+      "locality": "Cat Island in the Mississippi Sound, Mississippi Gulf Coast",
+      "identities": "Holley Muraco and Mississippi State\u2019s coastal monarch project"
+    },
+    {
+      "id": "f4",
+      "statement": "The state Department of Marine Resources lists a 2025 permit for Mississippi State to collect and tag monarchs on state-owned parts of Cat Island. On the mainland, the Mississippi Master Naturalist Coastal Chapter in Biloxi supports Muraco\u2019s research by tracking caterpillars and adult butterflies and maintaining habitat. Its Extension project page has training information for Master Naturalists interested in joining that work.",
+      "source_ids": [
+        "permit",
+        "chapter"
+      ],
+      "evidence": "Verified the project and location in 2025 permit SRP-051-25 and the stated monitoring and volunteer training in the Extension project.",
+      "statistics": "2025 state permit.",
+      "date_context": "Research update Dec. 2, 2026. Receiver boxes planned for 2027.",
+      "locality": "Cat Island in the Mississippi Sound, Mississippi Gulf Coast",
+      "identities": "Holley Muraco and Mississippi State\u2019s coastal monarch project"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "On Cat Island off the Mississippi coast, researcher Holley Muraco has observed monarch butterflies breeding during the season when eastern monarchs usually head to Mexico. She is testing whether conditions on Mississippi\u2019s barrier islands allow some butterflies to stay through the winter. How long individual monarchs remain is still an open question.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "One clue grows in the island\u2019s sandy marshes. Groundsel trees provide nectar for monarchs on the way south, and the butterflies can roost in their branches. Muraco, a Mississippi State animal and dairy sciences assistant professor based at the Coastal Research and Extension Center, has been examining butterflies on Cat Island during October and November.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Muraco checks the butterflies\u2019 wingspans and condition. The largest, healthiest-looking individuals can carry small Bluetooth transmitters. A nearby smartphone can pick up a tag signal, giving researchers a location for that butterfly. For 2027, she plans to add receivers on Cat Island so detections there can continue around the clock.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The state Department of Marine Resources lists a 2025 permit for Mississippi State to collect and tag monarchs on state-owned parts of Cat Island. On the mainland, the Mississippi Master Naturalist Coastal Chapter in Biloxi supports Muraco\u2019s research by tracking caterpillars and adult butterflies and maintaining habitat. Its Extension project page has training information for Master Naturalists interested in joining that work.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/cat-island-monarch-butterflies-winter-breeding-radio-tags.png",
+    "sha256": "c2b86bdc7b26e7983cfef149f12bdb8119e86a24536053982622eb142cc9aa36",
+    "alt_text": "Researchers use Bluetooth tags to track Cat Island monarchs and plan fixed island receivers for 2027.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-02T22:01:48.388719+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Dec. 2 Pontotoc News afternoon edition, after source, image and authenticated preflight review."
+  }
+}
