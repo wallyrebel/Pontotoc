@@ -1,0 +1,169 @@
+{
+  "title": "Mississippi Senate passes amended bill for a 2027 Supreme Court special election",
+  "excerpt": "The proposed vote is for one seat in the Second District. Pontotoc is in the Third District under the separate House map proposal.",
+  "locality": "Mississippi Supreme Court districts, including the Third District containing Pontotoc County",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:legislature:2026-12-02:sb2001-senate-floor-passage-amendment-one"
+  ],
+  "sources": [
+    {
+      "id": "floor",
+      "title": "Dec. 2 Senate floor actions",
+      "url": "https://billstatus.lbo.ms.gov/sessions/20262E/daily-actions?date=2026-12-02",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2026-12-02T22:01:48.388719+00:00",
+      "verification_url": "https://billstatus.lbo.ms.gov/sessions/20262E/daily-actions?date=2026-12-02",
+      "published_at": null
+    },
+    {
+      "id": "amend",
+      "title": "Adopted Senate Amendment No. 1",
+      "url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYyRS9odG1sL3NhbS9TQjIwMDFfU19BbWVuZF8wMS5odG0",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2026-12-02T22:01:48.388719+00:00",
+      "verification_url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYyRS9odG1sL3NhbS9TQjIwMDFfU19BbWVuZF8wMS5odG0",
+      "published_at": null
+    },
+    {
+      "id": "original",
+      "title": "Senate Bill 2001 as introduced",
+      "url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYyRS9odG1sL1NCLzIwMDEtMjA5OS9TQjIwMDFJTi5odG0",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-02T22:01:48.388719+00:00",
+      "verification_url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYyRS9odG1sL1NCLzIwMDEtMjA5OS9TQjIwMDFJTi5odG0",
+      "published_at": null
+    },
+    {
+      "id": "house",
+      "title": "House district map bill and status",
+      "url": "https://billstatus.lbo.ms.gov/sessions/20262E/measures/HB/1",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-02T22:01:48.388719+00:00",
+      "verification_url": "https://billstatus.lbo.ms.gov/sessions/20262E/measures/HB/1",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The Mississippi Senate voted Wednesday to hold a special election on Nov. 2, 2027, for one seat on the state Supreme Court. Senators amended Senate Bill 2001 before passing it. The proposed election is for Position 1 in the Second District. Under the separate map pending in the House, Pontotoc County would stay in the Third District, outside the area voting for that seat.",
+      "source_ids": [
+        "floor",
+        "amend",
+        "original",
+        "house"
+      ],
+      "evidence": "The Dec. 2 daily record lists amendment and passage. The introduced bill specifies the first Tuesday of November 2027, which falls on Nov. 2. HB 1 keeps Pontotoc in District 3.",
+      "statistics": "Nov. 2, 2027. District 2, Position 1. Pontotoc in District 3.",
+      "date_context": "Dec. 2, 2026 special session. Proposed election and filing dates are in 2027.",
+      "locality": "Mississippi Supreme Court districts, including the Third District containing Pontotoc County",
+      "identities": "Mississippi Senate, Sen. Wiggins and candidates for Second District Position 1"
+    },
+    {
+      "id": "f2",
+      "statement": "The candidate filing window survived the amendment. Candidates could begin filing on Jan. 1, 2027, and would have until 5 p.m. Jan. 29. The rest of the process for running for the seat would follow the usual rules for state Supreme Court candidates.",
+      "source_ids": [
+        "original",
+        "amend"
+      ],
+      "evidence": "Compared the operative filing provision with the two changes in the adopted amendment. Neither changed a date or time.",
+      "statistics": "Jan. 1 and 5 p.m. Jan. 29, 2027.",
+      "date_context": "Dec. 2, 2026 special session. Proposed election and filing dates are in 2027.",
+      "locality": "Mississippi Supreme Court districts, including the Third District containing Pontotoc County",
+      "identities": "Mississippi Senate, Sen. Wiggins and candidates for Second District Position 1"
+    },
+    {
+      "id": "f3",
+      "statement": "The amendment, offered by Sen. Wiggins, made two changes. It removed a clause that would have given the filing instruction precedence over any contrary law. It also changed the state code section cited for the elected justice\u2019s term from 23-15-993 to 23-15-991.",
+      "source_ids": [
+        "amend",
+        "original"
+      ],
+      "evidence": "Checked both strike-and-insert instructions against lines 8\u20139 and 16 of the introduced bill.",
+      "statistics": "Sections 23-15-993 and 23-15-991.",
+      "date_context": "Dec. 2, 2026 special session. Proposed election and filing dates are in 2027.",
+      "locality": "Mississippi Supreme Court districts, including the Third District containing Pontotoc County",
+      "identities": "Mississippi Senate, Sen. Wiggins and candidates for Second District Position 1"
+    },
+    {
+      "id": "f4",
+      "statement": "Wednesday afternoon\u2019s legislative record showed the two measures at different stages. The House Judiciary B Committee had recommended the map bill for passage. The Senate election bill had cleared its chamber, with no House passage recorded in the afternoon report.",
+      "source_ids": [
+        "floor",
+        "house"
+      ],
+      "evidence": "The Dec. 2 journal of daily actions lists the House committee recommendation for HB 1 and Senate passage as amended for SB 2001.",
+      "statistics": "House Bill 1 and Senate Bill 2001.",
+      "date_context": "Dec. 2, 2026 special session. Proposed election and filing dates are in 2027.",
+      "locality": "Mississippi Supreme Court districts, including the Third District containing Pontotoc County",
+      "identities": "Mississippi Senate, Sen. Wiggins and candidates for Second District Position 1"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The Mississippi Senate voted Wednesday to hold a special election on Nov. 2, 2027, for one seat on the state Supreme Court. Senators amended Senate Bill 2001 before passing it. The proposed election is for Position 1 in the Second District. Under the separate map pending in the House, Pontotoc County would stay in the Third District, outside the area voting for that seat.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The candidate filing window survived the amendment. Candidates could begin filing on Jan. 1, 2027, and would have until 5 p.m. Jan. 29. The rest of the process for running for the seat would follow the usual rules for state Supreme Court candidates.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The amendment, offered by Sen. Wiggins, made two changes. It removed a clause that would have given the filing instruction precedence over any contrary law. It also changed the state code section cited for the elected justice\u2019s term from 23-15-993 to 23-15-991.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Wednesday afternoon\u2019s legislative record showed the two measures at different stages. The House Judiciary B Committee had recommended the map bill for passage. The Senate election bill had cleared its chamber, with no House passage recorded in the afternoon report.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-senate-passes-supreme-court-special-election-bill.png",
+    "sha256": "8a57d5a589aa9e05ea8085933cd9d7615acf3bbfac2d473765781179e57000e6",
+    "alt_text": "Senate-passed proposal for District 2, Position 1. Filing would run Jan. 1\u201329, with an election Nov. 2, 2027.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-02T22:01:48.388719+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Dec. 2 Pontotoc News afternoon edition, after source, image and authenticated preflight review."
+  }
+}
