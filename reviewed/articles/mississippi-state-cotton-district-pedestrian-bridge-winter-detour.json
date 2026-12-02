@@ -1,0 +1,139 @@
+{
+  "title": "Mississippi State sets Highway 12 crossing detour for Cotton District pedestrians",
+  "excerpt": "The University Drive footbridge closes Dec. 14 through Jan. 7. The university directs walkers to the crosswalks at Russell Street and Stone Boulevard.",
+  "locality": "Mississippi State University and the Cotton District in Starkville, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:starkville:university-drive-pedestrian-bridge:2026-12-14:hotel-construction-closure"
+  ],
+  "sources": [
+    {
+      "id": "bridge",
+      "title": "University Drive bridge closure and designated crossing",
+      "url": "https://www.msstate.edu/newsroom/article/2026/12/university-drive-pedestrian-bridge-temporarily-closing-dec-14",
+      "publisher": "Mississippi State University",
+      "role": "event",
+      "verified_at": "2026-12-02T15:25:24.113518+00:00",
+      "verification_url": "https://www.msstate.edu/newsroom/article/2026/12/university-drive-pedestrian-bridge-temporarily-closing-dec-14",
+      "published_at": "2026-12-01T09:50:07-06:00"
+    },
+    {
+      "id": "msu-fall",
+      "title": "Fall commencement dates",
+      "url": "https://www.registrar.msstate.edu/calendars/academic-calendar/2026/fall",
+      "publisher": "Mississippi State University Office of the Registrar",
+      "role": "background",
+      "verified_at": "2026-12-02T15:25:24.113518+00:00",
+      "verification_url": "https://www.registrar.msstate.edu/calendars/academic-calendar/2026/fall",
+      "published_at": null
+    },
+    {
+      "id": "msu-winter",
+      "title": "Winter Session class dates",
+      "url": "https://www.registrar.msstate.edu/calendars/academic-calendar/2026/winter-session",
+      "publisher": "Mississippi State University Office of the Registrar",
+      "role": "background",
+      "verified_at": "2026-12-02T15:25:24.113518+00:00",
+      "verification_url": "https://www.registrar.msstate.edu/calendars/academic-calendar/2026/winter-session",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "People walking between Mississippi State\u2019s campus and the Cotton District will need a different crossing starting Monday, Dec. 14. The university says the University Drive pedestrian bridge will close through Jan. 7 during construction of Hotel Madelon.",
+      "source_ids": [
+        "bridge"
+      ],
+      "evidence": "Checked bridge, endpoints, construction project and inclusive closure dates against Facilities notice.",
+      "statistics": "Dec. 14 through Jan. 7.",
+      "date_context": "Dec. 14, 2026, through Jan. 7, 2027. Fall and winter dates apply to the Starkville campus.",
+      "locality": "Mississippi State University and the Cotton District in Starkville, Mississippi",
+      "identities": "Mississippi State University Facilities Management and Office of the Registrar"
+    },
+    {
+      "id": "f2",
+      "statement": "The university directs pedestrians to the designated crosswalks at the intersection of Russell Street and Stone Boulevard to cross Highway 12. Walkers approaching the construction area should follow posted signs. Questions about access can go to the university\u2019s Facilities Management Service Desk at 662-325-2005.",
+      "source_ids": [
+        "bridge"
+      ],
+      "evidence": "Verified both road names, crossing instructions and service desk number against the original public notice.",
+      "statistics": "Highway 12; 662-325-2005.",
+      "date_context": "Dec. 14, 2026, through Jan. 7, 2027. Fall and winter dates apply to the Starkville campus.",
+      "locality": "Mississippi State University and the Cotton District in Starkville, Mississippi",
+      "identities": "Mississippi State University Facilities Management and Office of the Registrar"
+    },
+    {
+      "id": "f3",
+      "statement": "For families traveling to Starkville for graduation, the Dec. 11 commencement ceremonies at Humphrey Coliseum come before the scheduled closure. For anyone walking that route during Winter Session, the detour covers the full run of classes, from Dec. 15 through Jan. 7.",
+      "source_ids": [
+        "bridge",
+        "msu-fall",
+        "msu-winter"
+      ],
+      "evidence": "Compared the closure interval with the registrar\u2019s commencement and winter teaching dates.",
+      "statistics": "Dec. 11, Dec. 15 and Jan. 7.",
+      "date_context": "Dec. 14, 2026, through Jan. 7, 2027. Fall and winter dates apply to the Starkville campus.",
+      "locality": "Mississippi State University and the Cotton District in Starkville, Mississippi",
+      "identities": "Mississippi State University Facilities Management and Office of the Registrar"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "People walking between Mississippi State\u2019s campus and the Cotton District will need a different crossing starting Monday, Dec. 14. The university says the University Drive pedestrian bridge will close through Jan. 7 during construction of Hotel Madelon.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The university directs pedestrians to the designated crosswalks at the intersection of Russell Street and Stone Boulevard to cross Highway 12. Walkers approaching the construction area should follow posted signs. Questions about access can go to the university\u2019s Facilities Management Service Desk at 662-325-2005.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For families traveling to Starkville for graduation, the Dec. 11 commencement ceremonies at Humphrey Coliseum come before the scheduled closure. For anyone walking that route during Winter Session, the detour covers the full run of classes, from Dec. 15 through Jan. 7.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-state-cotton-district-pedestrian-bridge-winter-detour.png",
+    "sha256": "12d4d0f8d7575e560a1a399ceb25cd5e137404b84f7224c7194f8f00144074ff",
+    "alt_text": "Use the designated crosswalks at Russell Street and Stone Boulevard during the University Drive bridge closure, Dec. 14 through Jan. 7.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-02T15:25:24.113518+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Scheduled December 2, 2026 Pontotoc News morning editorial shift, authorized for reviewed public publication after authenticated preflight."
+  }
+}
