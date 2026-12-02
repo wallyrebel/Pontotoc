@@ -1,0 +1,134 @@
+{
+  "title": "Pontotoc station recorded 3.85 inches of November rain, most of it in the final eight days",
+  "excerpt": "The experiment station measured rain on seven days. A 0.65-inch reading on Nov. 29 helped bring the last eight days\u2019 total to 2.74 inches.",
+  "locality": "Pontotoc Experiment Station, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:experiment-station:2026-11:monthly-weather-observations"
+  ],
+  "sources": [
+    {
+      "id": "stationreport",
+      "title": "Build the Pontotoc Experiment Station report for Nov. 1\u201330",
+      "url": "https://deltaweather.extension.msstate.edu/weather-station-result/DREC-2023",
+      "publisher": "Mississippi State University Extension, Delta Agricultural Weather Center",
+      "role": "event",
+      "verified_at": "2026-12-02T15:19:57.953715+00:00",
+      "verification_url": "https://deltaweather.extension.msstate.edu/weather-station-result/DREC-2023",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The Pontotoc Experiment Station recorded 3.85 inches of rain in November. Seven of the month\u2019s 30 daily readings showed measurable rain. Three dates in the final eight days accounted for 2.74 inches, or about 71% of the monthly total, according to Mississippi State University Extension\u2019s station records.",
+      "source_ids": [
+        "stationreport"
+      ],
+      "evidence": "Checked all 30 daily precipitation rows, summed the seven nonzero entries and reconciled the result to the official total.",
+      "statistics": "3.85 inches, seven days, 2.74 inches, 2.74 divided by 3.85 is 71.2%.",
+      "date_context": "November 1 through November 30, 2026, inclusive.",
+      "locality": "Pontotoc Experiment Station, Mississippi",
+      "identities": "Mississippi State University Extension and the Delta Agricultural Weather Center"
+    },
+    {
+      "id": "f2",
+      "statement": "The month opened with 0.80 inch on Nov. 1. After a small reading on Nov. 11, the gauge went 11 straight days without measurable rain. It picked up 0.24 inch on Nov. 23, 1.85 inches on Nov. 25 and another 0.65 inch on Sunday, Nov. 29. The Nov. 25 reading alone accounted for nearly half of the month\u2019s rain.",
+      "source_ids": [
+        "stationreport"
+      ],
+      "evidence": "Read dates and daily amounts individually, including consecutive zeros from Nov. 12 through Nov. 22.",
+      "statistics": "0.80, 0.24, 1.85 and 0.65 inches. 1.85 divided by 3.85 is 48.1%.",
+      "date_context": "November 1 through November 30, 2026, inclusive.",
+      "locality": "Pontotoc Experiment Station, Mississippi",
+      "identities": "Mississippi State University Extension and the Delta Agricultural Weather Center"
+    },
+    {
+      "id": "f3",
+      "statement": "Temperatures at the station topped out at 77 degrees on Nov. 5 and again on Nov. 21. The lowest reading was 30 degrees on both Nov. 14 and 15. Thanksgiving Day, Nov. 26, had the lowest daytime high of the month at 40 degrees.",
+      "source_ids": [
+        "stationreport"
+      ],
+      "evidence": "Checked maximum and minimum columns across all 30 rows, including ties and the Nov. 26 high.",
+      "statistics": "77, 30 and 40 degrees Fahrenheit.",
+      "date_context": "November 1 through November 30, 2026, inclusive.",
+      "locality": "Pontotoc Experiment Station, Mississippi",
+      "identities": "Mississippi State University Extension and the Delta Agricultural Weather Center"
+    },
+    {
+      "id": "f4",
+      "statement": "The figures describe conditions at the experiment station. To see the daily measurements, open the Extension report below, choose Daily and Custom, and enter Nov. 1 through Nov. 30, 2026. The record date, maximum and minimum air temperature, and precipitation fields reproduce the figures used here.",
+      "source_ids": [
+        "stationreport"
+      ],
+      "evidence": "Submitted the station\u2019s custom form for the specified inclusive dates with DATE, ATMAX, ATMIN and PRECIP fields and reviewed the returned table.",
+      "statistics": "30 station observations.",
+      "date_context": "November 1 through November 30, 2026, inclusive.",
+      "locality": "Pontotoc Experiment Station, Mississippi",
+      "identities": "Mississippi State University Extension and the Delta Agricultural Weather Center"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The Pontotoc Experiment Station recorded 3.85 inches of rain in November. Seven of the month\u2019s 30 daily readings showed measurable rain. Three dates in the final eight days accounted for 2.74 inches, or about 71% of the monthly total, according to Mississippi State University Extension\u2019s station records.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The month opened with 0.80 inch on Nov. 1. After a small reading on Nov. 11, the gauge went 11 straight days without measurable rain. It picked up 0.24 inch on Nov. 23, 1.85 inches on Nov. 25 and another 0.65 inch on Sunday, Nov. 29. The Nov. 25 reading alone accounted for nearly half of the month\u2019s rain.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Temperatures at the station topped out at 77 degrees on Nov. 5 and again on Nov. 21. The lowest reading was 30 degrees on both Nov. 14 and 15. Thanksgiving Day, Nov. 26, had the lowest daytime high of the month at 40 degrees.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The figures describe conditions at the experiment station. To see the daily measurements, open the Extension report below, choose Daily and Custom, and enter Nov. 1 through Nov. 30, 2026. The record date, maximum and minimum air temperature, and precipitation fields reproduce the figures used here.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-experiment-station-november-rainfall-seven-wet-days.png",
+    "sha256": "aa04643f9d6acd68f6c7d5fab38e63782dcd9510394b16621e7664f93b0dac97",
+    "alt_text": "November rainfall at the Pontotoc Experiment Station totaled 3.85 inches, with 2.74 inches falling from Nov. 23 to 30.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-02T15:19:57.953715+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Scheduled December 2, 2026 Pontotoc News morning editorial shift, authorized for reviewed public publication after authenticated preflight."
+  }
+}
