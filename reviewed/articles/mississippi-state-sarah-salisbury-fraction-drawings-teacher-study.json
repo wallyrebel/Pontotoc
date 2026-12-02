@@ -1,0 +1,147 @@
+{
+  "title": "Mississippi State study of how future teachers draw fractions wins regional award",
+  "excerpt": "Sarah Salisbury tested whether teachers in training could match a fraction drawing to a distance, an area or a group of objects.",
+  "locality": "Mississippi State University in Starkville, with award presented in Huntsville, Alabama",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:msu:2026-12-02:sarah-salisbury-fraction-representation-dissertation-award"
+  ],
+  "sources": [
+    {
+      "id": "award",
+      "title": "Mississippi State\u2019s award announcement",
+      "url": "https://www.msstate.edu/newsroom/article/2026/12/msus-salisbury-earns-regional-award-math-education-doctoral-research",
+      "publisher": "Mississippi State University",
+      "role": "event",
+      "verified_at": "2026-12-02T22:01:48.388719+00:00",
+      "verification_url": "https://www.msstate.edu/newsroom/article/2026/12/msus-salisbury-earns-regional-award-math-education-doctoral-research",
+      "published_at": null
+    },
+    {
+      "id": "study",
+      "title": "Salisbury\u2019s original doctoral dissertation",
+      "url": "https://scholarsjunction.msstate.edu/td/7118/",
+      "publisher": "Mississippi State University Scholars Junction",
+      "role": "background",
+      "verified_at": "2026-12-02T22:01:48.388719+00:00",
+      "verification_url": "https://scholarsjunction.msstate.edu/td/7118/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "A pizza, a walk and a plate of cookies can all illustrate fractions, but the pictures a teacher draws for them do different jobs. Mississippi State researcher Sarah Salisbury studied whether future elementary teachers could choose and draw the right kind of picture for each problem. The work earned the 2026 Herbert M. Handley Outstanding Dissertation/Thesis Award from the Mid-South Educational Research Association.",
+      "source_ids": [
+        "award",
+        "study"
+      ],
+      "evidence": "The award announcement gives the examples and award name; the original research distinguishes the choice and construction of drawings.",
+      "statistics": "2026 award.",
+      "date_context": "Award announced Dec. 2, 2026; doctorate completed in August 2026.",
+      "locality": "Mississippi State University in Starkville, with award presented in Huntsville, Alabama",
+      "identities": "Sarah Salisbury, Rebecca Robichaux-Davis and the Mid-South Educational Research Association"
+    },
+    {
+      "id": "f2",
+      "statement": "Salisbury studied college students in a senior-level elementary math methods course. At the beginning and end of the course, the prospective teachers took a test that asked them to compare fractions using drawings. One group received instruction specifically on fraction comparisons and practiced different activities from the comparison group.",
+      "source_ids": [
+        "study"
+      ],
+      "evidence": "Checked the population, pretest and posttest, activity assignment and comparison group in the dissertation abstract.",
+      "statistics": "Two testing times.",
+      "date_context": "Award announced Dec. 2, 2026; doctorate completed in August 2026.",
+      "locality": "Mississippi State University in Starkville, with award presented in Huntsville, Alabama",
+      "identities": "Sarah Salisbury, Rebecca Robichaux-Davis and the Mid-South Educational Research Association"
+    },
+    {
+      "id": "f3",
+      "statement": "The study found that the focused lessons improved the teachers\u2019 ability to draw accurate comparisons for three kinds of problems. An area drawing can show how much of a pizza is left. A line can show how far someone walked. A set of objects can show how many cookies have been shared. Salisbury\u2019s recommendations include practicing how to draw equal parts and keeping the size of the whole consistent when comparing fractions.",
+      "source_ids": [
+        "study",
+        "award"
+      ],
+      "evidence": "Checked the reported results and implications for area, length and set models. Classroom examples illustrate the distinctions studied.",
+      "statistics": "Three contexts.",
+      "date_context": "Award announced Dec. 2, 2026; doctorate completed in August 2026.",
+      "locality": "Mississippi State University in Starkville, with award presented in Huntsville, Alabama",
+      "identities": "Sarah Salisbury, Rebecca Robichaux-Davis and the Mid-South Educational Research Association"
+    },
+    {
+      "id": "f4",
+      "statement": "Salisbury completed her doctorate in curriculum and instruction in August and is an assistant professor of elementary mathematics education at Mississippi State. She received the award at the association\u2019s conference in Huntsville, Alabama. It honors Herbert Handley, a former education professor at Mississippi State.",
+      "source_ids": [
+        "award"
+      ],
+      "evidence": "Verified the degree date, current appointment, award location and namesake in the university report.",
+      "statistics": "August 2026.",
+      "date_context": "Award announced Dec. 2, 2026; doctorate completed in August 2026.",
+      "locality": "Mississippi State University in Starkville, with award presented in Huntsville, Alabama",
+      "identities": "Sarah Salisbury, Rebecca Robichaux-Davis and the Mid-South Educational Research Association"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "A pizza, a walk and a plate of cookies can all illustrate fractions, but the pictures a teacher draws for them do different jobs. Mississippi State researcher Sarah Salisbury studied whether future elementary teachers could choose and draw the right kind of picture for each problem. The work earned the 2026 Herbert M. Handley Outstanding Dissertation/Thesis Award from the Mid-South Educational Research Association.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Salisbury studied college students in a senior-level elementary math methods course. At the beginning and end of the course, the prospective teachers took a test that asked them to compare fractions using drawings. One group received instruction specifically on fraction comparisons and practiced different activities from the comparison group.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The study found that the focused lessons improved the teachers\u2019 ability to draw accurate comparisons for three kinds of problems. An area drawing can show how much of a pizza is left. A line can show how far someone walked. A set of objects can show how many cookies have been shared. Salisbury\u2019s recommendations include practicing how to draw equal parts and keeping the size of the whole consistent when comparing fractions.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Salisbury completed her doctorate in curriculum and instruction in August and is an assistant professor of elementary mathematics education at Mississippi State. She received the award at the association\u2019s conference in Huntsville, Alabama. It honors Herbert Handley, a former education professor at Mississippi State.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-state-sarah-salisbury-fraction-drawings-teacher-study.png",
+    "sha256": "1dcdfe3b1d19c3eacace2afb074a543f9606f6497e677b9d65637fec86aca063",
+    "alt_text": "Area, length and sets give teachers three ways to represent fractions, illustrated by pizza, a walk and shared cookies.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-02T22:01:48.388719+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Dec. 2 Pontotoc News afternoon edition, after source, image and authenticated preflight review."
+  }
+}
