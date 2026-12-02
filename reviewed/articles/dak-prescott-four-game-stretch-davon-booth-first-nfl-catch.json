@@ -1,0 +1,181 @@
+{
+  "title": "Dak Prescott tops 1,200 yards in four games as Davon Booth makes his first NFL catch",
+  "excerpt": "The former Mississippi State quarterback threw 13 touchdowns in four games. Booth caught a fourth-quarter pass one day after the Colts elevated him from the practice squad.",
+  "locality": "Starkville, Mississippi, with games in Dallas and Indianapolis",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:starkville:mississippi-state:2026-12-01:nfl-week-12-alumni"
+  ],
+  "sources": [
+    {
+      "id": "msu-nfl",
+      "title": "Mississippi State\u2019s Dec. 1 report on its NFL alumni",
+      "url": "https://hailstate.com/news/2026/12/1/football-statetosundays-week-12-update",
+      "publisher": "Mississippi State Athletics",
+      "role": "event",
+      "verified_at": "2026-12-02T01:45:39.499619+00:00",
+      "verification_url": "https://hailstate.com/news/2026/12/1/football-statetosundays-week-12-update",
+      "published_at": null
+    },
+    {
+      "id": "dak-games",
+      "title": "Prescott\u2019s game-by-game passing and rushing totals",
+      "url": "https://www.dallascowboys.com/team/players-roster/dak-prescott/logs/",
+      "publisher": "Dallas Cowboys",
+      "role": "background",
+      "verified_at": "2026-12-02T01:45:39.499619+00:00",
+      "verification_url": "https://www.dallascowboys.com/team/players-roster/dak-prescott/logs/",
+      "published_at": null
+    },
+    {
+      "id": "eagles-dal",
+      "title": "Thanksgiving game statistics",
+      "url": "https://www.philadelphiaeagles.com/game-day/2026/reg-week12/eagles-at-cowboys/",
+      "publisher": "Philadelphia Eagles",
+      "role": "background",
+      "verified_at": "2026-12-02T01:45:39.499619+00:00",
+      "verification_url": "https://www.philadelphiaeagles.com/game-day/2026/reg-week12/eagles-at-cowboys/",
+      "published_at": null
+    },
+    {
+      "id": "colts-log",
+      "title": "Indianapolis roster transactions",
+      "url": "https://www.colts.com/team/transactions/",
+      "publisher": "Indianapolis Colts",
+      "role": "background",
+      "verified_at": "2026-12-02T01:45:39.499619+00:00",
+      "verification_url": "https://www.colts.com/team/transactions/",
+      "published_at": null
+    },
+    {
+      "id": "giants-book",
+      "title": "Giants\u2013Colts official game book, fourth-quarter play-by-play",
+      "url": "https://static.www.nfl.com/image/upload/v1796028531/gamecenter/abdfccbb-4feb-11f1-abca-2c54536568a9.pdf",
+      "publisher": "National Football League",
+      "role": "background",
+      "verified_at": "2026-12-02T01:45:39.499619+00:00",
+      "verification_url": "https://static.www.nfl.com/image/upload/v1796028531/gamecenter/abdfccbb-4feb-11f1-abca-2c54536568a9.pdf",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Former Mississippi State quarterback Dak Prescott threw for 1,294 yards over four November games, with at least 290 in each. Another former Bulldog needed only one play to put his name on an NFL stat sheet for the first time. Indianapolis running back Davon Booth caught a seven-yard pass in his debut Sunday against the New York Giants.",
+      "source_ids": [
+        "msu-nfl",
+        "dak-games",
+        "giants-book"
+      ],
+      "evidence": "Summed the four game-log entries and checked Booth\u2019s debut and catch with his university and the NFL play-by-play.",
+      "statistics": "1,294 yards in four games. One catch for seven yards.",
+      "date_context": "Week 12, November 26 and 29, 2026. University update Dec. 1.",
+      "locality": "Starkville, Mississippi, with games in Dallas and Indianapolis",
+      "identities": "Dak Prescott, Davon Booth and Mississippi State football alumni"
+    },
+    {
+      "id": "f2",
+      "statement": "Prescott threw for 335 yards against Indianapolis, 343 against San Francisco and 325 against Tennessee before passing for 291 against Philadelphia on Thanksgiving. His 13 touchdown passes over those four games included five against the 49ers and four against the Titans. Dallas split the four games, beating the Colts and Titans.",
+      "source_ids": [
+        "dak-games"
+      ],
+      "evidence": "Checked four individual Dallas log rows, touchdown totals and outcomes.",
+      "statistics": "335 + 343 + 325 + 291 = 1,294. Touchdown passes 2 + 5 + 4 + 2 = 13.",
+      "date_context": "Week 12, November 26 and 29, 2026. University update Dec. 1.",
+      "locality": "Starkville, Mississippi, with games in Dallas and Indianapolis",
+      "identities": "Dak Prescott, Davon Booth and Mississippi State football alumni"
+    },
+    {
+      "id": "f3",
+      "statement": "The Eagles beat Dallas 39\u201338 despite three touchdowns from Prescott. He completed 19 of 28 passes, threw two touchdowns and one interception, and ran for a 14-yard score. That scramble and his rushing touchdown against Tennessee gave him 15 touchdowns passing and running across the four games.",
+      "source_ids": [
+        "eagles-dal",
+        "dak-games",
+        "msu-nfl"
+      ],
+      "evidence": "Checked passing and rushing lines, scramble length, prior rushing TD and the four-game total.",
+      "statistics": "19 of 28, 291 yards, two passing TDs, one interception and a 14-yard rushing touchdown.",
+      "date_context": "Week 12, November 26 and 29, 2026. University update Dec. 1.",
+      "locality": "Starkville, Mississippi, with games in Dallas and Indianapolis",
+      "identities": "Dak Prescott, Davon Booth and Mississippi State football alumni"
+    },
+    {
+      "id": "f4",
+      "statement": "The Colts elevated Booth from the practice squad on Saturday. With 6:37 left in the fourth quarter Sunday, Anthony Richardson found him on second-and-10 at the Indianapolis 26. Booth reached the 33 before Micah McFadden made the tackle. New York won 34\u201330.",
+      "source_ids": [
+        "colts-log",
+        "giants-book",
+        "msu-nfl"
+      ],
+      "evidence": "Verified Nov. 28 transaction, fourth-quarter time, down, field position, tackler and final score.",
+      "statistics": "6:37, second-and-10, seven-yard gain, 34\u201330.",
+      "date_context": "Week 12, November 26 and 29, 2026. University update Dec. 1.",
+      "locality": "Starkville, Mississippi, with games in Dallas and Indianapolis",
+      "identities": "Dak Prescott, Davon Booth and Mississippi State football alumni"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Former Mississippi State quarterback Dak Prescott threw for 1,294 yards over four November games, with at least 290 in each. Another former Bulldog needed only one play to put his name on an NFL stat sheet for the first time. Indianapolis running back Davon Booth caught a seven-yard pass in his debut Sunday against the New York Giants.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Prescott threw for 335 yards against Indianapolis, 343 against San Francisco and 325 against Tennessee before passing for 291 against Philadelphia on Thanksgiving. His 13 touchdown passes over those four games included five against the 49ers and four against the Titans. Dallas split the four games, beating the Colts and Titans.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The Eagles beat Dallas 39\u201338 despite three touchdowns from Prescott. He completed 19 of 28 passes, threw two touchdowns and one interception, and ran for a 14-yard score. That scramble and his rushing touchdown against Tennessee gave him 15 touchdowns passing and running across the four games.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The Colts elevated Booth from the practice squad on Saturday. With 6:37 left in the fourth quarter Sunday, Anthony Richardson found him on second-and-10 at the Indianapolis 26. Booth reached the 33 before Micah McFadden made the tackle. New York won 34\u201330.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/dak-prescott-four-game-stretch-davon-booth-first-nfl-catch.png",
+    "sha256": "67b13092364746bcf3039f999a7dbd0e81f975ede6496389b9072c66117c5881",
+    "alt_text": "Dak Prescott threw for 1,294 yards in four games. Davon Booth gained seven yards on his first NFL catch.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-02T01:45:39.499619+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f4"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 1 evening edition. Source and factual review for authenticated preflight and public publication."
+  }
+}
