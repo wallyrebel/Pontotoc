@@ -1,0 +1,149 @@
+{
+  "title": "Budd Clark makes four late free throws as Ole Miss wins 72\u201366 at Virginia Tech",
+  "excerpt": "The Rebels trailed by nine in the second half. Clark finished with 22 points, and Ole Miss returns to Oxford on Dec. 7 to face William & Mary.",
+  "locality": "Blacksburg, Virginia, and Oxford, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ole-miss:mens-basketball:2026-12-01:virginia-tech-final"
+  ],
+  "sources": [
+    {
+      "id": "box",
+      "title": "Final box score and play-by-play",
+      "url": "https://olemisssports.com/sports/mens-basketball/stats/2026-27/virginia-tech/boxscore/16053",
+      "publisher": "University of Mississippi Athletics",
+      "role": "event",
+      "verified_at": "2026-12-02T15:13:27.593326+00:00",
+      "verification_url": "https://olemisssports.com/sports/mens-basketball/stats/2026-27/virginia-tech/boxscore/16053",
+      "published_at": null
+    },
+    {
+      "id": "rebels",
+      "title": "Ole Miss game report and next home tipoff",
+      "url": "https://olemisssports.com/news/2026/12/1/clarks-22-points-power-no-23-mens-basketball-past-virginia-tech",
+      "publisher": "University of Mississippi Athletics",
+      "role": "event",
+      "verified_at": "2026-12-02T15:13:27.593326+00:00",
+      "verification_url": "https://olemisssports.com/news/2026/12/1/clarks-22-points-power-no-23-mens-basketball-past-virginia-tech",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Budd Clark made all 10 of his free throws Tuesday night, including four in the closing seconds, as No. 23 Ole Miss beat Virginia Tech 72\u201366 in Blacksburg. The Rebels came back from nine points down in the second half of the SEC/ACC Challenge game to improve to 7\u20131.",
+      "source_ids": [
+        "box",
+        "rebels"
+      ],
+      "evidence": "Final scores and records, Clark\u2019s foul shots and maximum second-half deficit agree in the game report and box.",
+      "statistics": "72\u201366, 10 of 10, four late free throws, nine points, 7\u20131.",
+      "date_context": "December 1 final and December 7 home game, 2026. Upcoming time is Central.",
+      "locality": "Blacksburg, Virginia, and Oxford, Mississippi",
+      "identities": "Ole Miss and Virginia Tech men\u2019s basketball teams"
+    },
+    {
+      "id": "f2",
+      "statement": "Virginia Tech led 33\u201331 at halftime and pushed the margin to 42\u201333 with 15:02 left. Corey Stephenson got Ole Miss back within a point with consecutive three-pointers. Two Clark free throws then put the Rebels ahead. Stephenson finished with 17 points, and Ben Henshall added 11 off the bench.",
+      "source_ids": [
+        "box",
+        "rebels"
+      ],
+      "evidence": "Compared the halftime line, the 15:02 score and the order of the comeback baskets with the team report.",
+      "statistics": "33\u201331, 42\u201333, 15:02, 17 and 11 points.",
+      "date_context": "December 1 final and December 7 home game, 2026. Upcoming time is Central.",
+      "locality": "Blacksburg, Virginia, and Oxford, Mississippi",
+      "identities": "Ole Miss and Virginia Tech men\u2019s basketball teams"
+    },
+    {
+      "id": "f3",
+      "statement": "The Hokies had one more chance when Efrem Johnson made two free throws with 18 seconds remaining to cut the lead to 68\u201366. Clark answered from the line with 15 seconds left and returned for two more free throws in the final seconds. He finished with 22 points, seven rebounds and five assists. The Rebels went 11 of 11 at the line as a team.",
+      "source_ids": [
+        "box",
+        "rebels"
+      ],
+      "evidence": "Checked the late play-by-play against the individual and team free-throw lines.",
+      "statistics": "18 and 15 seconds; 68\u201366; 22 points, seven rebounds, five assists; 11 of 11.",
+      "date_context": "December 1 final and December 7 home game, 2026. Upcoming time is Central.",
+      "locality": "Blacksburg, Virginia, and Oxford, Mississippi",
+      "identities": "Ole Miss and Virginia Tech men\u2019s basketball teams"
+    },
+    {
+      "id": "f4",
+      "statement": "Ole Miss returns to the SJB Pavilion in Oxford on Monday, Dec. 7. The Rebels will play William & Mary at 7 p.m. Central. SEC Network+ and the Ole Miss Radio Network will carry the game.",
+      "source_ids": [
+        "rebels"
+      ],
+      "evidence": "Verified opponent, arena, date, tipoff and coverage in the game report.",
+      "statistics": "Dec. 7 at 7 p.m. Central.",
+      "date_context": "December 1 final and December 7 home game, 2026. Upcoming time is Central.",
+      "locality": "Blacksburg, Virginia, and Oxford, Mississippi",
+      "identities": "Ole Miss and Virginia Tech men\u2019s basketball teams"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Budd Clark made all 10 of his free throws Tuesday night, including four in the closing seconds, as No. 23 Ole Miss beat Virginia Tech 72\u201366 in Blacksburg. The Rebels came back from nine points down in the second half of the SEC/ACC Challenge game to improve to 7\u20131.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Virginia Tech led 33\u201331 at halftime and pushed the margin to 42\u201333 with 15:02 left. Corey Stephenson got Ole Miss back within a point with consecutive three-pointers. Two Clark free throws then put the Rebels ahead. Stephenson finished with 17 points, and Ben Henshall added 11 off the bench.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The Hokies had one more chance when Efrem Johnson made two free throws with 18 seconds remaining to cut the lead to 68\u201366. Clark answered from the line with 15 seconds left and returned for two more free throws in the final seconds. He finished with 22 points, seven rebounds and five assists. The Rebels went 11 of 11 at the line as a team.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Ole Miss returns to the SJB Pavilion in Oxford on Monday, Dec. 7. The Rebels will play William & Mary at 7 p.m. Central. SEC Network+ and the Ole Miss Radio Network will carry the game.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/budd-clark-free-throws-ole-miss-virginia-tech-final.png",
+    "sha256": "f58f90b703d3a74549b9166c2384b80978e4eba048aced243bf346b66717f426",
+    "alt_text": "Ole Miss won 72\u201366 at Virginia Tech. Budd Clark scored 22 points and made all 10 free throws.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-02T15:13:27.593326+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Scheduled December 2, 2026 Pontotoc News morning editorial shift, authorized for reviewed public publication after authenticated preflight."
+  }
+}
