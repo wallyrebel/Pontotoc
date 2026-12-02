@@ -1,0 +1,139 @@
+{
+  "title": "D.T. Cox students turn a Grinch reading lesson into a gallery of green faces",
+  "excerpt": "Ms. Spicer\u2019s class read two texts and drew their own versions of the Grinch. The Pontotoc school also named Dalton Ray its November Spotlight Warrior.",
+  "locality": "D.T. Cox Elementary School, Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:dt-cox:2026-12-01:grinch-day-paired-reading",
+    "ms:pontotoc:dt-cox:2026-11:warrior-club-dalton-ray"
+  ],
+  "sources": [
+    {
+      "id": "grinch",
+      "title": "Ms. Spicer\u2019s classroom photographs and account of the lesson",
+      "url": "https://dtc.pontotoc.school/apps/news/article/2260879?categoryId=17397",
+      "publisher": "D.T. Cox Elementary School",
+      "role": "event",
+      "verified_at": "2026-12-02T15:50:37.827683+00:00",
+      "verification_url": "https://dtc.pontotoc.school/apps/news/article/2260879?categoryId=17397",
+      "published_at": "2026-12-01T14:37:00-06:00"
+    },
+    {
+      "id": "grinch-fun",
+      "title": "Grinch Day photo gallery at D.T. Cox",
+      "url": "https://dtc.pontotoc.school/apps/news/article/2260900?categoryId=17397",
+      "publisher": "D.T. Cox Elementary School",
+      "role": "event",
+      "verified_at": "2026-12-02T15:50:37.827683+00:00",
+      "verification_url": "https://dtc.pontotoc.school/apps/news/article/2260900?categoryId=17397",
+      "published_at": "2026-12-01T14:54:00-06:00"
+    },
+    {
+      "id": "spotlight",
+      "title": "November Spotlight Warrior announcement",
+      "url": "https://dtc.pontotoc.school/apps/news/article/2260444?categoryId=17397",
+      "publisher": "D.T. Cox Elementary School",
+      "role": "event",
+      "verified_at": "2026-12-02T15:50:37.827683+00:00",
+      "verification_url": "https://dtc.pontotoc.school/apps/news/article/2260444?categoryId=17397",
+      "published_at": "2026-12-01T08:44:00-06:00"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "At D.T. Cox Elementary School in Pontotoc, the Grinch showed up twice in Ms. Spicer\u2019s reading lesson. Her students worked with two passages about the character for the district\u2019s Grinch Day, then drew what the school called \u201cGrinch selfies.\u201d In photographs the school shared Tuesday, one student colors a portrait green while others work through printed pages at their desks.",
+      "source_ids": [
+        "grinch"
+      ],
+      "evidence": "Read the teacher\u2019s account, verified the news-feed date, and inspected original photographs of the reading work and hand-drawn portraits.",
+      "statistics": "Two texts, posted Dec. 1.",
+      "date_context": "The school published the classroom photographs and November award notice on December 1, 2026.",
+      "locality": "D.T. Cox Elementary School, Pontotoc, Mississippi",
+      "identities": "Ms. Spicer\u2019s class, the D.T. Cox Warrior Club and Dalton Ray"
+    },
+    {
+      "id": "f2",
+      "statement": "The finished drawings went up together. One green face peers through dark glasses, another wears a pink hat, and the line of portraits includes both wide smiles and deep frowns. The school also shared group pictures in which students wore green and holiday shirts for the occasion. Both photo galleries are linked below.",
+      "source_ids": [
+        "grinch",
+        "grinch-fun"
+      ],
+      "evidence": "Visually checked the display of individual drawings and the separate school group gallery. No photograph was copied for publication.",
+      "statistics": "Two school photo galleries.",
+      "date_context": "The school published the classroom photographs and November award notice on December 1, 2026.",
+      "locality": "D.T. Cox Elementary School, Pontotoc, Mississippi",
+      "identities": "Ms. Spicer\u2019s class, the D.T. Cox Warrior Club and Dalton Ray"
+    },
+    {
+      "id": "f3",
+      "statement": "The school also announced its November Spotlight Warrior on Tuesday. The D.T. Cox Warrior Club chose Dalton Ray, citing the way he represents the club\u2019s ideals of integrity, service and respect.",
+      "source_ids": [
+        "spotlight"
+      ],
+      "evidence": "Checked the honoree\u2019s name, the month of recognition and the stated club values in the dated school notice.",
+      "statistics": "November recognition announced Dec. 1.",
+      "date_context": "The school published the classroom photographs and November award notice on December 1, 2026.",
+      "locality": "D.T. Cox Elementary School, Pontotoc, Mississippi",
+      "identities": "Ms. Spicer\u2019s class, the D.T. Cox Warrior Club and Dalton Ray"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "At D.T. Cox Elementary School in Pontotoc, the Grinch showed up twice in Ms. Spicer\u2019s reading lesson. Her students worked with two passages about the character for the district\u2019s Grinch Day, then drew what the school called \u201cGrinch selfies.\u201d In photographs the school shared Tuesday, one student colors a portrait green while others work through printed pages at their desks.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The finished drawings went up together. One green face peers through dark glasses, another wears a pink hat, and the line of portraits includes both wide smiles and deep frowns. The school also shared group pictures in which students wore green and holiday shirts for the occasion. Both photo galleries are linked below.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The school also announced its November Spotlight Warrior on Tuesday. The D.T. Cox Warrior Club chose Dalton Ray, citing the way he represents the club\u2019s ideals of integrity, service and respect.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/dt-cox-grinch-day-reading-drawings-dalton-ray-warrior-club.png",
+    "sha256": "d51da2ae20c0d3316e92689f779ac365c71714624fbd308dc493b101c9dccb9a",
+    "alt_text": "D.T. Cox students read two Grinch passages and displayed their drawings. Dalton Ray is the November Spotlight Warrior.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-02T15:50:37.827683+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Scheduled December 2, 2026 Pontotoc News morning editorial shift, authorized for reviewed public publication after authenticated preflight."
+  }
+}
