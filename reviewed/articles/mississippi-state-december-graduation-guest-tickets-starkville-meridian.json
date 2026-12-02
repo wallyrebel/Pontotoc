@@ -1,0 +1,177 @@
+{
+  "title": "Mississippi State sets eight-ticket limit for December graduation guests",
+  "excerpt": "Find the ceremony time for each college, when doors open in Starkville and Meridian, and how to watch from home.",
+  "locality": "Mississippi State University in Starkville and Meridian, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:msu:2026-12-02:fall-commencement-guest-access-and-college-assignments"
+  ],
+  "sources": [
+    {
+      "id": "announcement",
+      "title": "Mississippi State\u2019s fall commencement announcement",
+      "url": "https://www.msstate.edu/newsroom/article/2026/12/fall-msu-commencement-ceremonies-set-starkville-meridian",
+      "publisher": "Mississippi State University",
+      "role": "event",
+      "verified_at": "2026-12-02T22:01:48.388719+00:00",
+      "verification_url": "https://www.msstate.edu/newsroom/article/2026/12/fall-msu-commencement-ceremonies-set-starkville-meridian",
+      "published_at": null
+    },
+    {
+      "id": "registrar",
+      "title": "Registrar\u2019s guest tickets, venue and parking guide",
+      "url": "https://www.registrar.msstate.edu/students/graduation",
+      "publisher": "Mississippi State University",
+      "role": "background",
+      "verified_at": "2026-12-02T22:01:48.388719+00:00",
+      "verification_url": "https://www.registrar.msstate.edu/students/graduation",
+      "published_at": null
+    },
+    {
+      "id": "watch",
+      "title": "Mississippi State Television livestream",
+      "url": "https://www.utc.msstate.edu/mstv",
+      "publisher": "Mississippi State University",
+      "role": "background",
+      "verified_at": "2026-12-02T22:01:48.388719+00:00",
+      "verification_url": "https://www.utc.msstate.edu/mstv",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Families attending Mississippi State\u2019s fall graduation ceremonies can use up to eight guest tickets per graduate. More than 1,500 graduates are expected across two days. For those going to Starkville on Friday, Dec. 11, the graduate\u2019s college determines whether to arrive for a morning or an afternoon ceremony at Humphrey Coliseum.",
+      "source_ids": [
+        "announcement",
+        "registrar"
+      ],
+      "evidence": "Checked the Dec. 2 announcement and registrar\u2019s fall ceremony guide for guest limits, dates, graduate count and college assignments.",
+      "statistics": "Eight guests, more than 1,500 graduates, Dec. 11.",
+      "date_context": "University announcement Dec. 2, 2026. Ceremonies Dec. 10\u201311, 2026.",
+      "locality": "Mississippi State University in Starkville and Meridian, Mississippi",
+      "identities": "Fall graduates and guests at Humphrey Coliseum and the MSU Riley Center"
+    },
+    {
+      "id": "f2",
+      "statement": "Doors open at 8 a.m. for the 9:30 a.m. ceremony. That group includes Academic Affairs and the colleges of Agriculture and Life Sciences, Architecture, Art and Design, Arts and Sciences, Education, and Integrative Studies. Doors reopen at 1 p.m. for the 2:30 p.m. ceremony for Engineering, Business, Forest Resources, Professional and Continuing Studies, and Veterinary Medicine.",
+      "source_ids": [
+        "registrar",
+        "announcement"
+      ],
+      "evidence": "Compared the six morning entries, five afternoon colleges and all four times in the registrar\u2019s schedule.",
+      "statistics": "8 a.m., 9:30 a.m., 1 p.m. and 2:30 p.m. Dec. 11.",
+      "date_context": "University announcement Dec. 2, 2026. Ceremonies Dec. 10\u201311, 2026.",
+      "locality": "Mississippi State University in Starkville and Meridian, Mississippi",
+      "identities": "Fall graduates and guests at Humphrey Coliseum and the MSU Riley Center"
+    },
+    {
+      "id": "f3",
+      "statement": "The registrar asks Starkville graduates to transfer digital tickets to their guests before they reach the coliseum. Seating is general admission. Graduates should arrive at least 30 minutes before their ceremony with an MSU ID or other government-issued identification for check-in. The registrar\u2019s guide includes a parking map.",
+      "source_ids": [
+        "registrar"
+      ],
+      "evidence": "Read the ceremony instructions on digital ticket transfer, general admission, identification, arrival and parking map.",
+      "statistics": "At least 30 minutes before the ceremony.",
+      "date_context": "University announcement Dec. 2, 2026. Ceremonies Dec. 10\u201311, 2026.",
+      "locality": "Mississippi State University in Starkville and Meridian, Mississippi",
+      "identities": "Fall graduates and guests at Humphrey Coliseum and the MSU Riley Center"
+    },
+    {
+      "id": "f4",
+      "statement": "Meridian holds its ceremony a day earlier, at 11 a.m. Thursday, Dec. 10. Doors open at 10 a.m. at the Riley Center, 2200 Fifth St. Only ticket holders can enter the theater. Guests can park free in the Arts District Parking Garage at 712 24th Ave. The doctoral hooding ceremony in Starkville is also Thursday, at 4 p.m. in Lee Hall, by invitation.",
+      "source_ids": [
+        "announcement"
+      ],
+      "evidence": "Confirmed campus, venue, times, address, garage and separate invitation-only doctoral event.",
+      "statistics": "Dec. 10, 10 and 11 a.m., 4 p.m.; both Meridian addresses.",
+      "date_context": "University announcement Dec. 2, 2026. Ceremonies Dec. 10\u201311, 2026.",
+      "locality": "Mississippi State University in Starkville and Meridian, Mississippi",
+      "identities": "Fall graduates and guests at Humphrey Coliseum and the MSU Riley Center"
+    },
+    {
+      "id": "f5",
+      "statement": "For relatives watching from home, Mississippi State Television will stream the ceremonies online and through its app. The university also plans to stream the Starkville ceremonies on its Facebook page.",
+      "source_ids": [
+        "announcement",
+        "watch"
+      ],
+      "evidence": "The university identifies the livestream and app for remote guests and specifies the Starkville Facebook broadcasts.",
+      "statistics": "None asserted.",
+      "date_context": "University announcement Dec. 2, 2026. Ceremonies Dec. 10\u201311, 2026.",
+      "locality": "Mississippi State University in Starkville and Meridian, Mississippi",
+      "identities": "Fall graduates and guests at Humphrey Coliseum and the MSU Riley Center"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Families attending Mississippi State\u2019s fall graduation ceremonies can use up to eight guest tickets per graduate. More than 1,500 graduates are expected across two days. For those going to Starkville on Friday, Dec. 11, the graduate\u2019s college determines whether to arrive for a morning or an afternoon ceremony at Humphrey Coliseum.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Doors open at 8 a.m. for the 9:30 a.m. ceremony. That group includes Academic Affairs and the colleges of Agriculture and Life Sciences, Architecture, Art and Design, Arts and Sciences, Education, and Integrative Studies. Doors reopen at 1 p.m. for the 2:30 p.m. ceremony for Engineering, Business, Forest Resources, Professional and Continuing Studies, and Veterinary Medicine.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The registrar asks Starkville graduates to transfer digital tickets to their guests before they reach the coliseum. Seating is general admission. Graduates should arrive at least 30 minutes before their ceremony with an MSU ID or other government-issued identification for check-in. The registrar\u2019s guide includes a parking map.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Meridian holds its ceremony a day earlier, at 11 a.m. Thursday, Dec. 10. Doors open at 10 a.m. at the Riley Center, 2200 Fifth St. Only ticket holders can enter the theater. Guests can park free in the Arts District Parking Garage at 712 24th Ave. The doctoral hooding ceremony in Starkville is also Thursday, at 4 p.m. in Lee Hall, by invitation.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "For relatives watching from home, Mississippi State Television will stream the ceremonies online and through its app. The university also plans to stream the Starkville ceremonies on its Facebook page.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-state-december-graduation-guest-tickets-starkville-meridian.png",
+    "sha256": "61767e5c001da7f31b87ce772c1697661d764f089cd2b11b4eff149997df982f",
+    "alt_text": "Meridian commencement is Dec. 10 at 11 a.m. Starkville ceremonies are Dec. 11 at 9:30 a.m. and 2:30 p.m., with up to eight guests per graduate.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-02T22:01:48.388719+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f3",
+      "f4",
+      "f5"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Dec. 2 Pontotoc News afternoon edition, after source, image and authenticated preflight review."
+  }
+}
