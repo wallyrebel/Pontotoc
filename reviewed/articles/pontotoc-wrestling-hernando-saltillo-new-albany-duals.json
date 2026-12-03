@@ -1,0 +1,158 @@
+{
+  "title": "Pontotoc wrestlers pin their way past Hernando and Saltillo in New Albany",
+  "excerpt": "Boston Luevano, Roman Lee and Benjamin Johnson each pinned two opponents. Pontotoc Athletics reported a 4\u20130 team record after Tuesday\u2019s meet.",
+  "locality": "New Albany meet featuring Pontotoc High School, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:wrestling:2026-12-01:new-albany-quad-hernando-saltillo"
+  ],
+  "sources": [
+    {
+      "id": "school",
+      "title": "Pontotoc Athletics\u2019 score graphic and clarification",
+      "url": "https://www.facebook.com/1409956404473934/posts/1716527190483519",
+      "publisher": "Pontotoc Athletics",
+      "role": "event",
+      "verified_at": "2026-12-03T01:37:23.088021+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7kh8MV2fT.rss",
+      "published_at": "2026-12-02T16:43:30+00:00"
+    },
+    {
+      "id": "mid",
+      "title": "Official bout results, middle weights",
+      "url": "https://www.usawmembership.com/usaw_results/20670/results?page=2",
+      "publisher": "USA Wrestling",
+      "role": "event",
+      "verified_at": "2026-12-03T01:37:23.088021+00:00",
+      "verification_url": "https://www.usawmembership.com/usaw_results/20670/results?page=2",
+      "published_at": null
+    },
+    {
+      "id": "upper",
+      "title": "Official bout results, upper weights",
+      "url": "https://www.usawmembership.com/usaw_results/20670/results?page=3",
+      "publisher": "USA Wrestling",
+      "role": "event",
+      "verified_at": "2026-12-03T01:37:23.088021+00:00",
+      "verification_url": "https://www.usawmembership.com/usaw_results/20670/results?page=3",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Benjamin Johnson needed 17 seconds to pin Saltillo\u2019s Austin Waltman at 175 pounds Tuesday in New Albany. It was one of two pins for Johnson on a night when Pontotoc beat Hernando 70\u20139 and Saltillo 48\u201336. Pontotoc Athletics reported the two dual victories Wednesday in a score graphic that put the Warriors at 4\u20130.",
+      "source_ids": [
+        "school",
+        "upper"
+      ],
+      "evidence": "Read the graphic itself for both team totals and record. USA Wrestling lists both named 175-pound bouts.",
+      "statistics": "70\u20139, 48\u201336, 4\u20130, 175 pounds and 17 seconds.",
+      "date_context": "Dec. 1 meet, school report Dec. 2, 2026.",
+      "locality": "New Albany meet featuring Pontotoc High School, Mississippi",
+      "identities": "Pontotoc, Hernando and Saltillo varsity wrestlers"
+    },
+    {
+      "id": "f2",
+      "statement": "In his other bout Johnson pinned Hernando\u2019s Ethan Ross in 1:09. Boston Luevano and Roman Lee also beat opponents from both schools by fall. At 144 pounds, Luevano pinned Saltillo\u2019s Andrew Tutor in 28 seconds and Hernando\u2019s Alex Lee in 1:29.",
+      "source_ids": [
+        "upper",
+        "mid"
+      ],
+      "evidence": "Verified the 175- and 144-pound results in the event organizer\u2019s bout records.",
+      "statistics": "1:09, 28 seconds and 1:29.",
+      "date_context": "Dec. 1 meet, school report Dec. 2, 2026.",
+      "locality": "New Albany meet featuring Pontotoc High School, Mississippi",
+      "identities": "Pontotoc, Hernando and Saltillo varsity wrestlers"
+    },
+    {
+      "id": "f3",
+      "statement": "At 150 pounds, Roman Lee pinned Townes Hanna of Saltillo in 38 seconds and Shawn Patel of Hernando in 1:54. Two other upper-weight pins came against Hernando. Ben Baldwin won at 190 pounds in four minutes, and Jaxon Johnson won his 215-pound bout in 3:17.",
+      "source_ids": [
+        "mid",
+        "upper"
+      ],
+      "evidence": "Each listed result carries a fall and a time, distinct from forfeits.",
+      "statistics": "150, 190 and 215 pounds; 0:38, 1:54, 4:00 and 3:17.",
+      "date_context": "Dec. 1 meet, school report Dec. 2, 2026.",
+      "locality": "New Albany meet featuring Pontotoc High School, Mississippi",
+      "identities": "Pontotoc, Hernando and Saltillo varsity wrestlers"
+    },
+    {
+      "id": "f4",
+      "statement": "New Albany hosted the meet. Pontotoc Athletics said time ran out before the Warriors could wrestle the host team in a dual. The school\u2019s two reported team scores are for Hernando and Saltillo.",
+      "source_ids": [
+        "school",
+        "upper"
+      ],
+      "evidence": "The school explicitly said it did not compete against New Albany due to time restraints. Distinguish team dual from individual girls bouts.",
+      "statistics": "Two team results.",
+      "date_context": "Dec. 1 meet, school report Dec. 2, 2026.",
+      "locality": "New Albany meet featuring Pontotoc High School, Mississippi",
+      "identities": "Pontotoc, Hernando and Saltillo varsity wrestlers"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Benjamin Johnson needed 17 seconds to pin Saltillo\u2019s Austin Waltman at 175 pounds Tuesday in New Albany. It was one of two pins for Johnson on a night when Pontotoc beat Hernando 70\u20139 and Saltillo 48\u201336. Pontotoc Athletics reported the two dual victories Wednesday in a score graphic that put the Warriors at 4\u20130.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "In his other bout Johnson pinned Hernando\u2019s Ethan Ross in 1:09. Boston Luevano and Roman Lee also beat opponents from both schools by fall. At 144 pounds, Luevano pinned Saltillo\u2019s Andrew Tutor in 28 seconds and Hernando\u2019s Alex Lee in 1:29.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "At 150 pounds, Roman Lee pinned Townes Hanna of Saltillo in 38 seconds and Shawn Patel of Hernando in 1:54. Two other upper-weight pins came against Hernando. Ben Baldwin won at 190 pounds in four minutes, and Jaxon Johnson won his 215-pound bout in 3:17.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "New Albany hosted the meet. Pontotoc Athletics said time ran out before the Warriors could wrestle the host team in a dual. The school\u2019s two reported team scores are for Hernando and Saltillo.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-wrestling-hernando-saltillo-new-albany-duals.png",
+    "sha256": "acdf04f0fd0b2f3101338ab5b78874bcc67f42c8b3e022fc964a57f2d8b4c535",
+    "alt_text": "Pontotoc beat Hernando 70\u20139 and Saltillo 48\u201336 to improve to 4\u20130.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-03T01:37:23.088021+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 2 evening county edition. Publish reviewed and verified public reporting after authenticated dry run."
+  }
+}
