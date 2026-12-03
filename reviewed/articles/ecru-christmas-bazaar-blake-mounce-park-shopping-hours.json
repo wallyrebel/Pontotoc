@@ -1,0 +1,127 @@
+{
+  "title": "Ecru lists two park buildings for Saturday\u2019s Christmas bazaar",
+  "excerpt": "The town said Wednesday a few vendor spots remained. Its flyer gives shoppers the hours and an information number for the Dec. 5 market at Blake Mounce Memorial Park.",
+  "locality": "Ecru, Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ecru:2026-12-02:christmas-bazaar-vendor-and-venue-update"
+  ],
+  "sources": [
+    {
+      "id": "market",
+      "title": "Town of Ecru\u2019s updated bazaar notice and vendor information flyer",
+      "url": "https://www.facebook.com/1204361708550928/posts/1482535297400233",
+      "publisher": "Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-12-03T20:10:03.570992+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-12-02T11:53:57+00:00"
+    },
+    {
+      "id": "parade",
+      "title": "Town of Ecru\u2019s Main Street parade flyer",
+      "url": "https://www.facebook.com/1204361708550928/posts/1480752617578501",
+      "publisher": "Town of Ecru",
+      "role": "background",
+      "verified_at": "2026-12-03T20:10:03.570992+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-11-30T17:49:21+00:00"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Shoppers heading to Ecru\u2019s first Christmas bazaar Saturday can start at the Community House at Blake Mounce Memorial Park. The town\u2019s Wednesday notice directs shoppers inside the Community House. The flyer accompanying it also names the Stone House at the park. Shopping hours are 10 a.m. to 2 p.m. Dec. 5.",
+      "source_ids": [
+        "market"
+      ],
+      "evidence": "Read the Dec. 2 town post and inspected its attached flyer. The caption identifies the indoor Community House, while the flyer names both park buildings.",
+      "statistics": "10 a.m.\u20132 p.m., Dec. 5. Two buildings named on the flyer.",
+      "date_context": "Dec. 2, 2026 town update for Saturday, Dec. 5. All times Central.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "Town of Ecru and Christmas in Ecru organizers"
+    },
+    {
+      "id": "f2",
+      "statement": "For makers wondering whether there is still time to sell, the town said Wednesday it had room for a few more vendors. The flyer gives 662-372-2257 as the information number. Prospective vendors can use it to check what space remains before bringing merchandise. The flyer lists handmade crafts, holiday treats and seasonal decorations among the items shoppers can expect.",
+      "source_ids": [
+        "market"
+      ],
+      "evidence": "Read the Wednesday availability statement. Transcribed the public event information number directly from the flyer, along with its shopping categories. No current booth count or new deadline is asserted.",
+      "statistics": "662-372-2257.",
+      "date_context": "Dec. 2, 2026 town update for Saturday, Dec. 5. All times Central.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "Town of Ecru and Christmas in Ecru organizers"
+    },
+    {
+      "id": "f3",
+      "statement": "The bazaar closes four hours before Ecru\u2019s Christmas parade begins on Main Street. The town\u2019s parade flyer lists lineup at 5 p.m. and the start at 6 p.m. Families planning to attend both can shop at the park during the day and head to Main Street for the evening parade.",
+      "source_ids": [
+        "market",
+        "parade"
+      ],
+      "evidence": "Compared the market closing time with the separate Main Street parade flyer and read the lineup time from the bottom of that flyer.",
+      "statistics": "Bazaar ends at 2 p.m., lineup at 5 p.m., parade starts at 6 p.m.",
+      "date_context": "Dec. 2, 2026 town update for Saturday, Dec. 5. All times Central.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "Town of Ecru and Christmas in Ecru organizers"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Shoppers heading to Ecru\u2019s first Christmas bazaar Saturday can start at the Community House at Blake Mounce Memorial Park. The town\u2019s Wednesday notice directs shoppers inside the Community House. The flyer accompanying it also names the Stone House at the park. Shopping hours are 10 a.m. to 2 p.m. Dec. 5.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "For makers wondering whether there is still time to sell, the town said Wednesday it had room for a few more vendors. The flyer gives 662-372-2257 as the information number. Prospective vendors can use it to check what space remains before bringing merchandise. The flyer lists handmade crafts, holiday treats and seasonal decorations among the items shoppers can expect.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The bazaar closes four hours before Ecru\u2019s Christmas parade begins on Main Street. The town\u2019s parade flyer lists lineup at 5 p.m. and the start at 6 p.m. Families planning to attend both can shop at the park during the day and head to Main Street for the evening parade.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ecru-christmas-bazaar-blake-mounce-park-shopping-hours.png",
+    "sha256": "f5a988b96e292b4a846f583f88e1a1f4899f0939468cb99be454c3e59dd261c5",
+    "alt_text": "The Ecru Christmas bazaar is Saturday from 10 a.m. to 2 p.m. Call 662-372-2257 for market information. The Main Street parade begins at 6 p.m.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-03T20:10:03.570992+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental editorial shift on December 3, 2026. Publish this reviewed article after authenticated preflight."
+  }
+}
