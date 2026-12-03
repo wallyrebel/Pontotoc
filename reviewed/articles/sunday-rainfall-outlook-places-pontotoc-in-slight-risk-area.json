@@ -1,0 +1,166 @@
+{
+  "title": "Sunday\u2019s heavy rain outlook puts Pontotoc in a slight risk area",
+  "excerpt": "Forecasters put the risk of rain exceeding local flash-flood guidance at 15% or higher within 25 miles of the city. The outlook runs from Sunday morning to Monday morning.",
+  "locality": "Pontotoc, Mississippi, and the Mid-South",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:2026-12-06:wpc-day-four-excessive-rainfall:2026-12-03"
+  ],
+  "sources": [
+    {
+      "id": "rain-geo-3",
+      "title": "Weather Prediction Center map result at Pontotoc for Sunday",
+      "url": "https://mapservices.weather.noaa.gov/vector/rest/services/hazards/wpc_precip_hazards/MapServer/3/query?geometry=-89.001%2C34.248&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "NOAA Weather Prediction Center",
+      "role": "event",
+      "verified_at": "2026-12-03T22:15:24.421828+00:00",
+      "verification_url": "https://mapservices.weather.noaa.gov/vector/rest/services/hazards/wpc_precip_hazards/MapServer/3/query?geometry=-89.001%2C34.248&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=%2A&returnGeometry=false&f=json",
+      "published_at": null
+    },
+    {
+      "id": "discussion-now",
+      "title": "Dec. 3 Memphis forecast discussion on heavy rain through Sunday",
+      "url": "https://api.weather.gov/products/87991d93-898b-4cef-a646-21cf80f8d323",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-03T22:15:24.421828+00:00",
+      "verification_url": "https://api.weather.gov/products/87991d93-898b-4cef-a646-21cf80f8d323",
+      "published_at": null
+    },
+    {
+      "id": "current-zone",
+      "title": "Pontotoc County forecast",
+      "url": "https://api.weather.gov/zones/forecast/MSZ015/forecast",
+      "publisher": "National Weather Service Memphis",
+      "role": "background",
+      "verified_at": "2026-12-03T22:15:24.421828+00:00",
+      "verification_url": "https://api.weather.gov/zones/forecast/MSZ015/forecast",
+      "published_at": null
+    },
+    {
+      "id": "wpc-guide",
+      "title": "How to read the excessive rainfall outlook",
+      "url": "https://www.wpc.ncep.noaa.gov/html/fam2body.html",
+      "publisher": "NOAA Weather Prediction Center",
+      "role": "background",
+      "verified_at": "2026-12-03T22:15:24.421828+00:00",
+      "verification_url": "https://www.wpc.ncep.noaa.gov/html/fam2body.html",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc falls inside the slight risk area for excessive rainfall Sunday on the Weather Prediction Center\u2019s Thursday afternoon map. The forecast period starts at 6 a.m. Sunday, Dec. 6, and runs through 6 a.m. Monday. The National Weather Service in Memphis expects showers in Pontotoc County on Sunday, with thunderstorms most likely in the morning.",
+      "source_ids": [
+        "rain-geo-3",
+        "current-zone"
+      ],
+      "evidence": "Checked NOAA\u2019s map at the city coordinate, 34.248 north, 89.001 west. The map was issued at 19:51 UTC Dec. 3, valid 12Z Dec. 6 to 12Z Dec. 7. Compared with the county Sunday forecast.",
+      "statistics": "6 a.m. Sunday to 6 a.m. Monday CST.",
+      "date_context": "Dec. 3 outlook for 6 a.m. Dec. 6 through 6 a.m. Dec. 7, 2026, Central time.",
+      "locality": "Pontotoc, Mississippi, and the Mid-South",
+      "identities": "NOAA Weather Prediction Center and National Weather Service Memphis"
+    },
+    {
+      "id": "f2",
+      "statement": "The center uses \u201cslight\u201d when there is at least a 15% chance that rainfall will exceed local flash-flood guidance somewhere within 25 miles of a point. That guidance estimates how much rain over a given time could start flash flooding. For a reader in Pontotoc, the risk applies to the surrounding area.",
+      "source_ids": [
+        "wpc-guide",
+        "rain-geo-3"
+      ],
+      "evidence": "Matched the category in the geographic result with the official definition and radius.",
+      "statistics": "At least 15%, within 25 miles.",
+      "date_context": "Dec. 3 outlook for 6 a.m. Dec. 6 through 6 a.m. Dec. 7, 2026, Central time.",
+      "locality": "Pontotoc, Mississippi, and the Mid-South",
+      "identities": "NOAA Weather Prediction Center and National Weather Service Memphis"
+    },
+    {
+      "id": "f3",
+      "statement": "For the Mid-South as a whole, Memphis forecasters put total rain from both storm systems at 2 to 3 inches through Sunday. One set of models gave localized areas a 30% to 50% chance of getting more than 3 inches. Those figures cover the region and both rounds of rain. They do not give a Sunday-only total for Pontotoc.",
+      "source_ids": [
+        "discussion-now"
+      ],
+      "evidence": "Read the regional deterministic and ensemble rainfall ranges in the section of the Dec. 3 discussion devoted to flash flooding.",
+      "statistics": "Regional storm totals 2\u20133 inches. Localized 30\u201350% chance of more than 3 inches.",
+      "date_context": "Dec. 3 outlook for 6 a.m. Dec. 6 through 6 a.m. Dec. 7, 2026, Central time.",
+      "locality": "Pontotoc, Mississippi, and the Mid-South",
+      "identities": "NOAA Weather Prediction Center and National Weather Service Memphis"
+    },
+    {
+      "id": "f4",
+      "statement": "In Pontotoc County, the break between rounds could last through much of Saturday. The county forecast gives Saturday a 20% chance of showers, rising to 60% Saturday night as the next system moves in. On Sunday, the rain chance is near 100%.",
+      "source_ids": [
+        "current-zone"
+      ],
+      "evidence": "Checked the three consecutive named Saturday, Saturday Night and Sunday county forecast periods.",
+      "statistics": "20% Saturday, 60% Saturday night, near 100% Sunday.",
+      "date_context": "Dec. 3 outlook for 6 a.m. Dec. 6 through 6 a.m. Dec. 7, 2026, Central time.",
+      "locality": "Pontotoc, Mississippi, and the Mid-South",
+      "identities": "NOAA Weather Prediction Center and National Weather Service Memphis"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc falls inside the slight risk area for excessive rainfall Sunday on the Weather Prediction Center\u2019s Thursday afternoon map. The forecast period starts at 6 a.m. Sunday, Dec. 6, and runs through 6 a.m. Monday. The National Weather Service in Memphis expects showers in Pontotoc County on Sunday, with thunderstorms most likely in the morning.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The center uses \u201cslight\u201d when there is at least a 15% chance that rainfall will exceed local flash-flood guidance somewhere within 25 miles of a point. That guidance estimates how much rain over a given time could start flash flooding. For a reader in Pontotoc, the risk applies to the surrounding area.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For the Mid-South as a whole, Memphis forecasters put total rain from both storm systems at 2 to 3 inches through Sunday. One set of models gave localized areas a 30% to 50% chance of getting more than 3 inches. Those figures cover the region and both rounds of rain. They do not give a Sunday-only total for Pontotoc.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "In Pontotoc County, the break between rounds could last through much of Saturday. The county forecast gives Saturday a 20% chance of showers, rising to 60% Saturday night as the next system moves in. On Sunday, the rain chance is near 100%.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/sunday-rainfall-outlook-places-pontotoc-in-slight-risk-area.png",
+    "sha256": "90274a3093b5214540fb32aafa42a6abb5c5a79a1223d758c90247ac52ba7fb7",
+    "alt_text": "At Pontotoc, the chance of rain exceeding flash-flood guidance within 25 miles is at least 15% from 6 a.m. Sunday to 6 a.m. Monday.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-03T22:15:24.421828+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News 4 p.m. editorial shift on December 3, 2026. Publish after authenticated preflight."
+  }
+}
