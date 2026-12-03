@@ -1,0 +1,171 @@
+{
+  "title": "Mississippi House passes 2027 Supreme Court special-election bill",
+  "excerpt": "Both chambers have passed the bill for District 2, Position 1. A separate map bill would keep Pontotoc County in District 3.",
+  "locality": "Pontotoc County and Jackson, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:legislature:2026-12-03:house-passage-sb2001:supreme-court-special-election"
+  ],
+  "sources": [
+    {
+      "id": "SB2001",
+      "title": "SB 2001 official action history",
+      "url": "https://billstatus.lbo.ms.gov/sessions/20262E/measures/SB/2001",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2026-12-03T19:45:27.877748+00:00",
+      "verification_url": "https://billstatus.lbo.ms.gov/sessions/20262E/measures/SB/2001",
+      "published_at": null
+    },
+    {
+      "id": "sbfloor",
+      "title": "SB 2001 as passed by the Senate",
+      "url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYyRS9odG1sL1NCLzIwMDEtMjA5OS9TQjIwMDFQUy5odG0",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2026-12-03T19:45:27.877748+00:00",
+      "verification_url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYyRS9odG1sL1NCLzIwMDEtMjA5OS9TQjIwMDFQUy5odG0",
+      "published_at": null
+    },
+    {
+      "id": "HB1",
+      "title": "HB 1 official actions and versions",
+      "url": "https://billstatus.lbo.ms.gov/sessions/20262E/measures/HB/1",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2026-12-03T19:45:27.877748+00:00",
+      "verification_url": "https://billstatus.lbo.ms.gov/sessions/20262E/measures/HB/1",
+      "published_at": null
+    },
+    {
+      "id": "mapfloor",
+      "title": "HB 1 as passed by the House",
+      "url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYyRS9odG1sL0hCLzAwMDEtMDA5OS9IQjAwMDFQUy5odG0",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2026-12-03T19:45:27.877748+00:00",
+      "verification_url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYyRS9odG1sL0hCLzAwMDEtMDA5OS9IQjAwMDFQUy5odG0",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The Mississippi House voted Thursday to pass a bill calling for a November 2027 special election for one state Supreme Court seat. The Senate passed the amended measure Wednesday. The seat is District 2, Position 1. Pontotoc County would remain in District 3 under the separate map bill being considered in the same special session.",
+      "source_ids": [
+        "SB2001",
+        "sbfloor",
+        "mapfloor",
+        "HB1"
+      ],
+      "evidence": "The Senate Bill 2001 register records House passage Dec. 3 and Senate passage as amended Dec. 2. Read the seat in section 1 and Pontotoc in the Third District list in the House map.",
+      "statistics": "November 2027, District 2 Position 1, Pontotoc in District 3.",
+      "date_context": "Second extraordinary session. House vote recorded on Thursday, Dec. 3, 2026. Senate passage Wednesday, Dec. 2.",
+      "locality": "Pontotoc County and Jackson, Mississippi",
+      "identities": "Mississippi House, Mississippi Senate, state Supreme Court Districts 2 and 3"
+    },
+    {
+      "id": "f2",
+      "statement": "Senate Bill 2001 specifies the first Tuesday in November 2027, which falls on Nov. 2. Its qualifying window would open Jan. 1, 2027, and close at 5 p.m. Jan. 29. The Legislature\u2019s action history listed House passage as the latest step at 1:36 p.m. Thursday. At that point the register had recorded no governor\u2019s action.",
+      "source_ids": [
+        "sbfloor",
+        "SB2001"
+      ],
+      "evidence": "Checked the first Tuesday against the calendar and the filing language against section 1. The published register had House passage as its latest action in the 13:36 update.",
+      "statistics": "Nov. 2, Jan. 1, Jan. 29 at 5 p.m., 1:36 p.m.",
+      "date_context": "Second extraordinary session. House vote recorded on Thursday, Dec. 3, 2026. Senate passage Wednesday, Dec. 2.",
+      "locality": "Pontotoc County and Jackson, Mississippi",
+      "identities": "Mississippi House, Mississippi Senate, state Supreme Court Districts 2 and 3"
+    },
+    {
+      "id": "f3",
+      "statement": "House Bill 1 would change which counties share a Supreme Court district with Pontotoc County. The House-passed version would take Attala and Winston out of the Third District and put Sunflower in it. The House passed the map Wednesday. On Thursday the Senate Judiciary Division A Committee recommended passage.",
+      "source_ids": [
+        "mapfloor",
+        "HB1"
+      ],
+      "evidence": "Read the House-passed list and bill title and checked the House vote and Senate committee action in the map bill register.",
+      "statistics": "Two counties would leave District 3 and one would enter.",
+      "date_context": "Second extraordinary session. House vote recorded on Thursday, Dec. 3, 2026. Senate passage Wednesday, Dec. 2.",
+      "locality": "Pontotoc County and Jackson, Mississippi",
+      "identities": "Mississippi House, Mississippi Senate, state Supreme Court Districts 2 and 3"
+    },
+    {
+      "id": "f4",
+      "statement": "Readers can follow the election timetable in Senate Bill 2001 and the county boundaries in House Bill 1. The Legislature posts each measure\u2019s action history and the text of the versions lawmakers have voted on.",
+      "source_ids": [
+        "SB2001",
+        "HB1",
+        "sbfloor",
+        "mapfloor"
+      ],
+      "evidence": "Verified the two separate measures, their official titles and the links to legislation and actions.",
+      "statistics": "Senate Bill 2001 and House Bill 1.",
+      "date_context": "Second extraordinary session. House vote recorded on Thursday, Dec. 3, 2026. Senate passage Wednesday, Dec. 2.",
+      "locality": "Pontotoc County and Jackson, Mississippi",
+      "identities": "Mississippi House, Mississippi Senate, state Supreme Court Districts 2 and 3"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The Mississippi House voted Thursday to pass a bill calling for a November 2027 special election for one state Supreme Court seat. The Senate passed the amended measure Wednesday. The seat is District 2, Position 1. Pontotoc County would remain in District 3 under the separate map bill being considered in the same special session.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Senate Bill 2001 specifies the first Tuesday in November 2027, which falls on Nov. 2. Its qualifying window would open Jan. 1, 2027, and close at 5 p.m. Jan. 29. The Legislature\u2019s action history listed House passage as the latest step at 1:36 p.m. Thursday. At that point the register had recorded no governor\u2019s action.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "House Bill 1 would change which counties share a Supreme Court district with Pontotoc County. The House-passed version would take Attala and Winston out of the Third District and put Sunflower in it. The House passed the map Wednesday. On Thursday the Senate Judiciary Division A Committee recommended passage.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Readers can follow the election timetable in Senate Bill 2001 and the county boundaries in House Bill 1. The Legislature posts each measure\u2019s action history and the text of the versions lawmakers have voted on.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-house-passes-supreme-court-special-election-bill.png",
+    "sha256": "c7f4e374437f6e46e160f9b23f1acdef62cab0708fe01c2097e6ba6392a50e6d",
+    "alt_text": "House passes bill for a Nov. 2, 2027, special election in District 2, Position 1. Pontotoc County remains in District 3 on the House-passed map.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-03T19:45:27.877748+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental editorial shift on December 3, 2026. Publish this reviewed article after authenticated preflight."
+  }
+}
