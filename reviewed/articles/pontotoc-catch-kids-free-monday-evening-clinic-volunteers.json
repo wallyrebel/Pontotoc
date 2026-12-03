@@ -1,0 +1,150 @@
+{
+  "title": "Where Pontotoc families can find the free Monday evening CATCH Kids clinic",
+  "excerpt": "The West Oxford Street clinic serves children who face barriers to care. The chamber also lists volunteer openings for medical staff, interpreters and clerical workers.",
+  "locality": "Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:2026-12-02:catch-kids-chamber-spotlight-clinic-access"
+  ],
+  "sources": [
+    {
+      "id": "spot",
+      "title": "Chamber\u2019s Dec. 2 CATCH Kids member spotlight",
+      "url": "https://www.facebook.com/1162843435852264/posts/1784998380303430",
+      "publisher": "Pontotoc County Chamber Main Street",
+      "role": "event",
+      "verified_at": "2026-12-03T01:37:23.088021+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7lo1260by.rss",
+      "published_at": "2026-12-02T20:30:53+00:00"
+    },
+    {
+      "id": "chamber",
+      "title": "Pontotoc clinic hours, address and volunteer information",
+      "url": "https://pontotocchamber.com/relocation/",
+      "publisher": "Pontotoc Chamber of Commerce",
+      "role": "background",
+      "verified_at": "2026-12-03T01:37:23.088021+00:00",
+      "verification_url": "https://pontotocchamber.com/relocation/",
+      "published_at": null
+    },
+    {
+      "id": "state",
+      "title": "Mississippi directory entry for CATCH Kids",
+      "url": "https://www.mama.ms.gov/service-directory?category=2",
+      "publisher": "State of Mississippi",
+      "role": "background",
+      "verified_at": "2026-12-03T01:37:23.088021+00:00",
+      "verification_url": "https://www.mama.ms.gov/service-directory?category=2",
+      "published_at": null
+    },
+    {
+      "id": "partner",
+      "title": "United Way\u2019s CATCH Kids program listing",
+      "url": "https://unitedwaynems.org/catch-kids/",
+      "publisher": "United Way of Northeast Mississippi",
+      "role": "background",
+      "verified_at": "2026-12-03T01:37:23.088021+00:00",
+      "verification_url": "https://unitedwaynems.org/catch-kids/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc families looking for a children\u2019s clinic after school can find CATCH Kids at 329 West Oxford St. on Mondays from 5 to 7 p.m. The Pontotoc County Chamber Main Street highlighted the nonprofit Wednesday. Its community directory lists the Monday hours, and the state\u2019s service directory confirms the West Oxford Street address.",
+      "source_ids": [
+        "spot",
+        "chamber",
+        "state"
+      ],
+      "evidence": "Read chamber graphic identifying the nonprofit and free healthcare, then checked address in two directories and local hours with chamber.",
+      "statistics": "329 West Oxford St., 5 to 7 p.m. Mondays.",
+      "date_context": "Dec. 2, 2026 chamber spotlight. Hours listed as of Dec. 2.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "CATCH Kids, Pontotoc County Chamber Main Street and United Way of Northeast Mississippi"
+    },
+    {
+      "id": "f2",
+      "statement": "The program serves children from birth through age 18 who have difficulty getting care, according to United Way of Northeast Mississippi. Along with treating illness, it provides preventive and wellness care. The chamber identifies the Pontotoc site as a free health care clinic for children.",
+      "source_ids": [
+        "chamber",
+        "partner"
+      ],
+      "evidence": "United Way describes age range, barriers and service types. Chamber identifies the free clinic.",
+      "statistics": "Birth through age 18.",
+      "date_context": "Dec. 2, 2026 chamber spotlight. Hours listed as of Dec. 2.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "CATCH Kids, Pontotoc County Chamber Main Street and United Way of Northeast Mississippi"
+    },
+    {
+      "id": "f3",
+      "statement": "Volunteers can help even without a medical license. The chamber lists a need for clerical workers and says interpreters are sometimes needed for Spanish-speaking patients. It also lists physicians, nurse practitioners and nurses among the volunteers who staff Monday evenings. The administrative office number for clinic or volunteer questions is 662-377-2194.",
+      "source_ids": [
+        "chamber",
+        "partner"
+      ],
+      "evidence": "Verified volunteer roles, Monday evening opportunity and business office number against chamber and United Way.",
+      "statistics": "Office 662-377-2194.",
+      "date_context": "Dec. 2, 2026 chamber spotlight. Hours listed as of Dec. 2.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "CATCH Kids, Pontotoc County Chamber Main Street and United Way of Northeast Mississippi"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc families looking for a children\u2019s clinic after school can find CATCH Kids at 329 West Oxford St. on Mondays from 5 to 7 p.m. The Pontotoc County Chamber Main Street highlighted the nonprofit Wednesday. Its community directory lists the Monday hours, and the state\u2019s service directory confirms the West Oxford Street address.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The program serves children from birth through age 18 who have difficulty getting care, according to United Way of Northeast Mississippi. Along with treating illness, it provides preventive and wellness care. The chamber identifies the Pontotoc site as a free health care clinic for children.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Volunteers can help even without a medical license. The chamber lists a need for clerical workers and says interpreters are sometimes needed for Spanish-speaking patients. It also lists physicians, nurse practitioners and nurses among the volunteers who staff Monday evenings. The administrative office number for clinic or volunteer questions is 662-377-2194.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-catch-kids-free-monday-evening-clinic-volunteers.png",
+    "sha256": "f22bc632589014b7900732e62f914a183c3b7eb31a81b311ebe8964f39320164",
+    "alt_text": "CATCH Kids is at 329 West Oxford Street in Pontotoc, Mondays from 5 to 7 p.m. Office 662-377-2194.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-03T01:37:23.088021+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 2 evening county edition. Publish reviewed and verified public reporting after authenticated dry run."
+  }
+}
