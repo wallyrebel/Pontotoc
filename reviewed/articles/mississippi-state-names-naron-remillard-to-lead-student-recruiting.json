@@ -1,0 +1,154 @@
+{
+  "title": "Mississippi State puts student recruiting in Naron Remillard\u2019s hands",
+  "excerpt": "The former admissions counselor will join the president\u2019s cabinet as the university prepares for a smaller pool of traditional college-age applicants.",
+  "locality": "Starkville and Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:msstate:2026-12-03:student-recruitment-reorganization"
+  ],
+  "sources": [
+    {
+      "id": "msu-recruit",
+      "title": "Dec. 3 recruitment reorganization and cabinet appointment",
+      "url": "https://www.msstate.edu/newsroom/article/2026/12/msu-unveils-proactive-new-student-recruiting-structure-designed-steer",
+      "publisher": "Mississippi State University",
+      "role": "event",
+      "verified_at": "2026-12-03T22:12:09.090086+00:00",
+      "verification_url": "https://www.msstate.edu/newsroom/article/2026/12/msu-unveils-proactive-new-student-recruiting-structure-designed-steer",
+      "published_at": null
+    },
+    {
+      "id": "msu-enroll",
+      "title": "November enrollment report for fall 2026",
+      "url": "https://www.msstate.edu/newsroom/article/2026/11/enrollment-grows-state-students-continue-make-msu-their-no-1-university",
+      "publisher": "Mississippi State University",
+      "role": "background",
+      "verified_at": "2026-12-03T22:12:09.090086+00:00",
+      "verification_url": "https://www.msstate.edu/newsroom/article/2026/11/enrollment-grows-state-students-continue-make-msu-their-no-1-university",
+      "published_at": null
+    },
+    {
+      "id": "msu-counselors",
+      "title": "Find an undergraduate admissions counselor",
+      "url": "https://www.admissions.msstate.edu/admitted-students/meet-your-admissions-counselor",
+      "publisher": "Mississippi State University",
+      "role": "background",
+      "verified_at": "2026-12-03T22:12:09.090086+00:00",
+      "verification_url": "https://www.admissions.msstate.edu/admitted-students/meet-your-admissions-counselor",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Mississippi State University is moving student recruiting into the president\u2019s cabinet. President Mark E. Keenum on Thursday named Naron Remillard, who began her career as an MSU admissions counselor, executive director of marketing and enrollment services. She will lead a new team as the university prepares to compete for a smaller pool of traditional college-age applicants.",
+      "source_ids": [
+        "msu-recruit"
+      ],
+      "evidence": "Read Keenum\u2019s Dec. 3 appointment, elevation of the job to the cabinet, and his stated rationale.",
+      "statistics": "Dec. 3 appointment.",
+      "date_context": "Dec. 3, 2026 announcement and fall 2026 headcount.",
+      "locality": "Starkville and Pontotoc County, Mississippi",
+      "identities": "Naron Remillard, President Mark E. Keenum and Mississippi State applicants"
+    },
+    {
+      "id": "f2",
+      "statement": "The change comes after a record enrollment year. Mississippi State counted 23,721 students this fall, including students from Pontotoc and every other Mississippi county. Mississippi residents accounted for 14,654 students, up 163 from a year earlier. The university also reported 6% growth among first-time students from Mississippi.",
+      "source_ids": [
+        "msu-enroll",
+        "msu-recruit"
+      ],
+      "evidence": "The enrollment release lists all 82 counties, resident and total headcounts, and the president\u2019s in-state first-time growth figure.",
+      "statistics": "23,721 enrolled, 14,654 in state, up 163. In-state first-time enrollment rose 6%.",
+      "date_context": "Dec. 3, 2026 announcement and fall 2026 headcount.",
+      "locality": "Starkville and Pontotoc County, Mississippi",
+      "identities": "Naron Remillard, President Mark E. Keenum and Mississippi State applicants"
+    },
+    {
+      "id": "f3",
+      "statement": "Some staff from the university\u2019s strategic communications division and its Division of Access, Opportunity and Success will move to Remillard\u2019s team. They will work with Enrollment Services. Remillard graduated from MSU in 2008 and became its director of student recruitment and marketing in 2013.",
+      "source_ids": [
+        "msu-recruit"
+      ],
+      "evidence": "Checked both divisions named for reassignment, the continuing partnership, graduation year and prior appointment.",
+      "statistics": "2008 graduation, 2013 appointment.",
+      "date_context": "Dec. 3, 2026 announcement and fall 2026 headcount.",
+      "locality": "Starkville and Pontotoc County, Mississippi",
+      "identities": "Naron Remillard, President Mark E. Keenum and Mississippi State applicants"
+    },
+    {
+      "id": "f4",
+      "statement": "Pontotoc County students planning to apply can use MSU\u2019s admissions counselor search, which lets students look up their school. Undergraduate admissions also answers questions at 662-325-2224 or admit@msstate.edu.",
+      "source_ids": [
+        "msu-counselors"
+      ],
+      "evidence": "The university\u2019s public counselor finder offers a school search and lists the enrollment office phone and email.",
+      "statistics": "662-325-2224.",
+      "date_context": "Dec. 3, 2026 announcement and fall 2026 headcount.",
+      "locality": "Starkville and Pontotoc County, Mississippi",
+      "identities": "Naron Remillard, President Mark E. Keenum and Mississippi State applicants"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Mississippi State University is moving student recruiting into the president\u2019s cabinet. President Mark E. Keenum on Thursday named Naron Remillard, who began her career as an MSU admissions counselor, executive director of marketing and enrollment services. She will lead a new team as the university prepares to compete for a smaller pool of traditional college-age applicants.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The change comes after a record enrollment year. Mississippi State counted 23,721 students this fall, including students from Pontotoc and every other Mississippi county. Mississippi residents accounted for 14,654 students, up 163 from a year earlier. The university also reported 6% growth among first-time students from Mississippi.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Some staff from the university\u2019s strategic communications division and its Division of Access, Opportunity and Success will move to Remillard\u2019s team. They will work with Enrollment Services. Remillard graduated from MSU in 2008 and became its director of student recruitment and marketing in 2013.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Pontotoc County students planning to apply can use MSU\u2019s admissions counselor search, which lets students look up their school. Undergraduate admissions also answers questions at 662-325-2224 or admit@msstate.edu.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-state-names-naron-remillard-to-lead-student-recruiting.png",
+    "sha256": "e7ba71aec5c9ba26c7d6e8883e66ebcdfe2c86a4706928517d9a669b10625c62",
+    "alt_text": "Mississippi State recorded 23,721 students this fall, including 14,654 state residents, 163 more residents than last fall.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-03T22:12:09.090086+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News 4 p.m. editorial shift on December 3, 2026. Publish after authenticated preflight."
+  }
+}
