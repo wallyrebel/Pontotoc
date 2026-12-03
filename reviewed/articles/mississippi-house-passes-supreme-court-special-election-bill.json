@@ -8,33 +8,33 @@
   ],
   "sources": [
     {
-      "id": "SB2001",
-      "title": "SB 2001 official action history",
-      "url": "https://billstatus.lbo.ms.gov/sessions/20262E/measures/SB/2001",
-      "publisher": "Mississippi Legislature",
+      "id": "house-dec3",
+      "title": "Dec. 3 House and Senate daily actions",
+      "url": "https://billstatus.lbo.ms.gov/sessions/20262E/daily-actions?date=2026-12-03",
+      "verification_url": "https://billstatus.lbo.ms.gov/sessions/20262E/daily-actions?date=2026-12-03",
       "role": "event",
-      "verified_at": "2026-12-03T19:45:27.877748+00:00",
-      "verification_url": "https://billstatus.lbo.ms.gov/sessions/20262E/measures/SB/2001",
-      "published_at": null
+      "publisher": "Mississippi Legislature",
+      "published_at": null,
+      "verified_at": "2026-12-03T19:53:02.118351+00:00"
+    },
+    {
+      "id": "dec2-journal",
+      "title": "Dec. 2 House and Senate daily actions",
+      "url": "https://billstatus.lbo.ms.gov/sessions/20262E/daily-actions?date=2026-12-02",
+      "verification_url": "https://billstatus.lbo.ms.gov/sessions/20262E/daily-actions?date=2026-12-02",
+      "role": "background",
+      "publisher": "Mississippi Legislature",
+      "published_at": null,
+      "verified_at": "2026-12-03T19:53:02.118351+00:00"
     },
     {
       "id": "sbfloor",
       "title": "SB 2001 as passed by the Senate",
       "url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYyRS9odG1sL1NCLzIwMDEtMjA5OS9TQjIwMDFQUy5odG0",
       "publisher": "Mississippi Legislature",
-      "role": "event",
+      "role": "background",
       "verified_at": "2026-12-03T19:45:27.877748+00:00",
       "verification_url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYyRS9odG1sL1NCLzIwMDEtMjA5OS9TQjIwMDFQUy5odG0",
-      "published_at": null
-    },
-    {
-      "id": "HB1",
-      "title": "HB 1 official actions and versions",
-      "url": "https://billstatus.lbo.ms.gov/sessions/20262E/measures/HB/1",
-      "publisher": "Mississippi Legislature",
-      "role": "event",
-      "verified_at": "2026-12-03T19:45:27.877748+00:00",
-      "verification_url": "https://billstatus.lbo.ms.gov/sessions/20262E/measures/HB/1",
       "published_at": null
     },
     {
@@ -42,7 +42,7 @@
       "title": "HB 1 as passed by the House",
       "url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYyRS9odG1sL0hCLzAwMDEtMDA5OS9IQjAwMDFQUy5odG0",
       "publisher": "Mississippi Legislature",
-      "role": "event",
+      "role": "background",
       "verified_at": "2026-12-03T19:45:27.877748+00:00",
       "verification_url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYyRS9odG1sL0hCLzAwMDEtMDA5OS9IQjAwMDFQUy5odG0",
       "published_at": null
@@ -53,10 +53,10 @@
       "id": "f1",
       "statement": "The Mississippi House voted Thursday to pass a bill calling for a November 2027 special election for one state Supreme Court seat. The Senate passed the amended measure Wednesday. The seat is District 2, Position 1. Pontotoc County would remain in District 3 under the separate map bill being considered in the same special session.",
       "source_ids": [
-        "SB2001",
+        "house-dec3",
         "sbfloor",
         "mapfloor",
-        "HB1"
+        "dec2-journal"
       ],
       "evidence": "The Senate Bill 2001 register records House passage Dec. 3 and Senate passage as amended Dec. 2. Read the seat in section 1 and Pontotoc in the Third District list in the House map.",
       "statistics": "November 2027, District 2 Position 1, Pontotoc in District 3.",
@@ -66,13 +66,13 @@
     },
     {
       "id": "f2",
-      "statement": "Senate Bill 2001 specifies the first Tuesday in November 2027, which falls on Nov. 2. Its qualifying window would open Jan. 1, 2027, and close at 5 p.m. Jan. 29. The Legislature\u2019s action history listed House passage as the latest step at 1:36 p.m. Thursday. At that point the register had recorded no governor\u2019s action.",
+      "statement": "Senate Bill 2001 specifies the first Tuesday in November 2027, which falls on Nov. 2. Its qualifying window would open Jan. 1, 2027, and close at 5 p.m. Jan. 29. The Dec. 3 legislative record showed the House Judiciary B Committee recommended the measure before the full House passed it.",
       "source_ids": [
         "sbfloor",
-        "SB2001"
+        "house-dec3"
       ],
-      "evidence": "Checked the first Tuesday against the calendar and the filing language against section 1. The published register had House passage as its latest action in the 13:36 update.",
-      "statistics": "Nov. 2, Jan. 1, Jan. 29 at 5 p.m., 1:36 p.m.",
+      "evidence": "Checked the November calendar and section 1. The Dec. 3 daily report lists both the House committee recommendation and House floor passage.",
+      "statistics": "Nov. 2, Jan. 1, Jan. 29 at 5 p.m.",
       "date_context": "Second extraordinary session. House vote recorded on Thursday, Dec. 3, 2026. Senate passage Wednesday, Dec. 2.",
       "locality": "Pontotoc County and Jackson, Mississippi",
       "identities": "Mississippi House, Mississippi Senate, state Supreme Court Districts 2 and 3"
@@ -82,7 +82,8 @@
       "statement": "House Bill 1 would change which counties share a Supreme Court district with Pontotoc County. The House-passed version would take Attala and Winston out of the Third District and put Sunflower in it. The House passed the map Wednesday. On Thursday the Senate Judiciary Division A Committee recommended passage.",
       "source_ids": [
         "mapfloor",
-        "HB1"
+        "house-dec3",
+        "dec2-journal"
       ],
       "evidence": "Read the House-passed list and bill title and checked the House vote and Senate committee action in the map bill register.",
       "statistics": "Two counties would leave District 3 and one would enter.",
@@ -92,15 +93,13 @@
     },
     {
       "id": "f4",
-      "statement": "Readers can follow the election timetable in Senate Bill 2001 and the county boundaries in House Bill 1. The Legislature posts each measure\u2019s action history and the text of the versions lawmakers have voted on.",
+      "statement": "Both chambers tabled motions Thursday to reconsider their Wednesday votes. That cleared the way for the bills to cross chambers. The House sent its district map to the Senate, and the Senate sent the election bill to the House, where it received the vote recorded Thursday.",
       "source_ids": [
-        "SB2001",
-        "HB1",
-        "sbfloor",
-        "mapfloor"
+        "house-dec3",
+        "dec2-journal"
       ],
-      "evidence": "Verified the two separate measures, their official titles and the links to legislation and actions.",
-      "statistics": "Senate Bill 2001 and House Bill 1.",
+      "evidence": "Read the Dec. 3 House and Senate floor-action tables and the Dec. 2 originating-chamber vote entries.",
+      "statistics": "Dec. 2 and Dec. 3.",
       "date_context": "Second extraordinary session. House vote recorded on Thursday, Dec. 3, 2026. Senate passage Wednesday, Dec. 2.",
       "locality": "Pontotoc County and Jackson, Mississippi",
       "identities": "Mississippi House, Mississippi Senate, state Supreme Court Districts 2 and 3"
@@ -114,7 +113,7 @@
       ]
     },
     {
-      "text": "Senate Bill 2001 specifies the first Tuesday in November 2027, which falls on Nov. 2. Its qualifying window would open Jan. 1, 2027, and close at 5 p.m. Jan. 29. The Legislature\u2019s action history listed House passage as the latest step at 1:36 p.m. Thursday. At that point the register had recorded no governor\u2019s action.",
+      "text": "Senate Bill 2001 specifies the first Tuesday in November 2027, which falls on Nov. 2. Its qualifying window would open Jan. 1, 2027, and close at 5 p.m. Jan. 29. The Dec. 3 legislative record showed the House Judiciary B Committee recommended the measure before the full House passed it.",
       "fact_ids": [
         "f2"
       ]
@@ -126,7 +125,7 @@
       ]
     },
     {
-      "text": "Readers can follow the election timetable in Senate Bill 2001 and the county boundaries in House Bill 1. The Legislature posts each measure\u2019s action history and the text of the versions lawmakers have voted on.",
+      "text": "Both chambers tabled motions Thursday to reconsider their Wednesday votes. That cleared the way for the bills to cross chambers. The House sent its district map to the Senate, and the Senate sent the election bill to the House, where it received the vote recorded Thursday.",
       "fact_ids": [
         "f4"
       ]
@@ -142,7 +141,7 @@
   },
   "review": {
     "reviewer": "Pontotoc News afternoon desk",
-    "reviewed_at": "2026-12-03T19:45:27.877748+00:00",
+    "reviewed_at": "2026-12-03T19:53:02.118351+00:00",
     "decision": "publish",
     "checks": {
       "dates": true,
