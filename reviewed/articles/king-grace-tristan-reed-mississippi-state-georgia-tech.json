@@ -1,0 +1,160 @@
+{
+  "title": "King Grace scores eight straight in decisive run as Mississippi State beats Georgia Tech",
+  "excerpt": "Grace finished with a career-high 28 points in the 90\u201380 win. Tristan Reed got half his 12 rebounds on the offensive glass.",
+  "locality": "Humphrey Coliseum, Starkville, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:mississippi-state:mens-basketball:2026-12-02:georgia-tech-final"
+  ],
+  "sources": [
+    {
+      "id": "box",
+      "title": "Georgia Tech at Mississippi State official box score",
+      "url": "https://hailstate.com/sports/mens-basketball/stats/2026-27/georgia-tech/boxscore/27745",
+      "publisher": "Mississippi State Athletics",
+      "role": "event",
+      "verified_at": "2026-12-03T15:11:07.863274+00:00",
+      "verification_url": "https://hailstate.com/sports/mens-basketball/stats/2026-27/georgia-tech/boxscore/27745",
+      "published_at": null
+    },
+    {
+      "id": "report",
+      "title": "Mississippi State game report, Dec. 2",
+      "url": "https://hailstate.com/news/2026/12/2/mens-basketball-state-soars-past-georgia-tech-90-80",
+      "publisher": "Mississippi State Athletics",
+      "role": "event",
+      "verified_at": "2026-12-03T15:11:07.863274+00:00",
+      "verification_url": "https://hailstate.com/news/2026/12/2/mens-basketball-state-soars-past-georgia-tech-90-80",
+      "published_at": null
+    },
+    {
+      "id": "notes",
+      "title": "Official Dec. 3 postgame notes",
+      "url": "https://hailstate.com/news/2026/12/3/mens-basketball-postgame-notes-state-vs-tech",
+      "publisher": "Mississippi State Athletics",
+      "role": "event",
+      "verified_at": "2026-12-03T15:11:07.863274+00:00",
+      "verification_url": "https://hailstate.com/news/2026/12/3/mens-basketball-postgame-notes-state-vs-tech",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "King Grace scored eight straight points for Mississippi State as the Bulldogs turned a two-point deficit into a lead they kept Wednesday night in Starkville. The sophomore guard finished with a career-high 28 points, eight rebounds and six assists in a 90\u201380 win over Georgia Tech in the SEC/ACC Challenge.",
+      "source_ids": [
+        "box",
+        "report",
+        "notes"
+      ],
+      "evidence": "Read Grace\u2019s line and checked the run, career scoring high, venue and final against the official recap and notes.",
+      "statistics": "28 points, eight rebounds, six assists. Final 90\u201380.",
+      "date_context": "Wednesday, Dec. 2, 2026. Next home game Monday, Dec. 7.",
+      "locality": "Humphrey Coliseum, Starkville, Mississippi",
+      "identities": "King Grace, Thomas Bassong, Tristan Reed, RJ Johnson, Mississippi State and Georgia Tech"
+    },
+    {
+      "id": "f2",
+      "statement": "Georgia Tech led 16\u201314 before Thomas Bassong tied the game with a jumper. Grace then took Mississippi State to 24\u201316, scoring on three drives during the run. The Yellow Jackets never again got within four. State led 46\u201337 at halftime and by as many as 18 in the second half.",
+      "source_ids": [
+        "box",
+        "report",
+        "notes"
+      ],
+      "evidence": "MSU describes three driving layups in the 10\u20130 run and Georgia Tech\u2019s closest subsequent margin as five. Confirmed halftime and largest lead.",
+      "statistics": "16\u201314, 24\u201316, five-point closest margin afterward, 46\u201337 at halftime, largest lead 18.",
+      "date_context": "Wednesday, Dec. 2, 2026. Next home game Monday, Dec. 7.",
+      "locality": "Humphrey Coliseum, Starkville, Mississippi",
+      "identities": "King Grace, Thomas Bassong, Tristan Reed, RJ Johnson, Mississippi State and Georgia Tech"
+    },
+    {
+      "id": "f3",
+      "statement": "Two reserves gave the Bulldogs 27 more points. RJ Johnson scored 15 on six made shots in 10 attempts. Tristan Reed finished with 12 points and 12 rebounds, pulling down six at each end of the floor. Mississippi State\u2019s bench outscored Georgia Tech\u2019s 35\u201325.",
+      "source_ids": [
+        "box",
+        "notes"
+      ],
+      "evidence": "Checked minutes and starter designation, each scoring line and Reed\u2019s split of six offensive and six defensive rebounds.",
+      "statistics": "15 plus 12 equals 27. Reed 12 rebounds. Bench scoring 35\u201325.",
+      "date_context": "Wednesday, Dec. 2, 2026. Next home game Monday, Dec. 7.",
+      "locality": "Humphrey Coliseum, Starkville, Mississippi",
+      "identities": "King Grace, Thomas Bassong, Tristan Reed, RJ Johnson, Mississippi State and Georgia Tech"
+    },
+    {
+      "id": "f4",
+      "statement": "The Bulldogs stay in Starkville to host Alabama A&M on Monday, Dec. 7. Tipoff at Humphrey Coliseum is scheduled for 6 p.m. Central on SEC Network.",
+      "source_ids": [
+        "report"
+      ],
+      "evidence": "Read the next-game opponent, venue, date, local time and broadcaster in the game report.",
+      "statistics": "Dec. 7 at 6 p.m.",
+      "date_context": "Wednesday, Dec. 2, 2026. Next home game Monday, Dec. 7.",
+      "locality": "Humphrey Coliseum, Starkville, Mississippi",
+      "identities": "King Grace, Thomas Bassong, Tristan Reed, RJ Johnson, Mississippi State and Georgia Tech"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "King Grace scored eight straight points for Mississippi State as the Bulldogs turned a two-point deficit into a lead they kept Wednesday night in Starkville. The sophomore guard finished with a career-high 28 points, eight rebounds and six assists in a 90\u201380 win over Georgia Tech in the SEC/ACC Challenge.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Georgia Tech led 16\u201314 before Thomas Bassong tied the game with a jumper. Grace then took Mississippi State to 24\u201316, scoring on three drives during the run. The Yellow Jackets never again got within four. State led 46\u201337 at halftime and by as many as 18 in the second half.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Two reserves gave the Bulldogs 27 more points. RJ Johnson scored 15 on six made shots in 10 attempts. Tristan Reed finished with 12 points and 12 rebounds, pulling down six at each end of the floor. Mississippi State\u2019s bench outscored Georgia Tech\u2019s 35\u201325.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The Bulldogs stay in Starkville to host Alabama A&M on Monday, Dec. 7. Tipoff at Humphrey Coliseum is scheduled for 6 p.m. Central on SEC Network.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/king-grace-tristan-reed-mississippi-state-georgia-tech.png",
+    "sha256": "758a6fedc19dc2ce4d9f00e43fb0ec6b888b19fbb2cbc529d5b49c9890c17cbc",
+    "alt_text": "Mississippi State beat Georgia Tech 90\u201380. King Grace scored 28, Tristan Reed had 12 points and 12 rebounds, and RJ Johnson added 15.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-03T15:11:07.863274+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning editorial shift for December 3, 2026. Publish the reviewed, digest-bound article after authenticated preflight."
+  }
+}
