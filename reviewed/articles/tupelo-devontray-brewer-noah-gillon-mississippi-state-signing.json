@@ -1,0 +1,170 @@
+{
+  "title": "Tupelo linebacker Devontray Brewer and former Wave quarterback Noah Gillon sign with Mississippi State",
+  "excerpt": "Brewer heads into another state final with Tupelo. Gillon, a Belden native, comes to the Bulldogs by way of Appalachian State and Northwest Mississippi.",
+  "locality": "Tupelo, Belden and Starkville in Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:mississippi-state:football:2026-12-02:national-signing-day:2027-class"
+  ],
+  "sources": [
+    {
+      "id": "announce",
+      "title": "Mississippi State announces its 2027 signing class",
+      "url": "https://hailstate.com/news/2026/12/2/football-inks-14-signees-on-2027-national-signing-day",
+      "publisher": "Mississippi State Athletics",
+      "role": "event",
+      "verified_at": "2026-12-03T15:11:07.863274+00:00",
+      "verification_url": "https://hailstate.com/news/2026/12/2/football-inks-14-signees-on-2027-national-signing-day",
+      "published_at": null
+    },
+    {
+      "id": "lb",
+      "title": "2027 signing profile for Devontray Brewer",
+      "url": "https://hailstate.com/sports/football/roster/devontray-brewer/13364",
+      "publisher": "Mississippi State Athletics",
+      "role": "event",
+      "verified_at": "2026-12-03T15:11:07.863274+00:00",
+      "verification_url": "https://hailstate.com/sports/football/roster/devontray-brewer/13364",
+      "published_at": null
+    },
+    {
+      "id": "qb",
+      "title": "2027 signing profile for Noah Gillon",
+      "url": "https://hailstate.com/sports/football/roster/noah-gillon/13368",
+      "publisher": "Mississippi State Athletics",
+      "role": "event",
+      "verified_at": "2026-12-03T15:11:07.863274+00:00",
+      "verification_url": "https://hailstate.com/sports/football/roster/noah-gillon/13368",
+      "published_at": null
+    },
+    {
+      "id": "college",
+      "title": "Northwest Mississippi quarterback Noah Gillon",
+      "url": "https://nwccrangers.com/sports/football/roster/noah-gillon/5634",
+      "publisher": "Northwest Mississippi Community College Athletics",
+      "role": "background",
+      "verified_at": "2026-12-03T15:11:07.863274+00:00",
+      "verification_url": "https://nwccrangers.com/sports/football/roster/noah-gillon/5634",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Two players who helped Tupelo High School win a state football championship are headed to Mississippi State from different stops. Linebacker Devontray Brewer signed out of Tupelo, while quarterback Noah Gillon of Belden signed out of Northwest Mississippi Community College. The Bulldogs announced both Wednesday as part of their 14-player class for 2027.",
+      "source_ids": [
+        "announce",
+        "lb",
+        "qb",
+        "college"
+      ],
+      "evidence": "The signing announcement lists each position, hometown and prior school. Both official bios identify a state title at Tupelo.",
+      "statistics": "14 signees for 2027.",
+      "date_context": "Dec. 2, 2026 signing announcement for the 2027 class.",
+      "locality": "Tupelo, Belden and Starkville in Mississippi",
+      "identities": "Devontray Brewer, Noah Gillon, Mississippi State football, Tupelo High School and Northwest Mississippi Community College"
+    },
+    {
+      "id": "f2",
+      "statement": "Brewer signed before his final high school game. Mississippi State credits him with 316 tackles across three seasons at Tupelo, including 26\u00bd tackles for loss in his senior season. He is preparing for a third Class 7A championship game with the Golden Wave, who won the 2024 title.",
+      "source_ids": [
+        "lb",
+        "announce"
+      ],
+      "evidence": "Verified career tackle total, senior tackles for loss and third championship appearance in the university\u2019s signing biography.",
+      "statistics": "316 total tackles, 26.5 for loss as a senior, third state final and 2024 title.",
+      "date_context": "Dec. 2, 2026 signing announcement for the 2027 class.",
+      "locality": "Tupelo, Belden and Starkville in Mississippi",
+      "identities": "Devontray Brewer, Noah Gillon, Mississippi State football, Tupelo High School and Northwest Mississippi Community College"
+    },
+    {
+      "id": "f3",
+      "statement": "Gillon played quarterback at Booneville as well as Tupelo and helped the Golden Wave complete a 14\u20130 championship season. He played in four games for Appalachian State as a freshman, starting its Birmingham Bowl game. At Northwest in 2026, he threw 17 touchdown passes and ran for seven more, according to his Mississippi State signing profile.",
+      "source_ids": [
+        "qb",
+        "college"
+      ],
+      "evidence": "Checked both schools\u2019 accounts of Gillon\u2019s high school and Appalachian State stops and MSU\u2019s 2026 passing and rushing touchdown figures.",
+      "statistics": "14\u20130. Four Appalachian State games. 17 passing touchdowns, seven rushing touchdowns at Northwest.",
+      "date_context": "Dec. 2, 2026 signing announcement for the 2027 class.",
+      "locality": "Tupelo, Belden and Starkville in Mississippi",
+      "identities": "Devontray Brewer, Noah Gillon, Mississippi State football, Tupelo High School and Northwest Mississippi Community College"
+    },
+    {
+      "id": "f4",
+      "statement": "Seven of the 14 signees are from Mississippi. Brewer is one of two linebackers in the group, alongside Louisville\u2019s Ayden Coleman. Mississippi State also signed two quarterbacks, Gillon and Gavin Hampton of Murfreesboro, Tennessee.",
+      "source_ids": [
+        "announce"
+      ],
+      "evidence": "Counted two linebacker and two quarterback entries in the dated list; the school identifies seven Mississippi signees.",
+      "statistics": "Seven of 14 from Mississippi. Two linebackers and two quarterbacks.",
+      "date_context": "Dec. 2, 2026 signing announcement for the 2027 class.",
+      "locality": "Tupelo, Belden and Starkville in Mississippi",
+      "identities": "Devontray Brewer, Noah Gillon, Mississippi State football, Tupelo High School and Northwest Mississippi Community College"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Two players who helped Tupelo High School win a state football championship are headed to Mississippi State from different stops. Linebacker Devontray Brewer signed out of Tupelo, while quarterback Noah Gillon of Belden signed out of Northwest Mississippi Community College. The Bulldogs announced both Wednesday as part of their 14-player class for 2027.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Brewer signed before his final high school game. Mississippi State credits him with 316 tackles across three seasons at Tupelo, including 26\u00bd tackles for loss in his senior season. He is preparing for a third Class 7A championship game with the Golden Wave, who won the 2024 title.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Gillon played quarterback at Booneville as well as Tupelo and helped the Golden Wave complete a 14\u20130 championship season. He played in four games for Appalachian State as a freshman, starting its Birmingham Bowl game. At Northwest in 2026, he threw 17 touchdown passes and ran for seven more, according to his Mississippi State signing profile.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Seven of the 14 signees are from Mississippi. Brewer is one of two linebackers in the group, alongside Louisville\u2019s Ayden Coleman. Mississippi State also signed two quarterbacks, Gillon and Gavin Hampton of Murfreesboro, Tennessee.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/tupelo-devontray-brewer-noah-gillon-mississippi-state-signing.png",
+    "sha256": "db2097d8a9d7a6462439b00b363d25ee80f5ed7bd500fb86d6893b5aefe2deb7",
+    "alt_text": "Mississippi State signed Tupelo linebacker Devontray Brewer and Northwest quarterback Noah Gillon. Seven of 14 signees are from Mississippi.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-03T15:11:07.863274+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning editorial shift for December 3, 2026. Publish the reviewed, digest-bound article after authenticated preflight."
+  }
+}
