@@ -1,0 +1,156 @@
+{
+  "title": "MDOT lists Pontotoc County\u2019s stretch of I-22 for January traffic project bids",
+  "excerpt": "The proposed work covers I-22 from the Lee County line to the Union County line. January is the state\u2019s target for bidding. A construction start date is still open.",
+  "locality": "Pontotoc, Lee and Union counties, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:mdot:110229-308000:2027-01:proposed-letting"
+  ],
+  "sources": [
+    {
+      "id": "mdot",
+      "title": "Proposed letting schedule with county limits and January target",
+      "url": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
+      "publisher": "Mississippi Department of Transportation",
+      "role": "event",
+      "verified_at": "2026-12-03T22:15:24.421840+00:00",
+      "verification_url": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ProposedLetting.aspx",
+      "published_at": null
+    },
+    {
+      "id": "mdot-plan",
+      "title": "State project program and related I-22 project number",
+      "url": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ScheduleOfProposedProjects.aspx",
+      "publisher": "Mississippi Department of Transportation",
+      "role": "background",
+      "verified_at": "2026-12-03T22:15:24.421840+00:00",
+      "verification_url": "https://mdot.ms.gov/applications/Schedule_of_Proposed_Projects/ScheduleOfProposedProjects.aspx",
+      "published_at": null
+    },
+    {
+      "id": "mdot-network",
+      "title": "MDOT transportation systems report, section 4.2 on information for drivers",
+      "url": "https://mdot.ms.gov/documents/Planning/Plan/MULTIPLAN%202050/MDOT_T05_Existing_ITS_TSMO_FINAL.pdf",
+      "publisher": "Mississippi Department of Transportation",
+      "role": "background",
+      "verified_at": "2026-12-03T22:15:24.421840+00:00",
+      "verification_url": "https://mdot.ms.gov/documents/Planning/Plan/MULTIPLAN%202050/MDOT_T05_Existing_ITS_TSMO_FINAL.pdf",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Mississippi transportation officials have put Pontotoc County\u2019s full stretch of Interstate 22 on their January 2027 bidding schedule for traffic-management technology. The proposed project runs from the Lee County line to the Union County line, according to a Mississippi Department of Transportation list updated Dec. 3.",
+      "source_ids": [
+        "mdot"
+      ],
+      "evidence": "Read the update date, January month, county, route, scope and both termini in project 110229/308000.",
+      "statistics": "December 3 update, January 2027 target, I-22.",
+      "date_context": "Dec. 3, 2026 proposed letting schedule for January 2027.",
+      "locality": "Pontotoc, Lee and Union counties, Mississippi",
+      "identities": "Mississippi Department of Transportation and I-22 travelers"
+    },
+    {
+      "id": "f2",
+      "statement": "The neighboring projects show how the work fits together. On the Lee County side, the listing continues east from Pontotoc County to Tupelo\u2019s western city limits. In Union County, MDOT lists the stretch from Pontotoc County to New Albany, a separate segment inside the city and another stretch from the northern city limits to Benton County.",
+      "source_ids": [
+        "mdot",
+        "mdot-plan"
+      ],
+      "evidence": "Compared the District 1 Lee and both Union project rows. The state project program also identifies the connected Benton project.",
+      "statistics": "Lee 110229/305100, Union 110229/310000 and 110229/310100.",
+      "date_context": "Dec. 3, 2026 proposed letting schedule for January 2027.",
+      "locality": "Pontotoc, Lee and Union counties, Mississippi",
+      "identities": "Mississippi Department of Transportation and I-22 travelers"
+    },
+    {
+      "id": "f3",
+      "statement": "MDOT calls the work \u201cintelligent transportation systems.\u201d One familiar example is an electronic highway sign that can give drivers a travel time, warn of an incident or point them toward a detour. The state describes those uses in its transportation plan. The Pontotoc listing does not specify which devices would go where.",
+      "source_ids": [
+        "mdot",
+        "mdot-network"
+      ],
+      "evidence": "Read section 4.2, printed page 17 of the MDOT report, alongside the proposed county project scope.",
+      "statistics": "No equipment count appears in the county listing.",
+      "date_context": "Dec. 3, 2026 proposed letting schedule for January 2027.",
+      "locality": "Pontotoc, Lee and Union counties, Mississippi",
+      "identities": "Mississippi Department of Transportation and I-22 travelers"
+    },
+    {
+      "id": "f4",
+      "statement": "January is the proposed month to put the work out for bids. MDOT says projects can move earlier or later. It lists the Pontotoc work under project number 110229/308000 and gives no construction start date or lane-closure schedule.",
+      "source_ids": [
+        "mdot"
+      ],
+      "evidence": "Verified the project number and the schedule notice describing possible changes to the letting month.",
+      "statistics": "110229/308000, January 2027.",
+      "date_context": "Dec. 3, 2026 proposed letting schedule for January 2027.",
+      "locality": "Pontotoc, Lee and Union counties, Mississippi",
+      "identities": "Mississippi Department of Transportation and I-22 travelers"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Mississippi transportation officials have put Pontotoc County\u2019s full stretch of Interstate 22 on their January 2027 bidding schedule for traffic-management technology. The proposed project runs from the Lee County line to the Union County line, according to a Mississippi Department of Transportation list updated Dec. 3.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The neighboring projects show how the work fits together. On the Lee County side, the listing continues east from Pontotoc County to Tupelo\u2019s western city limits. In Union County, MDOT lists the stretch from Pontotoc County to New Albany, a separate segment inside the city and another stretch from the northern city limits to Benton County.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "MDOT calls the work \u201cintelligent transportation systems.\u201d One familiar example is an electronic highway sign that can give drivers a travel time, warn of an incident or point them toward a detour. The state describes those uses in its transportation plan. The Pontotoc listing does not specify which devices would go where.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "January is the proposed month to put the work out for bids. MDOT says projects can move earlier or later. It lists the Pontotoc work under project number 110229/308000 and gives no construction start date or lane-closure schedule.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mdot-lists-pontotoc-county-i-22-traffic-project-for-january-bidding.png",
+    "sha256": "a387f2e2e0fb2dc770b3e53a06e71b3ea8b9fffc3019407f43e69b3c7809f242",
+    "alt_text": "The planned I-22 project spans Pontotoc County between Lee and Union counties. MDOT lists January 2027 for bidding.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-03T22:15:24.421840+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News 4 p.m. editorial shift on December 3, 2026. Publish after authenticated preflight."
+  }
+}
