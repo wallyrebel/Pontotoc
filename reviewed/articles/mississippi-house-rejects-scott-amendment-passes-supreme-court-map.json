@@ -1,0 +1,168 @@
+{
+  "title": "Mississippi House passes Supreme Court map after rejecting a six-county amendment",
+  "excerpt": "The amendment would have changed where six counties fell on the map. The House-passed bill keeps Pontotoc in the Third District.",
+  "locality": "Mississippi Supreme Court districts including Pontotoc County",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:legislature:2026-12-02:hb1-house-floor-passage-scott-amendment-lost"
+  ],
+  "sources": [
+    {
+      "id": "floor",
+      "title": "Legislature\u2019s evening report of action in both chambers",
+      "url": "https://billstatus.lbo.ms.gov/sessions/20262E/reports/MjAyNjJFL3BkZi9hbGxfbWVhc3VyZXMvYWxsbXNycy54bWw",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2026-12-03T01:37:23.088021+00:00",
+      "verification_url": "https://billstatus.lbo.ms.gov/sessions/20262E/reports/MjAyNjJFL3BkZi9hbGxfbWVhc3VyZXMvYWxsbXNycy54bWw",
+      "published_at": null
+    },
+    {
+      "id": "scott",
+      "title": "Text and disposition of Rep. Scott\u2019s House amendment",
+      "url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYyRS9odG1sL2hhbS9IQjAwMDFfSF9BbWVuZF8wMS5odG0",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2026-12-03T01:37:23.088021+00:00",
+      "verification_url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYyRS9odG1sL2hhbS9IQjAwMDFfSF9BbWVuZF8wMS5odG0",
+      "published_at": null
+    },
+    {
+      "id": "bill",
+      "title": "House Bill 1 district lists as introduced",
+      "url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYyRS9odG1sL0hCLzAwMDEtMDA5OS9IQjAwMDFJTi5odG0",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-03T01:37:23.088021+00:00",
+      "verification_url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYyRS9odG1sL0hCLzAwMDEtMDA5OS9IQjAwMDFJTi5odG0",
+      "published_at": null
+    },
+    {
+      "id": "roll",
+      "title": "Senate roll call on the companion special-election proposal",
+      "url": "https://billstatus.lbo.ms.gov/documents/MjAyNjJFL3BkZi92b3Rlcy9zZW5hdGUvMDAxMDAwMy5wZGY",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2026-12-03T01:37:23.088021+00:00",
+      "verification_url": "https://billstatus.lbo.ms.gov/documents/MjAyNjJFL3BkZi92b3Rlcy9zZW5hdGUvMDAxMDAwMy5wZGY",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The Mississippi House passed a new map for state Supreme Court elections Wednesday after rejecting an amendment that would have changed the treatment of six counties. The House-passed bill keeps Pontotoc County in the Third District. Its list for that district includes Sunflower County and leaves out Attala and Winston.",
+      "source_ids": [
+        "floor",
+        "scott",
+        "bill"
+      ],
+      "evidence": "Compared the evening all-measures House passage entry with the lost House amendment and the Third District list.",
+      "statistics": "House Bill 1, six counties, District 3.",
+      "date_context": "Dec. 2, 2026 special session. Status as of 7:13 p.m. Central.",
+      "locality": "Mississippi Supreme Court districts including Pontotoc County",
+      "identities": "Mississippi House, Rep. Scott, Mississippi Senate"
+    },
+    {
+      "id": "f2",
+      "statement": "Rep. Scott proposed moving Sunflower, Jefferson, Simpson, Smith, Attala and Winston to different lines in the bill. The House rejected the amendment. Clarke and Jasper, two other counties that the underlying bill would move from the Second District to the First, were outside the amendment.",
+      "source_ids": [
+        "scott",
+        "bill"
+      ],
+      "evidence": "Read all four strike-and-insert directions and compared them with the bill and its title.",
+      "statistics": "Six named in amendment; two other named counties.",
+      "date_context": "Dec. 2, 2026 special session. Status as of 7:13 p.m. Central.",
+      "locality": "Mississippi Supreme Court districts including Pontotoc County",
+      "identities": "Mississippi House, Rep. Scott, Mississippi Senate"
+    },
+    {
+      "id": "f3",
+      "statement": "A separate Senate bill deals with when voters would fill one seat in the Second District. The Senate\u2019s recorded vote on that bill was 50 in favor with no votes against. The roll call lists two vacancies and no senators absent or otherwise failing to vote. That tally applies to the Senate election bill, not the House map vote.",
+      "source_ids": [
+        "roll",
+        "floor"
+      ],
+      "evidence": "Official signed Senate roll for SB 2001 and separately identified House passage on HB 1.",
+      "statistics": "50 yeas, zero nays, two vacancies.",
+      "date_context": "Dec. 2, 2026 special session. Status as of 7:13 p.m. Central.",
+      "locality": "Mississippi Supreme Court districts including Pontotoc County",
+      "identities": "Mississippi House, Rep. Scott, Mississippi Senate"
+    },
+    {
+      "id": "f4",
+      "statement": "As of the Legislature\u2019s 7:13 p.m. report, each bill had cleared its chamber of origin. The report listed House passage of the map and Senate passage of the amended election bill. Neither had cleared both chambers at that point.",
+      "source_ids": [
+        "floor"
+      ],
+      "evidence": "Both action entries and the 19:13 update appear on the special session all-measures report.",
+      "statistics": "7:13 p.m. Dec. 2.",
+      "date_context": "Dec. 2, 2026 special session. Status as of 7:13 p.m. Central.",
+      "locality": "Mississippi Supreme Court districts including Pontotoc County",
+      "identities": "Mississippi House, Rep. Scott, Mississippi Senate"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The Mississippi House passed a new map for state Supreme Court elections Wednesday after rejecting an amendment that would have changed the treatment of six counties. The House-passed bill keeps Pontotoc County in the Third District. Its list for that district includes Sunflower County and leaves out Attala and Winston.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Rep. Scott proposed moving Sunflower, Jefferson, Simpson, Smith, Attala and Winston to different lines in the bill. The House rejected the amendment. Clarke and Jasper, two other counties that the underlying bill would move from the Second District to the First, were outside the amendment.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "A separate Senate bill deals with when voters would fill one seat in the Second District. The Senate\u2019s recorded vote on that bill was 50 in favor with no votes against. The roll call lists two vacancies and no senators absent or otherwise failing to vote. That tally applies to the Senate election bill, not the House map vote.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "As of the Legislature\u2019s 7:13 p.m. report, each bill had cleared its chamber of origin. The report listed House passage of the map and Senate passage of the amended election bill. Neither had cleared both chambers at that point.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-house-rejects-scott-amendment-passes-supreme-court-map.png",
+    "sha256": "9f1a41744fafb4ec776ea50280b4c38c925fa20b428746213011ae951aa12014",
+    "alt_text": "The House passed the district map and rejected a proposed amendment. A separate Senate election bill passed 50\u20130.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-03T01:37:23.088021+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 2 evening county edition. Publish reviewed and verified public reporting after authenticated dry run."
+  }
+}
