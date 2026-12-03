@@ -1,0 +1,139 @@
+{
+  "title": "Pontotoc Electric urges families to put holiday lights on timers",
+  "excerpt": "The cooperative\u2019s December reminder comes as families hang lights. Worn cords and overloaded outlets are two things to check before plugging in a display.",
+  "locality": "Pontotoc Electric service area in Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:pepa:2026-12-02:holiday-lights-timers-household-safety"
+  ],
+  "sources": [
+    {
+      "id": "co",
+      "title": "Pontotoc Electric\u2019s holiday lights reminder",
+      "url": "https://www.facebook.com/reel/1423545776315324/",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "event",
+      "verified_at": "2026-12-03T01:37:23.088021+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7nECOb1qN.rss",
+      "published_at": "2026-12-02T23:03:29+00:00"
+    },
+    {
+      "id": "fire",
+      "title": "U.S. Fire Administration holiday fire safety guidance",
+      "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/holiday/",
+      "publisher": "U.S. Fire Administration",
+      "role": "background",
+      "verified_at": "2026-12-03T01:37:23.088021+00:00",
+      "verification_url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/holiday/",
+      "published_at": null
+    },
+    {
+      "id": "ul",
+      "title": "Holiday lighting and extension-cord guidance",
+      "url": "https://ulse.org/holiday-safety-guide/",
+      "publisher": "UL Standards & Engagement",
+      "role": "background",
+      "verified_at": "2026-12-03T01:37:23.088021+00:00",
+      "verification_url": "https://ulse.org/holiday-safety-guide/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc Electric Power Association is asking families to unplug holiday decorations or set timers so lights do not stay on unnecessarily. The cooperative issued its reminder Wednesday evening. For a household putting lights on a timer, the first check comes before the plug goes into the wall. Look over the light strand and its cord for damage.",
+      "source_ids": [
+        "co",
+        "fire",
+        "ul"
+      ],
+      "evidence": "Read the cooperative\u2019s text and its Holiday nights and lights graphic. Fire and UL guidance address inspection before use.",
+      "statistics": "Dec. 2 evening.",
+      "date_context": "Dec. 2, 2026 cooperative holiday lighting reminder.",
+      "locality": "Pontotoc Electric service area in Mississippi",
+      "identities": "Pontotoc Electric Power Association, U.S. Fire Administration and UL Standards & Engagement"
+    },
+    {
+      "id": "f2",
+      "statement": "The U.S. Fire Administration advises discarding strands with frayed or pinched wires. Check the manufacturer\u2019s instructions for how many strings can be connected. That limit matters even if several strings can physically plug into one another.",
+      "source_ids": [
+        "fire"
+      ],
+      "evidence": "Federal holiday page advises discarding strands with damaged wires and following manufacturer limits.",
+      "statistics": "No universal string count asserted.",
+      "date_context": "Dec. 2, 2026 cooperative holiday lighting reminder.",
+      "locality": "Pontotoc Electric service area in Mississippi",
+      "identities": "Pontotoc Electric Power Association, U.S. Fire Administration and UL Standards & Engagement"
+    },
+    {
+      "id": "f3",
+      "statement": "UL Standards & Engagement also advises inspecting extension cords and power strips and checking that outlets can carry the display without overloading. Its holiday guide recommends using timers or switching decorations off when the household is asleep or away. Pontotoc Electric\u2019s reminder gives families a simple way to put that advice to work each night.",
+      "source_ids": [
+        "ul",
+        "co"
+      ],
+      "evidence": "Verified advice from UL lighting guide and compared with PEPA timer post.",
+      "statistics": "No local incident or savings estimate asserted.",
+      "date_context": "Dec. 2, 2026 cooperative holiday lighting reminder.",
+      "locality": "Pontotoc Electric service area in Mississippi",
+      "identities": "Pontotoc Electric Power Association, U.S. Fire Administration and UL Standards & Engagement"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc Electric Power Association is asking families to unplug holiday decorations or set timers so lights do not stay on unnecessarily. The cooperative issued its reminder Wednesday evening. For a household putting lights on a timer, the first check comes before the plug goes into the wall. Look over the light strand and its cord for damage.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The U.S. Fire Administration advises discarding strands with frayed or pinched wires. Check the manufacturer\u2019s instructions for how many strings can be connected. That limit matters even if several strings can physically plug into one another.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "UL Standards & Engagement also advises inspecting extension cords and power strips and checking that outlets can carry the display without overloading. Its holiday guide recommends using timers or switching decorations off when the household is asleep or away. Pontotoc Electric\u2019s reminder gives families a simple way to put that advice to work each night.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-electric-holiday-lights-timers-cords.png",
+    "sha256": "27c2810134fa615b5ae7b144c00c070173d83ffbc756143804a5b83e3f94229c",
+    "alt_text": "Holiday lights checklist covering damaged cords, the manufacturer\u2019s string limit and turning lights off at bedtime.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-03T01:37:23.088021+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 2 evening county edition. Publish reviewed and verified public reporting after authenticated dry run."
+  }
+}
