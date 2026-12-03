@@ -1,0 +1,148 @@
+{
+  "title": "Jada Richard scores 23 after halftime as Ole Miss women rally past NC State",
+  "excerpt": "Down five at halftime, the Rebels scored 56 in the second half. The 83\u201376 victory in Oxford was coach Yolett McPhee-McCuin\u2019s 250th career win.",
+  "locality": "SJB Pavilion, Oxford, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ole-miss:womens-basketball:2026-12-02:nc-state-final"
+  ],
+  "sources": [
+    {
+      "id": "box",
+      "title": "NC State at Ole Miss official box score",
+      "url": "https://olemisssports.com/sports/womens-basketball/stats/2026-27/nc-state/boxscore/16052",
+      "publisher": "Ole Miss Athletics",
+      "role": "event",
+      "verified_at": "2026-12-03T15:11:07.863274+00:00",
+      "verification_url": "https://olemisssports.com/sports/womens-basketball/stats/2026-27/nc-state/boxscore/16052",
+      "published_at": null
+    },
+    {
+      "id": "game",
+      "title": "Ole Miss women\u2019s Dec. 2 game report",
+      "url": "https://olemisssports.com/news/2026/12/2/womens-basketball-richards-30-point-night-fuels-rebels-past-nc-state-in-sec-acc-challenge",
+      "publisher": "Ole Miss Athletics",
+      "role": "event",
+      "verified_at": "2026-12-03T15:11:07.863274+00:00",
+      "verification_url": "https://olemisssports.com/news/2026/12/2/womens-basketball-richards-30-point-night-fuels-rebels-past-nc-state-in-sec-acc-challenge",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Jada Richard scored 23 of her career-high 30 points after halftime Wednesday as the Ole Miss women beat NC State 83\u201376 in Oxford. The Rebels trailed 32\u201327 at the break, then scored 56 points over the final two quarters to give coach Yolett McPhee-McCuin her 250th career victory.",
+      "source_ids": [
+        "box",
+        "game"
+      ],
+      "evidence": "Verified quarters, score, individual second-half and career high, location and coaching milestone.",
+      "statistics": "30 total, 23 in the second half. 32\u201327 at halftime, 83\u201376 final, 250 career wins.",
+      "date_context": "Wednesday, Dec. 2, 2026. Next Oxford home game Sunday, Dec. 6.",
+      "locality": "SJB Pavilion, Oxford, Mississippi",
+      "identities": "Jada Richard, Talaysia Cooper, Jaida Civil, Yolett McPhee-McCuin, Ole Miss and NC State"
+    },
+    {
+      "id": "f2",
+      "statement": "Richard scored 12 in the third quarter and 11 in the fourth. Ole Miss went from five down to two ahead in the third, scoring 29 points to take a 56\u201354 lead. NC State was still within two at 78\u201376 before the Rebels scored the final five points.",
+      "source_ids": [
+        "box",
+        "game"
+      ],
+      "evidence": "Checked the third-quarter score, Richard\u2019s quarter splits and the final sequence against the official account.",
+      "statistics": "12 and 11. Third quarter 29\u201322, 56\u201354 through three. 78\u201376 before final five.",
+      "date_context": "Wednesday, Dec. 2, 2026. Next Oxford home game Sunday, Dec. 6.",
+      "locality": "SJB Pavilion, Oxford, Mississippi",
+      "identities": "Jada Richard, Talaysia Cooper, Jaida Civil, Yolett McPhee-McCuin, Ole Miss and NC State"
+    },
+    {
+      "id": "f3",
+      "statement": "Richard made 10 of 15 shots from the floor and 10 free throws. She also had six assists. Jaida Civil and Talaysia Cooper each added 17 points. Civil played 35 minutes without a turnover and collected seven rebounds and three steals. Cooper reached 1,200 career points.",
+      "source_ids": [
+        "box",
+        "game"
+      ],
+      "evidence": "Verified Richard\u2019s shooting and assists, Civil\u2019s minutes and counting stats, and Cooper\u2019s milestone in team notes.",
+      "statistics": "10 of 15 field goals, 10 made free throws, six assists. Civil and Cooper 17 each. Civil 35 minutes, seven rebounds and three steals.",
+      "date_context": "Wednesday, Dec. 2, 2026. Next Oxford home game Sunday, Dec. 6.",
+      "locality": "SJB Pavilion, Oxford, Mississippi",
+      "identities": "Jada Richard, Talaysia Cooper, Jaida Civil, Yolett McPhee-McCuin, Ole Miss and NC State"
+    },
+    {
+      "id": "f4",
+      "statement": "The win moved Ole Miss to 7\u20131 overall. The Rebels\u2019 next home game is Sunday, Dec. 6, against ULM at 2 p.m. Central.",
+      "source_ids": [
+        "game",
+        "box"
+      ],
+      "evidence": "Verified updated team record and next-game panel on the university\u2019s recap.",
+      "statistics": "7\u20131 overall. Dec. 6 at 2 p.m.",
+      "date_context": "Wednesday, Dec. 2, 2026. Next Oxford home game Sunday, Dec. 6.",
+      "locality": "SJB Pavilion, Oxford, Mississippi",
+      "identities": "Jada Richard, Talaysia Cooper, Jaida Civil, Yolett McPhee-McCuin, Ole Miss and NC State"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Jada Richard scored 23 of her career-high 30 points after halftime Wednesday as the Ole Miss women beat NC State 83\u201376 in Oxford. The Rebels trailed 32\u201327 at the break, then scored 56 points over the final two quarters to give coach Yolett McPhee-McCuin her 250th career victory.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Richard scored 12 in the third quarter and 11 in the fourth. Ole Miss went from five down to two ahead in the third, scoring 29 points to take a 56\u201354 lead. NC State was still within two at 78\u201376 before the Rebels scored the final five points.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Richard made 10 of 15 shots from the floor and 10 free throws. She also had six assists. Jaida Civil and Talaysia Cooper each added 17 points. Civil played 35 minutes without a turnover and collected seven rebounds and three steals. Cooper reached 1,200 career points.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The win moved Ole Miss to 7\u20131 overall. The Rebels\u2019 next home game is Sunday, Dec. 6, against ULM at 2 p.m. Central.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/jada-richard-second-half-ole-miss-women-nc-state.png",
+    "sha256": "3b3d339a928717eac21ebd17f9bee6c841b9bc9b70ce7dc56146e14d16a39363",
+    "alt_text": "Ole Miss trailed NC State 32\u201327 at halftime, led 56\u201354 after three quarters and won 83\u201376.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-03T15:11:07.863274+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning editorial shift for December 3, 2026. Publish the reviewed, digest-bound article after authenticated preflight."
+  }
+}
