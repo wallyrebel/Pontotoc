@@ -13,28 +13,28 @@
       "url": "https://www.facebook.com/1413015530835728/posts/1718143790322899",
       "publisher": "Pontotoc Community Theater",
       "role": "event",
-      "verified_at": "2026-12-03T15:11:07.863274+00:00",
+      "verified_at": "2026-12-03T15:18:07.035354+00:00",
       "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7jv1zDFal.rss",
       "published_at": "2026-12-01T16:01:46+00:00"
     },
     {
       "id": "form",
-      "title": "Opening performance and general admission",
-      "url": "https://www.zeffy.com/embed/ticketing/a-dickens-christmas-carol",
-      "publisher": "Pontotoc Community Theater on Zeffy",
-      "role": "event",
-      "verified_at": "2026-12-03T15:11:07.863274+00:00",
-      "verification_url": "https://www.zeffy.com/embed/ticketing/a-dickens-christmas-carol",
-      "published_at": null
-    },
-    {
-      "id": "buy",
-      "title": "Buy tickets through the theater",
+      "title": "Theater ticket office and embedded general-admission form",
       "url": "https://pontotoccommunitytheater.org/tickets/",
       "publisher": "Pontotoc Community Theater",
       "role": "background",
-      "verified_at": "2026-12-03T15:11:07.863274+00:00",
+      "verified_at": "2026-12-03T15:18:07.035354+00:00",
       "verification_url": "https://pontotoccommunitytheater.org/tickets/",
+      "published_at": null
+    },
+    {
+      "id": "poster",
+      "title": "Original December production poster",
+      "url": "https://pontotoccommunitytheater.org/wp-content/uploads/2026/12/8b473eef-5567-4269-a7d3-3b35878af8e1.png",
+      "publisher": "Pontotoc Community Theater",
+      "role": "event",
+      "verified_at": "2026-12-03T15:18:07.035354+00:00",
+      "verification_url": "https://pontotoccommunitytheater.org/wp-content/uploads/2026/12/8b473eef-5567-4269-a7d3-3b35878af8e1.png",
       "published_at": null
     },
     {
@@ -43,7 +43,7 @@
       "url": "https://pontotoccommunitytheater.org/contact/",
       "publisher": "Pontotoc Community Theater",
       "role": "background",
-      "verified_at": "2026-12-03T15:11:07.863274+00:00",
+      "verified_at": "2026-12-03T15:18:07.035354+00:00",
       "verification_url": "https://pontotoccommunitytheater.org/contact/",
       "published_at": null
     },
@@ -53,7 +53,7 @@
       "url": "https://happeningnext.com/event/a-dickens-christmas-carol-eid3a0edswcg4",
       "publisher": "Pontotoc Community Theater via HappeningNext",
       "role": "event",
-      "verified_at": "2026-12-03T15:11:07.863274+00:00",
+      "verified_at": "2026-12-03T15:18:07.035354+00:00",
       "verification_url": "https://happeningnext.com/event/a-dickens-christmas-carol-eid3a0edswcg4",
       "published_at": null
     }
@@ -65,11 +65,10 @@
       "source_ids": [
         "notice",
         "form",
-        "buy",
         "house",
         "weekend"
       ],
-      "evidence": "Read the theater announcement, the general-admission price and public start date on its linked form, the street address, and the named host\u2019s event listing. Opening timestamp is Dec. 12 at 01:00 UTC.",
+      "evidence": "Read the theater announcement, the general-admission price and public start date on the form embedded in the theater ticket page, the street address, and the named host\u2019s event listing. Opening timestamp is Dec. 12 at 01:00 UTC.",
       "statistics": "$10, Dec. 11 at 7 p.m. Central, 106 N. Main St.",
       "date_context": "Tuesday, Dec. 1 ticket announcement. Friday, Dec. 11 opening performance, Central time.",
       "locality": "Pontotoc, Mississippi",
@@ -94,11 +93,11 @@
       "statement": "The production poster credits Gary Peterson with the adaptation. For questions about other performance times or buying tickets, the theater lists 662-760-9125. Its ticket page links directly to the general-admission form for this production.",
       "source_ids": [
         "notice",
+        "poster",
         "house",
-        "buy",
         "form"
       ],
-      "evidence": "Read the adapter\u2019s credit on the original uncropped production poster carried in the feed. Verified public box-office contact and the theater\u2019s direct checkout link.",
+      "evidence": "Read the adapter\u2019s credit on the original uncropped production poster and checked the theater\u2019s matching copy. Verified public box-office contact and the theater\u2019s embedded checkout.",
       "statistics": "662-760-9125.",
       "date_context": "Tuesday, Dec. 1 ticket announcement. Friday, Dec. 11 opening performance, Central time.",
       "locality": "Pontotoc, Mississippi",
@@ -135,7 +134,7 @@
   },
   "review": {
     "reviewer": "Pontotoc News morning desk",
-    "reviewed_at": "2026-12-03T15:11:07.863274+00:00",
+    "reviewed_at": "2026-12-03T15:18:07.035354+00:00",
     "decision": "publish",
     "checks": {
       "dates": true,
