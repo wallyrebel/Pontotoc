@@ -1,0 +1,194 @@
+{
+  "title": "Mississippi Senate rejects two amendments and passes Supreme Court map",
+  "excerpt": "Pontotoc County stays in District 3 under the House-passed map. Senators rejected an effort to remove a partisan mapmaking criterion and a separate proposal to replace the map.",
+  "locality": "Pontotoc County and Jackson, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:legislature:2026-12-03:hb1:senate-floor-amendments-and-passage"
+  ],
+  "sources": [
+    {
+      "id": "sen-am1",
+      "title": "Senate Amendment 1, marked lost",
+      "url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYyRS9odG1sL3NhbS9IQjAwMDFfU19BbWVuZF8wMS5odG0",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2026-12-03T22:06:35.829652+00:00",
+      "verification_url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYyRS9odG1sL3NhbS9IQjAwMDFfU19BbWVuZF8wMS5odG0",
+      "published_at": null
+    },
+    {
+      "id": "sen-am2",
+      "title": "Senate Amendment 2, marked lost",
+      "url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYyRS9odG1sL3NhbS9IQjAwMDFfU19BbWVuZF8wMi5odG0",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2026-12-03T22:06:35.829652+00:00",
+      "verification_url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYyRS9odG1sL3NhbS9IQjAwMDFfU19BbWVuZF8wMi5odG0",
+      "published_at": null
+    },
+    {
+      "id": "all-measures",
+      "title": "Dec. 3 special-session register showing reconsideration motions in each chamber",
+      "url": "https://billstatus.lbo.ms.gov/sessions/20262E/reports/MjAyNjJFL3BkZi9hbGxfbWVhc3VyZXMvYWxsbXNycy54bWw",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2026-12-03T22:06:35.829652+00:00",
+      "verification_url": "https://billstatus.lbo.ms.gov/sessions/20262E/reports/MjAyNjJFL3BkZi9hbGxfbWVhc3VyZXMvYWxsbXNycy54bWw",
+      "published_at": null
+    },
+    {
+      "id": "sen-floor",
+      "title": "Mississippi Legislature recording of the Dec. 3 Senate floor session",
+      "url": "https://www.youtube.com/watch?v=NMT9h96Az38",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2026-12-03T22:06:35.829652+00:00",
+      "verification_url": "https://www.youtube.com/watch?v=NMT9h96Az38",
+      "published_at": null
+    },
+    {
+      "id": "map-lines-source",
+      "title": "House-passed map bill with numbered lines",
+      "url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYyRS9wZGYvSEIvMDAwMS0wMDk5L0hCMDAwMVBTLnBkZg",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-03T22:06:35.829652+00:00",
+      "verification_url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYyRS9wZGYvSEIvMDAwMS0wMDk5L0hCMDAwMVBTLnBkZg",
+      "published_at": null
+    },
+    {
+      "id": "sbfloor",
+      "title": "Senate-passed special election bill",
+      "url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYyRS9odG1sL1NCLzIwMDEtMjA5OS9TQjIwMDFQUy5odG0",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-03T22:06:35.829652+00:00",
+      "verification_url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYyRS9odG1sL1NCLzIwMDEtMjA5OS9TQjIwMDFQUy5odG0",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The Mississippi Senate passed the proposed state Supreme Court map Thursday after rejecting two amendments. The bill keeps Pontotoc County in the Third District, adds Sunflower County to that district and moves Attala and Winston counties into the First. A motion to reconsider the Senate vote was still listed in the Legislature\u2019s 3:44 p.m. register.",
+      "source_ids": [
+        "sen-am1",
+        "sen-am2",
+        "all-measures",
+        "sen-floor",
+        "map-lines-source"
+      ],
+      "evidence": "Checked the Dec. 3 floor actions against the House Bill 1 history, including Senate passage and the subsequent motion. The special-session register updated at 15:44 shows the motion. Both Senate amendments are stamped Lost. Checked the county lists in the numbered bill.",
+      "statistics": "Two rejected amendments, Third and First districts, 3:44 p.m.",
+      "date_context": "Dec. 3, 2026 Senate floor proceedings and special-session register. House passage was Dec. 2.",
+      "locality": "Pontotoc County and Jackson, Mississippi",
+      "identities": "Mississippi Senate, Mississippi House and Pontotoc County voters"
+    },
+    {
+      "id": "f2",
+      "statement": "One amendment targeted three lines of the bill that tell mapmakers to maximize, as far as possible, Republican voters\u2019 ability to elect their preferred candidates. The first amendment would have struck that criterion. Their amendment left in place the surrounding requirements to keep counties whole and put three incumbent justices in each district.",
+      "source_ids": [
+        "sen-am1",
+        "map-lines-source"
+      ],
+      "evidence": "Compared the instruction to delete lines 32\u201334 with page 2 of HB 1. Lines 30\u201331 concern whole counties and lines 35\u201336 concern three incumbents per district. The amendment credits Blackmon and Simmons (12th).",
+      "statistics": "Lines 32\u201334. Three incumbent justices per district.",
+      "date_context": "Dec. 3, 2026 Senate floor proceedings and special-session register. House passage was Dec. 2.",
+      "locality": "Pontotoc County and Jackson, Mississippi",
+      "identities": "Mississippi Senate, Mississippi House and Pontotoc County voters"
+    },
+    {
+      "id": "f3",
+      "statement": "The second amendment, offered by Sen. Simmons of District 12, would have replaced the bill\u2019s text with a different set of county boundaries. Its list for the First District included Sunflower County. Pontotoc appeared in its Third District list, so the county would have stayed in the same district under either version. The Senate rejected the substitute, leaving the House-passed county boundaries in the bill.",
+      "source_ids": [
+        "sen-am2",
+        "sen-am1",
+        "map-lines-source",
+        "all-measures"
+      ],
+      "evidence": "Read the substitute\u2019s First and Third District lists and the official Lost designation. Compared them with the corresponding districts in the House-passed text and the Senate floor action.",
+      "statistics": "First and Third districts.",
+      "date_context": "Dec. 3, 2026 Senate floor proceedings and special-session register. House passage was Dec. 2.",
+      "locality": "Pontotoc County and Jackson, Mississippi",
+      "identities": "Mississippi Senate, Mississippi House and Pontotoc County voters"
+    },
+    {
+      "id": "f4",
+      "statement": "A separate reconsideration motion was also on the House side for Senate Bill 2001, which calls for a 2027 special election in District 2, Position 1. The House passed that measure Thursday. The Senate motion concerns the county map. The House motion concerns the proposed election.",
+      "source_ids": [
+        "all-measures",
+        "sbfloor"
+      ],
+      "evidence": "The Legislature\u2019s 15:44 all-measures report identifies both motions and the election seat. Verified the House passage and the 2027 election information in the official Dec. 3 daily actions and Senate-passed election bill.",
+      "statistics": "Two motions, District 2 Position 1, 2027.",
+      "date_context": "Dec. 3, 2026 Senate floor proceedings and special-session register. House passage was Dec. 2.",
+      "locality": "Pontotoc County and Jackson, Mississippi",
+      "identities": "Mississippi Senate, Mississippi House and Pontotoc County voters"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The Mississippi Senate passed the proposed state Supreme Court map Thursday after rejecting two amendments. The bill keeps Pontotoc County in the Third District, adds Sunflower County to that district and moves Attala and Winston counties into the First. A motion to reconsider the Senate vote was still listed in the Legislature\u2019s 3:44 p.m. register.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "One amendment targeted three lines of the bill that tell mapmakers to maximize, as far as possible, Republican voters\u2019 ability to elect their preferred candidates. The first amendment would have struck that criterion. Their amendment left in place the surrounding requirements to keep counties whole and put three incumbent justices in each district.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The second amendment, offered by Sen. Simmons of District 12, would have replaced the bill\u2019s text with a different set of county boundaries. Its list for the First District included Sunflower County. Pontotoc appeared in its Third District list, so the county would have stayed in the same district under either version. The Senate rejected the substitute, leaving the House-passed county boundaries in the bill.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "A separate reconsideration motion was also on the House side for Senate Bill 2001, which calls for a 2027 special election in District 2, Position 1. The House passed that measure Thursday. The Senate motion concerns the county map. The House motion concerns the proposed election.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-senate-rejects-two-amendments-passes-supreme-court-map.png",
+    "sha256": "27c85a03117098962081bdf804cfedb3768a7f01bd2868e1ac1f44b8a9dbc634",
+    "alt_text": "Under the map passed by the Senate, Pontotoc stays in District 3, Sunflower moves in and Attala and Winston move to District 1.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-03T22:06:35.829652+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News 4 p.m. editorial shift on December 3, 2026. Publish after authenticated preflight."
+  }
+}
