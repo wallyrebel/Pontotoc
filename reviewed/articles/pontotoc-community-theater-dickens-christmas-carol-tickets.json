@@ -1,0 +1,164 @@
+{
+  "title": "Pontotoc Community Theater opens $10 ticket sales for \u2018A Dickens Christmas Carol\u2019",
+  "excerpt": "The Dec. 11 opening performance is scheduled for 7 p.m. on North Main Street. The theater will sell tickets online and at the door.",
+  "locality": "Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:community-theater:2026-12-11:a-dickens-christmas-carol"
+  ],
+  "sources": [
+    {
+      "id": "notice",
+      "title": "Pontotoc Community Theater announces ticket sales",
+      "url": "https://www.facebook.com/1413015530835728/posts/1718143790322899",
+      "publisher": "Pontotoc Community Theater",
+      "role": "event",
+      "verified_at": "2026-12-03T15:11:07.863274+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7jv1zDFal.rss",
+      "published_at": "2026-12-01T16:01:46+00:00"
+    },
+    {
+      "id": "form",
+      "title": "Opening performance and general admission",
+      "url": "https://www.zeffy.com/embed/ticketing/a-dickens-christmas-carol",
+      "publisher": "Pontotoc Community Theater on Zeffy",
+      "role": "event",
+      "verified_at": "2026-12-03T15:11:07.863274+00:00",
+      "verification_url": "https://www.zeffy.com/embed/ticketing/a-dickens-christmas-carol",
+      "published_at": null
+    },
+    {
+      "id": "buy",
+      "title": "Buy tickets through the theater",
+      "url": "https://pontotoccommunitytheater.org/tickets/",
+      "publisher": "Pontotoc Community Theater",
+      "role": "background",
+      "verified_at": "2026-12-03T15:11:07.863274+00:00",
+      "verification_url": "https://pontotoccommunitytheater.org/tickets/",
+      "published_at": null
+    },
+    {
+      "id": "house",
+      "title": "Theater address and contact information",
+      "url": "https://pontotoccommunitytheater.org/contact/",
+      "publisher": "Pontotoc Community Theater",
+      "role": "background",
+      "verified_at": "2026-12-03T15:11:07.863274+00:00",
+      "verification_url": "https://pontotoccommunitytheater.org/contact/",
+      "published_at": null
+    },
+    {
+      "id": "weekend",
+      "title": "The theater\u2019s Dec. 11\u201313 event listing",
+      "url": "https://happeningnext.com/event/a-dickens-christmas-carol-eid3a0edswcg4",
+      "publisher": "Pontotoc Community Theater via HappeningNext",
+      "role": "event",
+      "verified_at": "2026-12-03T15:11:07.863274+00:00",
+      "verification_url": "https://happeningnext.com/event/a-dickens-christmas-carol-eid3a0edswcg4",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc Community Theater will open \u201cA Dickens Christmas Carol\u201d at 7 p.m. Friday, Dec. 11, at 106 N. Main St. General admission is $10. Patrons can buy ahead through the theater\u2019s ticket page or pay at the door.",
+      "source_ids": [
+        "notice",
+        "form",
+        "buy",
+        "house",
+        "weekend"
+      ],
+      "evidence": "Read the theater announcement, the general-admission price and public start date on its linked form, the street address, and the named host\u2019s event listing. Opening timestamp is Dec. 12 at 01:00 UTC.",
+      "statistics": "$10, Dec. 11 at 7 p.m. Central, 106 N. Main St.",
+      "date_context": "Tuesday, Dec. 1 ticket announcement. Friday, Dec. 11 opening performance, Central time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc Community Theater and adapter Gary Peterson"
+    },
+    {
+      "id": "f2",
+      "statement": "The box office opens half an hour before each performance, making 6:30 p.m. the Friday opening-night box office time. The theater\u2019s event listing also gives a 2 p.m. performance on Sunday, Dec. 13.",
+      "source_ids": [
+        "notice",
+        "weekend",
+        "form"
+      ],
+      "evidence": "The theater states a 30-minute box office lead. Opening date and time agree across ticket form and event listing; Sunday time is separately attributed to the listing.",
+      "statistics": "30 minutes, 6:30 p.m. Friday and 2 p.m. Sunday.",
+      "date_context": "Tuesday, Dec. 1 ticket announcement. Friday, Dec. 11 opening performance, Central time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc Community Theater and adapter Gary Peterson"
+    },
+    {
+      "id": "f3",
+      "statement": "The production poster credits Gary Peterson with the adaptation. For questions about other performance times or buying tickets, the theater lists 662-760-9125. Its ticket page links directly to the general-admission form for this production.",
+      "source_ids": [
+        "notice",
+        "house",
+        "buy",
+        "form"
+      ],
+      "evidence": "Read the adapter\u2019s credit on the original uncropped production poster carried in the feed. Verified public box-office contact and the theater\u2019s direct checkout link.",
+      "statistics": "662-760-9125.",
+      "date_context": "Tuesday, Dec. 1 ticket announcement. Friday, Dec. 11 opening performance, Central time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc Community Theater and adapter Gary Peterson"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc Community Theater will open \u201cA Dickens Christmas Carol\u201d at 7 p.m. Friday, Dec. 11, at 106 N. Main St. General admission is $10. Patrons can buy ahead through the theater\u2019s ticket page or pay at the door.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The box office opens half an hour before each performance, making 6:30 p.m. the Friday opening-night box office time. The theater\u2019s event listing also gives a 2 p.m. performance on Sunday, Dec. 13.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The production poster credits Gary Peterson with the adaptation. For questions about other performance times or buying tickets, the theater lists 662-760-9125. Its ticket page links directly to the general-admission form for this production.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-community-theater-dickens-christmas-carol-tickets.png",
+    "sha256": "186d65ead3ebbb386c2dd68b708321219deec7852f5c669a9910c8210935ebf8",
+    "alt_text": "A Dickens Christmas Carol opens Friday, Dec. 11, at 7 p.m. Box office opens at 6:30 p.m. Tickets cost $10.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-03T15:11:07.863274+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning editorial shift for December 3, 2026. Publish the reviewed, digest-bound article after authenticated preflight."
+  }
+}
