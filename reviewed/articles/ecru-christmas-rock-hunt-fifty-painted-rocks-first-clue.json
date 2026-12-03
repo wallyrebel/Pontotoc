@@ -1,0 +1,127 @@
+{
+  "title": "Ecru hides 50 Christmas rocks and releases the first clue",
+  "excerpt": "The town asks finders to leave each student-painted rock in place so the next family can find it.",
+  "locality": "Town of Ecru, Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ecru:2026-12-02:fifty-rock-hunt-opens-first-clue"
+  ],
+  "sources": [
+    {
+      "id": "hunt",
+      "title": "Town of Ecru hunt rules and first clue",
+      "url": "https://www.facebook.com/1204361708550928/posts/1482925630694533",
+      "publisher": "Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-12-03T01:37:23.088021+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-12-02T19:20:08+00:00"
+    },
+    {
+      "id": "before",
+      "title": "Earlier reporting on the students who painted the rocks",
+      "url": "https://pontotocnews.com/pontotoc-news/ecru-chili-cook-off-painted-rock-hunt-december/",
+      "publisher": "Pontotoc News",
+      "role": "background",
+      "verified_at": "2026-12-03T01:37:23.088021+00:00",
+      "verification_url": "https://pontotocnews.com/pontotoc-news/ecru-chili-cook-off-painted-rock-hunt-december/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Fifty painted Christmas rocks are now hidden inside Ecru\u2019s town limits. The first clue, released Wednesday, points hunters toward a place with dancing water and sparkling holiday decorations. Finders are asked to take a photo and leave the rock exactly where they found it.",
+      "source_ids": [
+        "hunt"
+      ],
+      "evidence": "Town launch gives count, geographic limit, first clue and leave-in-place instructions.",
+      "statistics": "50 rocks, first clue.",
+      "date_context": "Town announcement Dec. 2, 2026.",
+      "locality": "Town of Ecru, Pontotoc County, Mississippi",
+      "identities": "Town of Ecru and North Pontotoc High School art students"
+    },
+    {
+      "id": "f2",
+      "statement": "Families who want to share a find can take a selfie with the rock, post it on Facebook and tag the Christmas in Ecru page. Organizers ask them to include #EcruCommunityEvents so other hunters can follow along. The town says it will post more hints as the hunt goes on.",
+      "source_ids": [
+        "hunt"
+      ],
+      "evidence": "Verified the page to tag, exact hashtag, and promise of further hints in the town announcement.",
+      "statistics": "No additional dates announced.",
+      "date_context": "Town announcement Dec. 2, 2026.",
+      "locality": "Town of Ecru, Pontotoc County, Mississippi",
+      "identities": "Town of Ecru and North Pontotoc High School art students"
+    },
+    {
+      "id": "f3",
+      "statement": "North Pontotoc High School art students painted the rocks for the December hunt. When the town first showed their work in November, the designs included a white snowflake on a blue rock and a snowman in a black hat. Those early photos showed what to look for. Wednesday\u2019s announcement gives families their first clue about where to start.",
+      "source_ids": [
+        "before",
+        "hunt"
+      ],
+      "evidence": "Compared Nov. 21 story and its sourced town photograph with the Dec. 2 launch.",
+      "statistics": "November and December 2026.",
+      "date_context": "Town announcement Dec. 2, 2026.",
+      "locality": "Town of Ecru, Pontotoc County, Mississippi",
+      "identities": "Town of Ecru and North Pontotoc High School art students"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Fifty painted Christmas rocks are now hidden inside Ecru\u2019s town limits. The first clue, released Wednesday, points hunters toward a place with dancing water and sparkling holiday decorations. Finders are asked to take a photo and leave the rock exactly where they found it.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Families who want to share a find can take a selfie with the rock, post it on Facebook and tag the Christmas in Ecru page. Organizers ask them to include #EcruCommunityEvents so other hunters can follow along. The town says it will post more hints as the hunt goes on.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "North Pontotoc High School art students painted the rocks for the December hunt. When the town first showed their work in November, the designs included a white snowflake on a blue rock and a snowman in a black hat. Those early photos showed what to look for. Wednesday\u2019s announcement gives families their first clue about where to start.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ecru-christmas-rock-hunt-fifty-painted-rocks-first-clue.png",
+    "sha256": "6623dd0fef17867eef6ec33b5f827d4acc7948f0956e4a41b898f6fb02639247",
+    "alt_text": "Ecru has hidden 50 painted rocks. Finders can take a selfie and should leave the rock in place.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-03T01:37:23.088021+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 2 evening county edition. Publish reviewed and verified public reporting after authenticated dry run."
+  }
+}
