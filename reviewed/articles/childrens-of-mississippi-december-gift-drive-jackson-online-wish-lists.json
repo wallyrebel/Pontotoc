@@ -1,0 +1,147 @@
+{
+  "title": "Children\u2019s of Mississippi sets three days for holiday gift drop-offs in Jackson",
+  "excerpt": "Pontotoc donors can also send gifts directly from the hospital\u2019s wish lists. Chargers, earbuds and new clothes are among the items requested for older patients.",
+  "locality": "Statewide donor information for Pontotoc readers. In-person collection is in Jackson, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:childrens-of-mississippi:2026-12-16:holiday-giving-drive"
+  ],
+  "sources": [
+    {
+      "id": "drive",
+      "title": "Children\u2019s of Mississippi 2026 holiday giving drive",
+      "url": "https://umc.edu/news/News_Articles/2026/11/holiday-giving.html",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "event",
+      "verified_at": "2026-12-03T15:11:07.863274+00:00",
+      "verification_url": "https://umc.edu/news/News_Articles/2026/11/holiday-giving.html",
+      "published_at": null
+    },
+    {
+      "id": "guide",
+      "title": "Hospital gift guidelines, wish lists and donor contact",
+      "url": "https://umc.edu/Development/Community/In-Kind/In-Kind-Donations.html",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "background",
+      "verified_at": "2026-12-03T15:11:07.863274+00:00",
+      "verification_url": "https://umc.edu/Development/Community/In-Kind/In-Kind-Donations.html",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Children\u2019s of Mississippi will accept holiday gifts at the Kathy and Joe Sanderson Tower in Jackson from 9 a.m. to 4 p.m. each day, Wednesday through Friday, Dec. 16\u201318. Pontotoc residents who want to give without making the trip can use the hospital\u2019s online wish lists to have items shipped directly to the hospital.",
+      "source_ids": [
+        "drive",
+        "guide"
+      ],
+      "evidence": "The 2026 drive announcement gives the tower, dates and hours. UMMC\u2019s donor guide confirms direct shipment.",
+      "statistics": "Dec. 16\u201318, 9 a.m.\u20134 p.m. each day.",
+      "date_context": "Dec. 16 through Dec. 18, 2026. Hours are Central.",
+      "locality": "Statewide donor information for Pontotoc readers. In-person collection is in Jackson, Mississippi.",
+      "identities": "Children\u2019s of Mississippi and the University of Mississippi Medical Center"
+    },
+    {
+      "id": "f2",
+      "statement": "The hospital accepts new, unwrapped items for babies through 18-year-olds and especially welcomes gifts for older children and teens. It suggests phone chargers and earbuds for teens, rattles and teethers for infants, and small art kits or toy cars for school-age children. Socks, sweatpants and travel-size toiletries can help a family whose hospital stay began unexpectedly.",
+      "source_ids": [
+        "drive",
+        "guide"
+      ],
+      "evidence": "Checked ages and representative items against the seasonal list and in-kind guidance. Socks and clothing are requested across sizes.",
+      "statistics": "Infancy through age 18.",
+      "date_context": "Dec. 16 through Dec. 18, 2026. Hours are Central.",
+      "locality": "Statewide donor information for Pontotoc readers. In-person collection is in Jackson, Mississippi.",
+      "identities": "Children\u2019s of Mississippi and the University of Mississippi Medical Center"
+    },
+    {
+      "id": "f3",
+      "statement": "Leave items loose for staff to process. UMMC asks donors to skip gift bags and wrapping paper and says it cannot accept used toys, gift cards, candy, homemade food or latex balloons. Some items collected in December will be available for patients celebrating birthdays during the year.",
+      "source_ids": [
+        "guide",
+        "drive"
+      ],
+      "evidence": "Read handling rules, exclusions and the article\u2019s explanation of how holiday inventory is used throughout the year.",
+      "statistics": "None asserted.",
+      "date_context": "Dec. 16 through Dec. 18, 2026. Hours are Central.",
+      "locality": "Statewide donor information for Pontotoc readers. In-person collection is in Jackson, Mississippi.",
+      "identities": "Children\u2019s of Mississippi and the University of Mississippi Medical Center"
+    },
+    {
+      "id": "f4",
+      "statement": "The hospital\u2019s in-kind giving page links to its Amazon and Walmart lists year-round. Donors with questions about a particular item can reach the UMMC Office of Development and Alumni Engagement at 601-984-2300 or inkinddonations@umc.edu.",
+      "source_ids": [
+        "guide"
+      ],
+      "evidence": "Read both retailer names and contact details in the donor guide.",
+      "statistics": "601-984-2300.",
+      "date_context": "Dec. 16 through Dec. 18, 2026. Hours are Central.",
+      "locality": "Statewide donor information for Pontotoc readers. In-person collection is in Jackson, Mississippi.",
+      "identities": "Children\u2019s of Mississippi and the University of Mississippi Medical Center"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Children\u2019s of Mississippi will accept holiday gifts at the Kathy and Joe Sanderson Tower in Jackson from 9 a.m. to 4 p.m. each day, Wednesday through Friday, Dec. 16\u201318. Pontotoc residents who want to give without making the trip can use the hospital\u2019s online wish lists to have items shipped directly to the hospital.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The hospital accepts new, unwrapped items for babies through 18-year-olds and especially welcomes gifts for older children and teens. It suggests phone chargers and earbuds for teens, rattles and teethers for infants, and small art kits or toy cars for school-age children. Socks, sweatpants and travel-size toiletries can help a family whose hospital stay began unexpectedly.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Leave items loose for staff to process. UMMC asks donors to skip gift bags and wrapping paper and says it cannot accept used toys, gift cards, candy, homemade food or latex balloons. Some items collected in December will be available for patients celebrating birthdays during the year.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The hospital\u2019s in-kind giving page links to its Amazon and Walmart lists year-round. Donors with questions about a particular item can reach the UMMC Office of Development and Alumni Engagement at 601-984-2300 or inkinddonations@umc.edu.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/childrens-of-mississippi-december-gift-drive-jackson-online-wish-lists.png",
+    "sha256": "7f68a2a95c47a68a7398a9a426d062d82d37a1fc7120c3741f6bc8611db30a08",
+    "alt_text": "Children\u2019s of Mississippi accepts new, unwrapped gifts Dec. 16\u201318 from 9 a.m. to 4 p.m. Online wish lists also ship to the hospital.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-03T15:11:07.863274+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning editorial shift for December 3, 2026. Publish the reviewed, digest-bound article after authenticated preflight."
+  }
+}
