@@ -1,0 +1,165 @@
+{
+  "title": "Pontotoc city schools set four days for English, algebra and biology tests",
+  "excerpt": "English II takes two days starting Monday, Dec. 7. Algebra and Biology I follow on Wednesday and Thursday.",
+  "locality": "Pontotoc City School District, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc-city:2026-12-07:fall-course-testing-week"
+  ],
+  "sources": [
+    {
+      "id": "english1",
+      "title": "English 2, Part 1",
+      "url": "https://www.pontotoc.school/apps/events/2026/12/7/63589703/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-12-03T22:12:09.090086+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/7/63589703/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "english2",
+      "title": "English 2, Part 2",
+      "url": "https://www.pontotoc.school/apps/events/2026/12/8/63589705/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-12-03T22:12:09.090086+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/8/63589705/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "algebra",
+      "title": "Algebra end-of-course assessment",
+      "url": "https://www.pontotoc.school/apps/events/2026/12/9/63589712/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-12-03T22:12:09.090086+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/9/63589712/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "biology",
+      "title": "Biology 1",
+      "url": "https://www.pontotoc.school/apps/events/2026/12/10/63589723/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-12-03T22:12:09.090086+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/10/63589723/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "school-phs-home",
+      "title": "Pontotoc High School office contact",
+      "url": "https://phs.pontotoc.school/",
+      "publisher": "Pontotoc High School",
+      "role": "background",
+      "verified_at": "2026-12-03T22:12:09.090086+00:00",
+      "verification_url": "https://phs.pontotoc.school/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc City School District has scheduled English II testing over two days next week. Part 1 is Monday, Dec. 7, and Part 2 is Tuesday, Dec. 8. Each part has its own entry on the district calendar.",
+      "source_ids": [
+        "english1",
+        "english2"
+      ],
+      "evidence": "Read the two distinct date-only district listings, each labeled by part.",
+      "statistics": "Parts 1 and 2, Dec. 7\u20138.",
+      "date_context": "Dec. 7\u201310, 2026",
+      "locality": "Pontotoc City School District, Mississippi",
+      "identities": "Pontotoc city high school students and families"
+    },
+    {
+      "id": "f2",
+      "statement": "The algebra end-of-course test follows on Wednesday, Dec. 9. Biology I is on Thursday, Dec. 10. That puts one subject on each of the final two days after the two-part English test.",
+      "source_ids": [
+        "algebra",
+        "biology",
+        "english1",
+        "english2"
+      ],
+      "evidence": "Verified the subject on each of the Wednesday and Thursday entries.",
+      "statistics": "Dec. 9 and 10.",
+      "date_context": "Dec. 7\u201310, 2026",
+      "locality": "Pontotoc City School District, Mississippi",
+      "identities": "Pontotoc city high school students and families"
+    },
+    {
+      "id": "f3",
+      "statement": "The district gives a date for each test but leaves out the start times and room assignments. Families who need those details can reach the Pontotoc High School office at 662-489-1275.",
+      "source_ids": [
+        "english1",
+        "english2",
+        "algebra",
+        "biology",
+        "school-phs-home"
+      ],
+      "evidence": "Read all four event details and verified the high school\u2019s own contact number.",
+      "statistics": "662-489-1275.",
+      "date_context": "Dec. 7\u201310, 2026",
+      "locality": "Pontotoc City School District, Mississippi",
+      "identities": "Pontotoc city high school students and families"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc City School District has scheduled English II testing over two days next week. Part 1 is Monday, Dec. 7, and Part 2 is Tuesday, Dec. 8. Each part has its own entry on the district calendar.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The algebra end-of-course test follows on Wednesday, Dec. 9. Biology I is on Thursday, Dec. 10. That puts one subject on each of the final two days after the two-part English test.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The district gives a date for each test but leaves out the start times and room assignments. Families who need those details can reach the Pontotoc High School office at 662-489-1275.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-city-schools-list-december-english-algebra-biology-test-dates.png",
+    "sha256": "a03834f8381bb038e5c6be373ae550c9c5dcafcaf8d53e9ff5cb7df0c365cb28",
+    "alt_text": "English II is on Dec. 7 and 8, algebra on Dec. 9 and Biology I on Dec. 10.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-03T22:12:09.090086+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News 4 p.m. editorial shift on December 3, 2026. Publish after authenticated preflight."
+  }
+}
