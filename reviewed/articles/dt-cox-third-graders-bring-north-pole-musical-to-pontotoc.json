@@ -1,0 +1,141 @@
+{
+  "title": "D.T. Cox third graders bring \u201cNorth Pole\u201d to the school gym Tuesday",
+  "excerpt": "The third-grade musical starts at 6 p.m. on Dec. 8. Pontotoc\u2019s two second-grade groups have separate morning performances that week.",
+  "locality": "Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:dt-cox:2026-12-08:north-pole-musical",
+    "ms:pontotoc:grade-two:2026-12:pod-musicals"
+  ],
+  "sources": [
+    {
+      "id": "third-campus",
+      "title": "North Pole musical, including venue and school address",
+      "url": "https://dtc.pontotoc.school/apps/events/2026/12/8/61601518/?id=0",
+      "publisher": "D.T. Cox Elementary School",
+      "role": "event",
+      "verified_at": "2026-12-03T22:12:09.090086+00:00",
+      "verification_url": "https://dtc.pontotoc.school/apps/events/2026/12/8/61601518/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "musical1",
+      "title": "Second-grade musical, Pod 1",
+      "url": "https://www.pontotoc.school/apps/events/2026/12/8/56072195/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-12-03T22:12:09.090086+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/8/56072195/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "musical2",
+      "title": "Second-grade musical, Pod 2",
+      "url": "https://www.pontotoc.school/apps/events/2026/12/10/56072196/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-12-03T22:12:09.090086+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/10/56072196/?id=0",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "D.T. Cox Elementary School\u2019s third graders will perform \u201cNorth Pole\u201d in the school gym on Tuesday, Dec. 8. The hourlong holiday musical starts at 6 p.m. The school is at 304 Clark Street in Pontotoc.",
+      "source_ids": [
+        "third-campus"
+      ],
+      "evidence": "The campus event gives the title, date, time and gym. The school lists its street address on the same page.",
+      "statistics": "6\u20137 p.m. Dec. 8, 304 Clark Street.",
+      "date_context": "Dec. 8 and 10, 2026",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "D.T. Cox third-grade musicians and Pontotoc city second-grade groups"
+    },
+    {
+      "id": "f2",
+      "statement": "Second graders have two morning performances on the Pontotoc City School District calendar. Pod 1 performs Tuesday, Dec. 8, nine hours before the third-grade show. Pod 2 performs Thursday, Dec. 10. Both second-grade programs run from 9 to 10 a.m.",
+      "source_ids": [
+        "musical1",
+        "musical2",
+        "third-campus"
+      ],
+      "evidence": "Compared each pod\u2019s own listing against the third-grade start time.",
+      "statistics": "Both 9\u201310 a.m., Dec. 8 and 10.",
+      "date_context": "Dec. 8 and 10, 2026",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "D.T. Cox third-grade musicians and Pontotoc city second-grade groups"
+    },
+    {
+      "id": "f3",
+      "statement": "Families looking up where to go will find the gym named on the D.T. Cox announcement. The two second-grade calendar entries give the pod and time but leave the venue unspecified. The district office lists 662-489-3336 for inquiries.",
+      "source_ids": [
+        "third-campus",
+        "musical1",
+        "musical2"
+      ],
+      "evidence": "Inspected all three event pages for a Where field and verified the district office number on the pod listings.",
+      "statistics": "662-489-3336.",
+      "date_context": "Dec. 8 and 10, 2026",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "D.T. Cox third-grade musicians and Pontotoc city second-grade groups"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "D.T. Cox Elementary School\u2019s third graders will perform \u201cNorth Pole\u201d in the school gym on Tuesday, Dec. 8. The hourlong holiday musical starts at 6 p.m. The school is at 304 Clark Street in Pontotoc.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Second graders have two morning performances on the Pontotoc City School District calendar. Pod 1 performs Tuesday, Dec. 8, nine hours before the third-grade show. Pod 2 performs Thursday, Dec. 10. Both second-grade programs run from 9 to 10 a.m.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Families looking up where to go will find the gym named on the D.T. Cox announcement. The two second-grade calendar entries give the pod and time but leave the venue unspecified. The district office lists 662-489-3336 for inquiries.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/dt-cox-third-graders-bring-north-pole-musical-to-pontotoc.png",
+    "sha256": "d9ae4236710a45894df89140d49cca2562890823778029320fa300ff4238d831",
+    "alt_text": "Second-grade Pod 1 performs Tuesday morning and Pod 2 Thursday morning. North Pole is Tuesday evening at the D.T. Cox gym.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-03T22:12:09.090086+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News 4 p.m. editorial shift on December 3, 2026. Publish after authenticated preflight."
+  }
+}
