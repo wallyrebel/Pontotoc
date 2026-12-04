@@ -1,0 +1,130 @@
+{
+  "title": "Burt Kemp wins Ecru chili cook-off as tasters raise money for town improvements",
+  "excerpt": "Shelia Brady took second and Angie Boock third. Tasters voted with donations after the weather moved Thursday\u2019s cook-off and caroling indoors at Zuby\u2019s.",
+  "locality": "Ecru, Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ecru:2026-12-03:christmas-chili-cookoff-results"
+  ],
+  "sources": [
+    {
+      "id": "result",
+      "title": "Christmas in Ecru chili cook-off results",
+      "url": "https://www.facebook.com/1204361708550928/posts/1484331893887240",
+      "publisher": "Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-12-04T15:04:21.088874+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-12-04T04:36:52+00:00"
+    },
+    {
+      "id": "voting",
+      "title": "Ecru indoor venue and instructions for voting",
+      "url": "https://www.facebook.com/1204361708550928/posts/1483889040598192",
+      "publisher": "Town of Ecru",
+      "role": "background",
+      "verified_at": "2026-12-04T15:04:21.088874+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-12-03T17:32:29+00:00"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Burt Kemp took first place in Thursday\u2019s Christmas in Ecru chili cook-off. Shelia Brady finished second and Angie Boock third, the town announced that night. The tasting raised money for future community improvements in Ecru.",
+      "source_ids": [
+        "result",
+        "voting"
+      ],
+      "evidence": "Checked the three spellings and places in the results notice and the local date of the announcement. The accompanying photograph shows three ribbon holders. The written announcement gives the placings and the purpose of the fundraiser.",
+      "statistics": "First through third place.",
+      "date_context": "Thursday, Dec. 3, 2026 in Ecru. Results posted at 10:36 p.m. Central.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "Burt Kemp, Shelia Brady, Angie Boock and Christmas in Ecru organizers"
+    },
+    {
+      "id": "f2",
+      "statement": "Tasters voted by putting money in the cup for their favorite chili. The entry with the most money won. Organizers thanked the cooks, tasters and voters when they announced the results. They did not give a fundraising total or name a specific project.",
+      "source_ids": [
+        "result",
+        "voting"
+      ],
+      "evidence": "Read the voting instructions and the complete results announcement. The latter credits participants and specifies future community improvements without a total or project.",
+      "statistics": "None asserted.",
+      "date_context": "Thursday, Dec. 3, 2026 in Ecru. Results posted at 10:36 p.m. Central.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "Burt Kemp, Shelia Brady, Angie Boock and Christmas in Ecru organizers"
+    },
+    {
+      "id": "f3",
+      "statement": "Weather changed where people gathered. On Thursday afternoon, organizers moved the cook-off and Christmas caroling indoors at Zuby\u2019s and asked people to come around 6:15 p.m. The original Christmas in Ecru flyer had listed the cook-off after the tree lighting.",
+      "source_ids": [
+        "voting"
+      ],
+      "evidence": "Read the updated venue and approximate arrival time in the town announcement. Visually inspected the flyer, which gives Thursday, December 3 and places the cook-off after the tree lighting. No claim that the lighting occurred.",
+      "statistics": "Approximately 6:15 p.m.",
+      "date_context": "Thursday, Dec. 3, 2026 in Ecru. Results posted at 10:36 p.m. Central.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "Burt Kemp, Shelia Brady, Angie Boock and Christmas in Ecru organizers"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Burt Kemp took first place in Thursday\u2019s Christmas in Ecru chili cook-off. Shelia Brady finished second and Angie Boock third, the town announced that night. The tasting raised money for future community improvements in Ecru.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Tasters voted by putting money in the cup for their favorite chili. The entry with the most money won. Organizers thanked the cooks, tasters and voters when they announced the results. They did not give a fundraising total or name a specific project.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Weather changed where people gathered. On Thursday afternoon, organizers moved the cook-off and Christmas caroling indoors at Zuby\u2019s and asked people to come around 6:15 p.m. The original Christmas in Ecru flyer had listed the cook-off after the tree lighting.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/burt-kemp-wins-ecru-chili-cook-off.png",
+    "sha256": "584058e7f6226433d8f0905c86fd6d004efdda61f23434f480440a2884545d2a",
+    "alt_text": "Ecru chili cook-off results. Burt Kemp placed first, Shelia Brady second and Angie Boock third.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-04T15:04:21.088874+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 4, 2026 Pontotoc News morning edition. Publish the reviewed package after authenticated preflight."
+  }
+}
