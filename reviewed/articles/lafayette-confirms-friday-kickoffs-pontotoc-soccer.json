@@ -1,0 +1,194 @@
+{
+  "title": "Pontotoc girls kick off at 4 Friday at Lafayette, with JV at 5:30 and varsity boys at 7",
+  "excerpt": "Lafayette\u2019s athletic department confirms three Friday soccer games in Oxford. The earlier published schedule had the varsity teams traveling on Thursday.",
+  "locality": "Pontotoc and Oxford, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:lafayette:2026-12-04:revised-soccer-date-and-kickoffs"
+  ],
+  "sources": [
+    {
+      "id": "laf-girls-full",
+      "title": "Lafayette varsity girls soccer schedule",
+      "url": "https://www.lafco.live/sport/soccer/girls/?tab=schedule",
+      "publisher": "Lafayette High School",
+      "role": "event",
+      "verified_at": "2026-12-04T20:16:49.108504+00:00",
+      "verification_url": "https://www.lafco.live/sport/soccer/girls/?tab=schedule",
+      "published_at": null
+    },
+    {
+      "id": "laf-boys-full",
+      "title": "Lafayette varsity boys soccer schedule",
+      "url": "https://www.lafco.live/sport/soccer/boys/?tab=schedule",
+      "publisher": "Lafayette High School",
+      "role": "event",
+      "verified_at": "2026-12-04T20:16:49.108504+00:00",
+      "verification_url": "https://www.lafco.live/sport/soccer/boys/?tab=schedule",
+      "published_at": null
+    },
+    {
+      "id": "lafayette-school",
+      "title": "Lafayette athletic department\u2019s Dec. 4 composite schedule",
+      "url": "https://www.lafco.live/",
+      "publisher": "Lafayette High School",
+      "role": "event",
+      "verified_at": "2026-12-04T20:16:49.108504+00:00",
+      "verification_url": "https://www.lafco.live/",
+      "published_at": null
+    },
+    {
+      "id": "pont-soccer-winter-friday",
+      "title": "Current dated boys match listing",
+      "url": "https://www.maxpreps.com/ms/soccer/match/lafayette-oxford-vs-pontotoc/12-4-2026/?c=55c8570a-4ed1-4293-9592-de732ca37880",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-04T20:16:49.108504+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/soccer/match/lafayette-oxford-vs-pontotoc/12-4-2026/?c=55c8570a-4ed1-4293-9592-de732ca37880",
+      "published_at": null
+    },
+    {
+      "id": "pont-soccer-girls-winter-friday",
+      "title": "Current dated girls match listing",
+      "url": "https://www.maxpreps.com/ms/soccer/girls/match/lafayette-oxford-vs-pontotoc/12-4-2026/?c=a363a913-e63f-48dd-9b53-90d049af3a47",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-04T20:16:49.108504+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/soccer/girls/match/lafayette-oxford-vs-pontotoc/12-4-2026/?c=a363a913-e63f-48dd-9b53-90d049af3a47",
+      "published_at": null
+    },
+    {
+      "id": "pont-soccer-girls-winter",
+      "title": "Pontotoc girls schedule",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/soccer/girls/winter/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-04T20:16:49.108504+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/soccer/girls/winter/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "pont-soccer-winter",
+      "title": "Pontotoc boys schedule",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/soccer/winter/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-04T20:16:49.108504+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/soccer/winter/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "old",
+      "title": "Earlier report using Thursday\u2019s original fixture date",
+      "url": "https://pontotocnews.com/pontotoc-news/pontotoc-county-soccer-district-openers-december-3-4/",
+      "publisher": "Pontotoc News",
+      "role": "background",
+      "verified_at": "2026-12-04T20:16:49.108504+00:00",
+      "verification_url": "https://pontotocnews.com/pontotoc-news/pontotoc-county-soccer-district-openers-december-3-4/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc soccer families heading to Oxford on Friday, Dec. 4, have a 4 p.m. kickoff for the varsity girls. Lafayette\u2019s athletic department lists the junior varsity girls at 5:30 p.m. and the varsity boys at 7 p.m. All three games are at Lafayette.",
+      "source_ids": [
+        "lafayette-school",
+        "laf-girls-full",
+        "laf-boys-full"
+      ],
+      "evidence": "Read all three December 4 entries on the host\u2019s composite schedule and the Friday home entries on its two varsity schedules.",
+      "statistics": "4, 5:30 and 7 p.m. Central.",
+      "date_context": "Friday afternoon, December 4, 2026. Times Central.",
+      "locality": "Pontotoc and Oxford, Mississippi",
+      "identities": "Pontotoc Warriors and Lafayette Commodores soccer programs"
+    },
+    {
+      "id": "f2",
+      "statement": "The host\u2019s Friday lineup updates an earlier schedule published by Pontotoc News. That listing had the Warriors traveling Thursday, with the girls playing at 5 p.m. Both varsity teams\u2019 current match sheets now agree with Lafayette on Friday and on the revised girls kickoff. The 5:30 game on the host\u2019s schedule belongs to the junior varsity.",
+      "source_ids": [
+        "old",
+        "lafayette-school",
+        "pont-soccer-winter-friday",
+        "pont-soccer-girls-winter-friday"
+      ],
+      "evidence": "Checked the published story\u2019s original Thursday date and 5 p.m. girls start against the host and the visitors\u2019 current dated game sheets.",
+      "statistics": "Friday, Dec. 4 replaces the Dec. 3 listing; varsity girls 4 and JV girls 5:30.",
+      "date_context": "Friday afternoon, December 4, 2026. Times Central.",
+      "locality": "Pontotoc and Oxford, Mississippi",
+      "identities": "Pontotoc Warriors and Lafayette Commodores soccer programs"
+    },
+    {
+      "id": "f3",
+      "statement": "The girls varsity match pairs 5\u20131 Pontotoc with a 6\u20131\u20132 Lafayette team. The Pontotoc boys enter 4\u20132 and Lafayette\u2019s boys are 3\u20136. The teams are scheduled to switch fields on Thursday, Jan. 7, when Lafayette visits Pontotoc for girls varsity soccer at 5 p.m. and boys varsity at 7.",
+      "source_ids": [
+        "pont-soccer-winter-friday",
+        "pont-soccer-girls-winter-friday",
+        "laf-girls-full",
+        "laf-boys-full"
+      ],
+      "evidence": "Read the four records on the Dec. 4 matchup pages. Both host team schedules list the Jan. 7 return matches in Pontotoc.",
+      "statistics": "5\u20131, 6\u20131\u20132, 4\u20132, 3\u20136 and Jan. 7 at 5 and 7 p.m.",
+      "date_context": "Friday afternoon, December 4, 2026. Times Central.",
+      "locality": "Pontotoc and Oxford, Mississippi",
+      "identities": "Pontotoc Warriors and Lafayette Commodores soccer programs"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc soccer families heading to Oxford on Friday, Dec. 4, have a 4 p.m. kickoff for the varsity girls. Lafayette\u2019s athletic department lists the junior varsity girls at 5:30 p.m. and the varsity boys at 7 p.m. All three games are at Lafayette.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The host\u2019s Friday lineup updates an earlier schedule published by Pontotoc News. That listing had the Warriors traveling Thursday, with the girls playing at 5 p.m. Both varsity teams\u2019 current match sheets now agree with Lafayette on Friday and on the revised girls kickoff. The 5:30 game on the host\u2019s schedule belongs to the junior varsity.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The girls varsity match pairs 5\u20131 Pontotoc with a 6\u20131\u20132 Lafayette team. The Pontotoc boys enter 4\u20132 and Lafayette\u2019s boys are 3\u20136. The teams are scheduled to switch fields on Thursday, Jan. 7, when Lafayette visits Pontotoc for girls varsity soccer at 5 p.m. and boys varsity at 7.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/lafayette-confirms-friday-kickoffs-pontotoc-soccer.png",
+    "sha256": "2fc10473618e60aebc23a39a8550621e4975ce60d059aaf4cb0d6e7c16d1c3a2",
+    "alt_text": "Friday at Lafayette. Varsity girls at 4 p.m., junior varsity girls at 5:30 p.m., varsity boys at 7 p.m.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-04T20:16:49.108504+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 4 afternoon editorial shift. Publish this package after authenticated preflight and final review."
+  }
+}
