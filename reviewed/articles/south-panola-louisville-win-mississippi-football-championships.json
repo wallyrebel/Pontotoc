@@ -1,0 +1,182 @@
+{
+  "title": "South Panola wins first football title since 2014 as Louisville hands Poplarville its only loss",
+  "excerpt": "South Panola beat Picayune 34\u20133 for the Class 6A crown. Louisville scored 18 in the second quarter of its 36\u20137 win in the 4A final in Starkville.",
+  "locality": "Davis Wade Stadium, Starkville, Mississippi. Statewide prep sports roundup.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:mhsaa:2026-12-03:6a-football-final-south-panola-picayune",
+    "ms:mhsaa:2026-12-03:4a-football-final-louisville-poplarville"
+  ],
+  "sources": [
+    {
+      "id": "class4",
+      "title": "Louisville\u2013Poplarville final score",
+      "url": "https://www.maxpreps.com/ms/football/game/louisville-vs-poplarville/12-3-2026/?c=860dc2db-b57b-4781-b3f4-c899382bcc5f",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-04T15:06:49.075952+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/football/game/louisville-vs-poplarville/12-3-2026/?c=860dc2db-b57b-4781-b3f4-c899382bcc5f",
+      "published_at": null
+    },
+    {
+      "id": "class6",
+      "title": "Picayune\u2013South Panola quarter-by-quarter score",
+      "url": "https://www.maxpreps.com/ms/football/game/picayune-vs-south-panola-batesville/12-3-2026/?c=e5c7e1b2-677b-4499-afac-0ae432167497",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-04T15:06:49.075952+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/football/game/picayune-vs-south-panola-batesville/12-3-2026/?c=e5c7e1b2-677b-4499-afac-0ae432167497",
+      "published_at": null
+    },
+    {
+      "id": "class6tv",
+      "title": "Reporting from the Class 6A championship in Starkville",
+      "url": "https://www.wxxv25.com/picayune-loses-34-3-to-south-panola-in-the-2026-mhsaa-class-6a-state-championship/",
+      "publisher": "WXXV News 25",
+      "role": "event",
+      "verified_at": "2026-12-04T15:06:49.075952+00:00",
+      "verification_url": "https://www.wxxv25.com/picayune-loses-34-3-to-south-panola-in-the-2026-mhsaa-class-6a-state-championship/",
+      "published_at": null
+    },
+    {
+      "id": "class4tv",
+      "title": "Starkville finals coverage and Class 4A scoring by quarter",
+      "url": "https://www.wlox.com/2026/12/03/live-louisville-downs-poplarville-36-7-deny-hornets-flawless-season/",
+      "publisher": "WLOX",
+      "role": "event",
+      "verified_at": "2026-12-04T15:06:49.075952+00:00",
+      "verification_url": "https://www.wlox.com/2026/12/03/live-louisville-downs-poplarville-36-7-deny-hornets-flawless-season/",
+      "published_at": null
+    },
+    {
+      "id": "class-finals",
+      "title": "State championship classes, venue and broadcast schedule",
+      "url": "https://www.misshsaa.com/2026/12/03/2026-mhsaa-football-championships/",
+      "publisher": "Mississippi High School Activities Association",
+      "role": "background",
+      "verified_at": "2026-12-04T15:06:49.075952+00:00",
+      "verification_url": "https://www.misshsaa.com/2026/12/03/2026-mhsaa-football-championships/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "South Panola won its first state football championship since 2014 on Thursday, beating Picayune 34\u20133 in the Class 6A final at Davis Wade Stadium in Starkville. Earlier on the same field, Louisville beat previously unbeaten Poplarville 36\u20137 for the 4A title. Neither champion gave up a point in the second half.",
+      "source_ids": [
+        "class6",
+        "class4",
+        "class6tv",
+        "class4tv",
+        "class-finals"
+      ],
+      "evidence": "Checked finals and quarter lines against on-site reporting. WXXV reports South Panola\u2019s previous title in 2014. Poplarville\u2019s 13\u20131 final record and first loss are confirmed by the game sheet and coverage.",
+      "statistics": "34\u20133, 36\u20137. Prior South Panola championship in 2014.",
+      "date_context": "Thursday, Dec. 3, 2026 finals and Friday, Dec. 4 schedule. Times Central.",
+      "locality": "Davis Wade Stadium, Starkville, Mississippi. Statewide prep sports roundup.",
+      "identities": "South Panola, Picayune, Louisville and Poplarville varsity football teams"
+    },
+    {
+      "id": "f2",
+      "statement": "In the 6A game, Jaylan Porter\u2019s 21-yard touchdown run gave South Panola a 13\u20130 lead in the first quarter. Vandarrius Pollard later found Kingston Taylor for a 5-yard touchdown. Edgar Cruz kicked a 42-yard field goal just before halftime for Picayune\u2019s only points. The Tigers led 20\u20133 at the break and scored seven in each of the last two quarters.",
+      "source_ids": [
+        "class6tv",
+        "class6"
+      ],
+      "evidence": "Verified names, yardages and scoring sequence in WXXV\u2019s on-site report and compared the totals with the four-quarter scoring table.",
+      "statistics": "21-yard and 5-yard touchdowns, 42-yard field goal, 13\u20130, 20\u20133, seven each quarter.",
+      "date_context": "Thursday, Dec. 3, 2026 finals and Friday, Dec. 4 schedule. Times Central.",
+      "locality": "Davis Wade Stadium, Starkville, Mississippi. Statewide prep sports roundup.",
+      "identities": "South Panola, Picayune, Louisville and Poplarville varsity football teams"
+    },
+    {
+      "id": "f3",
+      "statement": "Louisville led Poplarville 6\u20130 after the first quarter and scored 18 more in the second. Poplarville got its only seven points in that quarter, leaving the Hornets down 24\u20137 at halftime. Louisville added six points in the third and six in the fourth. Poplarville finished 13\u20131.",
+      "source_ids": [
+        "class4tv",
+        "class4"
+      ],
+      "evidence": "Read WLOX\u2019s quarter-by-quarter table against the final score and final records on the dated game page. First-half totals are the sum of each team\u2019s first two quarters.",
+      "statistics": "6\u20130, 18 in the second, 24\u20137 at half, six twice, 13\u20131.",
+      "date_context": "Thursday, Dec. 3, 2026 finals and Friday, Dec. 4 schedule. Times Central.",
+      "locality": "Davis Wade Stadium, Starkville, Mississippi. Statewide prep sports roundup.",
+      "identities": "South Panola, Picayune, Louisville and Poplarville varsity football teams"
+    },
+    {
+      "id": "f4",
+      "statement": "The championships continue Friday at Davis Wade Stadium. The Class 2A game kicks off at 4 p.m. and the 7A game at 7:30 p.m. The state association lists WLEE-FM 95.1 in Sherman and Tupelo and WCBI\u2019s My MS channel 4.2 among the local broadcast options.",
+      "source_ids": [
+        "class-finals"
+      ],
+      "evidence": "Read the official Friday times and northeast Mississippi radio and TV affiliates. The association lists all times as Central.",
+      "statistics": "4 and 7:30 p.m. Central, WLEE-FM 95.1, WCBI 4.2.",
+      "date_context": "Thursday, Dec. 3, 2026 finals and Friday, Dec. 4 schedule. Times Central.",
+      "locality": "Davis Wade Stadium, Starkville, Mississippi. Statewide prep sports roundup.",
+      "identities": "South Panola, Picayune, Louisville and Poplarville varsity football teams"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "South Panola won its first state football championship since 2014 on Thursday, beating Picayune 34\u20133 in the Class 6A final at Davis Wade Stadium in Starkville. Earlier on the same field, Louisville beat previously unbeaten Poplarville 36\u20137 for the 4A title. Neither champion gave up a point in the second half.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "In the 6A game, Jaylan Porter\u2019s 21-yard touchdown run gave South Panola a 13\u20130 lead in the first quarter. Vandarrius Pollard later found Kingston Taylor for a 5-yard touchdown. Edgar Cruz kicked a 42-yard field goal just before halftime for Picayune\u2019s only points. The Tigers led 20\u20133 at the break and scored seven in each of the last two quarters.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Louisville led Poplarville 6\u20130 after the first quarter and scored 18 more in the second. Poplarville got its only seven points in that quarter, leaving the Hornets down 24\u20137 at halftime. Louisville added six points in the third and six in the fourth. Poplarville finished 13\u20131.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The championships continue Friday at Davis Wade Stadium. The Class 2A game kicks off at 4 p.m. and the 7A game at 7:30 p.m. The state association lists WLEE-FM 95.1 in Sherman and Tupelo and WCBI\u2019s My MS channel 4.2 among the local broadcast options.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/south-panola-louisville-win-mississippi-football-championships.png",
+    "sha256": "05d3abdfcfcd887bbcfa6366119eba5f45473eb7123ff0314bfbba5c6feb155e",
+    "alt_text": "Louisville beat Poplarville 36\u20137 in Class 4A. South Panola beat Picayune 34\u20133 in Class 6A. Neither runner-up scored in the second half.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-04T15:06:49.075952+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 4, 2026 Pontotoc News morning edition. Publish the reviewed package after authenticated preflight."
+  }
+}
