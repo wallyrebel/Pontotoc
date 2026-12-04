@@ -1,0 +1,157 @@
+{
+  "title": "Pontotoc faces a level 3 severe-storm risk Sunday, with damaging wind the main threat",
+  "excerpt": "Rain is likely after midnight Saturday. Forecasters expect a line of storms to move east Sunday, bringing a risk of damaging wind, tornadoes and flash flooding.",
+  "locality": "Pontotoc, Mississippi, and the Memphis forecast area",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:2026-12-06:friday-enhanced-risk-day-three-severe-storm-outlook"
+  ],
+  "sources": [
+    {
+      "id": "spc",
+      "title": "Friday afternoon severe-storm outlook for Sunday",
+      "url": "https://www.spc.noaa.gov/products/outlook/archive/2026/day3otlk_20261204_1930.html",
+      "publisher": "NOAA Storm Prediction Center",
+      "role": "event",
+      "verified_at": "2026-12-04T22:06:46.953308+00:00",
+      "verification_url": "https://www.spc.noaa.gov/products/outlook/archive/2026/day3otlk_20261204_1930.html",
+      "published_at": "2026-12-04T19:30:00+00:00"
+    },
+    {
+      "id": "mem",
+      "title": "Friday afternoon Mid-South forecast discussion",
+      "url": "https://api.weather.gov/products/d890f31b-0ff1-4288-9a23-3ba152f46ac8",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-04T22:06:46.953308+00:00",
+      "verification_url": "https://api.weather.gov/products/d890f31b-0ff1-4288-9a23-3ba152f46ac8",
+      "published_at": "2026-12-04T19:41:00+00:00"
+    },
+    {
+      "id": "zone",
+      "title": "Friday afternoon Pontotoc County forecast (zone MSZ015)",
+      "url": "https://api.weather.gov/products/903b71aa-b641-4244-8c31-2d9f58eae28b",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-04T22:06:46.953308+00:00",
+      "verification_url": "https://api.weather.gov/products/903b71aa-b641-4244-8c31-2d9f58eae28b",
+      "published_at": "2026-12-04T21:06:00+00:00"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The city of Pontotoc is in an enhanced risk area for severe thunderstorms Sunday, Dec. 6. That is level 3 on the Storm Prediction Center\u2019s five-level scale. Damaging winds are the main concern as a line of storms moves east across the Mid-South. The National Weather Service in Memphis also sees a risk of tornadoes and localized flash flooding.",
+      "source_ids": [
+        "spc",
+        "mem"
+      ],
+      "evidence": "Checked central Pontotoc at 34.2479 N, 88.9987 W inside the enhanced polygon on the Dec. 4 1930 UTC Day 3 map. Memphis identifies damaging wind as the primary hazard and tornadoes and flash flooding as secondary hazards.",
+      "statistics": "Level 3 of 5, Sunday Dec. 6.",
+      "date_context": "Issued Friday, Dec. 4, for Sunday, Dec. 6, 2026. All local times Central.",
+      "locality": "Pontotoc, Mississippi, and the Memphis forecast area",
+      "identities": "NOAA Storm Prediction Center and National Weather Service Memphis"
+    },
+    {
+      "id": "f2",
+      "statement": "For Pontotoc County, the 3:05 p.m. Friday forecast puts the chance of rain at 80% Saturday night, with showers expected after midnight. Rain chances rise to nearly 100% Sunday. Those numbers describe the chance of rain in the county. They do not predict the odds of a tornado at any one home.",
+      "source_ids": [
+        "zone"
+      ],
+      "evidence": "Read zone MSZ015 for Saturday night and Sunday in the 3:05 p.m. Central Friday bulletin. These are precipitation probabilities.",
+      "statistics": "80% Saturday night and near 100% Sunday.",
+      "date_context": "Issued Friday, Dec. 4, for Sunday, Dec. 6, 2026. All local times Central.",
+      "locality": "Pontotoc, Mississippi, and the Memphis forecast area",
+      "identities": "NOAA Storm Prediction Center and National Weather Service Memphis"
+    },
+    {
+      "id": "f3",
+      "statement": "Memphis forecasters expect the storms to organize near the Mississippi River and travel east Sunday morning and afternoon. The precise timing for Pontotoc was still uncertain Friday. The national outlook covers 6 a.m. Sunday through 6 a.m. Monday, a window for the whole forecast area rather than an arrival time for the city.",
+      "source_ids": [
+        "mem",
+        "spc"
+      ],
+      "evidence": "Memphis discusses uncertainty and a line organizing near the river. The SPC outlook is valid 061200Z\u2013071200Z.",
+      "statistics": "6 a.m. Sunday to 6 a.m. Monday Central.",
+      "date_context": "Issued Friday, Dec. 4, for Sunday, Dec. 6, 2026. All local times Central.",
+      "locality": "Pontotoc, Mississippi, and the Memphis forecast area",
+      "identities": "NOAA Storm Prediction Center and National Weather Service Memphis"
+    },
+    {
+      "id": "f4",
+      "statement": "Behind the storms, Pontotoc County should cool from highs in the mid-70s Sunday to the upper 40s Sunday night. The county forecast calls for a partly sunny Monday with a high around 60.",
+      "source_ids": [
+        "zone"
+      ],
+      "evidence": "County zone gives mid-70s Sunday, upper 40s Sunday night and a partly sunny Monday around 60.",
+      "statistics": "Temperature in degrees Fahrenheit.",
+      "date_context": "Issued Friday, Dec. 4, for Sunday, Dec. 6, 2026. All local times Central.",
+      "locality": "Pontotoc, Mississippi, and the Memphis forecast area",
+      "identities": "NOAA Storm Prediction Center and National Weather Service Memphis"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The city of Pontotoc is in an enhanced risk area for severe thunderstorms Sunday, Dec. 6. That is level 3 on the Storm Prediction Center\u2019s five-level scale. Damaging winds are the main concern as a line of storms moves east across the Mid-South. The National Weather Service in Memphis also sees a risk of tornadoes and localized flash flooding.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "For Pontotoc County, the 3:05 p.m. Friday forecast puts the chance of rain at 80% Saturday night, with showers expected after midnight. Rain chances rise to nearly 100% Sunday. Those numbers describe the chance of rain in the county. They do not predict the odds of a tornado at any one home.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Memphis forecasters expect the storms to organize near the Mississippi River and travel east Sunday morning and afternoon. The precise timing for Pontotoc was still uncertain Friday. The national outlook covers 6 a.m. Sunday through 6 a.m. Monday, a window for the whole forecast area rather than an arrival time for the city.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Behind the storms, Pontotoc County should cool from highs in the mid-70s Sunday to the upper 40s Sunday night. The county forecast calls for a partly sunny Monday with a high around 60.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-enhanced-risk-sunday-storms-damaging-wind.png",
+    "sha256": "bbeef7e4d018625cab1c5b725a3045297bdbb5454ba310ea33ed67c718f065da",
+    "alt_text": "Sunday severe-storm outlook for Pontotoc. Enhanced risk, level three of five. Damaging winds are the main hazard. Tornadoes and flash flooding are also possible.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-04T22:06:46.953308+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 4, 2026 Pontotoc News afternoon editorial shift. Publish the reviewed article after authenticated preflight."
+  }
+}
