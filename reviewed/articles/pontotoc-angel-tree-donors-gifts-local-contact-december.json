@@ -1,0 +1,140 @@
+{
+  "title": "Pontotoc Chamber asks Christmas shoppers to take an Angel Tree tag",
+  "excerpt": "Pontotoc donors can call 662-509-9400 for local tag and return details. The Salvation Army asks shoppers to leave gifts unwrapped and keep the tag with them.",
+  "locality": "Pontotoc, Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:2026-12-03:salvation-army-angel-tree-donor-appeal"
+  ],
+  "sources": [
+    {
+      "id": "appeal",
+      "title": "Pontotoc Chamber shares the local Salvation Army\u2019s Angel Tree photos and donor appeal",
+      "url": "https://www.facebook.com/1162843435852264/posts/1804324931704108",
+      "publisher": "Pontotoc County Chamber Main Street",
+      "role": "event",
+      "verified_at": "2026-12-04T01:45:05.695224+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7lo1260by.rss",
+      "published_at": "2026-12-03T23:16:17+00:00"
+    },
+    {
+      "id": "local",
+      "title": "Pontotoc Service Center address and phone",
+      "url": "https://www.salvationarmyusa.org/ms/pontotoc/w-reynolds-st/contact-us/",
+      "publisher": "The Salvation Army",
+      "role": "background",
+      "verified_at": "2026-12-04T01:45:05.695224+00:00",
+      "verification_url": "https://www.salvationarmyusa.org/ms/pontotoc/w-reynolds-st/contact-us/",
+      "published_at": null
+    },
+    {
+      "id": "gifts",
+      "title": "Salvation Army Angel Tree gift and tag instructions",
+      "url": "https://www.salvationarmyusa.org/angel-tree/",
+      "publisher": "The Salvation Army",
+      "role": "background",
+      "verified_at": "2026-12-04T01:45:05.695224+00:00",
+      "verification_url": "https://www.salvationarmyusa.org/angel-tree/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The Pontotoc County Chamber is asking residents to help fill Christmas wish lists through the Salvation Army\u2019s Angel Tree. In a Thursday evening post, the Chamber shared photos from the Salvation Army of Pontotoc showing a tree hung with tags and two people holding tags beside it.",
+      "source_ids": [
+        "appeal",
+        "gifts"
+      ],
+      "evidence": "Read the dated local appeal and visually checked its three accompanying photographs. The Salvation Army explains what its tree tags represent.",
+      "statistics": "Dec. 3.",
+      "date_context": "Dec. 3, 2026 holiday donor appeal.",
+      "locality": "Pontotoc, Pontotoc County, Mississippi",
+      "identities": "Pontotoc County Chamber Main Street and The Salvation Army"
+    },
+    {
+      "id": "f2",
+      "statement": "Each tag gives a shopper clothing sizes, a list of items someone needs and gifts they would like. Donors can choose from the list without buying everything on it. The Salvation Army asks shoppers to leave new gifts unwrapped and return them with the matching tag so staff can get them to the right family.",
+      "source_ids": [
+        "gifts"
+      ],
+      "evidence": "Checked tag contents, how many items donors need to buy, condition of gifts and instructions for matching gifts with tags against the national program page.",
+      "statistics": "No numerical claim.",
+      "date_context": "Dec. 3, 2026 holiday donor appeal.",
+      "locality": "Pontotoc, Pontotoc County, Mississippi",
+      "identities": "Pontotoc County Chamber Main Street and The Salvation Army"
+    },
+    {
+      "id": "f3",
+      "statement": "For local details, the Salvation Army lists its Pontotoc Service Center at 303 W. Reynolds St. and gives its phone number as 662-509-9400. The Chamber\u2019s appeal did not name a gift-return deadline or collection site. Donors can call the center to confirm where to pick up a tag and where and when to return the gifts.",
+      "source_ids": [
+        "local",
+        "appeal",
+        "gifts"
+      ],
+      "evidence": "Verified the local contact details separately. The directory is cited for the contact only. The national instructions direct donors to follow their local return deadline.",
+      "statistics": "303 W. Reynolds St.; 662-509-9400.",
+      "date_context": "Dec. 3, 2026 holiday donor appeal.",
+      "locality": "Pontotoc, Pontotoc County, Mississippi",
+      "identities": "Pontotoc County Chamber Main Street and The Salvation Army"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The Pontotoc County Chamber is asking residents to help fill Christmas wish lists through the Salvation Army\u2019s Angel Tree. In a Thursday evening post, the Chamber shared photos from the Salvation Army of Pontotoc showing a tree hung with tags and two people holding tags beside it.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Each tag gives a shopper clothing sizes, a list of items someone needs and gifts they would like. Donors can choose from the list without buying everything on it. The Salvation Army asks shoppers to leave new gifts unwrapped and return them with the matching tag so staff can get them to the right family.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For local details, the Salvation Army lists its Pontotoc Service Center at 303 W. Reynolds St. and gives its phone number as 662-509-9400. The Chamber\u2019s appeal did not name a gift-return deadline or collection site. Donors can call the center to confirm where to pick up a tag and where and when to return the gifts.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-angel-tree-donors-gifts-local-contact-december.png",
+    "sha256": "8a5713ea14fabbfd12f16d2b15e809109a59eff6e70765cc692ebafce2215e5f",
+    "alt_text": "Angel Tree donors can choose from the wish list and return new, unwrapped gifts with the matching tag. Pontotoc Service Center, 662-509-9400.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-04T01:45:05.695224+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 3 evening supplemental shift. Publish after the authenticated preflight."
+  }
+}
