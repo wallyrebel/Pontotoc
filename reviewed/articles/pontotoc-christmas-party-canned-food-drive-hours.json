@@ -1,0 +1,127 @@
+{
+  "title": "Pontotoc\u2019s Christmas party runs until 8 p.m. The canned food drive ends at 7",
+  "excerpt": "Two new Chamber flyers give different closing times for the Dec. 10 festivities and food collection on the court square. Both start at 5 p.m.",
+  "locality": "Downtown Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:2026-12-10:merry-little-christmas-party-food-drive-hours"
+  ],
+  "sources": [
+    {
+      "id": "chamber",
+      "title": "Chamber announcement with separate party and food drive flyers",
+      "url": "https://www.facebook.com/1162843435852264/posts/1797383309064937",
+      "publisher": "Pontotoc County Chamber Main Street",
+      "role": "event",
+      "verified_at": "2026-12-04T20:14:06.741321+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7lo1260by.rss",
+      "published_at": "2026-12-03T17:45:49+00:00"
+    },
+    {
+      "id": "previous",
+      "title": "Earlier downtown holiday schedule",
+      "url": "https://pontotocnews.com/pontotoc-news/pontotoc-december-jingle-bell-hop-holiday-thursdays/",
+      "publisher": "Pontotoc News",
+      "role": "background",
+      "verified_at": "2026-12-04T20:14:06.741321+00:00",
+      "verification_url": "https://pontotocnews.com/pontotoc-news/pontotoc-december-jingle-bell-hop-holiday-thursdays/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Families bringing canned goods to Pontotoc\u2019s Merry Little Christmas Party on Thursday, Dec. 10, have until 7 p.m. to drop them off. The party itself runs until 8 p.m. Both begin at 5 p.m. downtown, according to two flyers Pontotoc County Chamber Main Street posted together Thursday.",
+      "source_ids": [
+        "chamber"
+      ],
+      "evidence": "Visually read the party flyer at its original resolution: Thursday December 10, 5\u20138 p.m.; the separate Canned Food Drive flyer gives Thursday December 10, downtown Pontotoc, 5\u20137 p.m. The written announcement confirms the collection.",
+      "statistics": "Party 5\u20138 p.m.; collection 5\u20137 p.m. on Dec. 10.",
+      "date_context": "Thursday, December 10, 2026; announcement posted Thursday, December 3.",
+      "locality": "Downtown Pontotoc, Mississippi",
+      "identities": "Pontotoc County Chamber Main Street, downtown retailers and families attending the Merry Little Christmas Party"
+    },
+    {
+      "id": "f2",
+      "statement": "The Chamber says families can find the activities on the court square. It lists train rides, snow and a visit from Santa. Downtown retailers will be open and offering treats to children. Families who want to take part in the drive can bring canned goods during the first two hours of the party.",
+      "source_ids": [
+        "chamber"
+      ],
+      "evidence": "Read the organizer\u2019s written invitation for the court square, trains, snow, Santa and retailers. The second flyer is marked CANNED GOODS. No unannounced collection point or beneficiary is named.",
+      "statistics": "Two-hour collection.",
+      "date_context": "Thursday, December 10, 2026; announcement posted Thursday, December 3.",
+      "locality": "Downtown Pontotoc, Mississippi",
+      "identities": "Pontotoc County Chamber Main Street, downtown retailers and families attending the Merry Little Christmas Party"
+    },
+    {
+      "id": "f3",
+      "statement": "An earlier downtown holiday schedule gave 7 p.m. as the end of the Christmas party. In the Chamber\u2019s Dec. 3 announcement, that is the closing time on the food-drive flyer. The separate invitation to the party gives families one more hour on the square.",
+      "source_ids": [
+        "previous",
+        "chamber"
+      ],
+      "evidence": "Compared the older published time with both images distributed by the Chamber on Dec. 3.",
+      "statistics": "The newer party flyer ends one hour later.",
+      "date_context": "Thursday, December 10, 2026; announcement posted Thursday, December 3.",
+      "locality": "Downtown Pontotoc, Mississippi",
+      "identities": "Pontotoc County Chamber Main Street, downtown retailers and families attending the Merry Little Christmas Party"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Families bringing canned goods to Pontotoc\u2019s Merry Little Christmas Party on Thursday, Dec. 10, have until 7 p.m. to drop them off. The party itself runs until 8 p.m. Both begin at 5 p.m. downtown, according to two flyers Pontotoc County Chamber Main Street posted together Thursday.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Chamber says families can find the activities on the court square. It lists train rides, snow and a visit from Santa. Downtown retailers will be open and offering treats to children. Families who want to take part in the drive can bring canned goods during the first two hours of the party.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "An earlier downtown holiday schedule gave 7 p.m. as the end of the Christmas party. In the Chamber\u2019s Dec. 3 announcement, that is the closing time on the food-drive flyer. The separate invitation to the party gives families one more hour on the square.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-christmas-party-canned-food-drive-hours.png",
+    "sha256": "2cc95c4e87caa525dfa84059d3dd5539919423cf50eb07fc231d1c5bf07a62b7",
+    "alt_text": "December 10 in downtown Pontotoc. The canned food drive runs from 5 to 7 p.m. and the Merry Little Christmas Party from 5 to 8 p.m.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-04T20:14:06.741321+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 4 afternoon editorial shift. Publish this package after authenticated preflight and final review."
+  }
+}
