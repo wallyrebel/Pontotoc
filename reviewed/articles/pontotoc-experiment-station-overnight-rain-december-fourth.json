@@ -1,0 +1,138 @@
+{
+  "title": "Pontotoc Experiment Station records 1.55 inches of rain through Friday morning",
+  "excerpt": "The heaviest hour brought 0.48 inch between 2 and 3 a.m. Friday. The station measured more rain in the first eight hours of Friday than it did all Thursday.",
+  "locality": "Pontotoc Experiment Station, Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:experiment-station:2026-12-03-04:overnight-rain-observations"
+  ],
+  "sources": [
+    {
+      "id": "hours",
+      "title": "Pontotoc Experiment Station hourly observations",
+      "url": "https://deltaweather.extension.msstate.edu/7-days-hourly-table/DREC-2023",
+      "publisher": "Mississippi State University Extension, Delta Agricultural Weather Center",
+      "role": "event",
+      "verified_at": "2026-12-04T15:08:54.884806+00:00",
+      "verification_url": "https://deltaweather.extension.msstate.edu/7-days-hourly-table/DREC-2023",
+      "published_at": null
+    },
+    {
+      "id": "day",
+      "title": "Pontotoc Experiment Station daily observations",
+      "url": "https://deltaweather.extension.msstate.edu/30-days-daily-table/DREC-2023",
+      "publisher": "Mississippi State University Extension, Delta Agricultural Weather Center",
+      "role": "event",
+      "verified_at": "2026-12-04T15:08:54.884806+00:00",
+      "verification_url": "https://deltaweather.extension.msstate.edu/30-days-daily-table/DREC-2023",
+      "published_at": null
+    },
+    {
+      "id": "forecast",
+      "title": "Dec. 4 Memphis zone forecast for Pontotoc County, issued at 3:05 a.m. CST",
+      "url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=ZFPMEG&e=202612040905",
+      "publisher": "National Weather Service Memphis, archived by Iowa State University",
+      "role": "background",
+      "verified_at": "2026-12-04T15:08:54.884806+00:00",
+      "verification_url": "https://mesonet.agron.iastate.edu/wx/afos/p.php?pil=ZFPMEG&e=202612040905",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Rain that began registering at the Pontotoc Experiment Station on Thursday afternoon added up to 1.55 inches by 8 a.m. Friday. The gauge measured 0.76 inch on Thursday and another 0.79 inch in the first eight hours of Friday, according to Mississippi State University Extension\u2019s Delta Agricultural Weather Center.",
+      "source_ids": [
+        "hours",
+        "day"
+      ],
+      "evidence": "Matched hourly readings through midnight against the Thursday daily row. Summed the eight distinct intervals ending at 1 through 8 a.m. Friday and added the two subtotals. The first nonzero reading on Thursday is for the hour ending at 3 p.m.",
+      "statistics": "0.76 + 0.79 = 1.55 inches; cutoff 8 a.m. CST.",
+      "date_context": "Hourly observations Dec. 3 through 8 a.m. Dec. 4, 2026, Central Standard Time.",
+      "locality": "Pontotoc Experiment Station, Pontotoc County, Mississippi",
+      "identities": "Mississippi State University Extension weather station DREC-2023 and National Weather Service Memphis"
+    },
+    {
+      "id": "f2",
+      "statement": "The heaviest hour was between 2 and 3 a.m. Friday, when 0.48 inch fell. That one hour accounted for almost a third of the total. Thursday\u2019s heaviest hour was from 9 to 10 p.m., with 0.29 inch. The 7 to 8 a.m. reading Friday showed no additional rain.",
+      "source_ids": [
+        "hours"
+      ],
+      "evidence": "The center defines the hourly precipitation column as the amount in the preceding hour. Checked all hours, the maximum in each period, and 0.48 divided by 1.55, about 31 percent. The 8 a.m. row shows zero.",
+      "statistics": "0.48 and 0.29 inch. 2\u20133 a.m., 9\u201310 p.m., 7\u20138 a.m.",
+      "date_context": "Hourly observations Dec. 3 through 8 a.m. Dec. 4, 2026, Central Standard Time.",
+      "locality": "Pontotoc Experiment Station, Pontotoc County, Mississippi",
+      "identities": "Mississippi State University Extension weather station DREC-2023 and National Weather Service Memphis"
+    },
+    {
+      "id": "f3",
+      "statement": "Those figures come from a single gauge. For Pontotoc County, the National Weather Service in Memphis put Friday\u2019s rain chance at 90 percent in its 3:05 a.m. forecast. It also forecast a chance of thunderstorms Friday and patchy fog after midnight Friday night and on Saturday morning.",
+      "source_ids": [
+        "hours",
+        "forecast"
+      ],
+      "evidence": "Read the MSZ015 Pontotoc section of the dated zone bulletin. It gives 90 percent rain chance for Friday, possible thunderstorms and patchy fog tonight after midnight and Saturday morning. The official observation table identifies one experiment station.",
+      "statistics": "90 percent, 3:05 a.m. CST.",
+      "date_context": "Hourly observations Dec. 3 through 8 a.m. Dec. 4, 2026, Central Standard Time.",
+      "locality": "Pontotoc Experiment Station, Pontotoc County, Mississippi",
+      "identities": "Mississippi State University Extension weather station DREC-2023 and National Weather Service Memphis"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Rain that began registering at the Pontotoc Experiment Station on Thursday afternoon added up to 1.55 inches by 8 a.m. Friday. The gauge measured 0.76 inch on Thursday and another 0.79 inch in the first eight hours of Friday, according to Mississippi State University Extension\u2019s Delta Agricultural Weather Center.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The heaviest hour was between 2 and 3 a.m. Friday, when 0.48 inch fell. That one hour accounted for almost a third of the total. Thursday\u2019s heaviest hour was from 9 to 10 p.m., with 0.29 inch. The 7 to 8 a.m. reading Friday showed no additional rain.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Those figures come from a single gauge. For Pontotoc County, the National Weather Service in Memphis put Friday\u2019s rain chance at 90 percent in its 3:05 a.m. forecast. It also forecast a chance of thunderstorms Friday and patchy fog after midnight Friday night and on Saturday morning.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-experiment-station-overnight-rain-december-fourth.png",
+    "sha256": "02124254e70d71c43c5ecc970e3f8f4100be7d65f574d108f23ae298b77dae1f",
+    "alt_text": "Pontotoc Experiment Station recorded 0.76 inch Thursday and 0.79 inch from midnight to 8 a.m. Friday, for a total of 1.55 inches.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-04T15:08:54.884806+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 4, 2026 Pontotoc News morning edition. Publish the reviewed package after authenticated preflight."
+  }
+}
