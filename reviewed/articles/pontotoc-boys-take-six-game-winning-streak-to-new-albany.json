@@ -1,0 +1,189 @@
+{
+  "title": "Pontotoc boys take six-game winning streak to unbeaten New Albany",
+  "excerpt": "The 7\u20131 Warriors face a New Albany team that scored 73 points in each of its last two games. Pontotoc\u2019s 6\u20131 girls open the Friday doubleheader at 6 p.m.",
+  "locality": "Pontotoc and New Albany, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:new-albany:2026-12-04:varsity-basketball-doubleheader"
+  ],
+  "sources": [
+    {
+      "id": "pont-basketball-game",
+      "title": "Boys game listing for Dec. 4",
+      "url": "https://www.maxpreps.com/ms/basketball/game/new-albany-vs-pontotoc/12-4-2026/?c=18e0a93e-9ead-41b0-bf21-551782b6e6cf",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-04T15:04:21.088874+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/game/new-albany-vs-pontotoc/12-4-2026/?c=18e0a93e-9ead-41b0-bf21-551782b6e6cf",
+      "published_at": null
+    },
+    {
+      "id": "pont-basketball-girls-game",
+      "title": "Girls game listing for Dec. 4",
+      "url": "https://www.maxpreps.com/ms/basketball/girls/game/new-albany-vs-pontotoc/12-4-2026/?c=8d234ca6-7f16-48c4-807d-57677aad8e21",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-04T15:04:21.088874+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/girls/game/new-albany-vs-pontotoc/12-4-2026/?c=8d234ca6-7f16-48c4-807d-57677aad8e21",
+      "published_at": null
+    },
+    {
+      "id": "pont-basketball",
+      "title": "Pontotoc boys results",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-04T15:04:21.088874+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "pont-basketball-girls",
+      "title": "Pontotoc girls results",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-04T15:04:21.088874+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "pont-basketball-opp",
+      "title": "New Albany boys results",
+      "url": "https://www.maxpreps.com/ms/new-albany/new-albany-bulldogs/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-04T15:04:21.088874+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/new-albany/new-albany-bulldogs/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "pont-basketball-girls-opp",
+      "title": "New Albany girls results",
+      "url": "https://www.maxpreps.com/ms/new-albany/new-albany-bulldogs/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-04T15:04:21.088874+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/new-albany/new-albany-bulldogs/basketball/girls/schedule/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc takes a six-game boys basketball winning streak to New Albany on Friday to face a team that has won all six of its games. The Warriors are 7\u20131. The boys play at 7:30 p.m. in New Albany, after a 6 p.m. girls game between 6\u20131 Pontotoc and 5\u20132 New Albany. Both games are non-district.",
+      "source_ids": [
+        "pont-basketball-game",
+        "pont-basketball-girls-game",
+        "pont-basketball"
+      ],
+      "evidence": "Verified the dated game pages, venue, non-district status, records and Central start times. Counted Pontotoc\u2019s six successive wins starting Nov. 17.",
+      "statistics": "7\u20131, 6\u20130, 6\u20131, 5\u20132. 6 and 7:30 p.m.",
+      "date_context": "Friday, Dec. 4, 2026. Game times Central. Records are entering the Friday games.",
+      "locality": "Pontotoc and New Albany, Mississippi",
+      "identities": "Pontotoc Warriors and New Albany Bulldogs varsity basketball teams"
+    },
+    {
+      "id": "f2",
+      "statement": "The Warriors\u2019 last loss was Nov. 10 against DeSoto Central. Since then they have beaten Louisville, Tupelo, Florence, Baldwyn, Grissom and Houston. The closest of the six was also a road game, a 59\u201354 win at Tupelo. Pontotoc beat Houston 65\u201352 on Tuesday.",
+      "source_ids": [
+        "pont-basketball"
+      ],
+      "evidence": "Compared all six scores and venues in the Warriors schedule. Five at Tupelo was the smallest margin, followed by eight against Grissom.",
+      "statistics": "Six wins. 59\u201354 and 65\u201352.",
+      "date_context": "Friday, Dec. 4, 2026. Game times Central. Records are entering the Friday games.",
+      "locality": "Pontotoc and New Albany, Mississippi",
+      "identities": "Pontotoc Warriors and New Albany Bulldogs varsity basketball teams"
+    },
+    {
+      "id": "f3",
+      "statement": "New Albany scored 73 points in each of its two games this week. The Bulldogs won 73\u201334 at West Union on Tuesday and 73\u201328 at home against Ingomar on Thursday. Friday brings their second home game in as many nights.",
+      "source_ids": [
+        "pont-basketball-opp",
+        "pont-basketball-game"
+      ],
+      "evidence": "Checked the host schedule for the Dec. 1 and Dec. 3 finals and the dated page for Friday\u2019s home game.",
+      "statistics": "73\u201334 and 73\u201328.",
+      "date_context": "Friday, Dec. 4, 2026. Game times Central. Records are entering the Friday games.",
+      "locality": "Pontotoc and New Albany, Mississippi",
+      "identities": "Pontotoc Warriors and New Albany Bulldogs varsity basketball teams"
+    },
+    {
+      "id": "f4",
+      "statement": "In the girls opener, Pontotoc is looking for its fifth straight win. The Warriors beat Houston 50\u201336 on Tuesday. New Albany\u2019s girls also beat West Union on Tuesday, 60\u201340, before losing 63\u201355 to Ingomar on Thursday. That loss ended a three-game winning streak for the Bulldogs.",
+      "source_ids": [
+        "pont-basketball-girls",
+        "pont-basketball-girls-opp",
+        "pont-basketball-girls-game"
+      ],
+      "evidence": "Counted the four consecutive Pontotoc wins and the three New Albany wins before Thursday. Checked the three final scores against the schedules.",
+      "statistics": "Four consecutive wins for Pontotoc. 50\u201336, 60\u201340, 63\u201355.",
+      "date_context": "Friday, Dec. 4, 2026. Game times Central. Records are entering the Friday games.",
+      "locality": "Pontotoc and New Albany, Mississippi",
+      "identities": "Pontotoc Warriors and New Albany Bulldogs varsity basketball teams"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc takes a six-game boys basketball winning streak to New Albany on Friday to face a team that has won all six of its games. The Warriors are 7\u20131. The boys play at 7:30 p.m. in New Albany, after a 6 p.m. girls game between 6\u20131 Pontotoc and 5\u20132 New Albany. Both games are non-district.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Warriors\u2019 last loss was Nov. 10 against DeSoto Central. Since then they have beaten Louisville, Tupelo, Florence, Baldwyn, Grissom and Houston. The closest of the six was also a road game, a 59\u201354 win at Tupelo. Pontotoc beat Houston 65\u201352 on Tuesday.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "New Albany scored 73 points in each of its two games this week. The Bulldogs won 73\u201334 at West Union on Tuesday and 73\u201328 at home against Ingomar on Thursday. Friday brings their second home game in as many nights.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "In the girls opener, Pontotoc is looking for its fifth straight win. The Warriors beat Houston 50\u201336 on Tuesday. New Albany\u2019s girls also beat West Union on Tuesday, 60\u201340, before losing 63\u201355 to Ingomar on Thursday. That loss ended a three-game winning streak for the Bulldogs.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-boys-take-six-game-winning-streak-to-new-albany.png",
+    "sha256": "dab84e931a6769dd3bf8624495a1c78685bc8f378831b3febef17f76c260a08c",
+    "alt_text": "Friday at New Albany. Girls play at 6 p.m. and boys at 7:30. Pontotoc\u2019s boys have won six straight.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-04T15:04:21.088874+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 4, 2026 Pontotoc News morning edition. Publish the reviewed package after authenticated preflight."
+  }
+}
