@@ -1,0 +1,145 @@
+{
+  "title": "$1 million gift will help Mississippi State build a 50-person manufacturing training room",
+  "excerpt": "The Gene Haas Foundation commitment will fund part of a second-floor training suite at Patterson. The Starkville lab already teaches students on industrial machines.",
+  "locality": "Starkville, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:msu:2026-12-04:gene-haas-foundation-advanced-manufacturing-training-suite"
+  ],
+  "sources": [
+    {
+      "id": "msu",
+      "title": "Mississippi State announces the Gene Haas Foundation commitment",
+      "url": "https://www.msstate.edu/newsroom/article/2026/12/msus-ideelab-named-gene-haas-foundation-university-center",
+      "publisher": "Mississippi State University",
+      "role": "event",
+      "verified_at": "2026-12-04T22:09:37.076580+00:00",
+      "verification_url": "https://www.msstate.edu/newsroom/article/2026/12/msus-ideelab-named-gene-haas-foundation-university-center",
+      "published_at": "2026-12-04T10:32:07-06:00"
+    },
+    {
+      "id": "facilities",
+      "title": "November notice on the second-floor Patterson renovation",
+      "url": "https://www.msstate.edu/newsroom/article/2026/11/ideelab-renovation-project-begins",
+      "publisher": "Mississippi State University",
+      "role": "background",
+      "verified_at": "2026-12-04T22:09:37.076580+00:00",
+      "verification_url": "https://www.msstate.edu/newsroom/article/2026/11/ideelab-renovation-project-begins",
+      "published_at": "2026-11-16T16:22:10-06:00"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "A $1 million commitment from the Gene Haas Foundation will help Mississippi State University build a manufacturing training room for 50 people in Starkville. The university announced Friday that its engineering lab will use the second-floor space for classes, workforce boot camps and training with employers.",
+      "source_ids": [
+        "msu"
+      ],
+      "evidence": "The university announcement specifies a $1 million commitment toward a 50-person suite on the second floor, with classroom, professional, industry and workforce uses.",
+      "statistics": "One million dollars and capacity for 50 people.",
+      "date_context": "University announcement on Friday, Dec. 4, 2026, with a facilities notice dated Nov. 16, 2026.",
+      "locality": "Starkville, Mississippi",
+      "identities": "Gene Haas Foundation and Mississippi State University\u2019s Bagley College of Engineering"
+    },
+    {
+      "id": "f2",
+      "statement": "The foundation also designated the lab a Gene Haas Foundation University Center. Mississippi State says it will be the second institution in the state in that network. The lab is part of the university\u2019s mechanical engineering school at Patterson Engineering Laboratories.",
+      "source_ids": [
+        "msu"
+      ],
+      "evidence": "MSU names the designation, the network\u2019s second institution in Mississippi, and the lab\u2019s academic and physical location.",
+      "statistics": "Second institution in Mississippi in the network.",
+      "date_context": "University announcement on Friday, Dec. 4, 2026, with a facilities notice dated Nov. 16, 2026.",
+      "locality": "Starkville, Mississippi",
+      "identities": "Gene Haas Foundation and Mississippi State University\u2019s Bagley College of Engineering"
+    },
+    {
+      "id": "f3",
+      "statement": "Students already use computer-controlled machining equipment in the advanced manufacturing lab that opened in 2024. A 2025 expansion added five teaching and research labs backed by industry. The new room will give students and people already working in manufacturing a place for larger training sessions.",
+      "source_ids": [
+        "msu"
+      ],
+      "evidence": "MSU dates the advanced manufacturing laboratory to 2024 and its five-lab expansion to 2025. The new suite is designed for classroom, boot camp and professional use.",
+      "statistics": "2024, 2025 and five teaching and research labs.",
+      "date_context": "University announcement on Friday, Dec. 4, 2026, with a facilities notice dated Nov. 16, 2026.",
+      "locality": "Starkville, Mississippi",
+      "identities": "Gene Haas Foundation and Mississippi State University\u2019s Bagley College of Engineering"
+    },
+    {
+      "id": "f4",
+      "statement": "Work on the second-floor renovation at Patterson began Nov. 16. In a separate construction notice, the university said contractors would use the space between Patterson and Middleton halls for staging and storage, while the sidewalk along Hardy Road would stay open.",
+      "source_ids": [
+        "facilities"
+      ],
+      "evidence": "MSU\u2019s Nov. 16 notice identifies the start of the second-floor project, contractor staging location and adjoining sidewalk access.",
+      "statistics": "Nov. 16.",
+      "date_context": "University announcement on Friday, Dec. 4, 2026, with a facilities notice dated Nov. 16, 2026.",
+      "locality": "Starkville, Mississippi",
+      "identities": "Gene Haas Foundation and Mississippi State University\u2019s Bagley College of Engineering"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "A $1 million commitment from the Gene Haas Foundation will help Mississippi State University build a manufacturing training room for 50 people in Starkville. The university announced Friday that its engineering lab will use the second-floor space for classes, workforce boot camps and training with employers.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The foundation also designated the lab a Gene Haas Foundation University Center. Mississippi State says it will be the second institution in the state in that network. The lab is part of the university\u2019s mechanical engineering school at Patterson Engineering Laboratories.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Students already use computer-controlled machining equipment in the advanced manufacturing lab that opened in 2024. A 2025 expansion added five teaching and research labs backed by industry. The new room will give students and people already working in manufacturing a place for larger training sessions.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Work on the second-floor renovation at Patterson began Nov. 16. In a separate construction notice, the university said contractors would use the space between Patterson and Middleton halls for staging and storage, while the sidewalk along Hardy Road would stay open.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-state-haas-gift-manufacturing-training-room.png",
+    "sha256": "8292295a14a5981e5c84e0eafe67d9f4940272735f77e111e5c91d84457a1625",
+    "alt_text": "The Gene Haas Foundation committed $1 million toward a second-floor manufacturing training suite for 50 people at Mississippi State.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-04T22:09:37.076580+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 4, 2026 Pontotoc News afternoon editorial shift. Publish the reviewed article after authenticated preflight."
+  }
+}
