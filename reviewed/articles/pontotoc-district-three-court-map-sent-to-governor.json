@@ -1,0 +1,180 @@
+{
+  "title": "Pontotoc County stays in District 3 in Supreme Court map sent to governor",
+  "excerpt": "A separate bill sent to the governor calls for a November 2027 election in District 2. Friday\u2019s legislative record shows how the two bills cleared reconsideration.",
+  "locality": "Pontotoc County and Jackson, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:legislature:2026-12-04:supreme-court-map-and-election-governor-copies"
+  ],
+  "sources": [
+    {
+      "id": "HB1-enrolled",
+      "title": "Supreme Court map as sent to the governor",
+      "url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYyRS9odG1sL0hCLzAwMDEtMDA5OS9IQjAwMDFTRy5odG0",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2026-12-04T20:01:26.687489+00:00",
+      "verification_url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYyRS9odG1sL0hCLzAwMDEtMDA5OS9IQjAwMDFTRy5odG0",
+      "published_at": null
+    },
+    {
+      "id": "SB2001-enrolled",
+      "title": "Special-election bill as sent to the governor",
+      "url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYyRS9odG1sL1NCLzIwMDEtMjA5OS9TQjIwMDFTRy5odG0",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2026-12-04T20:01:26.687489+00:00",
+      "verification_url": "https://billstatus.lbo.ms.gov/documents/ZG9jdW1lbnRzLzIwMjYyRS9odG1sL1NCLzIwMDEtMjA5OS9TQjIwMDFTRy5odG0",
+      "published_at": null
+    },
+    {
+      "id": "court-day",
+      "title": "Dec. 4 floor actions and signatures",
+      "url": "https://billstatus.lbo.ms.gov/sessions/20262E/daily-actions?date=2026-12-04",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2026-12-04T20:01:26.687489+00:00",
+      "verification_url": "https://billstatus.lbo.ms.gov/sessions/20262E/daily-actions?date=2026-12-04",
+      "published_at": null
+    },
+    {
+      "id": "HB1",
+      "title": "House Bill 1 action history",
+      "url": "https://billstatus.lbo.ms.gov/sessions/20262E/measures/HB/1",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-04T20:01:26.687489+00:00",
+      "verification_url": "https://billstatus.lbo.ms.gov/sessions/20262E/measures/HB/1",
+      "published_at": null
+    },
+    {
+      "id": "SB2001",
+      "title": "Senate Bill 2001 action history",
+      "url": "https://billstatus.lbo.ms.gov/sessions/20262E/measures/SB/2001",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-04T20:01:26.687489+00:00",
+      "verification_url": "https://billstatus.lbo.ms.gov/sessions/20262E/measures/SB/2001",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County remains in Mississippi Supreme Court District 3 in the version of the redistricting bill the Legislature posted Friday as sent to the governor. Lawmakers also sent a separate bill calling for a special election next November. That election would be for a District 2 seat. Pontotoc voters are in District 3 under both the current and proposed maps.",
+      "source_ids": [
+        "HB1-enrolled",
+        "SB2001-enrolled"
+      ],
+      "evidence": "Read the governor copies and the district lists, including unchanged Pontotoc County. The election bill designates District 2, Position 1.",
+      "statistics": "Districts 2 and 3.",
+      "date_context": "Friday, Dec. 4, 2026",
+      "locality": "Pontotoc County and Jackson, Mississippi",
+      "identities": "Pontotoc County residents, the Mississippi House and Senate"
+    },
+    {
+      "id": "f2",
+      "statement": "House Bill 1 would bring Sunflower County into District 3 and move Attala and Winston counties from District 3 to District 1. The bill lists Pontotoc alongside its northeast Mississippi neighbors, including Lee, Union and Prentiss counties, in the new District 3.",
+      "source_ids": [
+        "HB1-enrolled"
+      ],
+      "evidence": "Checked the bill title and the third-district county list against the amended text.",
+      "statistics": "Three county moves involving District 3.",
+      "date_context": "Friday, Dec. 4, 2026",
+      "locality": "Pontotoc County and Jackson, Mississippi",
+      "identities": "Pontotoc County residents, the Mississippi House and Senate"
+    },
+    {
+      "id": "f3",
+      "statement": "The election bill, Senate Bill 2001, sets the vote for District 2, Position 1 on the first Tuesday of November 2027, which falls on Nov. 2. Candidates could begin filing Jan. 1 and would have until 5 p.m. Jan. 29. Those dates apply to the proposed special election.",
+      "source_ids": [
+        "SB2001-enrolled"
+      ],
+      "evidence": "Read Section 1 and checked the weekday of Nov. 2, 2027.",
+      "statistics": "Nov. 2, Jan. 1 and Jan. 29, 2027, at 5 p.m. for the filing deadline.",
+      "date_context": "Friday, Dec. 4, 2026",
+      "locality": "Pontotoc County and Jackson, Mississippi",
+      "identities": "Pontotoc County residents, the Mississippi House and Senate"
+    },
+    {
+      "id": "f4",
+      "statement": "The two measures took different routes through reconsideration Friday. The Senate tabled the motion to reconsider the map, and the House tabled the motion on the special election. Each bill then went back for enrollment. The Legislature posted a governor copy of each. As of early Friday afternoon, neither bill\u2019s action history listed a signature by the governor.",
+      "source_ids": [
+        "court-day",
+        "HB1",
+        "SB2001",
+        "HB1-enrolled",
+        "SB2001-enrolled"
+      ],
+      "evidence": "Matched motions to chambers and checked both bill histories and governor document labels Friday afternoon.",
+      "statistics": "Two bills.",
+      "date_context": "Friday, Dec. 4, 2026",
+      "locality": "Pontotoc County and Jackson, Mississippi",
+      "identities": "Pontotoc County residents, the Mississippi House and Senate"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County remains in Mississippi Supreme Court District 3 in the version of the redistricting bill the Legislature posted Friday as sent to the governor. Lawmakers also sent a separate bill calling for a special election next November. That election would be for a District 2 seat. Pontotoc voters are in District 3 under both the current and proposed maps.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "House Bill 1 would bring Sunflower County into District 3 and move Attala and Winston counties from District 3 to District 1. The bill lists Pontotoc alongside its northeast Mississippi neighbors, including Lee, Union and Prentiss counties, in the new District 3.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The election bill, Senate Bill 2001, sets the vote for District 2, Position 1 on the first Tuesday of November 2027, which falls on Nov. 2. Candidates could begin filing Jan. 1 and would have until 5 p.m. Jan. 29. Those dates apply to the proposed special election.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The two measures took different routes through reconsideration Friday. The Senate tabled the motion to reconsider the map, and the House tabled the motion on the special election. Each bill then went back for enrollment. The Legislature posted a governor copy of each. As of early Friday afternoon, neither bill\u2019s action history listed a signature by the governor.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-district-three-court-map-sent-to-governor.png",
+    "sha256": "dad5def06cdc44df606c9cb09f22389ad75ed4689e089d92ae84c6673d34dd8c",
+    "alt_text": "Pontotoc would stay in District 3. The special election in the companion bill would be for District 2, Position 1, on November 2, 2027.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-04T20:01:26.687489+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 4 afternoon editorial shift. Publish this package after authenticated preflight and final review."
+  }
+}
