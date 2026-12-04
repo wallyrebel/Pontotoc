@@ -1,0 +1,128 @@
+{
+  "title": "Ecru parade entries must use Camp Street to reach Saturday\u2019s lineup",
+  "excerpt": "Lineup begins at 5 p.m. on Old 15. The town says the Main Street entrance will be closed and has sent participants their lineup numbers.",
+  "locality": "Ecru, Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ecru:2026-12-03:christmas-parade-entry-route-closure"
+  ],
+  "sources": [
+    {
+      "id": "arrival",
+      "title": "Town of Ecru parade arrival and lineup instructions",
+      "url": "https://www.facebook.com/1204361708550928/posts/1484068743913555",
+      "publisher": "Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-12-04T01:31:34.929684+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-12-03T21:56:31+00:00"
+    },
+    {
+      "id": "flyer",
+      "title": "Town of Ecru Main Street parade flyer",
+      "url": "https://www.facebook.com/1204361708550928/posts/1480752617578501",
+      "publisher": "Town of Ecru",
+      "role": "background",
+      "verified_at": "2026-12-04T01:31:34.929684+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-11-30T17:49:21+00:00"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Drivers bringing an entry to Ecru\u2019s Christmas parade on Saturday, Dec. 5, should turn from Highway 15 onto Camp Street to reach the lineup on Old 15. The town said Thursday that the entrance at Old 15 and Main Street will be closed. Lineup starts at 5 p.m.",
+      "source_ids": [
+        "arrival",
+        "flyer"
+      ],
+      "evidence": "Checked the direction of travel, closed entrance and assembly time in the town\u2019s Thursday notice against the event date on its Main Street flyer.",
+      "statistics": "Dec. 5 at 5 p.m. Highway 15 and Old 15.",
+      "date_context": "Dec. 3, 2026 route announcement for Saturday, Dec. 5.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "Town of Ecru and registered Christmas parade participants"
+    },
+    {
+      "id": "f2",
+      "statement": "Organizers have called or emailed entrants with their lineup numbers. Once on Old 15, participants should look along the street for their assigned number. Anyone who entered but has not received a number can call the town at 662-489-3881.",
+      "source_ids": [
+        "arrival"
+      ],
+      "evidence": "Verified the two contact methods, posted lineup-number directions and public number directly in the town\u2019s notice.",
+      "statistics": "662-489-3881.",
+      "date_context": "Dec. 3, 2026 route announcement for Saturday, Dec. 5.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "Town of Ecru and registered Christmas parade participants"
+    },
+    {
+      "id": "f3",
+      "statement": "For spectators, the parade itself begins at 6 p.m. on Main Street, an hour after entries start lining up. The Camp Street directions are for vehicles joining the parade. The town\u2019s notice identifies the closed entrance but gives no other street closures.",
+      "source_ids": [
+        "arrival",
+        "flyer"
+      ],
+      "evidence": "The town flyer gives the Saturday parade route street and start time. The new notice addresses entrants by lineup number and names one entrance closure.",
+      "statistics": "6 p.m. parade, one hour after lineup.",
+      "date_context": "Dec. 3, 2026 route announcement for Saturday, Dec. 5.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "Town of Ecru and registered Christmas parade participants"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Drivers bringing an entry to Ecru\u2019s Christmas parade on Saturday, Dec. 5, should turn from Highway 15 onto Camp Street to reach the lineup on Old 15. The town said Thursday that the entrance at Old 15 and Main Street will be closed. Lineup starts at 5 p.m.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Organizers have called or emailed entrants with their lineup numbers. Once on Old 15, participants should look along the street for their assigned number. Anyone who entered but has not received a number can call the town at 662-489-3881.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For spectators, the parade itself begins at 6 p.m. on Main Street, an hour after entries start lining up. The Camp Street directions are for vehicles joining the parade. The town\u2019s notice identifies the closed entrance but gives no other street closures.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ecru-parade-entries-use-camp-street-for-saturday-lineup.png",
+    "sha256": "4c2f8db92d415971ca1039671beb6f8fb0ba5d4a564769eb58439b29a4249119",
+    "alt_text": "Ecru parade entries should use Highway 15 and Camp Street for the 5 p.m. lineup on Old 15. The parade starts at 6 p.m.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-04T01:31:34.929684+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Dec. 3 evening supplemental editorial shift. Publish after authenticated read-only preflight."
+  }
+}
