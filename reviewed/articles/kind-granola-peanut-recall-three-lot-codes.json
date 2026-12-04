@@ -1,0 +1,146 @@
+{
+  "title": "KIND granola recall covers three lot codes for possible undeclared peanuts",
+  "excerpt": "The nationwide recall covers 17-ounce bags of Oats & Honey with Toasted Coconut Granola. Check the lot code and the September 2027 date on the package.",
+  "locality": "Nationwide U.S. retail distribution. Consumer information for Mississippi readers.",
+  "schema_version": 1,
+  "event_keys": [
+    "us:kind:2026-11-27:oats-honey-toasted-coconut-granola-peanut-recall"
+  ],
+  "sources": [
+    {
+      "id": "kind",
+      "title": "KIND recall notice with lot codes and product photos",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
+      "publisher": "KIND, published by the U.S. Food and Drug Administration",
+      "role": "event",
+      "verified_at": "2026-12-04T15:09:30.927579+00:00",
+      "verification_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
+      "published_at": "2026-11-30T20:30:00+00:00"
+    },
+    {
+      "id": "ummc",
+      "title": "How to check a food recall against a product at home",
+      "url": "https://umc.edu/news/CONSULT/2026/November/CON11012026B.html",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "background",
+      "verified_at": "2026-12-04T15:09:30.927579+00:00",
+      "verification_url": "https://umc.edu/news/CONSULT/2026/November/CON11012026B.html",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "KIND is recalling three lots of its Oats & Honey with Toasted Coconut Granola because the product may contain peanuts that are missing from the label. The 17-ounce yellow-and-black bags went to retailers nationwide from Sept. 29 through Nov. 16, the company said in a notice posted by the U.S. Food and Drug Administration.",
+      "source_ids": [
+        "kind"
+      ],
+      "evidence": "Read the company notice, the distribution window and the FDA posting date. The distribution description is nationwide and does not identify any individual store.",
+      "statistics": "Three lots, 17 ounces, Sept. 29\u2013Nov. 16, 2026.",
+      "date_context": "Company notice dated Nov. 27, 2026. FDA posting Nov. 30. UMMC shared recall guidance Dec. 3.",
+      "locality": "Nationwide U.S. retail distribution. Consumer information for Mississippi readers.",
+      "identities": "KIND, the U.S. Food and Drug Administration and the University of Mississippi Medical Center"
+    },
+    {
+      "id": "f2",
+      "statement": "Look for lot code CS26245L7, CS26246L7 or CS26247L7. The dates listed on the recalled packages are Sept. 2, 3 and 4, 2027. Only that variety from those three production days is included.",
+      "source_ids": [
+        "kind"
+      ],
+      "evidence": "Checked every character of all three codes and all three calendar dates in the FDA-hosted announcement. The company limits the action to one variety produced over three days.",
+      "statistics": "CS26245L7, CS26246L7, CS26247L7. Sept. 2\u20134, 2027.",
+      "date_context": "Company notice dated Nov. 27, 2026. FDA posting Nov. 30. UMMC shared recall guidance Dec. 3.",
+      "locality": "Nationwide U.S. retail distribution. Consumer information for Mississippi readers.",
+      "identities": "KIND, the U.S. Food and Drug Administration and the University of Mississippi Medical Center"
+    },
+    {
+      "id": "f3",
+      "statement": "KIND said it had received one report of an allergic reaction. It advises anyone with a peanut allergy or concerns about peanut exposure to discard the affected granola and contact its consumer care team at customerservice@kindsnacks.com.",
+      "source_ids": [
+        "kind"
+      ],
+      "evidence": "Verified the number of consumer complaints at the time of the notice, disposal advice and the public consumer contact address.",
+      "statistics": "One report as of the announcement.",
+      "date_context": "Company notice dated Nov. 27, 2026. FDA posting Nov. 30. UMMC shared recall guidance Dec. 3.",
+      "locality": "Nationwide U.S. retail distribution. Consumer information for Mississippi readers.",
+      "identities": "KIND, the U.S. Food and Drug Administration and the University of Mississippi Medical Center"
+    },
+    {
+      "id": "f4",
+      "statement": "The University of Mississippi Medical Center recommends checking federal recall notices against the packages in your pantry. The brand, product name and identifying details narrow the search. For this recall, the FDA page also carries photos of the package.",
+      "source_ids": [
+        "ummc",
+        "kind"
+      ],
+      "evidence": "UMMC explains the product details used to identify a recalled food and directs readers to FDA. The company announcement includes a product photos section.",
+      "statistics": "None asserted.",
+      "date_context": "Company notice dated Nov. 27, 2026. FDA posting Nov. 30. UMMC shared recall guidance Dec. 3.",
+      "locality": "Nationwide U.S. retail distribution. Consumer information for Mississippi readers.",
+      "identities": "KIND, the U.S. Food and Drug Administration and the University of Mississippi Medical Center"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "KIND is recalling three lots of its Oats & Honey with Toasted Coconut Granola because the product may contain peanuts that are missing from the label. The 17-ounce yellow-and-black bags went to retailers nationwide from Sept. 29 through Nov. 16, the company said in a notice posted by the U.S. Food and Drug Administration.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Look for lot code CS26245L7, CS26246L7 or CS26247L7. The dates listed on the recalled packages are Sept. 2, 3 and 4, 2027. Only that variety from those three production days is included.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "KIND said it had received one report of an allergic reaction. It advises anyone with a peanut allergy or concerns about peanut exposure to discard the affected granola and contact its consumer care team at customerservice@kindsnacks.com.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The University of Mississippi Medical Center recommends checking federal recall notices against the packages in your pantry. The brand, product name and identifying details narrow the search. For this recall, the FDA page also carries photos of the package.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/kind-granola-peanut-recall-three-lot-codes.png",
+    "sha256": "4ce95146fc1d7caae01c3d998d8682cd7e9ec636d4d79b80b00e565936f9ff6c",
+    "alt_text": "Recalled KIND granola lot codes are CS26245L7, CS26246L7 and CS26247L7. Check the 17-ounce Oats & Honey with Toasted Coconut bag.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-04T15:09:30.927579+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 4, 2026 Pontotoc News morning edition. Publish the reviewed package after authenticated preflight."
+  }
+}
