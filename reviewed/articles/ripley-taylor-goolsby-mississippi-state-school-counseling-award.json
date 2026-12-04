@@ -1,0 +1,127 @@
+{
+  "title": "Ripley\u2019s Taylor Brooke Goolsby earns Mississippi State award for school counseling",
+  "excerpt": "Goolsby, a master\u2019s student in counselor education, received an award honoring Joe Ray Underwood, a former president of the university\u2019s retired faculty association.",
+  "locality": "Ripley and Starkville, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:msu:2026-12-04:retired-faculty-student-awards"
+  ],
+  "sources": [
+    {
+      "id": "msu",
+      "title": "Mississippi State announces the five student award recipients",
+      "url": "https://www.msstate.edu/newsroom/article/2026/12/msus-association-retired-faculty-honors-students-achievement-awards",
+      "publisher": "Mississippi State University",
+      "role": "event",
+      "verified_at": "2026-12-04T22:09:37.076580+00:00",
+      "verification_url": "https://www.msstate.edu/newsroom/article/2026/12/msus-association-retired-faculty-honors-students-achievement-awards",
+      "published_at": "2026-12-04T13:44:38-06:00"
+    },
+    {
+      "id": "arf",
+      "title": "Association officers by year",
+      "url": "https://www.arf.msstate.edu/board",
+      "publisher": "MSU Association of Retired Faculty",
+      "role": "background",
+      "verified_at": "2026-12-04T22:09:37.076580+00:00",
+      "verification_url": "https://www.arf.msstate.edu/board",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Taylor Brooke Goolsby of Ripley has received Mississippi State University\u2019s retired faculty award for excellence in school counseling. Goolsby is pursuing a master\u2019s degree in counselor education. She was one of five students the university recognized in a Friday announcement.",
+      "source_ids": [
+        "msu"
+      ],
+      "evidence": "The Dec. 4 university announcement names Goolsby, Ripley, the master\u2019s program and five recipients.",
+      "statistics": "Five award recipients.",
+      "date_context": "Mississippi State announced the recipients on Friday, Dec. 4, 2026. The announcement gives no ceremony date.",
+      "locality": "Ripley and Starkville, Mississippi",
+      "identities": "Taylor Brooke Goolsby, Joe Ray Underwood and the Mississippi State University Association of Retired Faculty"
+    },
+    {
+      "id": "f2",
+      "statement": "Goolsby\u2019s site supervisor praised the dedication and compassion she brought to her work, according to the university. Faculty committees in each discipline selected the honorees. In Goolsby\u2019s field, the award honors Joe Ray Underwood, who served as president of the Association of Retired Faculty in 2012\u201313.",
+      "source_ids": [
+        "msu",
+        "arf"
+      ],
+      "evidence": "The university paraphrases the site supervisor\u2019s assessment and describes selection by discipline. The association\u2019s officer table lists Underwood under President for fiscal 2012\u201313.",
+      "statistics": "2012\u201313.",
+      "date_context": "Mississippi State announced the recipients on Friday, Dec. 4, 2026. The announcement gives no ceremony date.",
+      "locality": "Ripley and Starkville, Mississippi",
+      "identities": "Taylor Brooke Goolsby, Joe Ray Underwood and the Mississippi State University Association of Retired Faculty"
+    },
+    {
+      "id": "f3",
+      "statement": "The other awards went to Rachel Hargrove for writing, Jesus Gabriel Morales for architecture, Quinn Durfey for leadership in agriculture and Evan Garrison as the outstanding engineering senior. Morales, a senior from Brandon, was the other recipient the university listed with a Mississippi hometown.",
+      "source_ids": [
+        "msu"
+      ],
+      "evidence": "The four other honorees, their disciplines and hometowns are listed individually in the university release.",
+      "statistics": "Four other recipients; two Mississippi hometowns including Ripley.",
+      "date_context": "Mississippi State announced the recipients on Friday, Dec. 4, 2026. The announcement gives no ceremony date.",
+      "locality": "Ripley and Starkville, Mississippi",
+      "identities": "Taylor Brooke Goolsby, Joe Ray Underwood and the Mississippi State University Association of Retired Faculty"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Taylor Brooke Goolsby of Ripley has received Mississippi State University\u2019s retired faculty award for excellence in school counseling. Goolsby is pursuing a master\u2019s degree in counselor education. She was one of five students the university recognized in a Friday announcement.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Goolsby\u2019s site supervisor praised the dedication and compassion she brought to her work, according to the university. Faculty committees in each discipline selected the honorees. In Goolsby\u2019s field, the award honors Joe Ray Underwood, who served as president of the Association of Retired Faculty in 2012\u201313.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The other awards went to Rachel Hargrove for writing, Jesus Gabriel Morales for architecture, Quinn Durfey for leadership in agriculture and Evan Garrison as the outstanding engineering senior. Morales, a senior from Brandon, was the other recipient the university listed with a Mississippi hometown.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ripley-taylor-goolsby-mississippi-state-school-counseling-award.png",
+    "sha256": "52aad87086071cd37832e5273af203258caa4055220915bd31dbbf9eb6af40cd",
+    "alt_text": "Taylor Brooke Goolsby of Ripley, a master\u2019s student in counselor education, received Mississippi State\u2019s retired faculty award for school counseling.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-04T22:09:37.076580+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 4, 2026 Pontotoc News afternoon editorial shift. Publish the reviewed article after authenticated preflight."
+  }
+}
