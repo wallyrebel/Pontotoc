@@ -1,0 +1,179 @@
+{
+  "title": "Pontotoc bowls Nettleton at Holy Rollers on back-to-back Tuesdays",
+  "excerpt": "The Dec. 8 and 15 matches are scheduled for 3:30 p.m. in Pontotoc. Pontotoc and Myrtle also agree on the dates of their two matches, but list different start times.",
+  "locality": "Pontotoc and Union counties, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:bowling:2026-12-08:nettleton",
+    "ms:pontotoc:bowling:2026-12-15:nettleton",
+    "ms:pontotoc:bowling:2026-12-09:myrtle",
+    "ms:pontotoc:bowling:2026-12-16:myrtle"
+  ],
+  "sources": [
+    {
+      "id": "pont-bowl",
+      "title": "Pontotoc boys varsity schedule",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/bowling/winter/schedule/",
+      "publisher": "Pontotoc varsity bowling via MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-05T19:44:44.787266+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/bowling/winter/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "pont-g-bowl",
+      "title": "Pontotoc girls varsity schedule",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/bowling/girls/winter/schedule/",
+      "publisher": "Pontotoc varsity bowling via MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-05T19:44:44.787266+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/bowling/girls/winter/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "net-bowl",
+      "title": "Nettleton varsity schedule and venue listings",
+      "url": "https://www.maxpreps.com/ms/nettleton/nettleton-tigers/bowling/winter/schedule/",
+      "publisher": "Nettleton varsity bowling via MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-05T19:44:44.787266+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/nettleton/nettleton-tigers/bowling/winter/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "holy-rollers",
+      "title": "Holy Rollers Bowling & Recreation location",
+      "url": "https://holyrollersbowling.com/",
+      "publisher": "Holy Rollers Bowling & Recreation",
+      "role": "background",
+      "verified_at": "2026-12-05T19:44:44.787266+00:00",
+      "verification_url": "https://holyrollersbowling.com/",
+      "published_at": null
+    },
+    {
+      "id": "myrtle-b-bowl",
+      "title": "Myrtle boys varsity schedule",
+      "url": "https://www.maxpreps.com/ms/myrtle/myrtle-hawks/bowling/winter/schedule/",
+      "publisher": "Myrtle varsity bowling via MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-05T19:44:44.787266+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/myrtle/myrtle-hawks/bowling/winter/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "myrtle-g-bowl",
+      "title": "Myrtle girls varsity schedule",
+      "url": "https://www.maxpreps.com/ms/myrtle/myrtle-hawks/bowling/girls/winter/schedule/",
+      "publisher": "Myrtle varsity bowling via MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-05T19:44:44.787266+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/myrtle/myrtle-hawks/bowling/girls/winter/schedule/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc families can catch the Warriors against Nettleton at Holy Rollers Bowling & Recreation on two consecutive Tuesdays. The schools list both Dec. 8 and Dec. 15 at 3:30 p.m. Nettleton\u2019s schedule names the bowling center for each match. Its address is 2346 Highway 15 North in Pontotoc.",
+      "source_ids": [
+        "pont-bowl",
+        "pont-g-bowl",
+        "net-bowl",
+        "holy-rollers"
+      ],
+      "evidence": "Both Pontotoc varsity schedules and the Nettleton schedule list both dates and times. The opponent names the venue, which gives the full address on its own site.",
+      "statistics": "Dec. 8 and 15, 3:30 p.m., 2346 Highway 15 North.",
+      "date_context": "December 8, 9, 15 and 16, 2026. All listed times are Central.",
+      "locality": "Pontotoc and Union counties, Mississippi",
+      "identities": "Pontotoc, Nettleton and Myrtle varsity bowling teams"
+    },
+    {
+      "id": "f2",
+      "statement": "The Warriors also bowl Myrtle on the Wednesday after each Nettleton match. The first meeting is Dec. 9 with Myrtle as host. The teams switch hosts on Dec. 16, when the Hawks visit Pontotoc. Those dates and host assignments agree across both schools\u2019 boys and girls schedules.",
+      "source_ids": [
+        "pont-bowl",
+        "pont-g-bowl",
+        "myrtle-b-bowl",
+        "myrtle-g-bowl"
+      ],
+      "evidence": "Compared four 2026\u201327 varsity schedules. Both list the two dates with opposite hosts.",
+      "statistics": "Dec. 9 and 16.",
+      "date_context": "December 8, 9, 15 and 16, 2026. All listed times are Central.",
+      "locality": "Pontotoc and Union counties, Mississippi",
+      "identities": "Pontotoc, Nettleton and Myrtle varsity bowling teams"
+    },
+    {
+      "id": "f3",
+      "statement": "The start times for the Myrtle matches still differ. Pontotoc lists 3:30 p.m. both Wednesdays. Myrtle lists 4 p.m. for the first meeting and 3 p.m. for the return. Spectators planning either trip should confirm the time with the host school.",
+      "source_ids": [
+        "pont-bowl",
+        "pont-g-bowl",
+        "myrtle-b-bowl",
+        "myrtle-g-bowl"
+      ],
+      "evidence": "Compared times on both sites for each date. The teams agree on where the matches fall on the calendar.",
+      "statistics": "3:30 p.m. on both Pontotoc entries; 4 p.m. and 3 p.m. on Myrtle entries.",
+      "date_context": "December 8, 9, 15 and 16, 2026. All listed times are Central.",
+      "locality": "Pontotoc and Union counties, Mississippi",
+      "identities": "Pontotoc, Nettleton and Myrtle varsity bowling teams"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc families can catch the Warriors against Nettleton at Holy Rollers Bowling & Recreation on two consecutive Tuesdays. The schools list both Dec. 8 and Dec. 15 at 3:30 p.m. Nettleton\u2019s schedule names the bowling center for each match. Its address is 2346 Highway 15 North in Pontotoc.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Warriors also bowl Myrtle on the Wednesday after each Nettleton match. The first meeting is Dec. 9 with Myrtle as host. The teams switch hosts on Dec. 16, when the Hawks visit Pontotoc. Those dates and host assignments agree across both schools\u2019 boys and girls schedules.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The start times for the Myrtle matches still differ. Pontotoc lists 3:30 p.m. both Wednesdays. Myrtle lists 4 p.m. for the first meeting and 3 p.m. for the return. Spectators planning either trip should confirm the time with the host school.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-nettleton-bowling-holy-rollers-december-myrtle.png",
+    "sha256": "8c39d97f15cc9569cd6f4f1f47d54dd024fde3d9a5a211e15fe5812ce85aaccd",
+    "alt_text": "Pontotoc bowls Nettleton at Holy Rollers on December 8 and 15 at 3:30 p.m.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-05T19:44:44.787266+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 5 Pontotoc News supplemental shift. Publish the reviewed sports report following authenticated preflight."
+  }
+}
