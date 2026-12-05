@@ -1,0 +1,214 @@
+{
+  "title": "Pontotoc farmers get another week to sign 2026 crop coverage contracts",
+  "excerpt": "USDA now lists Friday, Dec. 18, for the 2026 crop programs. Dairy producers face the same date for 2027 coverage. The next crop year has a separate March deadline.",
+  "locality": "Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:usda:2026-12-18:arc-plc-2026-enrollment-extension",
+    "ms:pontotoc:usda:2026-12-18:dairy-margin-coverage-2027-enrollment"
+  ],
+  "sources": [
+    {
+      "id": "crop",
+      "title": "Current national deadline for the 2026 crop contracts",
+      "url": "https://www.fsa.usda.gov/news-events/national-deadlines/12-18-2026/agriculture-risk-coverage-arc-price-loss-coverage-plc",
+      "publisher": "USDA Farm Service Agency",
+      "role": "event",
+      "verified_at": "2026-12-05T22:12:18.667230+00:00",
+      "verification_url": "https://www.fsa.usda.gov/news-events/national-deadlines/12-18-2026/agriculture-risk-coverage-arc-price-loss-coverage-plc",
+      "published_at": null
+    },
+    {
+      "id": "ms",
+      "title": "Mississippi office calendar",
+      "url": "https://www.fsa.usda.gov/state-offices/mississippi",
+      "publisher": "USDA Farm Service Agency",
+      "role": "background",
+      "verified_at": "2026-12-05T22:12:18.667230+00:00",
+      "verification_url": "https://www.fsa.usda.gov/state-offices/mississippi",
+      "published_at": null
+    },
+    {
+      "id": "prev",
+      "title": "November Mississippi bulletin and earlier crop deadline",
+      "url": "https://content.govdelivery.com/accounts/USDAFARMERS/bulletins/4338b00",
+      "publisher": "USDA Farm Service Agency",
+      "role": "background",
+      "verified_at": "2026-12-05T22:12:18.667230+00:00",
+      "verification_url": "https://content.govdelivery.com/accounts/USDAFARMERS/bulletins/4338b00",
+      "published_at": "2026-11-20T13:01:00-05:00"
+    },
+    {
+      "id": "update",
+      "title": "December 3 agency explanation of the extended deadline and contract rules",
+      "url": "https://www.fsa.usda.gov/news-events/news/12-03-2026/agricultural-producers-now-december-18-enroll-usda-safety-net-1",
+      "publisher": "USDA Farm Service Agency",
+      "role": "event",
+      "verified_at": "2026-12-05T22:12:18.667230+00:00",
+      "verification_url": "https://www.fsa.usda.gov/news-events/news/12-03-2026/agricultural-producers-now-december-18-enroll-usda-safety-net-1",
+      "published_at": null
+    },
+    {
+      "id": "county",
+      "title": "Pontotoc County crop acreage, 2022 Census of Agriculture (page 2)",
+      "url": "https://data.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/County_Profiles/Mississippi/cp28115.pdf",
+      "publisher": "USDA National Agricultural Statistics Service",
+      "role": "background",
+      "verified_at": "2026-12-05T22:12:18.667230+00:00",
+      "verification_url": "https://data.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/County_Profiles/Mississippi/cp28115.pdf",
+      "published_at": null
+    },
+    {
+      "id": "dairy",
+      "title": "2027 Dairy Margin Coverage enrollment deadline",
+      "url": "https://www.fsa.usda.gov/news-events/national-deadlines/12-18-2026/dairy-margin-coverage-dmc",
+      "publisher": "USDA Farm Service Agency",
+      "role": "event",
+      "verified_at": "2026-12-05T22:12:18.667230+00:00",
+      "verification_url": "https://www.fsa.usda.gov/news-events/national-deadlines/12-18-2026/dairy-margin-coverage-dmc",
+      "published_at": null
+    },
+    {
+      "id": "next",
+      "title": "Deadline for 2027 crop program enrollment",
+      "url": "https://www.fsa.usda.gov/news-events/national-deadlines/03-15-2027/agriculture-risk-coverage-arc-price-loss-coverage-plc",
+      "publisher": "USDA Farm Service Agency",
+      "role": "background",
+      "verified_at": "2026-12-05T22:12:18.667230+00:00",
+      "verification_url": "https://www.fsa.usda.gov/news-events/national-deadlines/03-15-2027/agriculture-risk-coverage-arc-price-loss-coverage-plc",
+      "published_at": null
+    },
+    {
+      "id": "office",
+      "title": "Pontotoc County Farm Service Agency office listing",
+      "url": "https://www.landcan.org/local-resources/Pontotoc-County-Farm-Service-Agency/61182/",
+      "publisher": "Land Conservation Assistance Network",
+      "role": "background",
+      "verified_at": "2026-12-05T22:12:18.667230+00:00",
+      "verification_url": "https://www.landcan.org/local-resources/Pontotoc-County-Farm-Service-Agency/61182/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County farmers who still need to sign up for federal crop price or revenue protection for 2026 have until Friday, Dec. 18. The Farm Service Agency\u2019s Mississippi office and national deadline calendar now give producers a week longer than the Dec. 11 date in the agency\u2019s November state bulletin.",
+      "source_ids": [
+        "crop",
+        "ms",
+        "prev",
+        "update"
+      ],
+      "evidence": "Both current calendars show Dec. 18. The Mississippi bulletin gave Dec. 11. The Dec. 3 USDA explanation confirms a new deadline for signing.",
+      "statistics": "December 11 to December 18, 2026.",
+      "date_context": "Current Mississippi and national agency calendars checked December 5, 2026. The November Mississippi bulletin gave December 11 for 2026 crop enrollment.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "USDA Farm Service Agency and National Agricultural Statistics Service"
+    },
+    {
+      "id": "f2",
+      "statement": "Soybeans, corn and wheat are among the covered crops. Soybeans alone accounted for 42,516 acres harvested for beans in Pontotoc County in the 2022 Census of Agriculture. The same census counted 2,689 acres of corn for grain and 710 acres of wheat for grain.",
+      "source_ids": [
+        "county",
+        "update"
+      ],
+      "evidence": "County profile page 2 lists the three crops in its Top Crops in Acres table. The agency names them among covered commodities. Census figures describe local agriculture, not enrollment.",
+      "statistics": "2022: 42,516, 2,689 and 710 acres.",
+      "date_context": "Current Mississippi and national agency calendars checked December 5, 2026. The November Mississippi bulletin gave December 11 for 2026 crop enrollment.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "USDA Farm Service Agency and National Agricultural Statistics Service"
+    },
+    {
+      "id": "f3",
+      "statement": "Farmers can choose Agriculture Risk Coverage at the county level or Price Loss Coverage crop by crop. The individual version of Agriculture Risk Coverage applies to the whole farm. Producers may keep their existing choice, but USDA says an unsigned 2026 contract leaves the farm ineligible for that year\u2019s payments. The deadline for 2027 crop enrollment is March 15, 2027.",
+      "source_ids": [
+        "update",
+        "next"
+      ],
+      "evidence": "USDA explains the county, individual and price-loss options and requires signed enrollment for eligibility. The 2027 date has its own entry in the deadline calendar.",
+      "statistics": "2026 and 2027 crop years; March 15, 2027.",
+      "date_context": "Current Mississippi and national agency calendars checked December 5, 2026. The November Mississippi bulletin gave December 11 for 2026 crop enrollment.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "USDA Farm Service Agency and National Agricultural Statistics Service"
+    },
+    {
+      "id": "f4",
+      "statement": "Dairy producers have a separate decision by Dec. 18. That signup is for 2027 Dairy Margin Coverage, which can pay when the difference between the national milk price and average feed cost falls below the level a producer selected. For an enrollment appointment or a question about which contract is due, the Pontotoc County Farm Service Agency office can be reached at 662-489-3563.",
+      "source_ids": [
+        "dairy",
+        "prev",
+        "office",
+        "update"
+      ],
+      "evidence": "Mississippi bulletin describes DMC and the national calendar confirms the deadline. The Pontotoc County FSA office listing gives the main number. USDA directs producers to make appointments with county offices.",
+      "statistics": "Dec. 18, 2026, for 2027 dairy coverage; 662-489-3563.",
+      "date_context": "Current Mississippi and national agency calendars checked December 5, 2026. The November Mississippi bulletin gave December 11 for 2026 crop enrollment.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "USDA Farm Service Agency and National Agricultural Statistics Service"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County farmers who still need to sign up for federal crop price or revenue protection for 2026 have until Friday, Dec. 18. The Farm Service Agency\u2019s Mississippi office and national deadline calendar now give producers a week longer than the Dec. 11 date in the agency\u2019s November state bulletin.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Soybeans, corn and wheat are among the covered crops. Soybeans alone accounted for 42,516 acres harvested for beans in Pontotoc County in the 2022 Census of Agriculture. The same census counted 2,689 acres of corn for grain and 710 acres of wheat for grain.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Farmers can choose Agriculture Risk Coverage at the county level or Price Loss Coverage crop by crop. The individual version of Agriculture Risk Coverage applies to the whole farm. Producers may keep their existing choice, but USDA says an unsigned 2026 contract leaves the farm ineligible for that year\u2019s payments. The deadline for 2027 crop enrollment is March 15, 2027.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Dairy producers have a separate decision by Dec. 18. That signup is for 2027 Dairy Margin Coverage, which can pay when the difference between the national milk price and average feed cost falls below the level a producer selected. For an enrollment appointment or a question about which contract is due, the Pontotoc County Farm Service Agency office can be reached at 662-489-3563.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-farmers-crop-program-enrollment-deadline-december-18.png",
+    "sha256": "a35a2238e40fde0a6ba4be8a94de12179d5fdc90e72db8555f95d97bddf632ab",
+    "alt_text": "2026 crop coverage and 2027 dairy enrollment close December 18, 2026. The 2027 crop deadline is March 15, 2027.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-05T22:12:18.667230+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 5, 2026 afternoon editorial shift for Pontotoc News. Publish this reviewed package after authenticated preflight."
+  }
+}
