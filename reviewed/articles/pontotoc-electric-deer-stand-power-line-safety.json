@@ -1,0 +1,129 @@
+{
+  "title": "Pontotoc Electric asks hunters to keep deer stands clear of power poles and lines",
+  "excerpt": "The co-op\u2019s Friday notice warns against stands near electrical equipment. State wildlife officials explain when to use a harness and what to check before climbing.",
+  "locality": "Pontotoc Electric Power Association service area, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:pepa:2026-12-04:deer-stand-power-line-safety"
+  ],
+  "sources": [
+    {
+      "id": "pepa",
+      "title": "Pontotoc Electric\u2019s Friday deer stand safety notice",
+      "url": "https://www.facebook.com/1527354935929168/posts/1858064856191506",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "event",
+      "verified_at": "2026-12-05T15:12:12.016696+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7nECOb1qN.rss",
+      "published_at": "2026-12-04T23:00:04+00:00"
+    },
+    {
+      "id": "state",
+      "title": "Tree stand fall prevention",
+      "url": "https://www.mdwfp.com/news/tree-stand-safety",
+      "publisher": "Mississippi Department of Wildlife, Fisheries, and Parks",
+      "role": "background",
+      "verified_at": "2026-12-05T15:12:12.016696+00:00",
+      "verification_url": "https://www.mdwfp.com/news/tree-stand-safety",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc Electric Power Association urged hunters Friday to keep stands off poles and away from overhead lines and other electrical equipment. Its notice shows a ladder stand against a utility pole with a line drawn through it.",
+      "source_ids": [
+        "pepa"
+      ],
+      "evidence": "Read original co-op notice and inspected its illustration of a stand on a pole, marked out. The image is illustrative.",
+      "statistics": "Friday, Dec. 4.",
+      "date_context": "PEPA notice posted Friday, December 4, 2026. State safety guidance dated September 27, 2024.",
+      "locality": "Pontotoc Electric Power Association service area, Mississippi",
+      "identities": "Pontotoc Electric Power Association and Mississippi Department of Wildlife, Fisheries, and Parks"
+    },
+    {
+      "id": "f2",
+      "statement": "The co-op asks hunters to look overhead before climbing and choose a solid tree with clearance from the lines. The Mississippi Department of Wildlife, Fisheries, and Parks recommends choosing a live, straight tree whose size fits the stand manufacturer\u2019s instructions.",
+      "source_ids": [
+        "pepa",
+        "state"
+      ],
+      "evidence": "PEPA directs hunters to look up, choose a solid tree well away from power lines; MDWFP calls for a live straight tree within equipment size limits.",
+      "statistics": "None asserted.",
+      "date_context": "PEPA notice posted Friday, December 4, 2026. State safety guidance dated September 27, 2024.",
+      "locality": "Pontotoc Electric Power Association service area, Mississippi",
+      "identities": "Pontotoc Electric Power Association and Mississippi Department of Wildlife, Fisheries, and Parks"
+    },
+    {
+      "id": "f3",
+      "statement": "The state recommends wearing the safety harness on the way up and down as well as while in the stand. Before heading out, tell someone exactly where you are going and when to expect you back. Keep a phone or whistle on you and within reach in case you need help.",
+      "source_ids": [
+        "state"
+      ],
+      "evidence": "State fall-prevention guidance covers harness use during ascent and descent, sharing location and return time, and keeping a signaling device on the person.",
+      "statistics": "None asserted.",
+      "date_context": "PEPA notice posted Friday, December 4, 2026. State safety guidance dated September 27, 2024.",
+      "locality": "Pontotoc Electric Power Association service area, Mississippi",
+      "identities": "Pontotoc Electric Power Association and Mississippi Department of Wildlife, Fisheries, and Parks"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc Electric Power Association urged hunters Friday to keep stands off poles and away from overhead lines and other electrical equipment. Its notice shows a ladder stand against a utility pole with a line drawn through it.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The co-op asks hunters to look overhead before climbing and choose a solid tree with clearance from the lines. The Mississippi Department of Wildlife, Fisheries, and Parks recommends choosing a live, straight tree whose size fits the stand manufacturer\u2019s instructions.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The state recommends wearing the safety harness on the way up and down as well as while in the stand. Before heading out, tell someone exactly where you are going and when to expect you back. Keep a phone or whistle on you and within reach in case you need help.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-electric-deer-stand-power-line-safety.png",
+    "sha256": "076d71de6e382b5eb1580c03dafee8cbe3f1b3225f66339b8d8b2b71acdd5ccc",
+    "alt_text": "Tree stand safety reminder to look overhead, choose a suitable tree away from lines, and wear a harness when climbing.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-05T15:12:12.016696+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 5 Pontotoc News morning editorial shift. Publish this reviewed article after authenticated preflight."
+  }
+}
