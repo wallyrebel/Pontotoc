@@ -1,0 +1,165 @@
+{
+  "title": "South Main parking ends at 5 Monday for Pontotoc\u2019s Christmas parade. Pickup is at the junior high",
+  "excerpt": "Monday\u2019s parade starts at West Green and South Main at 6:30 p.m. The Chamber\u2019s new route map shows where floats line up and where families can meet riders afterward.",
+  "locality": "Downtown Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc-chamber:2026-12-04:parade-parking-closures-and-rider-pickup"
+  ],
+  "sources": [
+    {
+      "id": "route",
+      "title": "December 7 parade route map, parking and lineup instructions",
+      "url": "https://www.facebook.com/1162843435852264/posts/1805276868275581",
+      "publisher": "Pontotoc County Chamber Main Street",
+      "role": "event",
+      "verified_at": "2026-12-05T15:15:41.822413+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7lo1260by.rss",
+      "published_at": "2026-12-04T15:37:33+00:00"
+    },
+    {
+      "id": "calendar",
+      "title": "Pontotoc Chamber community events calendar",
+      "url": "https://pontotocchamber.com/event-page-in-progress/",
+      "publisher": "Pontotoc County Chamber Main Street",
+      "role": "background",
+      "verified_at": "2026-12-05T15:15:41.822413+00:00",
+      "verification_url": "https://pontotocchamber.com/event-page-in-progress/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Drivers should clear South Main Street by 5 p.m. Monday, Dec. 7, ahead of Pontotoc\u2019s Christmas parade. Families dropping someone off to ride a float will need a different spot for pickup. The parade begins at West Green and South Main streets and ends at the Pontotoc Junior High parking lot.",
+      "source_ids": [
+        "route"
+      ],
+      "evidence": "Read the Friday Chamber instructions and its map arrows from Green/Main north to the junior high. South Main parking restriction starts at 5 p.m.",
+      "statistics": "Monday, Dec. 7 at 5 p.m.",
+      "date_context": "Chamber route instructions released Friday, December 4, for Monday, December 7, 2026; times Central.",
+      "locality": "Downtown Pontotoc, Mississippi",
+      "identities": "Pontotoc County Chamber Main Street and Pontotoc Christmas Parade participants"
+    },
+    {
+      "id": "f2",
+      "statement": "At 5:30 p.m., police will close South College and West Green streets so entries can line up. The parade steps off at 6:30 p.m. in front of the Three Rivers Planning and Development District building and heads north on Main. The intersection of Coffee and West Green streets will close when the parade starts.",
+      "source_ids": [
+        "route"
+      ],
+      "evidence": "Chamber distinguishes the 5:30 closures for lineup from the Coffee/West Green closure at the start. The map labels the Green/Main start.",
+      "statistics": "5:30 and 6:30 p.m.",
+      "date_context": "Chamber route instructions released Friday, December 4, for Monday, December 7, 2026; times Central.",
+      "locality": "Downtown Pontotoc, Mississippi",
+      "identities": "Pontotoc County Chamber Main Street and Pontotoc Christmas Parade participants"
+    },
+    {
+      "id": "f3",
+      "statement": "For drop-off, the Chamber directs float riders to the parking lots by First Choice Bank Gateway Pavilion or the lot in front of the city\u2019s material control building. Both areas can be used to decorate and stage floats. The North Pontotoc, South Pontotoc and Pontotoc marching bands will gather beside First Methodist Church, on its south side.",
+      "source_ids": [
+        "route"
+      ],
+      "evidence": "The instructions identify two float staging/drop-off options and the three bands\u2019 separate staging area. The map also labels band staging beside First Methodist.",
+      "statistics": "Three school bands.",
+      "date_context": "Chamber route instructions released Friday, December 4, for Monday, December 7, 2026; times Central.",
+      "locality": "Downtown Pontotoc, Mississippi",
+      "identities": "Pontotoc County Chamber Main Street and Pontotoc Christmas Parade participants"
+    },
+    {
+      "id": "f4",
+      "statement": "Spectators should plan to watch on foot. The Chamber says parked cars would leave too little room for the bands between the junior high and Baldwin Funeral Home. It also asks drivers to leave the Reeder\u2019s Farm Supply lot clear after the business closes so entries can use it.",
+      "source_ids": [
+        "route"
+      ],
+      "evidence": "The notice bars parking along Main during the parade, rules out watching from a car there and reserves the Reeder\u2019s lot after closing for parade use.",
+      "statistics": "None asserted.",
+      "date_context": "Chamber route instructions released Friday, December 4, for Monday, December 7, 2026; times Central.",
+      "locality": "Downtown Pontotoc, Mississippi",
+      "identities": "Pontotoc County Chamber Main Street and Pontotoc Christmas Parade participants"
+    },
+    {
+      "id": "f5",
+      "statement": "At the end of the route, floats will unload on McMackin Street. That school drive runs along the south side of the Community House property and past the tennis courts into the lot where families can meet riders.",
+      "source_ids": [
+        "route"
+      ],
+      "evidence": "Chamber identifies McMackin, its relation to the Community House and tennis courts, and the junior high parking lot as pickup.",
+      "statistics": "None asserted.",
+      "date_context": "Chamber route instructions released Friday, December 4, for Monday, December 7, 2026; times Central.",
+      "locality": "Downtown Pontotoc, Mississippi",
+      "identities": "Pontotoc County Chamber Main Street and Pontotoc Christmas Parade participants"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Drivers should clear South Main Street by 5 p.m. Monday, Dec. 7, ahead of Pontotoc\u2019s Christmas parade. Families dropping someone off to ride a float will need a different spot for pickup. The parade begins at West Green and South Main streets and ends at the Pontotoc Junior High parking lot.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "At 5:30 p.m., police will close South College and West Green streets so entries can line up. The parade steps off at 6:30 p.m. in front of the Three Rivers Planning and Development District building and heads north on Main. The intersection of Coffee and West Green streets will close when the parade starts.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For drop-off, the Chamber directs float riders to the parking lots by First Choice Bank Gateway Pavilion or the lot in front of the city\u2019s material control building. Both areas can be used to decorate and stage floats. The North Pontotoc, South Pontotoc and Pontotoc marching bands will gather beside First Methodist Church, on its south side.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Spectators should plan to watch on foot. The Chamber says parked cars would leave too little room for the bands between the junior high and Baldwin Funeral Home. It also asks drivers to leave the Reeder\u2019s Farm Supply lot clear after the business closes so entries can use it.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "At the end of the route, floats will unload on McMackin Street. That school drive runs along the south side of the Community House property and past the tennis courts into the lot where families can meet riders.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-christmas-parade-main-street-parking-pickup-december-7.png",
+    "sha256": "2fa4ad59f393e727bf34a1828eca78b86944ae49ec4daeca5fab7996cc6ffc7d",
+    "alt_text": "Parade parking ends on South Main at 5 p.m. The parade starts at 6:30 at Green and Main and ends at Pontotoc Junior High.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-05T15:15:41.822413+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f5"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3",
+      "f5"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 5 Pontotoc News morning editorial shift. Publish this reviewed article after authenticated preflight."
+  }
+}
