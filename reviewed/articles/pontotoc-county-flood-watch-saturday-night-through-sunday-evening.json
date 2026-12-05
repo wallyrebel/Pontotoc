@@ -1,0 +1,138 @@
+{
+  "title": "Flood watch for Pontotoc County runs from 9 p.m. Saturday to 6 p.m. Sunday",
+  "excerpt": "The National Weather Service says heavy rain could send creeks over their banks and overwhelm storm drains where fallen leaves block the flow.",
+  "locality": "Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:nws-meg:2026-12-05:flood-watch-fa-a-0006"
+  ],
+  "sources": [
+    {
+      "id": "watch",
+      "title": "December 5 flood watch for Pontotoc and neighboring counties",
+      "url": "https://api.weather.gov/products/f40528d8-adef-4e1d-8585-25bd4b44d37b",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-05T22:04:16.936394+00:00",
+      "verification_url": "https://api.weather.gov/products/f40528d8-adef-4e1d-8585-25bd4b44d37b",
+      "published_at": "2026-12-05T20:18:00+00:00"
+    },
+    {
+      "id": "zone",
+      "title": "Saturday afternoon county forecast (Pontotoc, MSZ015)",
+      "url": "https://api.weather.gov/products/56ec2ae0-316c-4d74-8fa4-9d6cf9ca823f",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-05T22:04:16.936394+00:00",
+      "verification_url": "https://api.weather.gov/products/56ec2ae0-316c-4d74-8fa4-9d6cf9ca823f",
+      "published_at": "2026-12-05T21:21:00+00:00"
+    },
+    {
+      "id": "roads",
+      "title": "Flooded-road safety",
+      "url": "https://www.weather.gov/safety/flood-turn-around-dont-drown",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-05T22:04:16.936394+00:00",
+      "verification_url": "https://www.weather.gov/safety/flood-turn-around-dont-drown",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "A flood watch will take effect in Pontotoc County at 9 p.m. Saturday and run until 6 p.m. Sunday, Dec. 6. The National Weather Service in Memphis issued the watch Saturday afternoon for a stretch of north Mississippi that also includes Union, Lee, Lafayette, Chickasaw and Calhoun counties.",
+      "source_ids": [
+        "watch"
+      ],
+      "evidence": "The 2:18 p.m. watch includes each named county. Both the WHEN line and the machine-readable local alert confirm the hours.",
+      "statistics": "9 p.m. Dec. 5 through 6 p.m. Dec. 6.",
+      "date_context": "Issued Saturday, December 5, 2026 at 2:18 p.m. Central. Watch from 9 p.m. Saturday through 6 p.m. Sunday, December 6.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "National Weather Service Memphis"
+    },
+    {
+      "id": "f2",
+      "statement": "Forecasters expect 1 to 3 inches of rain across the watch area, on top of heavy rain earlier this week. Pontotoc County\u2019s afternoon forecast calls for a chance of showers Saturday evening, followed by showers and possible thunderstorms after midnight. Some storms could bring heavy rain overnight and again Sunday.",
+      "source_ids": [
+        "watch",
+        "zone"
+      ],
+      "evidence": "The watch gives a regional 1\u20133 inch forecast. Its introductory date wording is inconsistent, so the local timeline here comes from the 3:21 p.m. MSZ015 forecast.",
+      "statistics": "1 to 3 inches over the watch area.",
+      "date_context": "Issued Saturday, December 5, 2026 at 2:18 p.m. Central. Watch from 9 p.m. Saturday through 6 p.m. Sunday, December 6.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "National Weather Service Memphis"
+    },
+    {
+      "id": "f3",
+      "statement": "Runoff could push creeks and streams over their banks and flood low spots. In town, fallen leaves can block storm drains and keep rainwater from draining off streets. Residents of flood-prone areas should monitor warnings overnight. If water covers a road, turn around. The Weather Service cautions that the pavement underneath may have washed away.",
+      "source_ids": [
+        "watch",
+        "roads"
+      ],
+      "evidence": "Watch lists runoff, low-lying locations, debris and urban storm drains, and advises monitoring warnings. Federal road safety guidance notes flooded roads may have collapsed.",
+      "statistics": "None asserted.",
+      "date_context": "Issued Saturday, December 5, 2026 at 2:18 p.m. Central. Watch from 9 p.m. Saturday through 6 p.m. Sunday, December 6.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "National Weather Service Memphis"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "A flood watch will take effect in Pontotoc County at 9 p.m. Saturday and run until 6 p.m. Sunday, Dec. 6. The National Weather Service in Memphis issued the watch Saturday afternoon for a stretch of north Mississippi that also includes Union, Lee, Lafayette, Chickasaw and Calhoun counties.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Forecasters expect 1 to 3 inches of rain across the watch area, on top of heavy rain earlier this week. Pontotoc County\u2019s afternoon forecast calls for a chance of showers Saturday evening, followed by showers and possible thunderstorms after midnight. Some storms could bring heavy rain overnight and again Sunday.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Runoff could push creeks and streams over their banks and flood low spots. In town, fallen leaves can block storm drains and keep rainwater from draining off streets. Residents of flood-prone areas should monitor warnings overnight. If water covers a road, turn around. The Weather Service cautions that the pavement underneath may have washed away.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-county-flood-watch-saturday-night-through-sunday-evening.png",
+    "sha256": "01fa06268018f00884ee8276fa997a917b35f4e0d88eac5a0580f6707367d83d",
+    "alt_text": "Pontotoc County flood watch from 9 p.m. Saturday, December 5, through 6 p.m. Sunday, December 6.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-05T22:04:16.936394+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 5, 2026 afternoon editorial shift for Pontotoc News. Publish this reviewed package after authenticated preflight."
+  }
+}
