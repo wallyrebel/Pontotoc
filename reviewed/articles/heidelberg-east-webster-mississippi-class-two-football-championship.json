@@ -1,0 +1,150 @@
+{
+  "title": "Heidelberg beats East Webster 44\u201315 for Class 2A title, finishing with 13 straight wins",
+  "excerpt": "The Oilers lost their opener by one point, then won the rest. They held each of their five playoff opponents to 15 points or fewer.",
+  "locality": "Starkville, Mississippi, at Davis Wade Stadium",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:mhsaa:class-2a:2026-12-04:heidelberg-east-webster-football-final"
+  ],
+  "sources": [
+    {
+      "id": "final-2a",
+      "title": "Dec. 4 Class 2A championship game sheet",
+      "url": "https://www.maxpreps.com/ms/football/game/east-webster-maben-vs-heidelberg/12-4-2026/?c=afab6ef5-592d-4d44-89e5-d39bd7458531",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-05T01:40:30.440032+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/football/game/east-webster-maben-vs-heidelberg/12-4-2026/?c=afab6ef5-592d-4d44-89e5-d39bd7458531",
+      "published_at": null
+    },
+    {
+      "id": "heid-foot",
+      "title": "Heidelberg results and playoff scores",
+      "url": "https://www.maxpreps.com/ms/heidelberg/heidelberg-oilers/football/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-05T01:40:30.440032+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/heidelberg/heidelberg-oilers/football/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "east-web-foot",
+      "title": "East Webster results and playoff scores",
+      "url": "https://www.maxpreps.com/ms/maben/east-webster-wolverines/football/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-05T01:40:30.440032+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/maben/east-webster-wolverines/football/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "class-finals",
+      "title": "State final site and class schedule",
+      "url": "https://www.misshsaa.com/2026/12/03/2026-mhsaa-football-championships/",
+      "publisher": "Mississippi High School Activities Association",
+      "role": "background",
+      "verified_at": "2026-12-05T01:40:30.440032+00:00",
+      "verification_url": "https://www.misshsaa.com/2026/12/03/2026-mhsaa-football-championships/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Heidelberg beat East Webster 44\u201315 at Davis Wade Stadium in Starkville on Friday to win Mississippi\u2019s Class 2A football championship. The Oilers finished 13\u20131. Their only loss came in the season opener, when Noxubee County beat them 21\u201320. They won the next 13.",
+      "source_ids": [
+        "final-2a",
+        "heid-foot",
+        "class-finals"
+      ],
+      "evidence": "Confirmed the final on the dated sheet and both schedules. MHSAA lists the 2A game at Davis Wade. Heidelberg\u2019s first listed result was the one-point loss on Aug. 28.",
+      "statistics": "44\u201315; 13\u20131; 21\u201320 opener; 13 consecutive wins.",
+      "date_context": "Friday, December 4, 2026.",
+      "locality": "Starkville, Mississippi, at Davis Wade Stadium",
+      "identities": "Heidelberg Oilers and East Webster Wolverines"
+    },
+    {
+      "id": "f2",
+      "statement": "Heidelberg held every playoff opponent to 15 points or fewer. Collins went scoreless in the first round. Amite County scored six and East Marion scored 14. Wesson put up 15 in the semifinal, matching what East Webster would score in the championship game.",
+      "source_ids": [
+        "heid-foot",
+        "final-2a"
+      ],
+      "evidence": "The five playoff finals on Heidelberg\u2019s schedule run from Nov. 6 through Dec. 4.",
+      "statistics": "Opponent points by round: 0, 6, 14, 15, 15.",
+      "date_context": "Friday, December 4, 2026.",
+      "locality": "Starkville, Mississippi, at Davis Wade Stadium",
+      "identities": "Heidelberg Oilers and East Webster Wolverines"
+    },
+    {
+      "id": "f3",
+      "statement": "East Webster came to Starkville after surviving two close rounds. The Wolverines beat Eupora 21\u201314 in the quarterfinal and won 26\u201323 at Kemper County in the semifinal. Earlier in the playoffs they had beaten Water Valley 50\u20138 and shut out Baldwyn 26\u20130. The loss to Heidelberg left East Webster 13\u20132.",
+      "source_ids": [
+        "east-web-foot",
+        "final-2a"
+      ],
+      "evidence": "East Webster lists all four preceding playoff results, the two away sites at Baldwyn and Kemper County, and final season record.",
+      "statistics": "21\u201314, 26\u201323, 50\u20138 and 26\u20130; 13\u20132.",
+      "date_context": "Friday, December 4, 2026.",
+      "locality": "Starkville, Mississippi, at Davis Wade Stadium",
+      "identities": "Heidelberg Oilers and East Webster Wolverines"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Heidelberg beat East Webster 44\u201315 at Davis Wade Stadium in Starkville on Friday to win Mississippi\u2019s Class 2A football championship. The Oilers finished 13\u20131. Their only loss came in the season opener, when Noxubee County beat them 21\u201320. They won the next 13.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Heidelberg held every playoff opponent to 15 points or fewer. Collins went scoreless in the first round. Amite County scored six and East Marion scored 14. Wesson put up 15 in the semifinal, matching what East Webster would score in the championship game.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "East Webster came to Starkville after surviving two close rounds. The Wolverines beat Eupora 21\u201314 in the quarterfinal and won 26\u201323 at Kemper County in the semifinal. Earlier in the playoffs they had beaten Water Valley 50\u20138 and shut out Baldwyn 26\u20130. The loss to Heidelberg left East Webster 13\u20132.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/heidelberg-east-webster-mississippi-class-two-football-championship.png",
+    "sha256": "df280d0e23c1e67dbc5d20f82098b7e85c89906d0db4e58d6b95ea04d836954d",
+    "alt_text": "Heidelberg 44, East Webster 15 in the Mississippi Class 2A football final. Heidelberg finished the season with 13 straight wins.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-05T01:40:30.440032+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 4 authorized supplemental evening edition for Pontotoc News. Publish the reviewed article following authenticated preflight."
+  }
+}
