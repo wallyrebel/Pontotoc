@@ -1,0 +1,180 @@
+{
+  "title": "Pontotoc forecast puts storms mainly Sunday morning as forecasters flag tornado risk",
+  "excerpt": "Showers are expected after midnight. Damaging winds remain the main threat, but forecasters are watching whether storms can form ahead of the line in northeast Mississippi.",
+  "locality": "Pontotoc County and northeast Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:2026-12-05:saturday-day-two-storm-timing-december-six"
+  ],
+  "sources": [
+    {
+      "id": "friday",
+      "title": "Friday afternoon regional forecast discussion",
+      "url": "https://api.weather.gov/products/d890f31b-0ff1-4288-9a23-3ba152f46ac8",
+      "publisher": "National Weather Service Memphis",
+      "role": "background",
+      "verified_at": "2026-12-05T15:12:12.016696+00:00",
+      "verification_url": "https://api.weather.gov/products/d890f31b-0ff1-4288-9a23-3ba152f46ac8",
+      "published_at": null
+    },
+    {
+      "id": "zone",
+      "title": "Saturday morning Pontotoc County forecast (MSZ015)",
+      "url": "https://api.weather.gov/products/bf452280-4983-4a9a-9ba0-4102f4ac0168",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-05T15:12:12.016696+00:00",
+      "verification_url": "https://api.weather.gov/products/bf452280-4983-4a9a-9ba0-4102f4ac0168",
+      "published_at": "2026-12-05T15:06:00+00:00"
+    },
+    {
+      "id": "spc",
+      "title": "Saturday outlook for severe weather on Sunday",
+      "url": "https://www.spc.noaa.gov/products/outlook/archive/2026/day2otlk_20261205_0700.html",
+      "publisher": "NOAA Storm Prediction Center",
+      "role": "event",
+      "verified_at": "2026-12-05T15:12:12.016696+00:00",
+      "verification_url": "https://www.spc.noaa.gov/products/outlook/archive/2026/day2otlk_20261205_0700.html",
+      "published_at": null
+    },
+    {
+      "id": "mem",
+      "title": "Saturday morning Mid-South forecast discussion",
+      "url": "https://api.weather.gov/products/6f92944d-5621-40b3-bad6-436ccc10ead2",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-05T15:12:12.016696+00:00",
+      "verification_url": "https://api.weather.gov/products/6f92944d-5621-40b3-bad6-436ccc10ead2",
+      "published_at": "2026-12-05T11:32:00+00:00"
+    },
+    {
+      "id": "safe",
+      "title": "Preparing for a tornado",
+      "url": "https://www.weather.gov/safety/tornado-prepare",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-05T15:12:12.016696+00:00",
+      "verification_url": "https://www.weather.gov/safety/tornado-prepare",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County residents should be ready for storms before they go to bed Saturday. The National Weather Service in Memphis expects showers and a chance of thunderstorms after midnight, with Sunday\u2019s thunderstorms most likely in the morning. Its 9:05 a.m. Saturday forecast narrows the window from Friday, when the outlook extended into Sunday afternoon.",
+      "source_ids": [
+        "zone",
+        "mem",
+        "friday"
+      ],
+      "evidence": "MSZ015 says showers and a chance of thunderstorms after midnight, and thunderstorms mainly Sunday morning. Friday\u2019s public county story reported the broader morning and afternoon regional window.",
+      "statistics": "After midnight Saturday, mainly Sunday morning; 9:05 a.m. Saturday county forecast.",
+      "date_context": "Saturday, December 5 forecasts for Saturday night and Sunday, December 6, 2026. All times Central.",
+      "locality": "Pontotoc County and northeast Mississippi",
+      "identities": "National Weather Service Memphis and NOAA Storm Prediction Center"
+    },
+    {
+      "id": "f2",
+      "statement": "Damaging wind is still the main threat from the line of storms. In a separate outlook Saturday, the national Storm Prediction Center called attention to northeast Mississippi, northern Alabama and south-middle Tennessee. If breaks in the clouds allow enough warming, individual storms could form ahead of the line. Forecasters say a storm that forms and holds together in that area could produce a strong tornado.",
+      "source_ids": [
+        "spc",
+        "mem"
+      ],
+      "evidence": "Memphis names damaging wind the main threat. SPC discusses a conditional corridor for supercells and strong tornadoes under greater instability in northeast MS, northern AL and south-middle TN.",
+      "statistics": "No site-specific tornado probability asserted.",
+      "date_context": "Saturday, December 5 forecasts for Saturday night and Sunday, December 6, 2026. All times Central.",
+      "locality": "Pontotoc County and northeast Mississippi",
+      "identities": "National Weather Service Memphis and NOAA Storm Prediction Center"
+    },
+    {
+      "id": "f3",
+      "statement": "The county forecast gives an 80% chance of rain Saturday night and near 100% Sunday. Those are rain chances. The tornado outlook describes a possibility across a much larger area. Memphis forecasters also say heavy rain could cause localized flash flooding.",
+      "source_ids": [
+        "zone",
+        "spc",
+        "mem"
+      ],
+      "evidence": "MSZ015 specifies 80 percent tonight, near 100 Sunday. The regional discussion flags localized flash flooding.",
+      "statistics": "80% Saturday night and near 100% Sunday.",
+      "date_context": "Saturday, December 5 forecasts for Saturday night and Sunday, December 6, 2026. All times Central.",
+      "locality": "Pontotoc County and northeast Mississippi",
+      "identities": "National Weather Service Memphis and NOAA Storm Prediction Center"
+    },
+    {
+      "id": "f4",
+      "statement": "Before turning in, check that you can receive warnings overnight and choose where you would go. The Weather Service recommends a basement or a windowless interior room on the lowest floor. Anyone in a mobile home should identify a nearby sturdy building they can reach quickly.",
+      "source_ids": [
+        "safe"
+      ],
+      "evidence": "NWS preparation guidance recommends a reliable warning source and advance shelter planning, including identifying a nearby safe building for mobile home residents.",
+      "statistics": "None asserted.",
+      "date_context": "Saturday, December 5 forecasts for Saturday night and Sunday, December 6, 2026. All times Central.",
+      "locality": "Pontotoc County and northeast Mississippi",
+      "identities": "National Weather Service Memphis and NOAA Storm Prediction Center"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County residents should be ready for storms before they go to bed Saturday. The National Weather Service in Memphis expects showers and a chance of thunderstorms after midnight, with Sunday\u2019s thunderstorms most likely in the morning. Its 9:05 a.m. Saturday forecast narrows the window from Friday, when the outlook extended into Sunday afternoon.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Damaging wind is still the main threat from the line of storms. In a separate outlook Saturday, the national Storm Prediction Center called attention to northeast Mississippi, northern Alabama and south-middle Tennessee. If breaks in the clouds allow enough warming, individual storms could form ahead of the line. Forecasters say a storm that forms and holds together in that area could produce a strong tornado.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The county forecast gives an 80% chance of rain Saturday night and near 100% Sunday. Those are rain chances. The tornado outlook describes a possibility across a much larger area. Memphis forecasters also say heavy rain could cause localized flash flooding.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Before turning in, check that you can receive warnings overnight and choose where you would go. The Weather Service recommends a basement or a windowless interior room on the lowest floor. Anyone in a mobile home should identify a nearby sturdy building they can reach quickly.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-sunday-morning-storm-timing-tornado-outlook.png",
+    "sha256": "d905283f22b0c72b67324c9bf655a13fce960ec9fa45183c5814c03df047cce5",
+    "alt_text": "Pontotoc County expects showers after midnight and storms mainly Sunday morning. Damaging winds are the main threat.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-05T15:12:12.016696+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 5 Pontotoc News morning editorial shift. Publish this reviewed article after authenticated preflight."
+  }
+}
