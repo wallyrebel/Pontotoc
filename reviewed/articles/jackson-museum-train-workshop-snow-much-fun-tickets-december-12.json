@@ -1,0 +1,184 @@
+{
+  "title": "Build a train for free, then see Santa dive at Jackson museums on Dec. 12",
+  "excerpt": "The afternoon train workshop is free. The Museum of Natural Science sells separate tickets for its evening program, with advance sales closing at noon Friday.",
+  "locality": "State museum programs in Jackson, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:jackson:2026-12-12:possum-ridge-craft-a-train",
+    "ms:jackson:2026-12-12:museum-natural-science-snow-much-fun"
+  ],
+  "sources": [
+    {
+      "id": "train",
+      "title": "Craft a Train workshop schedule and admission",
+      "url": "https://2mm.mdah.ms.gov/events/possum-ridge-craft-train",
+      "publisher": "Two Mississippi Museums",
+      "role": "event",
+      "verified_at": "2026-12-05T22:12:18.667434+00:00",
+      "verification_url": "https://2mm.mdah.ms.gov/events/possum-ridge-craft-train",
+      "published_at": null
+    },
+    {
+      "id": "exhibit",
+      "title": "Possum Ridge exhibit and free parking",
+      "url": "https://www.mdah.ms.gov/news/possum-ridge-steams-back-two-mississippi-museums",
+      "publisher": "Mississippi Department of Archives and History",
+      "role": "background",
+      "verified_at": "2026-12-05T22:12:18.667434+00:00",
+      "verification_url": "https://www.mdah.ms.gov/news/possum-ridge-steams-back-two-mississippi-museums",
+      "published_at": "2026-11-19T11:08:05-06:00"
+    },
+    {
+      "id": "event",
+      "title": "Snow Much Fun activities, prices and advance ticket link",
+      "url": "https://www.mdwfp.com/events/snow-much-fun",
+      "publisher": "Mississippi Museum of Natural Science",
+      "role": "event",
+      "verified_at": "2026-12-05T22:12:18.667434+00:00",
+      "verification_url": "https://www.mdwfp.com/events/snow-much-fun",
+      "published_at": null
+    },
+    {
+      "id": "release",
+      "title": "December 4 announcement of the after-hours program",
+      "url": "https://www.mdwfp.com/news/enjoy-mississippi-snowfall-during-snow-much-fun-december-12-2026-science-museum",
+      "publisher": "Mississippi Department of Wildlife, Fisheries, and Parks",
+      "role": "event",
+      "verified_at": "2026-12-05T22:12:18.667434+00:00",
+      "verification_url": "https://www.mdwfp.com/news/enjoy-mississippi-snowfall-during-snow-much-fun-december-12-2026-science-museum",
+      "published_at": "2026-12-04T14:00:00Z"
+    },
+    {
+      "id": "visit",
+      "title": "Natural science museum address and directions",
+      "url": "https://www.mdwfp.com/museum/visitor-information",
+      "publisher": "Mississippi Museum of Natural Science",
+      "role": "background",
+      "verified_at": "2026-12-05T22:12:18.667434+00:00",
+      "verification_url": "https://www.mdwfp.com/museum/visitor-information",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Families planning a Saturday trip to Jackson on Dec. 12 can build a train to take home at the Two Mississippi Museums in the afternoon and watch Santa feed fish underwater at the Museum of Natural Science that evening. The train workshop is free. The after-hours science program has its own tickets, with advance sales ending at noon the day before.",
+      "source_ids": [
+        "train",
+        "event",
+        "release"
+      ],
+      "evidence": "Workshop is free and families build a take-home train. Science museum says Santa scuba dives to feed the fish; event page gives ticket deadline.",
+      "statistics": "December 12; sales through noon December 11.",
+      "date_context": "Both events are Saturday, December 12, 2026, Central time. Advance evening ticket sales end at noon Friday, December 11.",
+      "locality": "State museum programs in Jackson, Mississippi",
+      "identities": "Two Mississippi Museums, Mississippi Department of Archives and History, Mississippi Museum of Natural Science"
+    },
+    {
+      "id": "f2",
+      "statement": "The train workshop runs from 2 to 3:30 p.m. at the Two Mississippi Museums, 222 North St. It begins with a guided tour of Possum Ridge, a miniature Mississippi railroad town set in the 1940s. After a reading of A Special Visitor Comes to Possum Ridge, families can make their trains. The museums offer free parking in their garage.",
+      "source_ids": [
+        "train",
+        "exhibit"
+      ],
+      "evidence": "Official workshop lists tour, reading, take-home activity, time and North Street address. MDAH identifies the era of the model town and garage parking.",
+      "statistics": "2 to 3:30 p.m.; 222 North St.; 1940s.",
+      "date_context": "Both events are Saturday, December 12, 2026, Central time. Advance evening ticket sales end at noon Friday, December 11.",
+      "locality": "State museum programs in Jackson, Mississippi",
+      "identities": "Two Mississippi Museums, Mississippi Department of Archives and History, Mississippi Museum of Natural Science"
+    },
+    {
+      "id": "f3",
+      "statement": "Snow Much Fun runs from 6 to 8:30 p.m. at the Museum of Natural Science, 2148 Riverside Drive in LeFleur\u2019s Bluff State Park. Along with the aquarium feeding, the museum plans a simulated snowfall, hands-on winter science experiments and a new holiday market. Vendors on the museum\u2019s list include a glass artist, a potter and a crochet artist selling stuffed animals.",
+      "source_ids": [
+        "event",
+        "release",
+        "visit"
+      ],
+      "evidence": "Program and official visitor map give time, street address and activities. Listed vendors include Nicolas Neese, Jennifer Johnson Harris and Afghans by Aftan.",
+      "statistics": "6 to 8:30 p.m.; 2148 Riverside Drive.",
+      "date_context": "Both events are Saturday, December 12, 2026, Central time. Advance evening ticket sales end at noon Friday, December 11.",
+      "locality": "State museum programs in Jackson, Mississippi",
+      "identities": "Two Mississippi Museums, Mississippi Department of Archives and History, Mississippi Museum of Natural Science"
+    },
+    {
+      "id": "f4",
+      "statement": "Evening admission is $12 for adults and $8 for children ages 3 through 18. For Museum of Natural Science Foundation members, the prices are $10 and $6. The museum links to advance tickets on its event page and says tickets will also be sold at the door. Families who miss the train workshop can still see the free Possum Ridge exhibit through Dec. 31.",
+      "source_ids": [
+        "event",
+        "release",
+        "exhibit"
+      ],
+      "evidence": "Member and nonmember prices, youth age band and door sales verified with the organizer. The archives announce free admission to the exhibit through December 31.",
+      "statistics": "$12/$8 nonmembers; $10/$6 members; ages 3\u201318; exhibit through Dec. 31.",
+      "date_context": "Both events are Saturday, December 12, 2026, Central time. Advance evening ticket sales end at noon Friday, December 11.",
+      "locality": "State museum programs in Jackson, Mississippi",
+      "identities": "Two Mississippi Museums, Mississippi Department of Archives and History, Mississippi Museum of Natural Science"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Families planning a Saturday trip to Jackson on Dec. 12 can build a train to take home at the Two Mississippi Museums in the afternoon and watch Santa feed fish underwater at the Museum of Natural Science that evening. The train workshop is free. The after-hours science program has its own tickets, with advance sales ending at noon the day before.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The train workshop runs from 2 to 3:30 p.m. at the Two Mississippi Museums, 222 North St. It begins with a guided tour of Possum Ridge, a miniature Mississippi railroad town set in the 1940s. After a reading of A Special Visitor Comes to Possum Ridge, families can make their trains. The museums offer free parking in their garage.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Snow Much Fun runs from 6 to 8:30 p.m. at the Museum of Natural Science, 2148 Riverside Drive in LeFleur\u2019s Bluff State Park. Along with the aquarium feeding, the museum plans a simulated snowfall, hands-on winter science experiments and a new holiday market. Vendors on the museum\u2019s list include a glass artist, a potter and a crochet artist selling stuffed animals.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Evening admission is $12 for adults and $8 for children ages 3 through 18. For Museum of Natural Science Foundation members, the prices are $10 and $6. The museum links to advance tickets on its event page and says tickets will also be sold at the door. Families who miss the train workshop can still see the free Possum Ridge exhibit through Dec. 31.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/jackson-museum-train-workshop-snow-much-fun-tickets-december-12.png",
+    "sha256": "fda0da83e8c76e9f38bee52a3aa2ba7b587a1388cc31d408aa32fd41de18cf78",
+    "alt_text": "Jackson on December 12. Free train workshop at 2 p.m. and a separately ticketed Snow Much Fun program at 6 p.m.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-05T22:12:18.667434+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 5, 2026 afternoon editorial shift for Pontotoc News. Publish this reviewed package after authenticated preflight."
+  }
+}
