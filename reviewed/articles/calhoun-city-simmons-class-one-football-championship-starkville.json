@@ -1,0 +1,193 @@
+{
+  "title": "Calhoun City pulls within four in the fourth, but Simmons wins Class 1A title 16\u201312",
+  "excerpt": "The Wildcats won eight straight to reach Starkville, including close playoff wins over Tupelo Christian and Leflore County. Simmons handed them their first loss since September.",
+  "locality": "Mississippi Class 1A football championship, Starkville; Calhoun City in north Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:mhsaa:2026-12-05:class-1a-football-championship-simmons-calhoun-city"
+  ],
+  "sources": [
+    {
+      "id": "assoc",
+      "title": "State association championship announcement",
+      "url": "https://www.misshsaa.com/2026/12/05/simmons-wins-2026-classs-1a-football-championship/",
+      "publisher": "Mississippi High School Activities Association",
+      "role": "event",
+      "verified_at": "2026-12-05T22:08:07.971267+00:00",
+      "verification_url": "https://www.misshsaa.com/2026/12/05/simmons-wins-2026-classs-1a-football-championship/",
+      "published_at": null
+    },
+    {
+      "id": "final",
+      "title": "December 5 championship line score",
+      "url": "https://www.maxpreps.com/ms/football/game/calhoun-city-vs-simmons-hollandale/12-5-2026/?c=92e19835-c212-48a7-9f99-0a1e3194f7fe",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-05T22:08:07.971267+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/football/game/calhoun-city-vs-simmons-hollandale/12-5-2026/?c=92e19835-c212-48a7-9f99-0a1e3194f7fe",
+      "published_at": null
+    },
+    {
+      "id": "cc",
+      "title": "Calhoun City varsity results",
+      "url": "https://www.maxpreps.com/ms/calhoun-city/calhoun-city-wildcats/football/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-05T22:08:07.971267+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/calhoun-city/calhoun-city-wildcats/football/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "sim",
+      "title": "Simmons varsity results",
+      "url": "https://www.maxpreps.com/ms/hollandale/simmons-blue-devils/football/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-05T22:08:07.971267+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/hollandale/simmons-blue-devils/football/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "tc",
+      "title": "Calhoun City\u2019s November 20 quarterfinal",
+      "url": "https://www.maxpreps.com/ms/football/game/calhoun-city-vs-tupelo-christian-prep-belden/11-20-2026/?c=bf5ef8c3-b2f0-418b-aeb5-175ba23a961a",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-05T22:08:07.971267+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/football/game/calhoun-city-vs-tupelo-christian-prep-belden/11-20-2026/?c=bf5ef8c3-b2f0-418b-aeb5-175ba23a961a",
+      "published_at": null
+    },
+    {
+      "id": "lf",
+      "title": "Calhoun City\u2019s November 27 semifinal",
+      "url": "https://www.maxpreps.com/ms/football/game/calhoun-city-vs-leflore-county-itta-bena/11-27-2026/?c=1632968b-5c43-4d40-ac1a-3e7a8e4ee054",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-05T22:08:07.971267+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/football/game/calhoun-city-vs-leflore-county-itta-bena/11-27-2026/?c=1632968b-5c43-4d40-ac1a-3e7a8e4ee054",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Calhoun City scored in the fourth quarter to cut a 10-point deficit to four, but Simmons held on for a 16\u201312 victory Saturday in the Class 1A state football championship at Davis Wade Stadium in Starkville. The loss ended an eight-game winning streak for the Wildcats.",
+      "source_ids": [
+        "assoc",
+        "final",
+        "cc",
+        "sim"
+      ],
+      "evidence": "Association names Simmons the winner and identifies venue. Game sheet and both schedules confirm final. Calhoun City won every game after September 18 through November 27.",
+      "statistics": "16\u201312; 16\u20136 after three quarters; eight wins.",
+      "date_context": "Final Saturday, December 5, 2026; playoff quarterfinal November 20 and semifinal November 27.",
+      "locality": "Mississippi Class 1A football championship, Starkville; Calhoun City in north Mississippi",
+      "identities": "Calhoun City Wildcats, Simmons Blue Devils, Tupelo Christian Prep and Leflore County"
+    },
+    {
+      "id": "f2",
+      "statement": "Simmons scored eight in the opening quarter. Calhoun City answered with six in the second and went into halftime down 8\u20136. The Blue Devils scored their other eight points in the third. The Wildcats kept Simmons off the board in the fourth, but their six points left them short.",
+      "source_ids": [
+        "final"
+      ],
+      "evidence": "The final\u2019s quarter-by-quarter lines add up to the final for each team: 8/0/8/0 and 0/6/0/6.",
+      "statistics": "8\u20136 at half; 16\u20136 after three; 16\u201312 final.",
+      "date_context": "Final Saturday, December 5, 2026; playoff quarterfinal November 20 and semifinal November 27.",
+      "locality": "Mississippi Class 1A football championship, Starkville; Calhoun City in north Mississippi",
+      "identities": "Calhoun City Wildcats, Simmons Blue Devils, Tupelo Christian Prep and Leflore County"
+    },
+    {
+      "id": "f3",
+      "statement": "Close playoff games had twice gone Calhoun City\u2019s way on the road to Starkville. In the quarterfinals, the Wildcats led Tupelo Christian Prep 34\u201319 after three quarters and survived a 13-point fourth to win 34\u201332. A week later they took a 12\u20136 halftime lead against Leflore County. Each team scored six in the third and neither scored in the fourth. Calhoun City advanced 18\u201312.",
+      "source_ids": [
+        "cc",
+        "tc",
+        "lf"
+      ],
+      "evidence": "Both dated playoff line scores agree with the schedule. Quarter sums for the quarterfinal are 28\u201311 at half and 34\u201319 after three. Semifinal lines are 0/12/6/0 and 0/6/6/0.",
+      "statistics": "34\u201332 and 18\u201312; 34\u201319, 13 and 12\u20136.",
+      "date_context": "Final Saturday, December 5, 2026; playoff quarterfinal November 20 and semifinal November 27.",
+      "locality": "Mississippi Class 1A football championship, Starkville; Calhoun City in north Mississippi",
+      "identities": "Calhoun City Wildcats, Simmons Blue Devils, Tupelo Christian Prep and Leflore County"
+    },
+    {
+      "id": "f4",
+      "statement": "Simmons finished 12\u20131. Its only loss came at Leflore County on Sept. 4, and it won its last 11 games. Saturday was its closest win of the season. Calhoun City finished 9\u20134 after opening the year 1\u20133.",
+      "source_ids": [
+        "cc",
+        "sim",
+        "final"
+      ],
+      "evidence": "All 13 results and records on both schedules; Simmons\u2019 four-point margin was its smallest in a win. Calhoun City began with one win and three losses.",
+      "statistics": "12\u20131, 11 wins in a row; 9\u20134 and 1\u20133.",
+      "date_context": "Final Saturday, December 5, 2026; playoff quarterfinal November 20 and semifinal November 27.",
+      "locality": "Mississippi Class 1A football championship, Starkville; Calhoun City in north Mississippi",
+      "identities": "Calhoun City Wildcats, Simmons Blue Devils, Tupelo Christian Prep and Leflore County"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Calhoun City scored in the fourth quarter to cut a 10-point deficit to four, but Simmons held on for a 16\u201312 victory Saturday in the Class 1A state football championship at Davis Wade Stadium in Starkville. The loss ended an eight-game winning streak for the Wildcats.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Simmons scored eight in the opening quarter. Calhoun City answered with six in the second and went into halftime down 8\u20136. The Blue Devils scored their other eight points in the third. The Wildcats kept Simmons off the board in the fourth, but their six points left them short.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Close playoff games had twice gone Calhoun City\u2019s way on the road to Starkville. In the quarterfinals, the Wildcats led Tupelo Christian Prep 34\u201319 after three quarters and survived a 13-point fourth to win 34\u201332. A week later they took a 12\u20136 halftime lead against Leflore County. Each team scored six in the third and neither scored in the fourth. Calhoun City advanced 18\u201312.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Simmons finished 12\u20131. Its only loss came at Leflore County on Sept. 4, and it won its last 11 games. Saturday was its closest win of the season. Calhoun City finished 9\u20134 after opening the year 1\u20133.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/calhoun-city-simmons-class-one-football-championship-starkville.png",
+    "sha256": "146d6a3db47db8a450021d8848b44c2fe6d420340f95fda4e23b7a26923fa672",
+    "alt_text": "Class 1A final. Simmons led 8\u20136 at halftime and beat Calhoun City 16\u201312 in Starkville.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-05T22:08:07.971267+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 5, 2026 afternoon editorial shift for Pontotoc News. Publish this reviewed package after authenticated preflight."
+  }
+}
