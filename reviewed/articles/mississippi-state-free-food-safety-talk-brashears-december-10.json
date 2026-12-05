@@ -1,0 +1,128 @@
+{
+  "title": "USDA\u2019s food safety chief to give free talk at Mississippi State on Dec. 10",
+  "excerpt": "Mindy Brashears, who has studied food safety in meat and poultry production, will speak in Starkville from 9:30 to 10:30 a.m. Thursday.",
+  "locality": "Mississippi State University, Starkville, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:msstate:2026-12-10:future-of-food-brashears-presentation"
+  ],
+  "sources": [
+    {
+      "id": "event",
+      "title": "December 10 Future of Food event and organizer contact",
+      "url": "https://www.msstate.edu/events/2026/11/future-food-discussion-featuring-usda-undersecretary-food-safety-mindy-brashears",
+      "publisher": "Mississippi State University",
+      "role": "event",
+      "verified_at": "2026-12-05T15:14:36.977156+00:00",
+      "verification_url": "https://www.msstate.edu/events/2026/11/future-food-discussion-featuring-usda-undersecretary-food-safety-mindy-brashears",
+      "published_at": null
+    },
+    {
+      "id": "usda",
+      "title": "January 16 update on Brashears\u2019 return to USDA",
+      "url": "https://content.govdelivery.com/accounts/USFSIS/bulletins/404d672",
+      "publisher": "USDA Food Safety and Inspection Service",
+      "role": "background",
+      "verified_at": "2026-12-05T15:14:36.977156+00:00",
+      "verification_url": "https://content.govdelivery.com/accounts/USFSIS/bulletins/404d672",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Mindy Brashears, the U.S. Department of Agriculture\u2019s under secretary for food safety, will speak about the future of the U.S. food supply at Mississippi State on Thursday, Dec. 10. The free presentation runs from 9:30 to 10:30 a.m. on the Starkville campus.",
+      "source_ids": [
+        "event",
+        "usda"
+      ],
+      "evidence": "University event listing provides speaker, subject, date, hours and admission. USDA confirms the appointment.",
+      "statistics": "December 10, 9:30 to 10:30 a.m., free.",
+      "date_context": "Thursday, December 10, 2026, Central time. USDA background release dated January 16, 2026.",
+      "locality": "Mississippi State University, Starkville, Mississippi",
+      "identities": "Mindy Brashears, USDA and Mississippi State University"
+    },
+    {
+      "id": "f2",
+      "statement": "Brashears has studied how to make meat and poultry safer before and after harvest. Her research has also examined antimicrobial resistance in animal feeding systems. She came back to USDA in January from Texas Tech University, where she directed the International Center for Food Industry Excellence. She previously held the under secretary\u2019s job in 2020 and 2021.",
+      "source_ids": [
+        "event",
+        "usda"
+      ],
+      "evidence": "MSU describes work on pre- and post-harvest food safety and antimicrobial resistance. USDA records Jan. 14 swearing-in, previous 2020\u201321 service and role at Texas Tech.",
+      "statistics": "January 2026; 2020 and 2021.",
+      "date_context": "Thursday, December 10, 2026, Central time. USDA background release dated January 16, 2026.",
+      "locality": "Mississippi State University, Starkville, Mississippi",
+      "identities": "Mindy Brashears, USDA and Mississippi State University"
+    },
+    {
+      "id": "f3",
+      "statement": "Mississippi State\u2019s Division of Agriculture, Forestry and Veterinary Medicine is sponsoring the talk at Bost. For room information or other details before traveling, the university lists Mary Kathryn Kight as the event contact at 662-325-0495.",
+      "source_ids": [
+        "event"
+      ],
+      "evidence": "The listing identifies Bost, the sponsoring division and the organizer\u2019s public event telephone number. It does not specify a room number.",
+      "statistics": "662-325-0495.",
+      "date_context": "Thursday, December 10, 2026, Central time. USDA background release dated January 16, 2026.",
+      "locality": "Mississippi State University, Starkville, Mississippi",
+      "identities": "Mindy Brashears, USDA and Mississippi State University"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Mindy Brashears, the U.S. Department of Agriculture\u2019s under secretary for food safety, will speak about the future of the U.S. food supply at Mississippi State on Thursday, Dec. 10. The free presentation runs from 9:30 to 10:30 a.m. on the Starkville campus.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Brashears has studied how to make meat and poultry safer before and after harvest. Her research has also examined antimicrobial resistance in animal feeding systems. She came back to USDA in January from Texas Tech University, where she directed the International Center for Food Industry Excellence. She previously held the under secretary\u2019s job in 2020 and 2021.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Mississippi State\u2019s Division of Agriculture, Forestry and Veterinary Medicine is sponsoring the talk at Bost. For room information or other details before traveling, the university lists Mary Kathryn Kight as the event contact at 662-325-0495.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-state-free-food-safety-talk-brashears-december-10.png",
+    "sha256": "36b3e5204e9815ad3f3cbef7d26c2c5af51cb2be043f67c6d2c3a5947e35ee42",
+    "alt_text": "Free Mississippi State food safety talk on December 10, 9:30 to 10:30 a.m. Event information is available at 662-325-0495.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-05T15:14:36.977156+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 5 Pontotoc News morning editorial shift. Publish this reviewed article after authenticated preflight."
+  }
+}
