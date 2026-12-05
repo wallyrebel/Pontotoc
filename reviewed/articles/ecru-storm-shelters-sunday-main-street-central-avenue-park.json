@@ -1,0 +1,150 @@
+{
+  "title": "Ecru will open storm shelters Sunday. Here\u2019s where to find them.",
+  "excerpt": "The town announced the Sunday opening as severe weather approaches. Local shelter directories list 176 Main Street and the park on Central Avenue.",
+  "locality": "Ecru, Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ecru:2026-12-06:municipal-storm-shelter-opening"
+  ],
+  "sources": [
+    {
+      "id": "town",
+      "title": "Saturday shelter announcement",
+      "url": "https://www.facebook.com/1204361708550928/posts/1486011650385931",
+      "publisher": "Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-12-05T19:34:01.260297+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-12-05T15:37:20+00:00"
+    },
+    {
+      "id": "guide",
+      "title": "Pontotoc County community guide, page 107",
+      "url": "https://pontotocchamber.com/wp-content/uploads/2016/05/Welcome-Home-to-Pontotoc-2019_Mobile-Friendly2.pdf",
+      "publisher": "Pontotoc County Chamber of Commerce",
+      "role": "background",
+      "verified_at": "2026-12-05T19:34:01.260297+00:00",
+      "verification_url": "https://pontotocchamber.com/wp-content/uploads/2016/05/Welcome-Home-to-Pontotoc-2019_Mobile-Friendly2.pdf",
+      "published_at": null
+    },
+    {
+      "id": "list",
+      "title": "Local storm shelter directory",
+      "url": "https://www.wtva.com/page/list-of-local-storm-shelters/",
+      "publisher": "WTVA",
+      "role": "background",
+      "verified_at": "2026-12-05T19:34:01.260297+00:00",
+      "verification_url": "https://www.wtva.com/page/list-of-local-storm-shelters/",
+      "published_at": null
+    },
+    {
+      "id": "nws",
+      "title": "What to do during a tornado",
+      "url": "https://www.weather.gov/safety/tornado-during",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-05T19:34:01.260297+00:00",
+      "verification_url": "https://www.weather.gov/safety/tornado-during",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Ecru will open its storm shelters Sunday, Dec. 6, the town announced Saturday morning. Residents planning where to go have two locations to look for in town, at 176 Main Street and at the park on Central Avenue.",
+      "source_ids": [
+        "town",
+        "guide",
+        "list"
+      ],
+      "evidence": "Town posted the opening. The county guide and local shelter directory identify both sites.",
+      "statistics": "December 5 and 6; 176 Main Street.",
+      "date_context": "Town announcement Saturday, Dec. 5, 2026, for Sunday, Dec. 6. The locations are from community directories.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "Town of Ecru, Pontotoc County Chamber of Commerce and National Weather Service"
+    },
+    {
+      "id": "f2",
+      "statement": "The town did not give an opening hour in its notice. It shared Mississippi Emergency Management Agency weather graphics with the announcement. The addresses come from the Pontotoc County Chamber of Commerce\u2019s community guide and also appear in WTVA\u2019s local shelter directory.",
+      "source_ids": [
+        "town",
+        "guide",
+        "list"
+      ],
+      "evidence": "Read town text and inspected all three distinct graphics. The notice gives the day only. Guide page 107 and local directory list both streets.",
+      "statistics": "Two locations.",
+      "date_context": "Town announcement Saturday, Dec. 5, 2026, for Sunday, Dec. 6. The locations are from community directories.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "Town of Ecru, Pontotoc County Chamber of Commerce and National Weather Service"
+    },
+    {
+      "id": "f3",
+      "statement": "If a tornado warning reaches you at home, the National Weather Service advises moving to a basement or safe room, or to an interior room away from windows. A mobile home or a shed cannot provide that protection. People relying on another building should identify where they will go while they still have time to reach it.",
+      "source_ids": [
+        "nws"
+      ],
+      "evidence": "NWS names appropriate shelter and identifies mobile homes and sheds as unsafe.",
+      "statistics": "None asserted.",
+      "date_context": "Town announcement Saturday, Dec. 5, 2026, for Sunday, Dec. 6. The locations are from community directories.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "Town of Ecru, Pontotoc County Chamber of Commerce and National Weather Service"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Ecru will open its storm shelters Sunday, Dec. 6, the town announced Saturday morning. Residents planning where to go have two locations to look for in town, at 176 Main Street and at the park on Central Avenue.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The town did not give an opening hour in its notice. It shared Mississippi Emergency Management Agency weather graphics with the announcement. The addresses come from the Pontotoc County Chamber of Commerce\u2019s community guide and also appear in WTVA\u2019s local shelter directory.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "If a tornado warning reaches you at home, the National Weather Service advises moving to a basement or safe room, or to an interior room away from windows. A mobile home or a shed cannot provide that protection. People relying on another building should identify where they will go while they still have time to reach it.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ecru-storm-shelters-sunday-main-street-central-avenue-park.png",
+    "sha256": "c27c78cc4c9d1af25e2d8a4cb811f83c1ccfdc8a820105df1eaf6a75eb0cbbc9",
+    "alt_text": "Ecru shelter locations listed at 176 Main Street and at the park on Central Avenue.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-05T19:34:01.260297+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 5 county supplemental shift for original public-interest reporting."
+  }
+}
