@@ -1,0 +1,147 @@
+{
+  "title": "Ole Miss scores the first 27 points of the second quarter in 95\u201332 win over ULM",
+  "excerpt": "Talaysia Cooper hit four threes during the run in Oxford and finished with 34 points, two more than the visiting Warhawks.",
+  "locality": "Oxford, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:oxford:2026-12-06:ole-miss-ulm-womens-basketball-final"
+  ],
+  "sources": [
+    {
+      "id": "host",
+      "title": "Ole Miss game center and quarter scores",
+      "url": "https://olemisssports.com/game-center/16573",
+      "publisher": "Ole Miss Athletics",
+      "role": "event",
+      "verified_at": "2026-12-06T22:17:05.386453+00:00",
+      "verification_url": "https://olemisssports.com/game-center/16573",
+      "published_at": null
+    },
+    {
+      "id": "box",
+      "title": "Official final box score and possession-by-possession scoring",
+      "url": "https://ulmwarhawks.com/sports/womens-basketball/stats/2026-27/ole-miss/boxscore/16699",
+      "publisher": "ULM Athletics",
+      "role": "event",
+      "verified_at": "2026-12-06T22:17:05.386453+00:00",
+      "verification_url": "https://ulmwarhawks.com/sports/womens-basketball/stats/2026-27/ole-miss/boxscore/16699",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Ole Miss led ULM by nine when the second quarter began Sunday in Oxford. By the time the Warhawks scored again, the Rebels led by 36. Talaysia Cooper hit four three-pointers during that 27\u20130 run and finished with 34 points in a 95\u201332 win.",
+      "source_ids": [
+        "host",
+        "box"
+      ],
+      "evidence": "The first quarter ended 19\u201310. The play-by-play shows the score reaching 46\u201310 before Nevaeh Scott made a three. Cooper made four threes in that span.",
+      "statistics": "19\u201310, 46\u201310, 27\u20130, four threes, 34 points, 95\u201332.",
+      "date_context": "Sunday, December 6, 2026, Oxford, Mississippi.",
+      "locality": "Oxford, Mississippi",
+      "identities": "Ole Miss and ULM women\u2019s basketball teams"
+    },
+    {
+      "id": "f2",
+      "statement": "Cooper opened the quarter with threes 33 seconds apart. Maya Anderson followed with another, and Jade Tillman and Lauren Jacobs also hit from outside during the run. Scott finally scored for ULM with 2:33 left in the half. The Rebels made eight of 12 three-point attempts in the quarter and went to halftime ahead 55\u201319.",
+      "source_ids": [
+        "box"
+      ],
+      "evidence": "Cooper scored at 9:25 and 8:52, Anderson at 8:16. Tillman and Jacobs each made a three before Scott scored at 2:33. The quarter line is 36\u20139.",
+      "statistics": "33 seconds, 2:33, eight of 12, 55\u201319.",
+      "date_context": "Sunday, December 6, 2026, Oxford, Mississippi.",
+      "locality": "Oxford, Mississippi",
+      "identities": "Ole Miss and ULM women\u2019s basketball teams"
+    },
+    {
+      "id": "f3",
+      "statement": "Cooper made seven threes in all and led Ole Miss with nine rebounds. Tillman scored 15 off the bench and added seven rebounds. Knisha Godfrey had nine assists without a turnover in 22 minutes. Ole Miss finished with 28 assists on 37 baskets.",
+      "source_ids": [
+        "host",
+        "box"
+      ],
+      "evidence": "The final home player lines and host team totals agree. Godfrey had nine assists and zero turnovers and Tillman was a reserve.",
+      "statistics": "Seven threes, nine rebounds, 15 points, seven rebounds, nine assists in 22 minutes, 28 assists on 37 baskets.",
+      "date_context": "Sunday, December 6, 2026, Oxford, Mississippi.",
+      "locality": "Oxford, Mississippi",
+      "identities": "Ole Miss and ULM women\u2019s basketball teams"
+    },
+    {
+      "id": "f4",
+      "statement": "The Rebels also got 39 points from 31 ULM turnovers. Scott led the Warhawks with nine points. ULM made two baskets in the fourth quarter and finished 10-for-64 from the field. The win moved Ole Miss to 8\u20131 and left ULM at 2\u20138.",
+      "source_ids": [
+        "box",
+        "host"
+      ],
+      "evidence": "ULM\u2019s final scorebook supplies postgame records, points off turnovers, the visiting player lines and shooting by quarter.",
+      "statistics": "39 points, 31 turnovers, nine points, two baskets, 10-for-64, 8\u20131, 2\u20138.",
+      "date_context": "Sunday, December 6, 2026, Oxford, Mississippi.",
+      "locality": "Oxford, Mississippi",
+      "identities": "Ole Miss and ULM women\u2019s basketball teams"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Ole Miss led ULM by nine when the second quarter began Sunday in Oxford. By the time the Warhawks scored again, the Rebels led by 36. Talaysia Cooper hit four three-pointers during that 27\u20130 run and finished with 34 points in a 95\u201332 win.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Cooper opened the quarter with threes 33 seconds apart. Maya Anderson followed with another, and Jade Tillman and Lauren Jacobs also hit from outside during the run. Scott finally scored for ULM with 2:33 left in the half. The Rebels made eight of 12 three-point attempts in the quarter and went to halftime ahead 55\u201319.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Cooper made seven threes in all and led Ole Miss with nine rebounds. Tillman scored 15 off the bench and added seven rebounds. Knisha Godfrey had nine assists without a turnover in 22 minutes. Ole Miss finished with 28 assists on 37 baskets.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The Rebels also got 39 points from 31 ULM turnovers. Scott led the Warhawks with nine points. ULM made two baskets in the fourth quarter and finished 10-for-64 from the field. The win moved Ole Miss to 8\u20131 and left ULM at 2\u20138.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ole-miss-ulm-talaysia-cooper-second-quarter-run.png",
+    "sha256": "7bbf7705aa77d8dfdd02224a22ba4a527facfb9e0c113e6c0a083a1c3381ac86",
+    "alt_text": "Ole Miss led ULM 19\u201310 after one quarter, 46\u201310 with 3:07 left in the second and 55\u201319 at halftime.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-06T22:17:05.386453+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 6 scheduled Pontotoc News afternoon edition. Submit the reviewed article after its read-only authenticated preflight."
+  }
+}
