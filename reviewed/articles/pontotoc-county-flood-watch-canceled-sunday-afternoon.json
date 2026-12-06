@@ -1,0 +1,157 @@
+{
+  "title": "Flood watch ends in Pontotoc County at 2:21 p.m., nearly four hours early",
+  "excerpt": "The Weather Service dropped Pontotoc County at 2:21 p.m. Sunday. Six counties to the east stayed under the watch for nearly another hour.",
+  "locality": "Pontotoc County and north Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc-county:2026-12-06:flood-watch-cancellation-afternoon"
+  ],
+  "sources": [
+    {
+      "id": "cancel",
+      "title": "2:21 p.m. cancellation for Pontotoc County",
+      "url": "https://api.weather.gov/products/a3191fa2-433a-4c57-83de-67fa8fb38a8d",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-06T22:09:03.412871+00:00",
+      "verification_url": "https://api.weather.gov/products/a3191fa2-433a-4c57-83de-67fa8fb38a8d",
+      "published_at": "2026-12-06T20:21:00+00:00"
+    },
+    {
+      "id": "end",
+      "title": "3:19 p.m. cancellation for the remaining Mississippi counties",
+      "url": "https://api.weather.gov/products/05a337e0-9f5d-492b-9575-8124345ca187",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-06T22:09:03.412871+00:00",
+      "verification_url": "https://api.weather.gov/products/05a337e0-9f5d-492b-9575-8124345ca187",
+      "published_at": "2026-12-06T21:19:00+00:00"
+    },
+    {
+      "id": "gauge",
+      "title": "Pontotoc Experiment Station hourly weather measurements",
+      "url": "https://deltaweather.extension.msstate.edu/7-days-hourly-table/DREC-2023",
+      "publisher": "Mississippi State University Extension",
+      "role": "background",
+      "verified_at": "2026-12-06T22:09:03.412871+00:00",
+      "verification_url": "https://deltaweather.extension.msstate.edu/7-days-hourly-table/DREC-2023",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The National Weather Service took Pontotoc County out of its flood watch at 2:21 p.m. Sunday, well ahead of the original 6 p.m. expiration. Lafayette, Union and Calhoun counties were among those removed at the same time.",
+      "source_ids": [
+        "cancel"
+      ],
+      "evidence": "The cancellation segment includes Pontotoc, Lafayette, Union and Calhoun. The original VTEC expiration is 0000 UTC on December 7.",
+      "statistics": "2:21 p.m. and 6 p.m.",
+      "date_context": "Sunday, December 6, 2026, Central Standard Time.",
+      "locality": "Pontotoc County and north Mississippi",
+      "identities": "National Weather Service Memphis and Mississippi State University\u2019s Pontotoc Experiment Station"
+    },
+    {
+      "id": "f2",
+      "statement": "The watch stayed in effect a little longer to the east. Lee, Chickasaw, Itawamba, Monroe, Prentiss and Tishomingo were still in the afternoon bulletin because runoff from earlier rain could continue to raise water levels. The Weather Service canceled the watch for all six at 3:19 p.m.",
+      "source_ids": [
+        "cancel",
+        "end"
+      ],
+      "evidence": "Read the continuation segment of the 2:21 p.m. bulletin and the cancellation segment at 3:19 p.m. for the same watch number.",
+      "statistics": "Six counties, 3:19 p.m.",
+      "date_context": "Sunday, December 6, 2026, Central Standard Time.",
+      "locality": "Pontotoc County and north Mississippi",
+      "identities": "National Weather Service Memphis and Mississippi State University\u2019s Pontotoc Experiment Station"
+    },
+    {
+      "id": "f3",
+      "statement": "At the Pontotoc Experiment Station, the rain gauge measured 2.08 inches between midnight and 3 p.m. The wettest hour ended at 7 a.m., with 0.79 inch. Another 0.22 inch fell between noon and 1 p.m. The next two hourly readings recorded no additional rain.",
+      "source_ids": [
+        "gauge"
+      ],
+      "evidence": "Summed the 15 hour-ending precipitation cells from 1 a.m. to 3 p.m. December 6. The gauge records rain during the preceding hour. This is a station measurement.",
+      "statistics": "2.08 inches, 0.79 inch and 0.22 inch.",
+      "date_context": "Sunday, December 6, 2026, Central Standard Time.",
+      "locality": "Pontotoc County and north Mississippi",
+      "identities": "National Weather Service Memphis and Mississippi State University\u2019s Pontotoc Experiment Station"
+    },
+    {
+      "id": "f4",
+      "statement": "Travelers should still heed any posted road closures. The Weather Service kept that instruction in both cancellation notices, even after forecasters determined that flooding was no longer expected to pose a threat in the watch area.",
+      "source_ids": [
+        "cancel",
+        "end"
+      ],
+      "evidence": "Both cancellation segments direct the public to heed road closures that remain in place.",
+      "statistics": "No individual road named.",
+      "date_context": "Sunday, December 6, 2026, Central Standard Time.",
+      "locality": "Pontotoc County and north Mississippi",
+      "identities": "National Weather Service Memphis and Mississippi State University\u2019s Pontotoc Experiment Station"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The National Weather Service took Pontotoc County out of its flood watch at 2:21 p.m. Sunday, well ahead of the original 6 p.m. expiration. Lafayette, Union and Calhoun counties were among those removed at the same time.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The watch stayed in effect a little longer to the east. Lee, Chickasaw, Itawamba, Monroe, Prentiss and Tishomingo were still in the afternoon bulletin because runoff from earlier rain could continue to raise water levels. The Weather Service canceled the watch for all six at 3:19 p.m.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "At the Pontotoc Experiment Station, the rain gauge measured 2.08 inches between midnight and 3 p.m. The wettest hour ended at 7 a.m., with 0.79 inch. Another 0.22 inch fell between noon and 1 p.m. The next two hourly readings recorded no additional rain.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Travelers should still heed any posted road closures. The Weather Service kept that instruction in both cancellation notices, even after forecasters determined that flooding was no longer expected to pose a threat in the watch area.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-county-flood-watch-canceled-sunday-afternoon.png",
+    "sha256": "930041d6c6ea7370924ab3616f084a59a7547324f989ddeee46fdc09ff024a45",
+    "alt_text": "The flood watch ended at 2:21 p.m. for Pontotoc County and at 3:19 p.m. for the six counties still under it.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-06T22:09:03.412871+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 6 scheduled Pontotoc News afternoon edition. Submit the reviewed article after its read-only authenticated preflight."
+  }
+}
