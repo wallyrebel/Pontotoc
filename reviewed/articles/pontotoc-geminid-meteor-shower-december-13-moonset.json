@@ -1,0 +1,171 @@
+{
+  "title": "Moon sets at 8:58 p.m. in Pontotoc on the Geminids\u2019 peak night",
+  "excerpt": "The meteor shower peaks December 13\u201314. NASA recommends a wide view and about half an hour away from bright lights.",
+  "locality": "Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:2026-12-13:geminid-meteor-shower-peak"
+  ],
+  "sources": [
+    {
+      "id": "nasa",
+      "title": "NASA\u2019s December 2026 observing guide",
+      "url": "https://science.nasa.gov/solar-system/skywatching/whats-up-december-2026-skywatching-tips-from-nasa/",
+      "publisher": "NASA",
+      "role": "event",
+      "verified_at": "2026-12-06T22:13:06.709481+00:00",
+      "verification_url": "https://science.nasa.gov/solar-system/skywatching/whats-up-december-2026-skywatching-tips-from-nasa/",
+      "published_at": null
+    },
+    {
+      "id": "sun",
+      "title": "Sunday\u2019s Sun and Moon times for Pontotoc",
+      "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2026-12-13&coords=34.247%2C-88.999&tz=-6",
+      "publisher": "U.S. Naval Observatory",
+      "role": "event",
+      "verified_at": "2026-12-06T22:13:06.709481+00:00",
+      "verification_url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2026-12-13&coords=34.247%2C-88.999&tz=-6",
+      "published_at": null
+    },
+    {
+      "id": "mon",
+      "title": "Monday\u2019s morning twilight and sunrise for Pontotoc",
+      "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2026-12-14&coords=34.247%2C-88.999&tz=-6",
+      "publisher": "U.S. Naval Observatory",
+      "role": "event",
+      "verified_at": "2026-12-06T22:13:06.709481+00:00",
+      "verification_url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2026-12-14&coords=34.247%2C-88.999&tz=-6",
+      "published_at": null
+    },
+    {
+      "id": "guide",
+      "title": "Geminids viewing tips and origin",
+      "url": "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/",
+      "publisher": "NASA",
+      "role": "background",
+      "verified_at": "2026-12-06T22:13:06.709481+00:00",
+      "verification_url": "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "A crescent moon will set in Pontotoc at 8:58 p.m. Sunday, December 13, just as the evening viewing window for the Geminid meteor shower opens. NASA puts the peak on the night of December 13\u201314. If skies are clear, people looking up after 9 p.m. will have the rest of the night free of moonlight.",
+      "source_ids": [
+        "nasa",
+        "guide",
+        "sun",
+        "mon"
+      ],
+      "evidence": "USNO computes moonset at 20:58 CST Sunday and moonrise at 10:45 CST Monday. NASA gives peak night and indicates evening observations can begin around 9 or 10.",
+      "statistics": "8:58 p.m. December 13; overnight December 13\u201314.",
+      "date_context": "Night of December 13\u201314, 2026. Calculations are for Pontotoc at 34.247\u00b0 N, 88.999\u00b0 W in Central Standard Time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Geminid meteor shower, NASA and U.S. Naval Observatory"
+    },
+    {
+      "id": "f2",
+      "statement": "Sunset on Sunday comes at 4:47 p.m., more than four hours before moonset. For early risers, the Naval Observatory puts the start of civil twilight in Pontotoc at 6:26 a.m. Monday and sunrise at 6:54. For a darker sky, plan to look well before that morning twilight.",
+      "source_ids": [
+        "sun",
+        "mon",
+        "guide"
+      ],
+      "evidence": "Read Sunday sunset, Monday civil twilight and sunrise in the official records. The astronomical sky begins to lighten before civil twilight.",
+      "statistics": "4:47 p.m., 6:26 a.m. and 6:54 a.m.",
+      "date_context": "Night of December 13\u201314, 2026. Calculations are for Pontotoc at 34.247\u00b0 N, 88.999\u00b0 W in Central Standard Time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Geminid meteor shower, NASA and U.S. Naval Observatory"
+    },
+    {
+      "id": "f3",
+      "statement": "Choose a spot away from porch lights and streetlights with as much open sky as possible. Allow about half an hour for your eyes to adjust. The meteors appear to fan out from the constellation Gemini, but their streaks can turn up across the sky. Looking only at Gemini narrows the area you can watch.",
+      "source_ids": [
+        "nasa",
+        "guide"
+      ],
+      "evidence": "NASA\u2019s December and annual observing pages describe dark adaptation, avoiding city lights, the radiant and the wide field of view.",
+      "statistics": "About 30 minutes.",
+      "date_context": "Night of December 13\u201314, 2026. Calculations are for Pontotoc at 34.247\u00b0 N, 88.999\u00b0 W in Central Standard Time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Geminid meteor shower, NASA and U.S. Naval Observatory"
+    },
+    {
+      "id": "f4",
+      "statement": "The December display comes from debris left by 3200 Phaethon. As Earth passes through the debris, particles enter the atmosphere and produce the streaks visible from the ground. The shower takes its name from the direction the streaks appear to come from in the sky.",
+      "source_ids": [
+        "nasa",
+        "guide"
+      ],
+      "evidence": "NASA identifies 3200 Phaethon and distinguishes the radiant Gemini from the object that supplies the debris.",
+      "statistics": "3200 Phaethon.",
+      "date_context": "Night of December 13\u201314, 2026. Calculations are for Pontotoc at 34.247\u00b0 N, 88.999\u00b0 W in Central Standard Time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Geminid meteor shower, NASA and U.S. Naval Observatory"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "A crescent moon will set in Pontotoc at 8:58 p.m. Sunday, December 13, just as the evening viewing window for the Geminid meteor shower opens. NASA puts the peak on the night of December 13\u201314. If skies are clear, people looking up after 9 p.m. will have the rest of the night free of moonlight.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Sunset on Sunday comes at 4:47 p.m., more than four hours before moonset. For early risers, the Naval Observatory puts the start of civil twilight in Pontotoc at 6:26 a.m. Monday and sunrise at 6:54. For a darker sky, plan to look well before that morning twilight.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Choose a spot away from porch lights and streetlights with as much open sky as possible. Allow about half an hour for your eyes to adjust. The meteors appear to fan out from the constellation Gemini, but their streaks can turn up across the sky. Looking only at Gemini narrows the area you can watch.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The December display comes from debris left by 3200 Phaethon. As Earth passes through the debris, particles enter the atmosphere and produce the streaks visible from the ground. The shower takes its name from the direction the streaks appear to come from in the sky.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-geminid-meteor-shower-december-13-moonset.png",
+    "sha256": "fb58ab3dcf7eb1ae07eb92d3280cac27b7381171b5107783c1c5dad841608936",
+    "alt_text": "Pontotoc on the Geminids\u2019 peak night. Sunset at 4:47 p.m. Sunday, moonset at 8:58 p.m. and sunrise at 6:54 a.m. Monday.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-06T22:13:06.709481+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 6 scheduled Pontotoc News afternoon edition. Submit the reviewed article after its read-only authenticated preflight."
+  }
+}
