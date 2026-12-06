@@ -1,0 +1,177 @@
+{
+  "title": "Jaden Allen throws four touchdown passes as Brookhaven beats West Point for the Class 5A title",
+  "excerpt": "West Point rushed for 290 yards, but Brookhaven scored the last 24 points to win the Class 5A championship 38\u201314 in Starkville.",
+  "locality": "Starkville and Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:mhsaa:2026-12-05:class-5a-football-final-brookhaven-west-point-result"
+  ],
+  "sources": [
+    {
+      "id": "final",
+      "title": "MHSAA Class 5A championship box score and scoring summary",
+      "url": "https://www.misshsaa.com/2026/12/05/brookhaven-wins-2026-class-5a-football-championship/",
+      "publisher": "Mississippi High School Activities Association",
+      "role": "event",
+      "verified_at": "2026-12-06T15:02:09.354406+00:00",
+      "verification_url": "https://www.misshsaa.com/2026/12/05/brookhaven-wins-2026-class-5a-football-championship/",
+      "published_at": null
+    },
+    {
+      "id": "wp",
+      "title": "West Point season and playoff results",
+      "url": "https://www.maxpreps.com/ms/west-point/west-point-green-wave/football/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-06T15:02:09.354406+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/west-point/west-point-green-wave/football/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "war",
+      "title": "Pontotoc season results",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/football/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-06T15:02:09.354406+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/football/schedule/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "West Point pulled even with Brookhaven with 2:52 left in the first half Saturday in Starkville. It never scored again. Brookhaven quarterback Jaden Allen threw three of his four touchdown passes after the tie as the Panthers beat Pontotoc\u2019s region rival 38\u201314 for the Class 5A championship.",
+      "source_ids": [
+        "final",
+        "wp",
+        "war"
+      ],
+      "evidence": "Scoring sequence after 14\u201314 and the two region schedules; title game at Davis Wade Stadium.",
+      "statistics": "2:52, four TD passes, 38\u201314.",
+      "date_context": "December 5, 2026 Class 5A final. Earlier region and playoff games are identified separately.",
+      "locality": "Starkville and Pontotoc County, Mississippi",
+      "identities": "Brookhaven Panthers, West Point Green Wave, Pontotoc Warriors"
+    },
+    {
+      "id": "f2",
+      "statement": "The Green Wave scored first on Michael Williams\u2019 23-yard run. Brookhaven answered with a 25-yard touchdown pass to Jeremiah Bibbs and an 8-yard touchdown run by Seth Cameron. West Point\u2019s Kingston Branham ran eight yards for a touchdown and carried in the two-point conversion to make it 14\u201314.",
+      "source_ids": [
+        "final"
+      ],
+      "evidence": "First-half scoring entries and conversion in MHSAA scoring table.",
+      "statistics": "23, 25 and 8 yards, two-point conversion.",
+      "date_context": "December 5, 2026 Class 5A final. Earlier region and playoff games are identified separately.",
+      "locality": "Starkville and Pontotoc County, Mississippi",
+      "identities": "Brookhaven Panthers, West Point Green Wave, Pontotoc Warriors"
+    },
+    {
+      "id": "f3",
+      "statement": "Allen found Cameron for 15 yards with 39 seconds left before halftime, then hit him for a 23-yard score on Brookhaven\u2019s first scoring drive of the third quarter. A 12-yard touchdown pass to Bibbs gave Brookhaven a 35\u201314 lead. Isaac Iles finished the scoring with a 22-yard field goal.",
+      "source_ids": [
+        "final"
+      ],
+      "evidence": "Official second- through fourth-quarter scoring rows.",
+      "statistics": "0:39, 15, 23, 12 and 22 yards, 35\u201314.",
+      "date_context": "December 5, 2026 Class 5A final. Earlier region and playoff games are identified separately.",
+      "locality": "Starkville and Pontotoc County, Mississippi",
+      "identities": "Brookhaven Panthers, West Point Green Wave, Pontotoc Warriors"
+    },
+    {
+      "id": "f4",
+      "statement": "West Point gained all 290 of its offensive yards on the ground. Branham led the way with 114 yards on 20 carries. Allen completed nine of 12 passes for 157 yards without an interception and added 76 rushing yards for Brookhaven.",
+      "source_ids": [
+        "final"
+      ],
+      "evidence": "Official team rushing, passing and individual offense tables.",
+      "statistics": "290, 114 on 20, 9 of 12 for 157, 76 rushing.",
+      "date_context": "December 5, 2026 Class 5A final. Earlier region and playoff games are identified separately.",
+      "locality": "Starkville and Pontotoc County, Mississippi",
+      "identities": "Brookhaven Panthers, West Point Green Wave, Pontotoc Warriors"
+    },
+    {
+      "id": "f5",
+      "statement": "Pontotoc beat West Point 23\u20136 on Oct. 9. After another loss at Lafayette, the Green Wave won six straight to get to Starkville. That run included a 35\u201328 win at Cleveland Central, the team that had ended Pontotoc\u2019s season a week earlier.",
+      "source_ids": [
+        "wp",
+        "war"
+      ],
+      "evidence": "October region results and November bracket match across both schedules.",
+      "statistics": "23\u20136, six wins, 35\u201328.",
+      "date_context": "December 5, 2026 Class 5A final. Earlier region and playoff games are identified separately.",
+      "locality": "Starkville and Pontotoc County, Mississippi",
+      "identities": "Brookhaven Panthers, West Point Green Wave, Pontotoc Warriors"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "West Point pulled even with Brookhaven with 2:52 left in the first half Saturday in Starkville. It never scored again. Brookhaven quarterback Jaden Allen threw three of his four touchdown passes after the tie as the Panthers beat Pontotoc\u2019s region rival 38\u201314 for the Class 5A championship.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Green Wave scored first on Michael Williams\u2019 23-yard run. Brookhaven answered with a 25-yard touchdown pass to Jeremiah Bibbs and an 8-yard touchdown run by Seth Cameron. West Point\u2019s Kingston Branham ran eight yards for a touchdown and carried in the two-point conversion to make it 14\u201314.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Allen found Cameron for 15 yards with 39 seconds left before halftime, then hit him for a 23-yard score on Brookhaven\u2019s first scoring drive of the third quarter. A 12-yard touchdown pass to Bibbs gave Brookhaven a 35\u201314 lead. Isaac Iles finished the scoring with a 22-yard field goal.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "West Point gained all 290 of its offensive yards on the ground. Branham led the way with 114 yards on 20 carries. Allen completed nine of 12 passes for 157 yards without an interception and added 76 rushing yards for Brookhaven.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Pontotoc beat West Point 23\u20136 on Oct. 9. After another loss at Lafayette, the Green Wave won six straight to get to Starkville. That run included a 35\u201328 win at Cleveland Central, the team that had ended Pontotoc\u2019s season a week earlier.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/brookhaven-west-point-football-title-four-touchdown-passes.png",
+    "sha256": "bdeb63067cddd408b961469bd056302212a840058fbdf5e603a36bbe47b9ce4b",
+    "alt_text": "Brookhaven won 38\u201314 after leading 21\u201314 at halftime. Allen threw four touchdown passes.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-06T15:02:09.354406+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 6 authorized morning Pontotoc News editorial shift. Publish after the authenticated preflight."
+  }
+}
