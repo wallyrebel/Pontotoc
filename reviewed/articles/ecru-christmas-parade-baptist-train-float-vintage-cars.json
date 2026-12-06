@@ -1,0 +1,168 @@
+{
+  "title": "Ecru\u2019s Christmas parade rolls on with a lighted train, vintage cars and a Grinch on wheels",
+  "excerpt": "Ecru Baptist Church turned its float into a red locomotive. The town posted its parade photos Saturday night after an afternoon decision to go ahead.",
+  "locality": "Ecru, Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ecru:2026-12-05:christmas-parade-town-results-and-photos"
+  ],
+  "sources": [
+    {
+      "id": "album",
+      "title": "Town\u2019s Christmas parade entries pictured after the event",
+      "url": "https://www.facebook.com/1204361708550928/posts/1486538336999929",
+      "publisher": "Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-12-06T15:02:09.354406+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-12-06T03:08:05+00:00"
+    },
+    {
+      "id": "weather",
+      "title": "Town\u2019s report on weather at parade time",
+      "url": "https://www.facebook.com/1204361708550928/posts/1486529537000809",
+      "publisher": "Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-12-06T15:02:09.354406+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-12-06T02:57:31+00:00"
+    },
+    {
+      "id": "decision",
+      "title": "Saturday afternoon decision to hold the parade",
+      "url": "https://www.facebook.com/1204361708550928/posts/1486345237019239",
+      "publisher": "Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-12-06T15:02:09.354406+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-12-05T22:42:13+00:00"
+    },
+    {
+      "id": "photos",
+      "title": "Town\u2019s second Christmas parade photo collection",
+      "url": "https://www.facebook.com/1204361708550928/posts/1486556570331439",
+      "publisher": "Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-12-06T15:02:09.354406+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-12-06T03:27:01+00:00"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Ecru Baptist Church put a train on the street for Saturday night\u2019s Christmas parade. Its red locomotive carried riders behind wheels outlined in lights. The church\u2019s name ran along a white plume above the engine, and the words \u201cTrain Up a Child\u201d stretched across its side.",
+      "source_ids": [
+        "album"
+      ],
+      "evidence": "Visible sign, red train body, riders, lighted wheels and lettering in the town\u2019s post-parade photographs.",
+      "statistics": "None asserted.",
+      "date_context": "Parade Saturday, December 5, 2026. Town posts Saturday afternoon and evening, Central time.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "Town of Ecru and Ecru Baptist Church"
+    },
+    {
+      "id": "f2",
+      "statement": "Whether the parade would go ahead was still a question that afternoon. Shortly before 5 p.m., the town said it would proceed and told entrants it understood if they chose to sit it out. Afterward, organizers said the weather had improved by parade time.",
+      "source_ids": [
+        "decision",
+        "weather"
+      ],
+      "evidence": "Town decision 22:42 UTC, or 4:42 p.m. CST. Follow-up at 02:57 UTC December 6, still Saturday in Ecru.",
+      "statistics": "4:42 p.m. CST.",
+      "date_context": "Parade Saturday, December 5, 2026. Town posts Saturday afternoon and evening, Central time.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "Town of Ecru and Ecru Baptist Church"
+    },
+    {
+      "id": "f3",
+      "statement": "Several entries brought their lights closer to the pavement. One car had glowing green wheels and a wreath on its front. A green pickup carried an inflatable Santa behind the cab. A Grinch in a red coat drove a small vehicle with lights across the front.",
+      "source_ids": [
+        "album"
+      ],
+      "evidence": "Town images show the decorated car, pickup and costumed driver. No owner identities inferred.",
+      "statistics": "None asserted.",
+      "date_context": "Parade Saturday, December 5, 2026. Town posts Saturday afternoon and evening, Central time.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "Town of Ecru and Ecru Baptist Church"
+    },
+    {
+      "id": "f4",
+      "statement": "Ecru posted one set of photographs to recognize the winners and a second to thank participants. Readers can see both collections below. The town\u2019s announcement does not give placements for the individual entries.",
+      "source_ids": [
+        "album",
+        "photos"
+      ],
+      "evidence": "The two town posts have separate captions, one referring to winners and the other thanking participants. No award rankings assigned.",
+      "statistics": "Two photo collections.",
+      "date_context": "Parade Saturday, December 5, 2026. Town posts Saturday afternoon and evening, Central time.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "Town of Ecru and Ecru Baptist Church"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Ecru Baptist Church put a train on the street for Saturday night\u2019s Christmas parade. Its red locomotive carried riders behind wheels outlined in lights. The church\u2019s name ran along a white plume above the engine, and the words \u201cTrain Up a Child\u201d stretched across its side.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Whether the parade would go ahead was still a question that afternoon. Shortly before 5 p.m., the town said it would proceed and told entrants it understood if they chose to sit it out. Afterward, organizers said the weather had improved by parade time.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Several entries brought their lights closer to the pavement. One car had glowing green wheels and a wreath on its front. A green pickup carried an inflatable Santa behind the cab. A Grinch in a red coat drove a small vehicle with lights across the front.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Ecru posted one set of photographs to recognize the winners and a second to thank participants. Readers can see both collections below. The town\u2019s announcement does not give placements for the individual entries.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ecru-christmas-parade-baptist-train-float-vintage-cars.png",
+    "sha256": "c218c3d8759c25076bb6e6a6d43d6cb6143005a436cb9445977246bf063aad43",
+    "alt_text": "Ecru parade recap listing the church locomotive, decorated vehicles and the town\u2019s photo albums.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-06T15:02:09.354406+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 6 authorized morning Pontotoc News editorial shift. Publish after the authenticated preflight."
+  }
+}
