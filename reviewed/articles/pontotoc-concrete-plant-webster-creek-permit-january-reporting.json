@@ -1,0 +1,169 @@
+{
+  "title": "Pontotoc concrete plant\u2019s renewed permit names Webster Creek and sets January reporting date",
+  "excerpt": "B and B Concrete\u2019s next discharge monitoring report and its annual stormwater plan evaluation are due Jan. 28. The state certificate runs through July 2031.",
+  "locality": "Pontotoc, Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:mdeq:msg110080:2026-12-03:ready-mix-recoverage"
+  ],
+  "sources": [
+    {
+      "id": "cert",
+      "title": "December 3 certificate for the Pontotoc plant (PDF)",
+      "url": "https://opc.deq.state.ms.us/get_doc.aspx?dt=pdf&id=1886205",
+      "publisher": "Mississippi Department of Environmental Quality",
+      "role": "event",
+      "verified_at": "2026-12-06T01:49:43.348908+00:00",
+      "verification_url": "https://opc.deq.state.ms.us/get_doc.aspx?dt=pdf&id=1886205",
+      "published_at": "2026-12-03T00:00:00-06:00"
+    },
+    {
+      "id": "record",
+      "title": "Public facility record and permit history",
+      "url": "https://opcgis.deq.state.ms.us/enSearchOnline/ai_info.aspx?ai=13474",
+      "publisher": "Mississippi Department of Environmental Quality",
+      "role": "background",
+      "verified_at": "2026-12-06T01:49:43.348908+00:00",
+      "verification_url": "https://opcgis.deq.state.ms.us/enSearchOnline/ai_info.aspx?ai=13474",
+      "published_at": null
+    },
+    {
+      "id": "permit",
+      "title": "What the statewide ready-mix concrete permit covers",
+      "url": "https://www.mdeq.ms.gov/permits/environmental-permits-division/applications-forms/generalpermits/rmcgp/",
+      "publisher": "Mississippi Department of Environmental Quality",
+      "role": "background",
+      "verified_at": "2026-12-06T01:49:43.348908+00:00",
+      "verification_url": "https://www.mdeq.ms.gov/permits/environmental-permits-division/applications-forms/generalpermits/rmcgp/",
+      "published_at": null
+    },
+    {
+      "id": "annual",
+      "title": "Annual stormwater plan evaluation checklist (PDF)",
+      "url": "https://www.mdeq.ms.gov/wp-content/uploads/2026/08/Annual-SWPPP-Evaluation-Form-8.rtf.pdf",
+      "publisher": "Mississippi Department of Environmental Quality",
+      "role": "background",
+      "verified_at": "2026-12-06T01:49:43.348908+00:00",
+      "verification_url": "https://www.mdeq.ms.gov/wp-content/uploads/2026/08/Annual-SWPPP-Evaluation-Form-8.rtf.pdf",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "B and B Concrete\u2019s Pontotoc plant has until Jan. 28, 2027, for its next discharge monitoring report and its annual review of the plan for keeping pollutants out of stormwater. The plant\u2019s new state certificate, issued Thursday, Dec. 3, identifies Webster Creek as the receiving stream.",
+      "source_ids": [
+        "cert",
+        "annual"
+      ],
+      "evidence": "Original certificate names the facility and stream, gives the issue date and lists the same deadline on separate lines. The state checklist explains the purpose of the annual review.",
+      "statistics": "December 3, 2026 and January 28, 2027.",
+      "date_context": "Certificate issued December 3, 2026, with next deadlines January 28, 2027 and coverage expiring July 31, 2031.",
+      "locality": "Pontotoc, Pontotoc County, Mississippi",
+      "identities": "B and B Concrete Company Inc., Mississippi Department of Environmental Quality, Webster Creek"
+    },
+    {
+      "id": "f2",
+      "statement": "The Mississippi Department of Environmental Quality renewed the plant\u2019s coverage under its statewide ready-mix concrete permit. It covers equipment that produces air emissions as well as discharges of process wastewater and industrial stormwater. The plant is in the Tombigbee River basin, and the department lists its permit coverage through July 31, 2031.",
+      "source_ids": [
+        "record",
+        "permit",
+        "cert"
+      ],
+      "evidence": "Facility database designates the December action as recoverage and identifies the basin. Statewide program and facility certificate describe the permitted activities.",
+      "statistics": "July 31, 2031.",
+      "date_context": "Certificate issued December 3, 2026, with next deadlines January 28, 2027 and coverage expiring July 31, 2031.",
+      "locality": "Pontotoc, Pontotoc County, Mississippi",
+      "identities": "B and B Concrete Company Inc., Mississippi Department of Environmental Quality, Webster Creek"
+    },
+    {
+      "id": "f3",
+      "statement": "The annual checklist asks the plant to identify materials exposed to rainfall, places where a spill could drain, and measures to keep soil from washing away. It also asks about equipment maintenance, spill cleanup and staff training. The review covers the preceding calendar year. The form directs the operator to send it to the state if requested.",
+      "source_ids": [
+        "annual"
+      ],
+      "evidence": "Evaluation form instructions and checklist cover exposed materials, drainage points, erosion, preventive maintenance, procedures and training.",
+      "statistics": "Annual evaluation covers the prior year.",
+      "date_context": "Certificate issued December 3, 2026, with next deadlines January 28, 2027 and coverage expiring July 31, 2031.",
+      "locality": "Pontotoc, Pontotoc County, Mississippi",
+      "identities": "B and B Concrete Company Inc., Mississippi Department of Environmental Quality, Webster Creek"
+    },
+    {
+      "id": "f4",
+      "statement": "Readers can find this plant in the state\u2019s public permit database under facility number 13474. Its ready-mix coverage number, MSG110080, also appears in records dating back to April 2000. The database links the December certificate under the Pontotoc division\u2019s permit documents.",
+      "source_ids": [
+        "record",
+        "cert"
+      ],
+      "evidence": "The facility table lists AI 13474, dates and coverage identifier. Its current permit-document row links the December 3 certificate.",
+      "statistics": "Facility 13474 and coverage MSG110080, recorded April 11, 2000.",
+      "date_context": "Certificate issued December 3, 2026, with next deadlines January 28, 2027 and coverage expiring July 31, 2031.",
+      "locality": "Pontotoc, Pontotoc County, Mississippi",
+      "identities": "B and B Concrete Company Inc., Mississippi Department of Environmental Quality, Webster Creek"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "B and B Concrete\u2019s Pontotoc plant has until Jan. 28, 2027, for its next discharge monitoring report and its annual review of the plan for keeping pollutants out of stormwater. The plant\u2019s new state certificate, issued Thursday, Dec. 3, identifies Webster Creek as the receiving stream.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Mississippi Department of Environmental Quality renewed the plant\u2019s coverage under its statewide ready-mix concrete permit. It covers equipment that produces air emissions as well as discharges of process wastewater and industrial stormwater. The plant is in the Tombigbee River basin, and the department lists its permit coverage through July 31, 2031.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The annual checklist asks the plant to identify materials exposed to rainfall, places where a spill could drain, and measures to keep soil from washing away. It also asks about equipment maintenance, spill cleanup and staff training. The review covers the preceding calendar year. The form directs the operator to send it to the state if requested.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Readers can find this plant in the state\u2019s public permit database under facility number 13474. Its ready-mix coverage number, MSG110080, also appears in records dating back to April 2000. The database links the December certificate under the Pontotoc division\u2019s permit documents.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-concrete-plant-webster-creek-permit-january-reporting.png",
+    "sha256": "15dc50cd5c4d1b8b792089218e34bd24861d1be79feb7f78542fd92b975b04d0",
+    "alt_text": "Pontotoc plant permit lists Webster Creek, a January 28, 2027 reporting date and July 31, 2031 expiration.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-06T01:49:43.348908+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 5, 2026 supplemental evening shift. Publish after a verified authenticated dry run of this article."
+  }
+}
