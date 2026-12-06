@@ -1,0 +1,168 @@
+{
+  "title": "Kylin Bobo scores four times as Tupelo shuts out Brandon 45\u20130 for the 7A title",
+  "excerpt": "Bobo ran for three touchdowns and caught an 84-yard pass for his fourth. Tupelo\u2019s defense held Brandon to five first downs in Starkville.",
+  "locality": "Tupelo and Starkville, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:mhsaa:class-7a-football-final:2026-12-04:tupelo-brandon"
+  ],
+  "sources": [
+    {
+      "id": "mhsaa",
+      "title": "Class 7A championship scoring plays and individual statistics",
+      "url": "https://www.misshsaa.com/2026/12/04/tupelo-wins-2026-mhsaa-class-7a-football-championship/",
+      "publisher": "Mississippi High School Activities Association",
+      "role": "event",
+      "verified_at": "2026-12-06T19:47:24.981690+00:00",
+      "verification_url": "https://www.misshsaa.com/2026/12/04/tupelo-wins-2026-mhsaa-class-7a-football-championship/",
+      "published_at": null
+    },
+    {
+      "id": "game",
+      "title": "December 4 championship game sheet",
+      "url": "https://www.maxpreps.com/ms/football/game/brandon-vs-tupelo/12-4-2026/?c=caee5259-4b82-461e-8107-d5c72f1f9d12",
+      "publisher": "MaxPreps varsity team records",
+      "role": "background",
+      "verified_at": "2026-12-06T19:47:24.981690+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/football/game/brandon-vs-tupelo/12-4-2026/?c=caee5259-4b82-461e-8107-d5c72f1f9d12",
+      "published_at": null
+    },
+    {
+      "id": "ths",
+      "title": "Tupelo football results",
+      "url": "https://www.maxpreps.com/ms/tupelo/tupelo-golden-wave/football/schedule/",
+      "publisher": "MaxPreps varsity team records",
+      "role": "background",
+      "verified_at": "2026-12-06T19:47:24.981690+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/tupelo/tupelo-golden-wave/football/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "bhs",
+      "title": "Brandon football results",
+      "url": "https://www.maxpreps.com/ms/brandon/brandon-bulldogs/football/schedule/",
+      "publisher": "MaxPreps varsity team records",
+      "role": "background",
+      "verified_at": "2026-12-06T19:47:24.981690+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/brandon/brandon-bulldogs/football/schedule/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Kylin Bobo scored on runs of 23, 40 and 3 yards, then caught an 84-yard touchdown pass from Drew Dean as Tupelo beat Brandon 45\u20130 for the Class 7A football championship Friday in Starkville. Bobo finished with 199 yards from scrimmage on 12 touches.",
+      "source_ids": [
+        "mhsaa",
+        "game",
+        "ths",
+        "bhs"
+      ],
+      "evidence": "Scoring plays agree with the individual table. Eleven rushes for 115 yards and one reception for 84. The dated game sheet and both schedules agree on the final.",
+      "statistics": "Four touchdowns, 45\u20130, 199 yards on 12 touches.",
+      "date_context": "December 4, 2026, state football final at Davis Wade Stadium in Starkville.",
+      "locality": "Tupelo and Starkville, Mississippi",
+      "identities": "Tupelo Golden Wave, Brandon Bulldogs, Kylin Bobo, Tyson Hunter, Drew Dean, Hopson Daughdrill and Kaiden Buchanan"
+    },
+    {
+      "id": "f2",
+      "statement": "Tupelo had already scored once before Bobo found the end zone. Hopson Daughdrill kicked a 28-yard field goal midway through the opening quarter. Bobo\u2019s first two touchdown runs stretched the lead to 17. Tyson Hunter scored from the 3 with 49 seconds left in the half to make it 24\u20130.",
+      "source_ids": [
+        "mhsaa",
+        "game"
+      ],
+      "evidence": "The MHSAA scoring summary gives the distances, times, kick and halftime score. The two game records agree on the period totals.",
+      "statistics": "28 yards, 17 points, 49 seconds, 24\u20130.",
+      "date_context": "December 4, 2026, state football final at Davis Wade Stadium in Starkville.",
+      "locality": "Tupelo and Starkville, Mississippi",
+      "identities": "Tupelo Golden Wave, Brandon Bulldogs, Kylin Bobo, Tyson Hunter, Drew Dean, Hopson Daughdrill and Kaiden Buchanan"
+    },
+    {
+      "id": "f3",
+      "statement": "Bobo scored twice more in the third quarter. His 84-yard catch came on a drive that covered 89 yards in three plays and took 45 seconds. Hunter scored the last touchdown on an 8-yard run early in the fourth. He finished with 105 rushing yards on 10 carries, giving Tupelo two 100-yard rushers in the final.",
+      "source_ids": [
+        "mhsaa"
+      ],
+      "evidence": "MHSAA lists the length and elapsed time of the scoring drive, Hunter\u2019s ten rushes for 105 and Bobo\u2019s eleven for 115.",
+      "statistics": "84 yards, 89 yards, 45 seconds, 105 yards on 10 carries.",
+      "date_context": "December 4, 2026, state football final at Davis Wade Stadium in Starkville.",
+      "locality": "Tupelo and Starkville, Mississippi",
+      "identities": "Tupelo Golden Wave, Brandon Bulldogs, Kylin Bobo, Tyson Hunter, Drew Dean, Hopson Daughdrill and Kaiden Buchanan"
+    },
+    {
+      "id": "f4",
+      "statement": "Brandon managed 107 yards on 48 plays at Davis Wade Stadium. The Bulldogs had just five first downs and punted seven times. Kaiden Buchanan was credited with 11 assisted tackles for Tupelo. The Golden Wave gained 425 yards on two fewer plays than Brandon ran.",
+      "source_ids": [
+        "mhsaa"
+      ],
+      "evidence": "Team-stat table shows five first downs, seven punts, 107 yards on 48 plays against 425 on 46. Defensive sheet lists 11 assists for Buchanan.",
+      "statistics": "107 and 425 yards, 48 and 46 plays, 11 assists.",
+      "date_context": "December 4, 2026, state football final at Davis Wade Stadium in Starkville.",
+      "locality": "Tupelo and Starkville, Mississippi",
+      "identities": "Tupelo Golden Wave, Brandon Bulldogs, Kylin Bobo, Tyson Hunter, Drew Dean, Hopson Daughdrill and Kaiden Buchanan"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Kylin Bobo scored on runs of 23, 40 and 3 yards, then caught an 84-yard touchdown pass from Drew Dean as Tupelo beat Brandon 45\u20130 for the Class 7A football championship Friday in Starkville. Bobo finished with 199 yards from scrimmage on 12 touches.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Tupelo had already scored once before Bobo found the end zone. Hopson Daughdrill kicked a 28-yard field goal midway through the opening quarter. Bobo\u2019s first two touchdown runs stretched the lead to 17. Tyson Hunter scored from the 3 with 49 seconds left in the half to make it 24\u20130.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Bobo scored twice more in the third quarter. His 84-yard catch came on a drive that covered 89 yards in three plays and took 45 seconds. Hunter scored the last touchdown on an 8-yard run early in the fourth. He finished with 105 rushing yards on 10 carries, giving Tupelo two 100-yard rushers in the final.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Brandon managed 107 yards on 48 plays at Davis Wade Stadium. The Bulldogs had just five first downs and punted seven times. Kaiden Buchanan was credited with 11 assisted tackles for Tupelo. The Golden Wave gained 425 yards on two fewer plays than Brandon ran.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/kylin-bobo-four-touchdowns-tupelo-brandon-class-seven-football-final.png",
+    "sha256": "5de7287850ce4c6f1174bb4497e618cf0f7b578cbb3455547a470ab5a723ff2d",
+    "alt_text": "Kylin Bobo had 115 rushing yards and three rushing touchdowns, plus an 84-yard touchdown catch in Tupelo\u2019s 45\u20130 win.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-06T19:47:24.981690+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 6, 2026 supplemental edition after factual review and identical authenticated preflight."
+  }
+}
