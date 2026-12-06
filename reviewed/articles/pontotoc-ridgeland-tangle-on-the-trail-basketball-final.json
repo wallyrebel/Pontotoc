@@ -1,0 +1,193 @@
+{
+  "title": "Pontotoc beats Ridgeland 73\u201366 for eighth straight boys basketball win",
+  "excerpt": "A seven-point victory in the Tangle on the Trail followed Friday\u2019s win at New Albany. The 9\u20131 Warriors host Oxford on Tuesday.",
+  "locality": "Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:boys-basketball:2026-12-05:pontotoc-ridgeland-final"
+  ],
+  "sources": [
+    {
+      "id": "game",
+      "title": "December 5 final at Pontotoc",
+      "url": "https://www.maxpreps.com/ms/basketball/game/pontotoc-vs-ridgeland/12-5-2026/?c=36995251-a0d6-4122-ac82-fad69953b87e",
+      "publisher": "MaxPreps varsity team records",
+      "role": "event",
+      "verified_at": "2026-12-06T19:39:23.148858+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/game/pontotoc-vs-ridgeland/12-5-2026/?c=36995251-a0d6-4122-ac82-fad69953b87e",
+      "published_at": null
+    },
+    {
+      "id": "pont",
+      "title": "Pontotoc varsity boys schedule",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/schedule/",
+      "publisher": "MaxPreps varsity team records",
+      "role": "background",
+      "verified_at": "2026-12-06T19:39:23.148858+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "rid",
+      "title": "Ridgeland varsity boys schedule",
+      "url": "https://www.maxpreps.com/ms/ridgeland/ridgeland-titans/basketball/schedule/",
+      "publisher": "MaxPreps varsity team records",
+      "role": "background",
+      "verified_at": "2026-12-06T19:39:23.148858+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/ridgeland/ridgeland-titans/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "friday",
+      "title": "December 4 result at New Albany",
+      "url": "https://www.maxpreps.com/ms/basketball/game/new-albany-vs-pontotoc/12-4-2026/?c=18e0a93e-9ead-41b0-bf21-551782b6e6cf",
+      "publisher": "MaxPreps varsity team records",
+      "role": "background",
+      "verified_at": "2026-12-06T19:39:23.148858+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/game/new-albany-vs-pontotoc/12-4-2026/?c=18e0a93e-9ead-41b0-bf21-551782b6e6cf",
+      "published_at": null
+    },
+    {
+      "id": "newalb",
+      "title": "New Albany boys schedule",
+      "url": "https://www.maxpreps.com/ms/new-albany/new-albany-bulldogs/basketball/schedule/",
+      "publisher": "MaxPreps varsity team records",
+      "role": "background",
+      "verified_at": "2026-12-06T19:39:23.148858+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/new-albany/new-albany-bulldogs/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "ox",
+      "title": "December 8 Oxford matchup",
+      "url": "https://www.maxpreps.com/ms/basketball/game/oxford-vs-pontotoc/12-8-2026/?c=13d62f77-25dd-4d95-b9cb-ed7128008f8b",
+      "publisher": "MaxPreps varsity team records",
+      "role": "background",
+      "verified_at": "2026-12-06T19:39:23.148858+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/game/oxford-vs-pontotoc/12-8-2026/?c=13d62f77-25dd-4d95-b9cb-ed7128008f8b",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc beat Ridgeland 73\u201366 on Saturday in the final game on the Tangle on the Trail schedule. The win was the eighth in a row for the Warriors, who finished the weekend 9\u20131. Ridgeland fell to 5\u20138.",
+      "source_ids": [
+        "game",
+        "pont",
+        "rid"
+      ],
+      "evidence": "The dated game page and both schedules agree on the final. The home team won its eight games after the November 10 loss.",
+      "statistics": "73\u201366, eight straight, 9\u20131 and 5\u20138.",
+      "date_context": "December 4\u20135 results and December 8, 2026 schedule, Central time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc Warriors, Ridgeland Titans and New Albany Bulldogs varsity boys basketball"
+    },
+    {
+      "id": "f2",
+      "statement": "The Warriors won twice in less than 24 hours. On Friday night, they beat New Albany 87\u201360 on the road. Saturday\u2019s game was back in Pontotoc, where the Titans finished seven points behind. The game sheet records the final without a scoring breakdown by quarter.",
+      "source_ids": [
+        "friday",
+        "newalb",
+        "game",
+        "pont"
+      ],
+      "evidence": "Friday and Saturday evening district schedules and dated final boxscores confirm the turnaround, venue and margins.",
+      "statistics": "87\u201360 and seven points.",
+      "date_context": "December 4\u20135 results and December 8, 2026 schedule, Central time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc Warriors, Ridgeland Titans and New Albany Bulldogs varsity boys basketball"
+    },
+    {
+      "id": "f3",
+      "statement": "It was the third win in five days for Pontotoc. The Warriors started the week at home against Houston, traveled to New Albany, then returned home for the Saturday tournament. In those three games they scored 225 points. The seven-point game with Ridgeland was the closest of the three.",
+      "source_ids": [
+        "pont",
+        "game"
+      ],
+      "evidence": "The December 1, 4 and 5 game log gives scores of 65, 87 and 73 and winning margins of 13, 27 and seven.",
+      "statistics": "Three wins, 225 points.",
+      "date_context": "December 4\u20135 results and December 8, 2026 schedule, Central time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc Warriors, Ridgeland Titans and New Albany Bulldogs varsity boys basketball"
+    },
+    {
+      "id": "f4",
+      "statement": "Oxford visits Tuesday, December 8. The school\u2019s varsity boys schedule lists tipoff at 7:15 p.m. at Pontotoc. The Warriors then go to Muscle Shoals on Friday, while Ridgeland\u2019s next game is at Germantown on Tuesday.",
+      "source_ids": [
+        "ox",
+        "pont",
+        "rid"
+      ],
+      "evidence": "The respective varsity schedules list opponents and starts.",
+      "statistics": "December 8 at 7:15 p.m.; December 11 road game.",
+      "date_context": "December 4\u20135 results and December 8, 2026 schedule, Central time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc Warriors, Ridgeland Titans and New Albany Bulldogs varsity boys basketball"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc beat Ridgeland 73\u201366 on Saturday in the final game on the Tangle on the Trail schedule. The win was the eighth in a row for the Warriors, who finished the weekend 9\u20131. Ridgeland fell to 5\u20138.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Warriors won twice in less than 24 hours. On Friday night, they beat New Albany 87\u201360 on the road. Saturday\u2019s game was back in Pontotoc, where the Titans finished seven points behind. The game sheet records the final without a scoring breakdown by quarter.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "It was the third win in five days for Pontotoc. The Warriors started the week at home against Houston, traveled to New Albany, then returned home for the Saturday tournament. In those three games they scored 225 points. The seven-point game with Ridgeland was the closest of the three.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Oxford visits Tuesday, December 8. The school\u2019s varsity boys schedule lists tipoff at 7:15 p.m. at Pontotoc. The Warriors then go to Muscle Shoals on Friday, while Ridgeland\u2019s next game is at Germantown on Tuesday.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-ridgeland-tangle-on-the-trail-basketball-final.png",
+    "sha256": "85c10500979a323922f0f4943b9f8c2c4e20740e21acc612d68e4c6708c41b14",
+    "alt_text": "Pontotoc beat Ridgeland 73\u201366 in boys basketball on December 5.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-06T19:39:23.148858+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 6, 2026 supplemental edition after factual review and identical authenticated preflight."
+  }
+}
