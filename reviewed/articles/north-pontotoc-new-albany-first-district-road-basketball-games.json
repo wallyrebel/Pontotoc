@@ -1,0 +1,205 @@
+{
+  "title": "North Pontotoc boys seek a 2\u20130 district start Tuesday at New Albany",
+  "excerpt": "The girls open the doubleheader at 6 p.m. The Vikings then face a New Albany boys team that won its first six games before falling to Pontotoc.",
+  "locality": "Ecru and New Albany, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:new-albany:2026-12-08:north-pontotoc-girls-district-basketball-preview",
+    "ms:new-albany:2026-12-08:north-pontotoc-boys-district-basketball-preview"
+  ],
+  "sources": [
+    {
+      "id": "boys",
+      "title": "Tuesday boys district game",
+      "url": "https://www.maxpreps.com/ms/basketball/game/new-albany-vs-north-pontotoc-ecru/12-8-2026/?c=ce23ba56-3e1c-4a1c-9948-6558a6dd0052",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-06T15:05:46.056215+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/game/new-albany-vs-north-pontotoc-ecru/12-8-2026/?c=ce23ba56-3e1c-4a1c-9948-6558a6dd0052",
+      "published_at": null
+    },
+    {
+      "id": "girls",
+      "title": "Tuesday girls district game",
+      "url": "https://www.maxpreps.com/ms/basketball/girls/game/new-albany-vs-north-pontotoc-ecru/12-8-2026/?c=0190b08c-6836-4a37-8bd3-adcba9effe7c",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-06T15:05:46.056215+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/girls/game/new-albany-vs-north-pontotoc-ecru/12-8-2026/?c=0190b08c-6836-4a37-8bd3-adcba9effe7c",
+      "published_at": null
+    },
+    {
+      "id": "seat",
+      "title": "New Albany tickets for the December 8 games",
+      "url": "https://gofan.co/event/7008091",
+      "publisher": "GoFan",
+      "role": "event",
+      "verified_at": "2026-12-06T15:05:46.056215+00:00",
+      "verification_url": "https://gofan.co/event/7008091",
+      "published_at": null
+    },
+    {
+      "id": "nb",
+      "title": "North Pontotoc boys results",
+      "url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-06T15:05:46.056215+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "ng",
+      "title": "North Pontotoc girls results",
+      "url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-06T15:05:46.056215+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "ab",
+      "title": "New Albany boys results",
+      "url": "https://www.maxpreps.com/ms/new-albany/new-albany-bulldogs/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-06T15:05:46.056215+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/new-albany/new-albany-bulldogs/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "ag",
+      "title": "New Albany girls results",
+      "url": "https://www.maxpreps.com/ms/new-albany/new-albany-bulldogs/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-06T15:05:46.056215+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/new-albany/new-albany-bulldogs/basketball/girls/schedule/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "North Pontotoc\u2019s boys can start district play with two wins in a row Tuesday, Dec. 8, at New Albany. The Vikings beat Tishomingo County 68\u201334 in their opener at home. The girls play the first game in New Albany at 6 p.m., and the boys tip off at 7:30.",
+      "source_ids": [
+        "boys",
+        "girls",
+        "nb"
+      ],
+      "evidence": "The Tuesday individual matchup listings give the times. The first starred district game on the boys schedule is the December 4 win.",
+      "statistics": "2\u20130 if victorious, 68\u201334, 6 and 7:30 p.m.",
+      "date_context": "December 8, 2026 varsity district games. Records through December 5. Times Central.",
+      "locality": "Ecru and New Albany, Mississippi",
+      "identities": "North Pontotoc Vikings and New Albany Bulldogs varsity basketball teams"
+    },
+    {
+      "id": "f2",
+      "statement": "The Vikings went into the Tishomingo County game off three losses by a combined nine points. Biggersville beat them by two, Saltillo by five and Hamilton by two. Friday\u2019s win brought North Pontotoc to 7\u20134. New Albany won its first six, scoring at least 60 points in each, before Pontotoc beat the Bulldogs 87\u201360 on Friday.",
+      "source_ids": [
+        "nb",
+        "ab",
+        "boys"
+      ],
+      "evidence": "Computed North Pontotoc margins from 56\u201354, 62\u201357 and 60\u201358. Host schedule gives all six winning scores and the Friday loss.",
+      "statistics": "Margins 2, 5, 2 total 9. Records 7\u20134 and 6\u20131.",
+      "date_context": "December 8, 2026 varsity district games. Records through December 5. Times Central.",
+      "locality": "Ecru and New Albany, Mississippi",
+      "identities": "North Pontotoc Vikings and New Albany Bulldogs varsity basketball teams"
+    },
+    {
+      "id": "f3",
+      "statement": "In the opener, the North Pontotoc girls are looking for their first district win. The Lady Vikings beat Alcorn Central, Water Valley, Biggersville and Hamilton in succession before Tishomingo County held them to a season-low 22 points Friday. New Albany\u2019s girls are 5\u20133 after losses to Ingomar and Pontotoc.",
+      "source_ids": [
+        "ng",
+        "ag",
+        "girls"
+      ],
+      "evidence": "Four successive wins and all eleven final scores in North Pontotoc schedule, with 22 the lowest. New Albany schedule shows the last two results.",
+      "statistics": "Four wins, 22 points, 5\u20133.",
+      "date_context": "December 8, 2026 varsity district games. Records through December 5. Times Central.",
+      "locality": "Ecru and New Albany, Mississippi",
+      "identities": "North Pontotoc Vikings and New Albany Bulldogs varsity basketball teams"
+    },
+    {
+      "id": "f4",
+      "statement": "Fans can buy tickets through New Albany\u2019s GoFan listing for Tuesday. Both North Pontotoc teams travel to Corinth on Friday, Dec. 11. New Albany makes the return trip to Ecru on Jan. 12.",
+      "source_ids": [
+        "seat",
+        "nb",
+        "ng",
+        "ab",
+        "ag"
+      ],
+      "evidence": "Game ticket page identifies opponents and date. Both sets of schedules list the December 11 trip or the January 12 return meeting.",
+      "statistics": "December 11 and January 12.",
+      "date_context": "December 8, 2026 varsity district games. Records through December 5. Times Central.",
+      "locality": "Ecru and New Albany, Mississippi",
+      "identities": "North Pontotoc Vikings and New Albany Bulldogs varsity basketball teams"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "North Pontotoc\u2019s boys can start district play with two wins in a row Tuesday, Dec. 8, at New Albany. The Vikings beat Tishomingo County 68\u201334 in their opener at home. The girls play the first game in New Albany at 6 p.m., and the boys tip off at 7:30.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Vikings went into the Tishomingo County game off three losses by a combined nine points. Biggersville beat them by two, Saltillo by five and Hamilton by two. Friday\u2019s win brought North Pontotoc to 7\u20134. New Albany won its first six, scoring at least 60 points in each, before Pontotoc beat the Bulldogs 87\u201360 on Friday.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "In the opener, the North Pontotoc girls are looking for their first district win. The Lady Vikings beat Alcorn Central, Water Valley, Biggersville and Hamilton in succession before Tishomingo County held them to a season-low 22 points Friday. New Albany\u2019s girls are 5\u20133 after losses to Ingomar and Pontotoc.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Fans can buy tickets through New Albany\u2019s GoFan listing for Tuesday. Both North Pontotoc teams travel to Corinth on Friday, Dec. 11. New Albany makes the return trip to Ecru on Jan. 12.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/north-pontotoc-new-albany-first-district-road-basketball-games.png",
+    "sha256": "57adca36b711df14464a55c221345643009e7beee1394ff610617e77f168ede0",
+    "alt_text": "North Pontotoc plays at New Albany Tuesday. Girls at 6 p.m. and boys at 7:30. The return date in Ecru is January 12.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-06T15:05:46.056215+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 6 authorized morning Pontotoc News editorial shift. Publish after the authenticated preflight."
+  }
+}
