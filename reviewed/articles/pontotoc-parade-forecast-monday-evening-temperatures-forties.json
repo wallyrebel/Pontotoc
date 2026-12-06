@@ -1,0 +1,157 @@
+{
+  "title": "Pontotoc\u2019s parade forecast falls from 49 degrees at 6 p.m. Monday to 45 by 7",
+  "excerpt": "Sunday\u2019s stormy weather gives way to a cooler Monday. The parade starts at 6:30 p.m., between the two hourly readings in the Weather Service forecast.",
+  "locality": "Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:2026-12-06:forecast-for-december-7-evening-parade"
+  ],
+  "sources": [
+    {
+      "id": "zone",
+      "title": "Sunday morning forecast for Pontotoc County",
+      "url": "https://api.weather.gov/products/2266e674-7740-467e-8c58-31edd3cee2bf",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-06T15:02:09.354406+00:00",
+      "verification_url": "https://api.weather.gov/products/2266e674-7740-467e-8c58-31edd3cee2bf",
+      "published_at": "2026-12-06T12:06:00+00:00"
+    },
+    {
+      "id": "hour",
+      "title": "Hourly forecast for the Pontotoc parade area",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-06T15:02:09.354406+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "published_at": null
+    },
+    {
+      "id": "calendar",
+      "title": "Chamber\u2019s December 7 parade time and Main Street route",
+      "url": "https://www.facebook.com/1162843435852264/posts/1805276868275581",
+      "publisher": "Pontotoc Chamber",
+      "role": "background",
+      "verified_at": "2026-12-06T15:02:09.354406+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7lo1260by.rss",
+      "published_at": "2026-12-04T15:37:33+00:00"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Spectators heading downtown for Pontotoc\u2019s 6:30 p.m. Christmas parade Monday can expect temperatures in the 40s. The National Weather Service\u2019s Sunday morning forecast for Pontotoc puts the temperature at 49 degrees at 6 p.m. and 45 at 7 p.m., with a north wind around 5 mph both hours.",
+      "source_ids": [
+        "zone",
+        "hour",
+        "calendar"
+      ],
+      "evidence": "December 7 local hourly forecast bracketing the Chamber\u2019s 6:30 p.m. start.",
+      "statistics": "49\u00b0F at 6, 45\u00b0F at 7, 5 mph.",
+      "date_context": "Sunday morning December 6 forecast for Monday evening December 7. All times Central.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service Memphis and Pontotoc Chamber"
+    },
+    {
+      "id": "f2",
+      "statement": "People arriving early may notice the change before the parade passes. The hourly forecast puts Pontotoc at 53 degrees at 4 p.m. Monday and 51 at 5 p.m. By 8 p.m., it calls for 43 degrees. The Weather Service listed a zero percent chance of precipitation for each of those hours in its Sunday morning forecast.",
+      "source_ids": [
+        "hour"
+      ],
+      "evidence": "Read the December 7 point forecast at 16:00 through 20:00 Central, including precipitation probabilities.",
+      "statistics": "53\u00b0F, 51\u00b0F, 43\u00b0F, 0%.",
+      "date_context": "Sunday morning December 6 forecast for Monday evening December 7. All times Central.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service Memphis and Pontotoc Chamber"
+    },
+    {
+      "id": "f3",
+      "statement": "The shift starts well before the parade. Sunday\u2019s county forecast called for a high in the mid-70s, with showers, possible thunderstorms and gusts up to 30 mph. Behind that weather, forecasters expect a low in the mid-40s Sunday night and a mostly cloudy Monday with a high in the mid-50s.",
+      "source_ids": [
+        "zone"
+      ],
+      "evidence": "MSZ015 December 6 bulletin, Today, Tonight, Monday.",
+      "statistics": "Mid-70s, 30 mph, mid-40s, mid-50s.",
+      "date_context": "Sunday morning December 6 forecast for Monday evening December 7. All times Central.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service Memphis and Pontotoc Chamber"
+    },
+    {
+      "id": "f4",
+      "statement": "The coldest part of Monday night comes after parade time. The county forecast calls for skies to clear and temperatures to bottom out in the lower 30s overnight. Families can check the updated hourly forecast before leaving for downtown.",
+      "source_ids": [
+        "zone",
+        "hour"
+      ],
+      "evidence": "County Monday night interval shows clearing and lower 30s; the point forecast still shows 40s during the parade.",
+      "statistics": "Lower 30s.",
+      "date_context": "Sunday morning December 6 forecast for Monday evening December 7. All times Central.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service Memphis and Pontotoc Chamber"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Spectators heading downtown for Pontotoc\u2019s 6:30 p.m. Christmas parade Monday can expect temperatures in the 40s. The National Weather Service\u2019s Sunday morning forecast for Pontotoc puts the temperature at 49 degrees at 6 p.m. and 45 at 7 p.m., with a north wind around 5 mph both hours.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "People arriving early may notice the change before the parade passes. The hourly forecast puts Pontotoc at 53 degrees at 4 p.m. Monday and 51 at 5 p.m. By 8 p.m., it calls for 43 degrees. The Weather Service listed a zero percent chance of precipitation for each of those hours in its Sunday morning forecast.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The shift starts well before the parade. Sunday\u2019s county forecast called for a high in the mid-70s, with showers, possible thunderstorms and gusts up to 30 mph. Behind that weather, forecasters expect a low in the mid-40s Sunday night and a mostly cloudy Monday with a high in the mid-50s.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The coldest part of Monday night comes after parade time. The county forecast calls for skies to clear and temperatures to bottom out in the lower 30s overnight. Families can check the updated hourly forecast before leaving for downtown.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-parade-forecast-monday-evening-temperatures-forties.png",
+    "sha256": "a7f430e7276a2a85dc30d6272dd170ce2a1cff3654127fa4b4adc64538beb243",
+    "alt_text": "Monday parade forecast in Pontotoc: 51 degrees at 5 p.m., 49 at 6 and 45 at 7.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-06T15:02:09.354406+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 6 authorized morning Pontotoc News editorial shift. Publish after the authenticated preflight."
+  }
+}
