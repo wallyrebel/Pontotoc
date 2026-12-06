@@ -1,0 +1,158 @@
+{
+  "title": "Ole Miss draws USC in Las Vegas Bowl, sets Friday deadline for priority tickets",
+  "excerpt": "The Rebels and Trojans meet for the first time on New Year\u2019s Eve. Kickoff is at 2:45 p.m. Mississippi time on ESPN.",
+  "locality": "Oxford, Mississippi, and Las Vegas, Nevada",
+  "schema_version": 1,
+  "event_keys": [
+    "us:ncaa:2026-12-06:ole-miss-usc-las-vegas-bowl-selection"
+  ],
+  "sources": [
+    {
+      "id": "ole",
+      "title": "Ole Miss invitation, ticket requests and allotment rules",
+      "url": "https://olemisssports.com/news/2026/12/6/no-21-football-accepts-invite-to-face-no-12-usc-in-las-vegas-bowl",
+      "publisher": "Ole Miss Athletics",
+      "role": "event",
+      "verified_at": "2026-12-06T22:09:03.412871+00:00",
+      "verification_url": "https://olemisssports.com/news/2026/12/6/no-21-football-accepts-invite-to-face-no-12-usc-in-las-vegas-bowl",
+      "published_at": null
+    },
+    {
+      "id": "usc",
+      "title": "USC announcement and matchup history",
+      "url": "https://usctrojans.com/news/2026/12/6/no-12-usc-football-to-face-no-21-ole-miss-in-las-vegas-bowl",
+      "publisher": "USC Athletics",
+      "role": "event",
+      "verified_at": "2026-12-06T22:09:03.412871+00:00",
+      "verification_url": "https://usctrojans.com/news/2026/12/6/no-12-usc-football-to-face-no-21-ole-miss-in-las-vegas-bowl",
+      "published_at": null
+    },
+    {
+      "id": "venue",
+      "title": "Bowl organizer\u2019s New Year\u2019s Eve kickoff announcement",
+      "url": "https://lvbowl.com/las-vegas-bowl-back-on-new-years-eve-in-2026/",
+      "publisher": "Las Vegas Bowl",
+      "role": "background",
+      "verified_at": "2026-12-06T22:09:03.412871+00:00",
+      "verification_url": "https://lvbowl.com/las-vegas-bowl-back-on-new-years-eve-in-2026/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Ole Miss will play Southern California on New Year\u2019s Eve in the first football meeting between the two schools. The Rebels accepted a Las Vegas Bowl invitation Sunday. Fans in Mississippi can watch on ESPN at 2:45 p.m. Thursday, December 31. At Allegiant Stadium in Las Vegas, kickoff is at 12:45 p.m. local time.",
+      "source_ids": [
+        "ole",
+        "usc",
+        "venue"
+      ],
+      "evidence": "Both athletics departments name opponent, venue and date; Central and Pacific starts agree with the bowl organizer.",
+      "statistics": "December 31, 2:45 p.m. Central and 12:45 p.m. Pacific.",
+      "date_context": "Selection Sunday, December 6; ticket deadline December 11; game December 31, 2026. Times identified by zone.",
+      "locality": "Oxford, Mississippi, and Las Vegas, Nevada",
+      "identities": "Ole Miss Rebels, USC Trojans and Las Vegas Bowl"
+    },
+    {
+      "id": "f2",
+      "statement": "For fans seeking seats through Ole Miss, the priority request deadline is 5 p.m. Central on Friday, December 11. The athletics department says it will assign the best available seats in its allotment according to Blue priority points and giving levels. If requests exceed the allotment, giving level will determine which orders are reduced. Students have a separate ticket link in the school\u2019s announcement.",
+      "source_ids": [
+        "ole"
+      ],
+      "evidence": "Ole Miss ticket instructions describe the deadline, order reductions, best seats and separate student link.",
+      "statistics": "December 11 at 5 p.m. Central.",
+      "date_context": "Selection Sunday, December 6; ticket deadline December 11; game December 31, 2026. Times identified by zone.",
+      "locality": "Oxford, Mississippi, and Las Vegas, Nevada",
+      "identities": "Ole Miss Rebels, USC Trojans and Las Vegas Bowl"
+    },
+    {
+      "id": "f3",
+      "statement": "The Rebels come in at 8\u20134 and the Trojans at 9\u20133. It will be the first appearance in the Las Vegas Bowl for Ole Miss. USC quarterback Jayden Maiava has already won it. He threw four touchdown passes in the 2024 bowl, when the Trojans came back from 17 points down to beat Texas A&M 35\u201331.",
+      "source_ids": [
+        "ole",
+        "usc"
+      ],
+      "evidence": "Ole Miss identifies its bowl debut. USC lists both records and documents Maiava\u2019s four touchdowns, the comeback and the final.",
+      "statistics": "8\u20134, 9\u20133, four touchdown passes, 17 points and 35\u201331.",
+      "date_context": "Selection Sunday, December 6; ticket deadline December 11; game December 31, 2026. Times identified by zone.",
+      "locality": "Oxford, Mississippi, and Las Vegas, Nevada",
+      "identities": "Ole Miss Rebels, USC Trojans and Las Vegas Bowl"
+    },
+    {
+      "id": "f4",
+      "statement": "Both quarterbacks have thrown at least 25 touchdown passes this season. Maiava had 25 for USC. Trinidad Chambliss threw 26 for Ole Miss and ran for eight more. The Rebels averaged 35.1 points per game.",
+      "source_ids": [
+        "ole",
+        "usc"
+      ],
+      "evidence": "The two team releases give each quarterback\u2019s passing touchdowns. Ole Miss lists Chambliss\u2019s eight rushing scores and USC\u2019s opponent section lists the Rebels\u2019 scoring average.",
+      "statistics": "25 and 26 touchdown passes, eight rushing touchdowns and 35.1 points per game.",
+      "date_context": "Selection Sunday, December 6; ticket deadline December 11; game December 31, 2026. Times identified by zone.",
+      "locality": "Oxford, Mississippi, and Las Vegas, Nevada",
+      "identities": "Ole Miss Rebels, USC Trojans and Las Vegas Bowl"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Ole Miss will play Southern California on New Year\u2019s Eve in the first football meeting between the two schools. The Rebels accepted a Las Vegas Bowl invitation Sunday. Fans in Mississippi can watch on ESPN at 2:45 p.m. Thursday, December 31. At Allegiant Stadium in Las Vegas, kickoff is at 12:45 p.m. local time.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "For fans seeking seats through Ole Miss, the priority request deadline is 5 p.m. Central on Friday, December 11. The athletics department says it will assign the best available seats in its allotment according to Blue priority points and giving levels. If requests exceed the allotment, giving level will determine which orders are reduced. Students have a separate ticket link in the school\u2019s announcement.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The Rebels come in at 8\u20134 and the Trojans at 9\u20133. It will be the first appearance in the Las Vegas Bowl for Ole Miss. USC quarterback Jayden Maiava has already won it. He threw four touchdown passes in the 2024 bowl, when the Trojans came back from 17 points down to beat Texas A&M 35\u201331.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Both quarterbacks have thrown at least 25 touchdown passes this season. Maiava had 25 for USC. Trinidad Chambliss threw 26 for Ole Miss and ran for eight more. The Rebels averaged 35.1 points per game.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ole-miss-usc-las-vegas-bowl-kickoff-ticket-request-deadline.png",
+    "sha256": "9faa380cfdbdea6a02b5ff7071efc061ec5f37f244cb0b05f170f466551be4a5",
+    "alt_text": "Ole Miss and USC play December 31 on ESPN at 2:45 p.m. Central, 12:45 p.m. in Las Vegas.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-06T22:09:03.412871+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 6 scheduled Pontotoc News afternoon edition. Submit the reviewed article after its read-only authenticated preflight."
+  }
+}
