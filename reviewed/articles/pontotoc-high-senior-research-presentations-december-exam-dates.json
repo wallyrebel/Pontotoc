@@ -1,0 +1,214 @@
+{
+  "title": "Pontotoc High asks adults to hear seniors present their research for their final exam",
+  "excerpt": "The school\u2019s invitation gives two times on December 14. This week, the city district has English II on Monday and Tuesday, algebra on Wednesday and biology on Thursday.",
+  "locality": "Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc-city-schools:2026-12-14:senior-english-research-presentations",
+    "ms:pontotoc-city-schools:2026-12-07:december-assessment-dates"
+  ],
+  "sources": [
+    {
+      "id": "am",
+      "title": "First senior presentation session and invitation",
+      "url": "https://www.pontotoc.school/apps/events/2026/12/14/64401157/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-12-06T19:51:32.175395+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/14/64401157/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "late",
+      "title": "Second senior presentation session and invitation",
+      "url": "https://www.pontotoc.school/apps/events/2026/12/14/64401158/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-12-06T19:51:32.175395+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/14/64401158/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "one",
+      "title": "English II, part one",
+      "url": "https://www.pontotoc.school/apps/events/2026/12/7/63589703/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-12-06T19:51:32.175395+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/7/63589703/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "two",
+      "title": "English II, part two",
+      "url": "https://www.pontotoc.school/apps/events/2026/12/8/63589705/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-12-06T19:51:32.175395+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/8/63589705/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "math",
+      "title": "Algebra end-of-course date",
+      "url": "https://www.pontotoc.school/apps/events/2026/12/9/63589712/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-12-06T19:51:32.175395+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/9/63589712/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "bio",
+      "title": "Biology I date",
+      "url": "https://www.pontotoc.school/apps/events/2026/12/10/63589723/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-12-06T19:51:32.175395+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/10/63589723/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "exams",
+      "title": "Junior high and high school exams",
+      "url": "https://www.pontotoc.school/apps/events/2026/12/14/51058406/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-12-06T19:51:32.175395+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/14/51058406/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "benchmark",
+      "title": "Second benchmark, grades 3\u201312",
+      "url": "https://www.pontotoc.school/apps/events/2026/12/14/51058407/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-12-06T19:51:32.175395+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/14/51058407/?id=0",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc High School seniors have spent three weeks turning a topic of their choice into a research paper. On Monday, December 14, presenting it to an audience will count as their English final exam. Their teachers are inviting adults to hear the students explain their work at 8:20 a.m. or 10:30 a.m.",
+      "source_ids": [
+        "am",
+        "late"
+      ],
+      "evidence": "Both invitations give the same times in the note to guests. They describe three weeks of work and identify the presentations as the final exam.",
+      "statistics": "Three weeks, December 14, 8:20 and 10:30 a.m.",
+      "date_context": "December 7\u201318, 2026, local time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc High School senior English students and Pontotoc City School District"
+    },
+    {
+      "id": "f2",
+      "statement": "Students in the senior English courses found scholarly articles written by experts on their chosen topics, wrote formal papers and made display boards. Teachers said an invitation to a planned family night drew responses from only two parents among more than 60 students. They are asking adults to give the students a chance to share what they learned.",
+      "source_ids": [
+        "am",
+        "late"
+      ],
+      "evidence": "The two session notices share the teachers\u2019 description of the assignment and response count. This is the number of replies to the earlier invitation.",
+      "statistics": "Two responses, more than 60 students.",
+      "date_context": "December 7\u201318, 2026, local time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc High School senior English students and Pontotoc City School District"
+    },
+    {
+      "id": "f3",
+      "statement": "For visitors checking the calendar, the two event listings show hourlong blocks beginning at 8:15 and 10:15 a.m. and name the PHS Commons. The teachers\u2019 note within both listings directs visitors to the high school cafeteria and gives the later arrival times of 8:20 and 10:30.",
+      "source_ids": [
+        "am",
+        "late"
+      ],
+      "evidence": "Read both the structured When and Where fields and the actual invitation. The room labels differ. The text does not establish that they are separate rooms.",
+      "statistics": "8:15 and 10:15 calendar starts, 8:20 and 10:30 invited times.",
+      "date_context": "December 7\u201318, 2026, local time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc High School senior English students and Pontotoc City School District"
+    },
+    {
+      "id": "f4",
+      "statement": "Other students have a different testing schedule. The city district lists English II in two parts on December 7 and 8, the algebra end-of-course test on December 9 and Biology I on December 10. Junior high and high school exams run December 14\u201318. The same five days are set aside for the second benchmark assessment for grades 3 through 12.",
+      "source_ids": [
+        "one",
+        "two",
+        "math",
+        "bio",
+        "exams",
+        "benchmark"
+      ],
+      "evidence": "Separate dated school entries place the four subject dates Monday to Thursday, with junior high and high school exams and district benchmark assessments the following week.",
+      "statistics": "December 7\u201310 and 14\u201318, grades 3\u201312.",
+      "date_context": "December 7\u201318, 2026, local time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc High School senior English students and Pontotoc City School District"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc High School seniors have spent three weeks turning a topic of their choice into a research paper. On Monday, December 14, presenting it to an audience will count as their English final exam. Their teachers are inviting adults to hear the students explain their work at 8:20 a.m. or 10:30 a.m.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Students in the senior English courses found scholarly articles written by experts on their chosen topics, wrote formal papers and made display boards. Teachers said an invitation to a planned family night drew responses from only two parents among more than 60 students. They are asking adults to give the students a chance to share what they learned.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For visitors checking the calendar, the two event listings show hourlong blocks beginning at 8:15 and 10:15 a.m. and name the PHS Commons. The teachers\u2019 note within both listings directs visitors to the high school cafeteria and gives the later arrival times of 8:20 and 10:30.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Other students have a different testing schedule. The city district lists English II in two parts on December 7 and 8, the algebra end-of-course test on December 9 and Biology I on December 10. Junior high and high school exams run December 14\u201318. The same five days are set aside for the second benchmark assessment for grades 3 through 12.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-high-senior-research-presentations-december-exam-dates.png",
+    "sha256": "039948f7e8ba48e5264eca80fab60ea30f2402183daa83c3d2b67d65d43b381a",
+    "alt_text": "Pontotoc High School invites adults to hear senior research presentations at 8:20 a.m. or 10:30 a.m. Monday, December 14.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-06T19:51:32.175395+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 6, 2026 supplemental edition after factual review and identical authenticated preflight."
+  }
+}
