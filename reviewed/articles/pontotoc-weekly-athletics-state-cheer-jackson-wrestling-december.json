@@ -1,0 +1,148 @@
+{
+  "title": "Pontotoc sets 8:30 p.m. state cheer time in Jackson, lists two wrestling trips",
+  "excerpt": "The Warriors\u2019 new weekly schedule includes Tuesday wrestling at Tupelo, Friday powerlifting in Pontotoc and three Saturday events in three places.",
+  "locality": "Pontotoc, Mississippi, with school trips to Tupelo, Oxford and Jackson",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:athletics:2026-12-06:december-7-12-weekly-schedule"
+  ],
+  "sources": [
+    {
+      "id": "school",
+      "title": "Pontotoc Athletics weekly schedule, December 7\u201312",
+      "url": "https://www.facebook.com/1409956404473934/posts/1721435059992732",
+      "publisher": "Pontotoc Athletics",
+      "role": "event",
+      "verified_at": "2026-12-06T19:39:23.148858+00:00",
+      "verification_url": "https://www.facebook.com/1409956404473934/posts/1721435059992732",
+      "published_at": "2026-12-06T11:01:02-06:00"
+    },
+    {
+      "id": "boys",
+      "title": "Pontotoc varsity boys basketball schedule",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/schedule/",
+      "publisher": "MaxPreps varsity team records",
+      "role": "background",
+      "verified_at": "2026-12-06T19:39:23.148858+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/schedule/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc High School lists an 8:30 p.m. start for its state cheer championship appearance in Jackson on Saturday, December 12. It is the last of three Saturday events on the weekly schedule Pontotoc Athletics released Sunday. Wrestling opens the day at Oxford at 8 a.m., followed by soccer at Itawamba at 10 a.m.",
+      "source_ids": [
+        "school"
+      ],
+      "evidence": "Visually verified all three events, locations and clock times in the Saturday row of the school\u2019s original weekly graphic.",
+      "statistics": "December 12 at 8 a.m., 10 a.m. and 8:30 p.m.",
+      "date_context": "Published December 6 for December 7\u201312, 2026. All start times Central.",
+      "locality": "Pontotoc, Mississippi, with school trips to Tupelo, Oxford and Jackson",
+      "identities": "Pontotoc High School athletics, cheer, wrestling, soccer and powerlifting"
+    },
+    {
+      "id": "f2",
+      "statement": "The Warriors also have a wrestling trip to Tupelo on Tuesday, December 8, at 4 p.m. That afternoon starts with bowling against Nettleton at 3:30. Soccer kicks off at Columbus at 5, and the home basketball doubleheader with Oxford starts at 6. The separate varsity boys schedule lists the Oxford boys game at 7:15.",
+      "source_ids": [
+        "school",
+        "boys"
+      ],
+      "evidence": "The Tuesday flyer row gives first event times; the separate boys schedule gives the later varsity tipoff.",
+      "statistics": "3:30, 4, 5, 6 and 7:15 p.m.",
+      "date_context": "Published December 6 for December 7\u201312, 2026. All start times Central.",
+      "locality": "Pontotoc, Mississippi, with school trips to Tupelo, Oxford and Jackson",
+      "identities": "Pontotoc High School athletics, cheer, wrestling, soccer and powerlifting"
+    },
+    {
+      "id": "f3",
+      "statement": "Soccer is the only Monday event on the school\u2019s list, with a 5 p.m. start at Corinth. The Warriors play again at West Point on Thursday at 5 p.m. That same evening, junior high basketball travels to North for a 5 p.m. start.",
+      "source_ids": [
+        "school"
+      ],
+      "evidence": "Monday and Thursday rows distinguish soccer from junior high basketball.",
+      "statistics": "December 7 and 10, 5 p.m.",
+      "date_context": "Published December 6 for December 7\u201312, 2026. All start times Central.",
+      "locality": "Pontotoc, Mississippi, with school trips to Tupelo, Oxford and Jackson",
+      "identities": "Pontotoc High School athletics, cheer, wrestling, soccer and powerlifting"
+    },
+    {
+      "id": "f4",
+      "statement": "At home on Friday, powerlifting begins at 10 a.m. at the Pontotoc Agri Center. Basketball travels to Muscle Shoals that evening, where the first game starts at 6 p.m. The varsity boys game is scheduled for 7:30.",
+      "source_ids": [
+        "school",
+        "boys"
+      ],
+      "evidence": "The school flyer supplies the Friday venue and doubleheader start, with the separate boys schedule giving the later time.",
+      "statistics": "Friday, December 11, 10 a.m., 6 p.m. and 7:30 p.m.",
+      "date_context": "Published December 6 for December 7\u201312, 2026. All start times Central.",
+      "locality": "Pontotoc, Mississippi, with school trips to Tupelo, Oxford and Jackson",
+      "identities": "Pontotoc High School athletics, cheer, wrestling, soccer and powerlifting"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc High School lists an 8:30 p.m. start for its state cheer championship appearance in Jackson on Saturday, December 12. It is the last of three Saturday events on the weekly schedule Pontotoc Athletics released Sunday. Wrestling opens the day at Oxford at 8 a.m., followed by soccer at Itawamba at 10 a.m.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Warriors also have a wrestling trip to Tupelo on Tuesday, December 8, at 4 p.m. That afternoon starts with bowling against Nettleton at 3:30. Soccer kicks off at Columbus at 5, and the home basketball doubleheader with Oxford starts at 6. The separate varsity boys schedule lists the Oxford boys game at 7:15.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Soccer is the only Monday event on the school\u2019s list, with a 5 p.m. start at Corinth. The Warriors play again at West Point on Thursday at 5 p.m. That same evening, junior high basketball travels to North for a 5 p.m. start.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "At home on Friday, powerlifting begins at 10 a.m. at the Pontotoc Agri Center. Basketball travels to Muscle Shoals that evening, where the first game starts at 6 p.m. The varsity boys game is scheduled for 7:30.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-weekly-athletics-state-cheer-jackson-wrestling-december.png",
+    "sha256": "50486957af18f44851c27a11e6445075ba6877bc27dd6ef88051144498e760ac",
+    "alt_text": "Pontotoc lists wrestling at Oxford at 8 a.m., soccer at Itawamba at 10 a.m. and state cheer in Jackson at 8:30 p.m. December 12.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-06T19:39:23.148858+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 6, 2026 supplemental edition after factual review and identical authenticated preflight."
+  }
+}
