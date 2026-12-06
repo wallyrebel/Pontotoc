@@ -1,0 +1,156 @@
+{
+  "title": "The USS Pontotoc reached Pearl Harbor in 1945. Two counties gave the ship its name",
+  "excerpt": "Monday marks 85 years since the attack on Pearl Harbor. A Navy supply ship named for Pontotoc counties in Mississippi and Oklahoma reached Hawaii in the closing months of the war.",
+  "locality": "Pontotoc County, Mississippi, and Pearl Harbor, Hawaii",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:2026-12-07:pearl-harbor-remembrance-uss-pontotoc-namesake"
+  ],
+  "sources": [
+    {
+      "id": "order",
+      "title": "December 4 proclamation for Pearl Harbor Remembrance Day",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/",
+      "publisher": "The White House",
+      "role": "event",
+      "verified_at": "2026-12-06T15:16:15.211901+00:00",
+      "verification_url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/",
+      "published_at": null
+    },
+    {
+      "id": "navy",
+      "title": "USS Pontotoc in the Dictionary of American Naval Fighting Ships, volume 5, page 350 (original scan)",
+      "url": "https://ia801902.us.archive.org/BookReader/BookReaderImages.php?id=dictionaryofamer05wash&itemPath=%2F31%2Fitems%2Fdictionaryofamer05wash&server=ia801902.us.archive.org&page=n377",
+      "publisher": "U.S. Navy, Naval History Division",
+      "role": "background",
+      "verified_at": "2026-12-06T15:16:15.211901+00:00",
+      "verification_url": "https://ia801902.us.archive.org/BookReader/BookReaderImages.php?id=dictionaryofamer05wash&itemPath=%2F31%2Fitems%2Fdictionaryofamer05wash&server=ia801902.us.archive.org&page=n377",
+      "published_at": null
+    },
+    {
+      "id": "park",
+      "title": "National Park Service program for the 85th anniversary",
+      "url": "https://www.nps.gov/perl/learn/news/media-invited-to-attend-and-cover-85th-anniversary-commemoration-events-at-pearl-harbor-national-memorial.htm",
+      "publisher": "National Park Service",
+      "role": "event",
+      "verified_at": "2026-12-06T15:16:15.211901+00:00",
+      "verification_url": "https://www.nps.gov/perl/learn/news/media-invited-to-attend-and-cover-85th-anniversary-commemoration-events-at-pearl-harbor-national-memorial.htm",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "More than three years after the attack on Pearl Harbor, a Navy ship bearing this county\u2019s name arrived there on April 18, 1945. The USS Pontotoc was an aviation supply ship. The Navy\u2019s official history credits two namesakes, Pontotoc County in Mississippi and Pontotoc County in Oklahoma.",
+      "source_ids": [
+        "navy",
+        "order"
+      ],
+      "evidence": "The Navy gives the naming, ship type and arrival date. The proclamation dates the attack to December 7, 1941.",
+      "statistics": "April 18, 1945, more than three years later, two counties.",
+      "date_context": "December 7, 2026 observance of the December 7, 1941 attack. The ship served there in 1945.",
+      "locality": "Pontotoc County, Mississippi, and Pearl Harbor, Hawaii",
+      "identities": "USS Pontotoc, Naval History and Heritage Command, National Park Service, White House"
+    },
+    {
+      "id": "f2",
+      "statement": "Shipbuilders in Sturgeon Bay, Wisconsin, began work on the vessel in January 1944 and launched it that July. Lt. Cmdr. C. W. Lockard took command when the Navy commissioned the ship on March 22, 1945. Its route to Pearl Harbor took it through the Panama Canal.",
+      "source_ids": [
+        "navy"
+      ],
+      "evidence": "Construction, launch, commissioning, commander and passage in the Navy ship history.",
+      "statistics": "January and July 1944, March 22, 1945.",
+      "date_context": "December 7, 2026 observance of the December 7, 1941 attack. The ship served there in 1945.",
+      "locality": "Pontotoc County, Mississippi, and Pearl Harbor, Hawaii",
+      "identities": "USS Pontotoc, Naval History and Heritage Command, National Park Service, White House"
+    },
+    {
+      "id": "f3",
+      "statement": "The ship\u2019s work continued in the Philippines. On July 8 it reported for duty at Guiuan, on the island of Samar, where it supplied aviation equipment through the end of the fighting. The Navy removed the Pontotoc from its list of ships in May 1946.",
+      "source_ids": [
+        "navy"
+      ],
+      "evidence": "The ship supplied aviation stores at Guiuan through the end of hostilities. The Navy struck it from the list on May 8, 1946.",
+      "statistics": "July 8, 1945 and May 1946.",
+      "date_context": "December 7, 2026 observance of the December 7, 1941 attack. The ship served there in 1945.",
+      "locality": "Pontotoc County, Mississippi, and Pearl Harbor, Hawaii",
+      "identities": "USS Pontotoc, Naval History and Heritage Command, National Park Service, White House"
+    },
+    {
+      "id": "f4",
+      "statement": "Monday, Dec. 7, marks the 85th anniversary of the 1941 attack. In a proclamation issued Friday, President Donald Trump asked federal agencies, organizations and individuals to fly the U.S. flag at half-staff. For readers in Mississippi, the National Park Service schedules the main remembrance ceremony in Hawaii for 11:50 a.m. to 1 p.m. Central and plans to stream it online.",
+      "source_ids": [
+        "order",
+        "park"
+      ],
+      "evidence": "December 4 presidential proclamation and Park Service event schedule. Hawaii 7:50\u20139 a.m. on December 7 is 11:50 a.m.\u20131 p.m. CST.",
+      "statistics": "85 years, Dec. 7, 11:50 a.m.\u20131 p.m. Central.",
+      "date_context": "December 7, 2026 observance of the December 7, 1941 attack. The ship served there in 1945.",
+      "locality": "Pontotoc County, Mississippi, and Pearl Harbor, Hawaii",
+      "identities": "USS Pontotoc, Naval History and Heritage Command, National Park Service, White House"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "More than three years after the attack on Pearl Harbor, a Navy ship bearing this county\u2019s name arrived there on April 18, 1945. The USS Pontotoc was an aviation supply ship. The Navy\u2019s official history credits two namesakes, Pontotoc County in Mississippi and Pontotoc County in Oklahoma.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Shipbuilders in Sturgeon Bay, Wisconsin, began work on the vessel in January 1944 and launched it that July. Lt. Cmdr. C. W. Lockard took command when the Navy commissioned the ship on March 22, 1945. Its route to Pearl Harbor took it through the Panama Canal.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The ship\u2019s work continued in the Philippines. On July 8 it reported for duty at Guiuan, on the island of Samar, where it supplied aviation equipment through the end of the fighting. The Navy removed the Pontotoc from its list of ships in May 1946.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Monday, Dec. 7, marks the 85th anniversary of the 1941 attack. In a proclamation issued Friday, President Donald Trump asked federal agencies, organizations and individuals to fly the U.S. flag at half-staff. For readers in Mississippi, the National Park Service schedules the main remembrance ceremony in Hawaii for 11:50 a.m. to 1 p.m. Central and plans to stream it online.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/uss-pontotoc-at-pearl-harbor-county-namesake-1945.png",
+    "sha256": "4fa25c4cc717f2756a5ff6b41ca69f609fbc9b2319751ba5eb94177eab8576dc",
+    "alt_text": "Black-and-white Navy photograph of USS Pontotoc at anchor, its bow at right and cargo booms folded above the deck.",
+    "credit": "U.S. Navy, Naval History and Heritage Command, photograph NH 84654",
+    "rights": "public_domain",
+    "rights_reference": "U.S. Navy collection NH 84654, identified at https://www.shipscribe.com/usnaux/AVS/AVS05-p.html and listed as public domain at https://picryl.com/media/pontotoc-avs-7-16cb1c ."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-06T15:16:15.211901+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 6 authorized morning Pontotoc News editorial shift. Publish after the authenticated preflight."
+  }
+}
