@@ -18,26 +18,6 @@
       "published_at": null
     },
     {
-      "id": "calendar",
-      "title": "Thursday\u2019s district calendar entry",
-      "url": "https://www.pontotoc.school/apps/events/2026/12/10/48551898/?id=0",
-      "publisher": "Pontotoc City School District",
-      "role": "event",
-      "verified_at": "2026-12-07T19:52:44.801406+00:00",
-      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/10/48551898/?id=0",
-      "published_at": null
-    },
-    {
-      "id": "office",
-      "title": "Transportation department address and phone",
-      "url": "https://www.pontotoc.school/apps/pages/index.jsp?uREC_ID=2117643&type=d&pREC_ID=2148521",
-      "publisher": "Pontotoc City School District",
-      "role": "background",
-      "verified_at": "2026-12-07T19:52:44.801406+00:00",
-      "verification_url": "https://www.pontotoc.school/apps/pages/index.jsp?uREC_ID=2117643&type=d&pREC_ID=2148521",
-      "published_at": null
-    },
-    {
       "id": "index",
       "title": "Public board meeting directory",
       "url": "https://oagendas.com/meeting/pontotoc",
@@ -46,17 +26,27 @@
       "verified_at": "2026-12-07T19:52:44.801406+00:00",
       "verification_url": "https://oagendas.com/meeting/pontotoc",
       "published_at": null
+    },
+    {
+      "id": "building",
+      "title": "Public E-Rate physical address and phone for the district bus facility",
+      "url": "https://opendata.usac.org/resource/7i5i-83qf.json?entity_number=16031028",
+      "publisher": "Universal Service Administrative Company",
+      "role": "background",
+      "verified_at": "2026-12-07T20:05:46.910442+00:00",
+      "verification_url": "https://opendata.usac.org/resource/7i5i-83qf.json?entity_number=16031028",
+      "published_at": null
     }
   ],
   "facts": [
     {
       "id": "f1",
-      "statement": "The Pontotoc City School District Board of Trustees will meet at 12:30 p.m. Thursday, December 10, in the district\u2019s Transportation/Maintenance Department Building. The district lists its transportation office at 172 North College Street in Pontotoc.",
+      "statement": "The Pontotoc City School District Board of Trustees will meet at 12:30 p.m. Thursday, December 10, in the district\u2019s Transportation/Maintenance Department Building. The transportation facility is at 172 North College Street in Pontotoc.",
       "source_ids": [
         "notice",
-        "office"
+        "building"
       ],
-      "evidence": "Public meeting detail names the district, date, time and building. The district transportation directory supplies the street address.",
+      "evidence": "The trustees\u2019 public meeting detail names the date, time and venue. The current E-Rate facility record and district transportation directory agree on the physical address.",
       "statistics": "December 10 at 12:30 p.m.; 172 North College Street.",
       "date_context": "December 10, 2026, 12:30 p.m. Central. Meeting records checked December 7.",
       "locality": "Pontotoc, Mississippi",
@@ -64,26 +54,25 @@
     },
     {
       "id": "f2",
-      "statement": "The district calendar reserves an hour for the meeting, from 12:30 to 1:30 p.m. The board\u2019s public meeting notice confirms the starting time. When checked Monday afternoon, December 7, the public notice listed the location but displayed no agenda document or items of business.",
+      "statement": "For directions, the district transportation number is 662-489-4899. The facility\u2019s public E-Rate record lists 140 Education Drive as its mailing address and North College Street as its physical location.",
       "source_ids": [
-        "notice",
-        "calendar"
+        "building"
       ],
-      "evidence": "Calendar includes both endpoints; the public detail displayed a Meeting Documents heading with no files underneath.",
-      "statistics": "12:30 to 1:30 p.m.",
+      "evidence": "The active district bus-facility entry has separate physical-address and mailing-address fields. Its listed phone agrees with the district transportation department.",
+      "statistics": "662-489-4899; 140 Education Drive.",
       "date_context": "December 10, 2026, 12:30 p.m. Central. Meeting records checked December 7.",
       "locality": "Pontotoc, Mississippi",
       "identities": "Pontotoc City School District Board of Trustees, district transportation department"
     },
     {
       "id": "f3",
-      "statement": "Families looking for an agenda before Thursday can use the district\u2019s public board meeting directory and select December 10. For directions to the transportation office, the department lists 662-489-4899.",
+      "statement": "Families looking for the agenda can select the December 10 meeting in the district\u2019s public board directory. When checked Monday afternoon, the meeting page listed the time and building. Its meeting documents section contained no attachments.",
       "source_ids": [
-        "index",
-        "office"
+        "notice",
+        "index"
       ],
-      "evidence": "The district directory links the December 10 trustees\u2019 meeting. Transportation lists the office telephone under Contacts.",
-      "statistics": "662-489-4899.",
+      "evidence": "Inspected the rendered board meeting directory and the specific public meeting detail. The Meeting Documents section displayed no links on December 7.",
+      "statistics": "December 7 and December 10.",
       "date_context": "December 10, 2026, 12:30 p.m. Central. Meeting records checked December 7.",
       "locality": "Pontotoc, Mississippi",
       "identities": "Pontotoc City School District Board of Trustees, district transportation department"
@@ -91,19 +80,19 @@
   ],
   "paragraphs": [
     {
-      "text": "The Pontotoc City School District Board of Trustees will meet at 12:30 p.m. Thursday, December 10, in the district\u2019s Transportation/Maintenance Department Building. The district lists its transportation office at 172 North College Street in Pontotoc.",
+      "text": "The Pontotoc City School District Board of Trustees will meet at 12:30 p.m. Thursday, December 10, in the district\u2019s Transportation/Maintenance Department Building. The transportation facility is at 172 North College Street in Pontotoc.",
       "fact_ids": [
         "f1"
       ]
     },
     {
-      "text": "The district calendar reserves an hour for the meeting, from 12:30 to 1:30 p.m. The board\u2019s public meeting notice confirms the starting time. When checked Monday afternoon, December 7, the public notice listed the location but displayed no agenda document or items of business.",
+      "text": "For directions, the district transportation number is 662-489-4899. The facility\u2019s public E-Rate record lists 140 Education Drive as its mailing address and North College Street as its physical location.",
       "fact_ids": [
         "f2"
       ]
     },
     {
-      "text": "Families looking for an agenda before Thursday can use the district\u2019s public board meeting directory and select December 10. For directions to the transportation office, the department lists 662-489-4899.",
+      "text": "Families looking for the agenda can select the December 10 meeting in the district\u2019s public board directory. When checked Monday afternoon, the meeting page listed the time and building. Its meeting documents section contained no attachments.",
       "fact_ids": [
         "f3"
       ]
@@ -119,7 +108,7 @@
   },
   "review": {
     "reviewer": "Pontotoc News afternoon desk",
-    "reviewed_at": "2026-12-07T19:52:44.801406+00:00",
+    "reviewed_at": "2026-12-07T20:05:48.645411+00:00",
     "decision": "publish",
     "checks": {
       "dates": true,
@@ -137,8 +126,7 @@
       "f1"
     ],
     "excerpt_fact_ids": [
-      "f1",
-      "f2"
+      "f1"
     ]
   },
   "submission": {
