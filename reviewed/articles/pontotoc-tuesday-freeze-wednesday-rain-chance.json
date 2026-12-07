@@ -1,0 +1,140 @@
+{
+  "title": "Pontotoc forecast puts Tuesday\u2019s low near 30, with a small rain chance Wednesday",
+  "excerpt": "Monday\u2019s hourly forecast puts Pontotoc at 32 degrees by 4 a.m. Tuesday and 30 near daybreak. Wednesday\u2019s rain chance is 20 percent after noon.",
+  "locality": "Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:2026-12-07:tuesday-freeze-and-midweek-outlook"
+  ],
+  "sources": [
+    {
+      "id": "discussion",
+      "title": "December 7 morning forecast discussion",
+      "url": "https://api.weather.gov/products/e64f47cd-541b-4eeb-8a87-af4e6fd363a1",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-07T15:05:31.973356+00:00",
+      "verification_url": "https://api.weather.gov/products/e64f47cd-541b-4eeb-8a87-af4e6fd363a1",
+      "published_at": "2026-12-07T11:29:00+00:00"
+    },
+    {
+      "id": "hour",
+      "title": "Pontotoc hourly forecast",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-07T15:05:31.973356+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "published_at": null
+    },
+    {
+      "id": "point",
+      "title": "Pontotoc daily forecast",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-07T15:05:31.973356+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc is forecast to reach freezing at 4 a.m. Tuesday and dip to 30 degrees by 6 a.m. The National Weather Service\u2019s Monday morning forecast keeps the temperature at 30 at 7 a.m., then brings it back above freezing, to 33, at 8 a.m.",
+      "source_ids": [
+        "hour",
+        "discussion"
+      ],
+      "evidence": "Read each Central time hour for December 8 in the point forecast. The forecast office identifies Tuesday as the coldest morning of the week.",
+      "statistics": "32 at 4 a.m., 30 at 6 and 7 a.m., 33 at 8 a.m.",
+      "date_context": "December 7 morning forecast for December 8\u201313, 2026, Central time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service Memphis"
+    },
+    {
+      "id": "f2",
+      "statement": "Tuesday afternoon should be partly sunny, with a high near 55. Most of the next few days look dry, but a system tracking along the Gulf Coast could bring showers to northern Mississippi. In Pontotoc, forecasters put the chance at 20 percent after noon Wednesday, with a high near 52.",
+      "source_ids": [
+        "point",
+        "discussion"
+      ],
+      "evidence": "The point forecast gives the two daytime highs and the chance and timing of showers. The regional discussion explains the Gulf Coast system.",
+      "statistics": "55 and 52 degrees; 20 percent.",
+      "date_context": "December 7 morning forecast for December 8\u201313, 2026, Central time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service Memphis"
+    },
+    {
+      "id": "f3",
+      "statement": "Thursday brings sunshine and a west wind of 5 to 15 mph, with gusts up to 30 mph in the local forecast. The Weather Service expects showers and thunderstorms to return to the region over the weekend, though the timing and strength of that system are still uncertain.",
+      "source_ids": [
+        "point",
+        "discussion"
+      ],
+      "evidence": "The Thursday point forecast specifies the prevailing wind and maximum gust. The discussion describes uncertainty about the next system.",
+      "statistics": "5 to 15 mph, gusts to 30 mph.",
+      "date_context": "December 7 morning forecast for December 8\u201313, 2026, Central time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service Memphis"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc is forecast to reach freezing at 4 a.m. Tuesday and dip to 30 degrees by 6 a.m. The National Weather Service\u2019s Monday morning forecast keeps the temperature at 30 at 7 a.m., then brings it back above freezing, to 33, at 8 a.m.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Tuesday afternoon should be partly sunny, with a high near 55. Most of the next few days look dry, but a system tracking along the Gulf Coast could bring showers to northern Mississippi. In Pontotoc, forecasters put the chance at 20 percent after noon Wednesday, with a high near 52.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Thursday brings sunshine and a west wind of 5 to 15 mph, with gusts up to 30 mph in the local forecast. The Weather Service expects showers and thunderstorms to return to the region over the weekend, though the timing and strength of that system are still uncertain.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-tuesday-freeze-wednesday-rain-chance.png",
+    "sha256": "459b9e682585898954ecf8caaab6fd1e4949096a7d29e3a99cb7636521e2572c",
+    "alt_text": "Pontotoc\u2019s forecast for Tuesday is 32 degrees at 4 a.m., 30 at 6 and 7 a.m., and 33 at 8 a.m.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-07T15:05:31.973356+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 7, 2026 scheduled Pontotoc News morning editorial shift."
+  }
+}
