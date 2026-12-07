@@ -1,6 +1,6 @@
 {
-  "title": "Pontotoc County reported 28.55 acres of wheat for the 2026 crop. Drought delayed planting for the next one",
-  "excerpt": "Mississippi State says some growers saw no seedlings until Thanksgiving. A USDA filing shows what Pontotoc County farmers reported for the earlier crop.",
+  "title": "Dry fall delayed Mississippi\u2019s wheat crop, with some fields sprouting only at Thanksgiving",
+  "excerpt": "Nearly 88% of Pontotoc County was in extreme drought or worse on December 1. Mississippi State says the dry fall kept some growers from planting wheat.",
   "locality": "Pontotoc County and Mississippi",
   "schema_version": 1,
   "event_keys": [
@@ -10,121 +10,109 @@
   "sources": [
     {
       "id": "extension",
-      "title": "December 7 winter wheat crop report",
+      "title": "December 7 wheat crop and planting report",
       "url": "https://extension.msstate.edu/news/crop-report/2026/winter-wheat-planted-late-because-drought",
       "publisher": "Mississippi State University Extension Service",
       "role": "event",
-      "verified_at": "2026-12-07T22:06:56.803280+00:00",
+      "verified_at": "2026-12-07T22:12:54.360011+00:00",
       "verification_url": "https://extension.msstate.edu/news/crop-report/2026/winter-wheat-planted-late-because-drought",
       "published_at": null
     },
     {
-      "id": "filing",
-      "title": "November 10 county acreage workbook for the 2026 crop",
-      "url": "https://www.fsa.usda.gov/documents/wrcdk92kc1587mahom35213",
-      "publisher": "USDA Farm Service Agency",
-      "role": "background",
-      "verified_at": "2026-12-07T22:06:56.803280+00:00",
-      "verification_url": "https://www.fsa.usda.gov/documents/wrcdk92kc1587mahom35213",
-      "published_at": null
-    },
-    {
-      "id": "release",
-      "title": "What the Farm Service Agency acreage figures measure",
-      "url": "https://www.fsa.usda.gov/tools/informational/freedom-information-act-foia/electronic-reading-room/frequently-requested/crop-acreage-data",
-      "publisher": "USDA Farm Service Agency",
-      "role": "background",
-      "verified_at": "2026-12-07T22:06:56.803280+00:00",
-      "verification_url": "https://www.fsa.usda.gov/tools/informational/freedom-information-act-foia/electronic-reading-room/frequently-requested/crop-acreage-data",
-      "published_at": null
-    },
-    {
       "id": "drought",
-      "title": "Pontotoc County drought percentages as of December 1",
+      "title": "December 1 drought assessment for Pontotoc County",
       "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=28115&startdate=11/24/2026&enddate=12/01/2026&statisticsType=1",
       "publisher": "U.S. Drought Monitor",
       "role": "background",
-      "verified_at": "2026-12-07T22:06:56.803280+00:00",
+      "verified_at": "2026-12-07T22:12:54.360011+00:00",
       "verification_url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=28115&startdate=11/24/2026&enddate=12/01/2026&statisticsType=1",
+      "published_at": null
+    },
+    {
+      "id": "census",
+      "title": "Pontotoc County harvested acreage, 2022 Census of Agriculture, page 2",
+      "url": "https://data.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/County_Profiles/Mississippi/cp28115.pdf",
+      "publisher": "USDA National Agricultural Statistics Service",
+      "role": "background",
+      "verified_at": "2026-12-07T22:12:54.360011+00:00",
+      "verification_url": "https://data.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/County_Profiles/Mississippi/cp28115.pdf",
       "published_at": null
     }
   ],
   "facts": [
     {
       "id": "f1",
-      "statement": "Pontotoc County farmers reported planting 28.55 acres of soft red winter wheat for grain for the 2026 crop, according to the USDA Farm Service Agency\u2019s November release. The next wheat crop got off to a late start across Mississippi. In a report issued Monday, December 7, Mississippi State University Extension said some growers saw their wheat emerge only around Thanksgiving.",
+      "statement": "Some Mississippi wheat fields were only beginning to sprout around Thanksgiving after a dry planting season, Mississippi State University Extension reported Monday. The dry spell lasted through much of the usual planting window. On December 1, about 88% of Pontotoc County was in extreme drought or worse, according to the U.S. Drought Monitor.",
       "source_ids": [
         "extension",
-        "filing",
-        "release"
+        "drought"
       ],
-      "evidence": "Filtered the November workbook county_data sheet to Mississippi county code 115 and wheat. One record gives the class, intended use and planted acreage. Extension describes emergence timing for the following crop statewide.",
-      "statistics": "28.55 reported planted acres for crop year 2026; December 7 report.",
-      "date_context": "USDA 2026 crop year and November 10 release. December 1 drought assessment. December 7 report concerns fall 2026 planting for the next harvest.",
+      "evidence": "Extension agronomist Erick Larson reported statewide observations. Read the distinct December 1 county row for FIPS 28115.",
+      "statistics": "December 1; 87.77% of the county in D3 or worse.",
+      "date_context": "December 7, 2026 Extension report; December 1 county drought snapshot preceded weekend rain. Historic wheat acreage comes from the 2022 Census of Agriculture.",
       "locality": "Pontotoc County and Mississippi",
       "identities": "Mississippi State University Extension, USDA Farm Service Agency, U.S. Drought Monitor, agronomist Erick Larson and economist Will Maples"
     },
     {
       "id": "f2",
-      "statement": "Most Mississippi wheat goes into the ground between mid-October and the end of November. This fall, dry soil kept some farmers from planting and left other fields without enough moisture for seeds to sprout, Extension grain agronomist Erick Larson said. A late start gives plants less time to establish before winter.",
+      "statement": "Mississippi growers usually sow winter wheat from mid-October through November. This year, some never planted the fields they had planned, while seed that did go in could sit in dry soil without germinating, said Erick Larson, an Extension grain agronomist. A late start leaves less time for the plants to establish before winter.",
       "source_ids": [
         "extension"
       ],
-      "evidence": "Larson describes the usual planting window, delayed planting or emergence and the importance of getting a stand established. His observations cover Mississippi.",
+      "evidence": "Larson explains how the moisture shortage affected planting and emergence across the state. The report gives no separate county planting estimate.",
       "statistics": "Mid-October through November.",
-      "date_context": "USDA 2026 crop year and November 10 release. December 1 drought assessment. December 7 report concerns fall 2026 planting for the next harvest.",
+      "date_context": "December 7, 2026 Extension report; December 1 county drought snapshot preceded weekend rain. Historic wheat acreage comes from the 2022 Census of Agriculture.",
       "locality": "Pontotoc County and Mississippi",
       "identities": "Mississippi State University Extension, USDA Farm Service Agency, U.S. Drought Monitor, agronomist Erick Larson and economist Will Maples"
     },
     {
       "id": "f3",
-      "statement": "The December 1 U.S. Drought Monitor assessment put all of Pontotoc County in severe drought or worse. About 88% of the county was in extreme drought or worse, including nearly 23% in exceptional drought. That assessment preceded the rain during the first weekend of December.",
+      "statement": "The December 1 drought assessment put nearly 23% of Pontotoc County in exceptional drought, the most severe category. That land is included in the 88% figure. The assessment predates the rain during the first weekend of December. USDA\u2019s 2022 Census of Agriculture recorded 710 acres of wheat harvested for grain in the county.",
       "source_ids": [
         "drought",
-        "extension"
+        "extension",
+        "census"
       ],
-      "evidence": "Used the county FIPS 28115 row dated December 1. The percentages are nested, rather than additive. Extension dates the subsequent rain.",
-      "statistics": "D2 or worse 100%; D3 or worse 87.77%; D4 22.75%.",
-      "date_context": "USDA 2026 crop year and November 10 release. December 1 drought assessment. December 7 report concerns fall 2026 planting for the next harvest.",
+      "evidence": "The county row shows cumulative D3 and D4 coverage. Extension dates the weekend rain. Page 2 of USDA\u2019s county profile lists wheat for grain, all, under Top Crops in Acres.",
+      "statistics": "22.75% in exceptional drought; 710 acres harvested for grain in 2022.",
+      "date_context": "December 7, 2026 Extension report; December 1 county drought snapshot preceded weekend rain. Historic wheat acreage comes from the 2022 Census of Agriculture.",
       "locality": "Pontotoc County and Mississippi",
       "identities": "Mississippi State University Extension, USDA Farm Service Agency, U.S. Drought Monitor, agronomist Erick Larson and economist Will Maples"
     },
     {
       "id": "f4",
-      "statement": "Growers statewide planted 55,000 acres in fall 2025 for the wheat harvested this past summer, according to Extension economist Will Maples. He said the acreage planted this fall was still unknown. The 28.55-acre county figure comes from farmers\u2019 reports to the Farm Service Agency for the earlier crop year. It measures planted land and does not give a county harvest total or a forecast for next year.",
+      "statement": "Statewide, growers planted 55,000 acres in fall 2025 for the wheat harvested this past summer, according to Extension agricultural economist Will Maples. As of Monday, the acreage planted for the next harvest was still unknown. Larson said farmers can still plant in December if soil conditions allow, although wet fields can also keep them out.",
       "source_ids": [
-        "extension",
-        "filing",
-        "release"
+        "extension"
       ],
-      "evidence": "Maples distinguishes the crop planted in 2025 from the planting now underway. The FSA workbook labels its measure planted acres and explains its administrative coverage.",
-      "statistics": "55,000 statewide; 28.55 reported in Pontotoc County for the 2026 crop year.",
-      "date_context": "USDA 2026 crop year and November 10 release. December 1 drought assessment. December 7 report concerns fall 2026 planting for the next harvest.",
+      "evidence": "Maples identifies the planting and harvest years for the statewide total. Larson discusses December planting and the effect of rain on field access.",
+      "statistics": "55,000 acres planted in 2025 for the 2026 harvest.",
+      "date_context": "December 7, 2026 Extension report; December 1 county drought snapshot preceded weekend rain. Historic wheat acreage comes from the 2022 Census of Agriculture.",
       "locality": "Pontotoc County and Mississippi",
       "identities": "Mississippi State University Extension, USDA Farm Service Agency, U.S. Drought Monitor, agronomist Erick Larson and economist Will Maples"
     }
   ],
   "paragraphs": [
     {
-      "text": "Pontotoc County farmers reported planting 28.55 acres of soft red winter wheat for grain for the 2026 crop, according to the USDA Farm Service Agency\u2019s November release. The next wheat crop got off to a late start across Mississippi. In a report issued Monday, December 7, Mississippi State University Extension said some growers saw their wheat emerge only around Thanksgiving.",
+      "text": "Some Mississippi wheat fields were only beginning to sprout around Thanksgiving after a dry planting season, Mississippi State University Extension reported Monday. The dry spell lasted through much of the usual planting window. On December 1, about 88% of Pontotoc County was in extreme drought or worse, according to the U.S. Drought Monitor.",
       "fact_ids": [
         "f1"
       ]
     },
     {
-      "text": "Most Mississippi wheat goes into the ground between mid-October and the end of November. This fall, dry soil kept some farmers from planting and left other fields without enough moisture for seeds to sprout, Extension grain agronomist Erick Larson said. A late start gives plants less time to establish before winter.",
+      "text": "Mississippi growers usually sow winter wheat from mid-October through November. This year, some never planted the fields they had planned, while seed that did go in could sit in dry soil without germinating, said Erick Larson, an Extension grain agronomist. A late start leaves less time for the plants to establish before winter.",
       "fact_ids": [
         "f2"
       ]
     },
     {
-      "text": "The December 1 U.S. Drought Monitor assessment put all of Pontotoc County in severe drought or worse. About 88% of the county was in extreme drought or worse, including nearly 23% in exceptional drought. That assessment preceded the rain during the first weekend of December.",
+      "text": "The December 1 drought assessment put nearly 23% of Pontotoc County in exceptional drought, the most severe category. That land is included in the 88% figure. The assessment predates the rain during the first weekend of December. USDA\u2019s 2022 Census of Agriculture recorded 710 acres of wheat harvested for grain in the county.",
       "fact_ids": [
         "f3"
       ]
     },
     {
-      "text": "Growers statewide planted 55,000 acres in fall 2025 for the wheat harvested this past summer, according to Extension economist Will Maples. He said the acreage planted this fall was still unknown. The 28.55-acre county figure comes from farmers\u2019 reports to the Farm Service Agency for the earlier crop year. It measures planted land and does not give a county harvest total or a forecast for next year.",
+      "text": "Statewide, growers planted 55,000 acres in fall 2025 for the wheat harvested this past summer, according to Extension agricultural economist Will Maples. As of Monday, the acreage planted for the next harvest was still unknown. Larson said farmers can still plant in December if soil conditions allow, although wet fields can also keep them out.",
       "fact_ids": [
         "f4"
       ]
@@ -132,15 +120,15 @@
   ],
   "image": {
     "path": "reviewed/assets/pontotoc-winter-wheat-acres-mississippi-planting-drought.png",
-    "sha256": "ae766ec4db0193425fa61b8b8463b63647d10c301e0fbabc71750b862d404ccd",
-    "alt_text": "Pontotoc County farmers reported 28.55 acres of soft red winter wheat planted for grain for the 2026 crop year.",
+    "sha256": "30a8ff29eccd7da0593f8d286c2cee6d8a5d32e4b317e539b31366bf278cb16f",
+    "alt_text": "On December 1 all of Pontotoc County was in severe drought or worse, including 87.77 percent in extreme drought or worse and 22.75 percent in exceptional drought.",
     "credit": "Pontotoc News original graphic",
     "rights": "owned",
     "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
   },
   "review": {
     "reviewer": "Pontotoc News afternoon desk",
-    "reviewed_at": "2026-12-07T22:06:56.803280+00:00",
+    "reviewed_at": "2026-12-07T22:12:54.360011+00:00",
     "decision": "publish",
     "checks": {
       "dates": true,
@@ -159,7 +147,8 @@
       "f2"
     ],
     "excerpt_fact_ids": [
-      "f1"
+      "f1",
+      "f2"
     ]
   },
   "submission": {
