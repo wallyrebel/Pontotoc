@@ -1,0 +1,147 @@
+{
+  "title": "Manufacturers accounted for 4,713 of Pontotoc County\u2019s 11,050 jobs in June",
+  "excerpt": "Private manufacturers accounted for 42.7% of covered jobs at county workplaces, compared with 11.6% statewide. County payroll reached $123 million for the quarter.",
+  "locality": "Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc-county:2026-q2:qcew-employment-and-wages"
+  ],
+  "sources": [
+    {
+      "id": "county",
+      "title": "Pontotoc County quarterly employment and wage figures (CSV)",
+      "url": "https://data.bls.gov/cew/data/api/2026/2/area/28115.csv",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "role": "event",
+      "verified_at": "2026-12-07T22:19:21.636866+00:00",
+      "verification_url": "https://data.bls.gov/cew/data/api/2026/2/area/28115.csv",
+      "published_at": null
+    },
+    {
+      "id": "state",
+      "title": "Mississippi quarterly employment and wage figures (CSV)",
+      "url": "https://data.bls.gov/cew/data/api/2026/2/area/28000.csv",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "role": "background",
+      "verified_at": "2026-12-07T22:19:21.636866+00:00",
+      "verification_url": "https://data.bls.gov/cew/data/api/2026/2/area/28000.csv",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Private manufacturers accounted for 4,713 of the 11,050 jobs counted at Pontotoc County workplaces in June, according to preliminary federal figures. That put 42.7% of the county\u2019s covered jobs in manufacturing. Across Mississippi, private manufacturing accounted for 11.6%.",
+      "source_ids": [
+        "county",
+        "state"
+      ],
+      "evidence": "June is the third month in each second-quarter file. Divide private manufacturing employment by all covered employment for each geography.",
+      "statistics": "4,713 of 11,050 county jobs. Statewide, 136,447 of 1,172,043 jobs.",
+      "date_context": "June 2026 employment and April through June 2026 wages. Preliminary second-quarter data.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "U.S. Bureau of Labor Statistics, Pontotoc County workplaces and Mississippi workplaces"
+    },
+    {
+      "id": "f2",
+      "statement": "The industry\u2019s size did not translate into a higher average paycheck locally. Manufacturing wages in the county averaged $819 a week from April through June. Across all industries, the county average was $843 a week, or $195 below Mississippi\u2019s $1,038 average.",
+      "source_ids": [
+        "county",
+        "state"
+      ],
+      "evidence": "Read average weekly wage in the county manufacturing row and both all-ownership totals. The statewide comparison uses all industries on both sides.",
+      "statistics": "$819, $843 and $1,038 per week. The statewide and county averages differ by $195.",
+      "date_context": "June 2026 employment and April through June 2026 wages. Preliminary second-quarter data.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "U.S. Bureau of Labor Statistics, Pontotoc County workplaces and Mississippi workplaces"
+    },
+    {
+      "id": "f3",
+      "statement": "Across 560 establishments in the county, employers reported just over $123 million in wages for the quarter. Private manufacturers accounted for about $51.6 million of that payroll.",
+      "source_ids": [
+        "county"
+      ],
+      "evidence": "County all-ownership, all-industry establishments and wages. Separate private manufacturing wages in NAICS 31\u201333.",
+      "statistics": "560 establishments, $123,014,953 total wages and $51,576,332 in private manufacturing.",
+      "date_context": "June 2026 employment and April through June 2026 wages. Preliminary second-quarter data.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "U.S. Bureau of Labor Statistics, Pontotoc County workplaces and Mississippi workplaces"
+    },
+    {
+      "id": "f4",
+      "statement": "The Bureau of Labor Statistics counts jobs at the workplace. A Pontotoc County resident who commutes to a factory in another county is counted there. The June figures describe one month of employment, while the published weekly wage averages cover the full three-month quarter.",
+      "source_ids": [
+        "county",
+        "state"
+      ],
+      "evidence": "Both files report employment by area of the establishment for each month and a separate quarter-wide average weekly wage.",
+      "statistics": "Second quarter, April through June 2026.",
+      "date_context": "June 2026 employment and April through June 2026 wages. Preliminary second-quarter data.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "U.S. Bureau of Labor Statistics, Pontotoc County workplaces and Mississippi workplaces"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Private manufacturers accounted for 4,713 of the 11,050 jobs counted at Pontotoc County workplaces in June, according to preliminary federal figures. That put 42.7% of the county\u2019s covered jobs in manufacturing. Across Mississippi, private manufacturing accounted for 11.6%.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The industry\u2019s size did not translate into a higher average paycheck locally. Manufacturing wages in the county averaged $819 a week from April through June. Across all industries, the county average was $843 a week, or $195 below Mississippi\u2019s $1,038 average.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Across 560 establishments in the county, employers reported just over $123 million in wages for the quarter. Private manufacturers accounted for about $51.6 million of that payroll.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The Bureau of Labor Statistics counts jobs at the workplace. A Pontotoc County resident who commutes to a factory in another county is counted there. The June figures describe one month of employment, while the published weekly wage averages cover the full three-month quarter.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-county-manufacturing-jobs-weekly-wages-june-2026.png",
+    "sha256": "b206ebea24f944b5761225b3918fd067857a2f8131d229a68a54cfc32a885841",
+    "alt_text": "Private factories supplied 42.7 percent of covered jobs in Pontotoc County and 11.6 percent in Mississippi in June 2026.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-07T22:19:21.636866+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 7 Pontotoc News afternoon editorial shift. Publish after the authenticated preflight and final review."
+  }
+}
