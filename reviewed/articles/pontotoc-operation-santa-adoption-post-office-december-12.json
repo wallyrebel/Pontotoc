@@ -1,0 +1,144 @@
+{
+  "title": "Operation Santa packages are due Saturday. Ecru closes at 10, Pontotoc at 11",
+  "excerpt": "Volunteers mailing gifts on December 12 have a two-hour window in either town. The participating Tupelo post office takes packages until 2 p.m.",
+  "locality": "Ecru and Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc-county:usps-operation-santa:local-gift-shipping:2026-12-12"
+  ],
+  "sources": [
+    {
+      "id": "ship",
+      "title": "Participating post office locator and instructions for mailing gifts",
+      "url": "https://www.uspsoperationsanta.com/ship",
+      "publisher": "USPS Operation Santa",
+      "role": "event",
+      "verified_at": "2026-12-07T19:56:58.115615+00:00",
+      "verification_url": "https://www.uspsoperationsanta.com/ship",
+      "published_at": null
+    },
+    {
+      "id": "deadline",
+      "title": "December 12 online adoption deadline",
+      "url": "https://news.usps.com/2026/11/30/dec-5-is-the-last-day-to-send-in-usps-operation-santa-letters/",
+      "publisher": "United States Postal Service",
+      "role": "event",
+      "verified_at": "2026-12-07T19:56:58.115615+00:00",
+      "verification_url": "https://news.usps.com/2026/11/30/dec-5-is-the-last-day-to-send-in-usps-operation-santa-letters/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Volunteers shipping Operation Santa gifts on Saturday, December 12, can use the Ecru post office from 8 to 10 a.m. or the Pontotoc post office from 9 to 11 a.m. The Postal Service lists both offices as participating counters. A third option, at 362 South Thomas Street in Tupelo, is open Saturday from 9 a.m. to 2 p.m.",
+      "source_ids": [
+        "ship"
+      ],
+      "evidence": "The program instructs adopters to bring packages by December 12. The shipping locator returned all three staffed offices for ZIP code 38863 within 20 miles.",
+      "statistics": "December 12; Saturday hours for Ecru, Pontotoc and Tupelo.",
+      "date_context": "December 12, 2026. Local hours checked December 7.",
+      "locality": "Ecru and Pontotoc, Mississippi",
+      "identities": "United States Postal Service and participating retail offices in Ecru, Pontotoc and Tupelo"
+    },
+    {
+      "id": "f2",
+      "statement": "Those mailing earlier in the week can use the Pontotoc counter at 305 Highway 15 North from 8:30 a.m. to 4:30 p.m. Monday through Friday. The Ecru office at 239 Main Street closes for lunch. Its weekday hours are 9 a.m. to 12:30 p.m. and 1:30 to 4 p.m.",
+      "source_ids": [
+        "ship"
+      ],
+      "evidence": "Program locator lists the addresses and both weekday intervals in Ecru, and continuous weekday hours in Pontotoc.",
+      "statistics": "305 Highway 15 North, 239 Main Street; weekday retail hours.",
+      "date_context": "December 12, 2026. Local hours checked December 7.",
+      "locality": "Ecru and Pontotoc, Mississippi",
+      "identities": "United States Postal Service and participating retail offices in Ecru, Pontotoc and Tupelo"
+    },
+    {
+      "id": "f3",
+      "statement": "Bring the packed gift and the QR code from the adoption confirmation email to a retail associate. A self-service kiosk cannot process an Operation Santa gift. The adopter pays the postage, which depends on the package\u2019s size and weight and how far it is going. USPS asks volunteers to enclose the Note from Santa that comes with the program instructions.",
+      "source_ids": [
+        "ship"
+      ],
+      "evidence": "Shipping instructions specify the QR code, retail associate, Note from Santa and factors determining postage.",
+      "statistics": "Postage varies by package; USPS does not give a single price for counter shipments.",
+      "date_context": "December 12, 2026. Local hours checked December 7.",
+      "locality": "Ecru and Pontotoc, Mississippi",
+      "identities": "United States Postal Service and participating retail offices in Ecru, Pontotoc and Tupelo"
+    },
+    {
+      "id": "f4",
+      "statement": "The online deadline falls later than any of those Saturday counter hours. USPS will accept online letter adoptions until 7 p.m. Central on December 12. Volunteers who still plan to pack and mail a gift themselves need to allow time to reach an open counter.",
+      "source_ids": [
+        "ship",
+        "deadline"
+      ],
+      "evidence": "USPS gives an 8 p.m. Eastern online deadline and separately lists physical office hours on the shipping page.",
+      "statistics": "8 p.m. Eastern equals 7 p.m. Central.",
+      "date_context": "December 12, 2026. Local hours checked December 7.",
+      "locality": "Ecru and Pontotoc, Mississippi",
+      "identities": "United States Postal Service and participating retail offices in Ecru, Pontotoc and Tupelo"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Volunteers shipping Operation Santa gifts on Saturday, December 12, can use the Ecru post office from 8 to 10 a.m. or the Pontotoc post office from 9 to 11 a.m. The Postal Service lists both offices as participating counters. A third option, at 362 South Thomas Street in Tupelo, is open Saturday from 9 a.m. to 2 p.m.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Those mailing earlier in the week can use the Pontotoc counter at 305 Highway 15 North from 8:30 a.m. to 4:30 p.m. Monday through Friday. The Ecru office at 239 Main Street closes for lunch. Its weekday hours are 9 a.m. to 12:30 p.m. and 1:30 to 4 p.m.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Bring the packed gift and the QR code from the adoption confirmation email to a retail associate. A self-service kiosk cannot process an Operation Santa gift. The adopter pays the postage, which depends on the package\u2019s size and weight and how far it is going. USPS asks volunteers to enclose the Note from Santa that comes with the program instructions.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The online deadline falls later than any of those Saturday counter hours. USPS will accept online letter adoptions until 7 p.m. Central on December 12. Volunteers who still plan to pack and mail a gift themselves need to allow time to reach an open counter.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-operation-santa-adoption-post-office-december-12.png",
+    "sha256": "1281886d657cae81965b8da1c335c8798b428ad8165a4b988f6f2af39a9c0b3d",
+    "alt_text": "Operation Santa Saturday counter hours are 8 to 10 a.m. in Ecru, 9 to 11 a.m. in Pontotoc and 9 a.m. to 2 p.m. at the South Thomas Street office in Tupelo.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-07T19:56:58.115615+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 7 supplemental editorial shift for Pontotoc News."
+  }
+}
