@@ -1,0 +1,149 @@
+{
+  "title": "Pontotoc city school board meets Thursday at the transportation building",
+  "excerpt": "Trustees meet at 12:30 p.m. December 10. The district lists its transportation department at 172 North College Street in Pontotoc.",
+  "locality": "Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc-city-school-district:trustees:2026-12-10:regular-meeting"
+  ],
+  "sources": [
+    {
+      "id": "notice",
+      "title": "December 10 trustees\u2019 meeting and location",
+      "url": "https://oagendas.com/meeting/detail/64636",
+      "publisher": "Pontotoc City School District, OAgendas",
+      "role": "event",
+      "verified_at": "2026-12-07T19:52:44.801406+00:00",
+      "verification_url": "https://oagendas.com/meeting/detail/64636",
+      "published_at": null
+    },
+    {
+      "id": "calendar",
+      "title": "Thursday\u2019s district calendar entry",
+      "url": "https://www.pontotoc.school/apps/events/2026/12/10/48551898/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-12-07T19:52:44.801406+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/10/48551898/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "office",
+      "title": "Transportation department address and phone",
+      "url": "https://www.pontotoc.school/apps/pages/index.jsp?uREC_ID=2117643&type=d&pREC_ID=2148521",
+      "publisher": "Pontotoc City School District",
+      "role": "background",
+      "verified_at": "2026-12-07T19:52:44.801406+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/pages/index.jsp?uREC_ID=2117643&type=d&pREC_ID=2148521",
+      "published_at": null
+    },
+    {
+      "id": "index",
+      "title": "Public board meeting directory",
+      "url": "https://oagendas.com/meeting/pontotoc",
+      "publisher": "Pontotoc City School District, OAgendas",
+      "role": "background",
+      "verified_at": "2026-12-07T19:52:44.801406+00:00",
+      "verification_url": "https://oagendas.com/meeting/pontotoc",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The Pontotoc City School District Board of Trustees will meet at 12:30 p.m. Thursday, December 10, in the district\u2019s Transportation/Maintenance Department Building. The district lists its transportation office at 172 North College Street in Pontotoc.",
+      "source_ids": [
+        "notice",
+        "office"
+      ],
+      "evidence": "Public meeting detail names the district, date, time and building. The district transportation directory supplies the street address.",
+      "statistics": "December 10 at 12:30 p.m.; 172 North College Street.",
+      "date_context": "December 10, 2026, 12:30 p.m. Central. Meeting records checked December 7.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc City School District Board of Trustees, district transportation department"
+    },
+    {
+      "id": "f2",
+      "statement": "The district calendar reserves an hour for the meeting, from 12:30 to 1:30 p.m. The board\u2019s public meeting notice confirms the starting time. When checked Monday afternoon, December 7, the public notice listed the location but displayed no agenda document or items of business.",
+      "source_ids": [
+        "notice",
+        "calendar"
+      ],
+      "evidence": "Calendar includes both endpoints; the public detail displayed a Meeting Documents heading with no files underneath.",
+      "statistics": "12:30 to 1:30 p.m.",
+      "date_context": "December 10, 2026, 12:30 p.m. Central. Meeting records checked December 7.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc City School District Board of Trustees, district transportation department"
+    },
+    {
+      "id": "f3",
+      "statement": "Families looking for an agenda before Thursday can use the district\u2019s public board meeting directory and select December 10. For directions to the transportation office, the department lists 662-489-4899.",
+      "source_ids": [
+        "index",
+        "office"
+      ],
+      "evidence": "The district directory links the December 10 trustees\u2019 meeting. Transportation lists the office telephone under Contacts.",
+      "statistics": "662-489-4899.",
+      "date_context": "December 10, 2026, 12:30 p.m. Central. Meeting records checked December 7.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc City School District Board of Trustees, district transportation department"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The Pontotoc City School District Board of Trustees will meet at 12:30 p.m. Thursday, December 10, in the district\u2019s Transportation/Maintenance Department Building. The district lists its transportation office at 172 North College Street in Pontotoc.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The district calendar reserves an hour for the meeting, from 12:30 to 1:30 p.m. The board\u2019s public meeting notice confirms the starting time. When checked Monday afternoon, December 7, the public notice listed the location but displayed no agenda document or items of business.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Families looking for an agenda before Thursday can use the district\u2019s public board meeting directory and select December 10. For directions to the transportation office, the department lists 662-489-4899.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-city-school-board-december-10-transportation-building.png",
+    "sha256": "c328ecd65272fe361d98cfc648d82239eef3754d904b62484d10d35bcfac36b0",
+    "alt_text": "Pontotoc city school trustees meet at 12:30 p.m. December 10 in the transportation and maintenance building.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-07T19:52:44.801406+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 7 supplemental editorial shift for Pontotoc News."
+  }
+}
