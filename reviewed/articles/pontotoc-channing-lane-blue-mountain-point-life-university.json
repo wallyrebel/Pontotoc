@@ -1,0 +1,170 @@
+{
+  "title": "Pontotoc\u2019s Channing Lane sets up six baskets as Blue Mountain splits two home games",
+  "excerpt": "Lane had five offensive rebounds in Thursday\u2019s win over Point. Against Life on Saturday, she fed Isabella Aversa for two threes and blocked two shots.",
+  "locality": "Pontotoc and Blue Mountain, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:blue-mountain:2026-12-05:channing-lane-life-point-home-games"
+  ],
+  "sources": [
+    {
+      "id": "life",
+      "title": "Saturday\u2019s scorebook and play-by-play against Life",
+      "url": "https://bmcusports.com/sports/womens-basketball/stats/2026-27/life-university/boxscore/5887",
+      "publisher": "Blue Mountain Christian University Athletics",
+      "role": "event",
+      "verified_at": "2026-12-07T01:44:28.363808+00:00",
+      "verification_url": "https://bmcusports.com/sports/womens-basketball/stats/2026-27/life-university/boxscore/5887",
+      "published_at": null
+    },
+    {
+      "id": "point",
+      "title": "Thursday\u2019s scorebook against Point",
+      "url": "https://bmcusports.com/sports/womens-basketball/stats/2026-27/point-university/boxscore/5886",
+      "publisher": "Blue Mountain Christian University Athletics",
+      "role": "event",
+      "verified_at": "2026-12-07T01:44:28.363808+00:00",
+      "verification_url": "https://bmcusports.com/sports/womens-basketball/stats/2026-27/point-university/boxscore/5886",
+      "published_at": null
+    },
+    {
+      "id": "bio",
+      "title": "Channing Lane\u2019s college profile",
+      "url": "https://bmcusports.com/sports/womens-basketball/roster/channing-lane/4459",
+      "publisher": "Blue Mountain Christian University Athletics",
+      "role": "background",
+      "verified_at": "2026-12-07T01:44:28.363808+00:00",
+      "verification_url": "https://bmcusports.com/sports/womens-basketball/roster/channing-lane/4459",
+      "published_at": null
+    },
+    {
+      "id": "calendar",
+      "title": "Blue Mountain\u2019s home schedule",
+      "url": "https://bmcusports.com/sports/womens-basketball/schedule",
+      "publisher": "Blue Mountain Christian University Athletics",
+      "role": "background",
+      "verified_at": "2026-12-07T01:44:28.363808+00:00",
+      "verification_url": "https://bmcusports.com/sports/womens-basketball/schedule",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc guard Channing Lane found Isabella Aversa for a three-pointer in each half of Blue Mountain Christian\u2019s game against Life on Saturday. Both passes came from a player who had done much of her work under the basket two nights earlier, when she grabbed five offensive rebounds in a 75\u201363 win over Point. Lane finished the two home games with six assists.",
+      "source_ids": [
+        "life",
+        "point",
+        "bio"
+      ],
+      "evidence": "Player profile lists Pontotoc. Saturday\u2019s play-by-play credits her twice on Aversa threes. Each box records three assists. Thursday lists five offensive boards.",
+      "statistics": "Two threes, five offensive rebounds, 75\u201363 and six assists.",
+      "date_context": "December 3 and 5, 2026. Both games were at Tyler Gym.",
+      "locality": "Pontotoc and Blue Mountain, Mississippi",
+      "identities": "Channing Lane, Blue Mountain Christian University, Point University and Life University"
+    },
+    {
+      "id": "f2",
+      "statement": "The first pass to Aversa gave the Toppers a 13\u20135 lead with 4:39 left in the opening quarter Saturday. With Blue Mountain trailing late in the second, Lane stole the ball and set up Lena Taylor for a layup three seconds later. That cut Life\u2019s lead to 29\u201323, the score at halftime.",
+      "source_ids": [
+        "life"
+      ],
+      "evidence": "Aversa made the first three at 4:39, Lane stole the ball at 1:16 of the second and assisted Taylor at 1:13. The halftime totals were 29 and 23.",
+      "statistics": "13\u20135, 4:39, three seconds, 29\u201323.",
+      "date_context": "December 3 and 5, 2026. Both games were at Tyler Gym.",
+      "locality": "Pontotoc and Blue Mountain, Mississippi",
+      "identities": "Channing Lane, Blue Mountain Christian University, Point University and Life University"
+    },
+    {
+      "id": "f3",
+      "statement": "Aversa\u2019s other three off a Lane pass came early in the third quarter. At the defensive end, Lane blocked Myori Pruitt\u2019s jumper in the first and Arianna Harper\u2019s layup in the third. Harper still finished with 21 points as Life won 66\u201359. Lane had two points, three rebounds, three assists, two blocks and a steal.",
+      "source_ids": [
+        "life"
+      ],
+      "evidence": "Verified the two blocked shots, both opponents and individual stat lines against the final and quarter play-by-play.",
+      "statistics": "21 points, 66\u201359, two points, three rebounds, three assists, two blocks and one steal.",
+      "date_context": "December 3 and 5, 2026. Both games were at Tyler Gym.",
+      "locality": "Pontotoc and Blue Mountain, Mississippi",
+      "identities": "Channing Lane, Blue Mountain Christian University, Point University and Life University"
+    },
+    {
+      "id": "f4",
+      "statement": "Lane scored 11 against Point on Thursday, making four of eight shots from the floor and three of four free throws. She had seven rebounds and three steals in that win. The split leaves Blue Mountain 8\u20132 overall and 2\u20132 in conference play. Its next home game is Thursday, December 10, against Mobile at 5:30 p.m.",
+      "source_ids": [
+        "point",
+        "life",
+        "calendar"
+      ],
+      "evidence": "Thursday player line gives her full rebound and shooting totals. Saturday game gives records. Schedule has Mobile at Blue Mountain December 10, 5:30 p.m.",
+      "statistics": "11 points, four of eight, three of four, seven rebounds, three steals, 8\u20132, 2\u20132, 5:30 p.m.",
+      "date_context": "December 3 and 5, 2026. Both games were at Tyler Gym.",
+      "locality": "Pontotoc and Blue Mountain, Mississippi",
+      "identities": "Channing Lane, Blue Mountain Christian University, Point University and Life University"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc guard Channing Lane found Isabella Aversa for a three-pointer in each half of Blue Mountain Christian\u2019s game against Life on Saturday. Both passes came from a player who had done much of her work under the basket two nights earlier, when she grabbed five offensive rebounds in a 75\u201363 win over Point. Lane finished the two home games with six assists.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The first pass to Aversa gave the Toppers a 13\u20135 lead with 4:39 left in the opening quarter Saturday. With Blue Mountain trailing late in the second, Lane stole the ball and set up Lena Taylor for a layup three seconds later. That cut Life\u2019s lead to 29\u201323, the score at halftime.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Aversa\u2019s other three off a Lane pass came early in the third quarter. At the defensive end, Lane blocked Myori Pruitt\u2019s jumper in the first and Arianna Harper\u2019s layup in the third. Harper still finished with 21 points as Life won 66\u201359. Lane had two points, three rebounds, three assists, two blocks and a steal.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Lane scored 11 against Point on Thursday, making four of eight shots from the floor and three of four free throws. She had seven rebounds and three steals in that win. The split leaves Blue Mountain 8\u20132 overall and 2\u20132 in conference play. Its next home game is Thursday, December 10, against Mobile at 5:30 p.m.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-channing-lane-blue-mountain-point-life-university.png",
+    "sha256": "7e1faba1b3f600979f8ea094552c80a19c67ab66de778732cb55eaad0de0af05",
+    "alt_text": "Channing Lane had 11 points and seven rebounds against Point and three assists and two blocks against Life.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-07T01:44:28.363808+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3",
+      "f4"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Reviewed for the December 6 evening edition of Pontotoc News."
+  }
+}
