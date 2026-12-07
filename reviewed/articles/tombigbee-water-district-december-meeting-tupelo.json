@@ -1,0 +1,136 @@
+{
+  "title": "Water district serving Pontotoc County sets Tuesday evening meeting in Tupelo",
+  "excerpt": "The Tombigbee River Valley Water Management District\u2019s executive committee meets December 8 at 6 p.m. on North Eason Boulevard.",
+  "locality": "Pontotoc County and Tupelo, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:tombigbee-river-valley-water-management-district:2026-12-08:executive-committee"
+  ],
+  "sources": [
+    {
+      "id": "meeting",
+      "title": "December 8 meeting notice, location and contact",
+      "url": "https://www.ms.gov/dfa/pmn/Home/NoticeDetails/e71e4fd7-f49f-4cfb-914f-ac6b0d8c70d4",
+      "publisher": "Mississippi Public Meeting Notices",
+      "role": "event",
+      "verified_at": "2026-12-07T15:12:54.986047+00:00",
+      "verification_url": "https://www.ms.gov/dfa/pmn/Home/NoticeDetails/e71e4fd7-f49f-4cfb-914f-ac6b0d8c70d4",
+      "published_at": null
+    },
+    {
+      "id": "audit",
+      "title": "District financial statements, membership on PDF page 17",
+      "url": "https://www.osa.ms.gov/sites/default/files/2024-08/23sTombigbee%2520River%2520Valley%2520Water%2520Management-cpa.pdf",
+      "publisher": "Office of the Mississippi State Auditor",
+      "role": "background",
+      "verified_at": "2026-12-07T15:12:54.986047+00:00",
+      "verification_url": "https://www.osa.ms.gov/sites/default/files/2024-08/23sTombigbee%2520River%2520Valley%2520Water%2520Management-cpa.pdf",
+      "published_at": null
+    },
+    {
+      "id": "budget",
+      "title": "State performance report, district figures on page 51",
+      "url": "https://governorreeves.ms.gov/wp-content/uploads/FY-2028-Performance-Measures-Report-FINAL.pdf",
+      "publisher": "Office of the Governor of Mississippi",
+      "role": "background",
+      "verified_at": "2026-12-07T15:12:54.986047+00:00",
+      "verification_url": "https://governorreeves.ms.gov/wp-content/uploads/FY-2028-Performance-Measures-Report-FINAL.pdf",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The executive committee of the Tombigbee River Valley Water Management District meets at 6 p.m. Tuesday, December 8, at 187 N. Eason Boulevard in Tupelo. Pontotoc is one of the 13 counties listed in the district\u2019s financial statements. Neighboring Lee and Chickasaw counties also belong.",
+      "source_ids": [
+        "meeting",
+        "audit"
+      ],
+      "evidence": "The state notice supplies the time and street address. The membership list under Note 1 names all three counties among 13.",
+      "statistics": "6 p.m., December 8; 187 N. Eason Boulevard; 13 counties.",
+      "date_context": "Meeting Tuesday, December 8, 2026, Central time. Fiscal 2026 actual and fiscal 2027 estimate from the November 13 performance report. Membership documented in district financial statements.",
+      "locality": "Pontotoc County and Tupelo, Mississippi",
+      "identities": "Tombigbee River Valley Water Management District and meeting contact Bailey McCain"
+    },
+    {
+      "id": "f2",
+      "statement": "Flood control is one part of the district\u2019s work. In fiscal 2026 it reported 68 authorized flood control projects across the district, against a projection of 121. The state\u2019s November performance report puts the fiscal 2027 estimate at 121. It gives a districtwide count without a breakdown by county.",
+      "source_ids": [
+        "budget"
+      ],
+      "evidence": "Checked the table visually on page 51. Under Authorized Flood Control Projects, the fiscal 2026 actual is 68 and its projection is 121. The fiscal 2027 estimate is 121. The figures count projects authorized.",
+      "statistics": "68 actual and 121 projected in fiscal 2026; 121 estimated for fiscal 2027.",
+      "date_context": "Meeting Tuesday, December 8, 2026, Central time. Fiscal 2026 actual and fiscal 2027 estimate from the November 13 performance report. Membership documented in district financial statements.",
+      "locality": "Pontotoc County and Tupelo, Mississippi",
+      "identities": "Tombigbee River Valley Water Management District and meeting contact Bailey McCain"
+    },
+    {
+      "id": "f3",
+      "statement": "The public notice identifies Tuesday\u2019s session as the monthly executive committee meeting and lists no individual project for discussion. For questions about the meeting, the district lists Bailey McCain at 662-432-5287. The notice also links to a feed where readers can follow future meeting announcements.",
+      "source_ids": [
+        "meeting"
+      ],
+      "evidence": "Inspected the description, empty attachments section, public meeting contact and RSS subscription link.",
+      "statistics": "662-432-5287.",
+      "date_context": "Meeting Tuesday, December 8, 2026, Central time. Fiscal 2026 actual and fiscal 2027 estimate from the November 13 performance report. Membership documented in district financial statements.",
+      "locality": "Pontotoc County and Tupelo, Mississippi",
+      "identities": "Tombigbee River Valley Water Management District and meeting contact Bailey McCain"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The executive committee of the Tombigbee River Valley Water Management District meets at 6 p.m. Tuesday, December 8, at 187 N. Eason Boulevard in Tupelo. Pontotoc is one of the 13 counties listed in the district\u2019s financial statements. Neighboring Lee and Chickasaw counties also belong.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Flood control is one part of the district\u2019s work. In fiscal 2026 it reported 68 authorized flood control projects across the district, against a projection of 121. The state\u2019s November performance report puts the fiscal 2027 estimate at 121. It gives a districtwide count without a breakdown by county.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The public notice identifies Tuesday\u2019s session as the monthly executive committee meeting and lists no individual project for discussion. For questions about the meeting, the district lists Bailey McCain at 662-432-5287. The notice also links to a feed where readers can follow future meeting announcements.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/tombigbee-water-district-december-meeting-tupelo.png",
+    "sha256": "a3b0b66952affb29d31b0e81e77619db8dc3c3b923ca339eb8d52637db6c906a",
+    "alt_text": "The Tombigbee district executive committee meets Tuesday, December 8, at 6 p.m. at 187 N. Eason Boulevard in Tupelo.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-07T15:12:54.986047+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 7, 2026 scheduled Pontotoc News morning editorial shift."
+  }
+}
