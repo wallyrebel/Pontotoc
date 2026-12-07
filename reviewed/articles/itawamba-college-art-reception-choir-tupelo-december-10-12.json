@@ -1,0 +1,180 @@
+{
+  "title": "See Itawamba artists Thursday and hear the college choir Saturday in Tupelo",
+  "excerpt": "GumTree Museum of Art hosts the December 10 reception. On December 12, the North Mississippi Symphony gives two concerts with singers from Itawamba and Northeast.",
+  "locality": "Tupelo, Mississippi; regional arts coverage for Pontotoc County",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:gumtree-museum:2026-12-10:itawamba-student-faculty-reception",
+    "ms:north-mississippi-symphony:2026-12-12:christmas-concerts"
+  ],
+  "sources": [
+    {
+      "id": "show",
+      "title": "December college exhibition and reception",
+      "url": "https://www.gumtreemuseum.com/exhibition-schedule",
+      "publisher": "GumTree Museum of Art",
+      "role": "event",
+      "verified_at": "2026-12-07T22:14:21.432628+00:00",
+      "verification_url": "https://www.gumtreemuseum.com/exhibition-schedule",
+      "published_at": null
+    },
+    {
+      "id": "visit",
+      "title": "Museum address and visiting hours",
+      "url": "https://www.gumtreemuseum.com/",
+      "publisher": "GumTree Museum of Art",
+      "role": "background",
+      "verified_at": "2026-12-07T22:14:21.432628+00:00",
+      "verification_url": "https://www.gumtreemuseum.com/",
+      "published_at": null
+    },
+    {
+      "id": "music",
+      "title": "Orchestra season program and participating choirs",
+      "url": "https://nmsymphony.com/schedule",
+      "publisher": "North Mississippi Symphony Orchestra",
+      "role": "event",
+      "verified_at": "2026-12-07T22:14:21.432628+00:00",
+      "verification_url": "https://nmsymphony.com/schedule",
+      "published_at": null
+    },
+    {
+      "id": "matinee",
+      "title": "Saturday matinee, venue and admission",
+      "url": "https://www.tupelo.net/events/north-ms-symphony-orchestra-presents-christmas-with-the-nmso-matinee/",
+      "publisher": "Tupelo Convention and Visitors Bureau",
+      "role": "event",
+      "verified_at": "2026-12-07T22:14:21.432628+00:00",
+      "verification_url": "https://www.tupelo.net/events/north-ms-symphony-orchestra-presents-christmas-with-the-nmso-matinee/",
+      "published_at": null
+    },
+    {
+      "id": "times",
+      "title": "City visitor guide with both concert times",
+      "url": "https://www.tupelo.net/blog/tupelo-holiday-guide/",
+      "publisher": "Tupelo Convention and Visitors Bureau",
+      "role": "background",
+      "verified_at": "2026-12-07T22:14:21.432628+00:00",
+      "verification_url": "https://www.tupelo.net/blog/tupelo-holiday-guide/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Itawamba Community College artists and singers have two dates in Tupelo this week. On Thursday, December 10, GumTree Museum of Art holds a reception from 5 to 7 p.m. for its exhibition of work by ICC students and faculty. On Saturday, December 12, the college chorus sings at the North Mississippi Symphony Orchestra\u2019s holiday concerts.",
+      "source_ids": [
+        "show",
+        "music"
+      ],
+      "evidence": "The museum\u2019s program gives the exhibition, date and evening reception. The orchestra\u2019s program names the Itawamba chorus and December 12 performances.",
+      "statistics": "December 10, 5\u20137 p.m.; December 12.",
+      "date_context": "Museum reception December 10, 2026, and concerts December 12, 2026. All hours are Central.",
+      "locality": "Tupelo, Mississippi; regional arts coverage for Pontotoc County",
+      "identities": "Itawamba Community College students, faculty and chorus; Northeast Mississippi Community College chorus; North Mississippi Symphony Orchestra and Children\u2019s Chorus; GumTree Museum of Art"
+    },
+    {
+      "id": "f2",
+      "statement": "The museum is at 211 West Main Street in downtown Tupelo. Visitors who miss the Thursday reception can see the December exhibition during regular gallery hours, 10 a.m. to 4 p.m. Tuesday through Friday and 11 a.m. to 3 p.m. Saturday. The reception runs later than the museum\u2019s usual Thursday closing time.",
+      "source_ids": [
+        "show",
+        "visit"
+      ],
+      "evidence": "Verified the month and reception date on the exhibition schedule. The museum publishes its street address and normal hours separately.",
+      "statistics": "211 West Main Street; weekday 10\u20134; Saturday 11\u20133.",
+      "date_context": "Museum reception December 10, 2026, and concerts December 12, 2026. All hours are Central.",
+      "locality": "Tupelo, Mississippi; regional arts coverage for Pontotoc County",
+      "identities": "Itawamba Community College students, faculty and chorus; Northeast Mississippi Community College chorus; North Mississippi Symphony Orchestra and Children\u2019s Chorus; GumTree Museum of Art"
+    },
+    {
+      "id": "f3",
+      "statement": "Saturday\u2019s concerts are at the Tupelo High School Performing Arts Center, 4125 Golden Wave Drive. The Itawamba singers will perform with the Northeast Mississippi Community College chorus and the symphony\u2019s children\u2019s chorus. The first concert starts at 3 p.m., when the museum normally closes, and the evening performance begins at 7:30.",
+      "source_ids": [
+        "music",
+        "times",
+        "visit"
+      ],
+      "evidence": "Cross-checked the ensemble names with the orchestra and both concert times with the tourism bureau. The Saturday gallery closing coincides with the matinee.",
+      "statistics": "4125 Golden Wave Drive; 3 p.m. and 7:30 p.m.",
+      "date_context": "Museum reception December 10, 2026, and concerts December 12, 2026. All hours are Central.",
+      "locality": "Tupelo, Mississippi; regional arts coverage for Pontotoc County",
+      "identities": "Itawamba Community College students, faculty and chorus; Northeast Mississippi Community College chorus; North Mississippi Symphony Orchestra and Children\u2019s Chorus; GumTree Museum of Art"
+    },
+    {
+      "id": "f4",
+      "statement": "For families planning a Saturday visit, the tourism bureau lists the matinee from 3 to 5 p.m. and admission at $35 for adults, $20 for students and $10 for children ages 10 and younger. The gallery and the concert hall are at separate addresses.",
+      "source_ids": [
+        "matinee",
+        "visit"
+      ],
+      "evidence": "The matinee event displays all three admission categories, the two-hour interval and the venue. The museum\u2019s directory confirms the separate gallery address.",
+      "statistics": "3\u20135 p.m.; $35, $20 and $10; ages 10 and younger.",
+      "date_context": "Museum reception December 10, 2026, and concerts December 12, 2026. All hours are Central.",
+      "locality": "Tupelo, Mississippi; regional arts coverage for Pontotoc County",
+      "identities": "Itawamba Community College students, faculty and chorus; Northeast Mississippi Community College chorus; North Mississippi Symphony Orchestra and Children\u2019s Chorus; GumTree Museum of Art"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Itawamba Community College artists and singers have two dates in Tupelo this week. On Thursday, December 10, GumTree Museum of Art holds a reception from 5 to 7 p.m. for its exhibition of work by ICC students and faculty. On Saturday, December 12, the college chorus sings at the North Mississippi Symphony Orchestra\u2019s holiday concerts.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The museum is at 211 West Main Street in downtown Tupelo. Visitors who miss the Thursday reception can see the December exhibition during regular gallery hours, 10 a.m. to 4 p.m. Tuesday through Friday and 11 a.m. to 3 p.m. Saturday. The reception runs later than the museum\u2019s usual Thursday closing time.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Saturday\u2019s concerts are at the Tupelo High School Performing Arts Center, 4125 Golden Wave Drive. The Itawamba singers will perform with the Northeast Mississippi Community College chorus and the symphony\u2019s children\u2019s chorus. The first concert starts at 3 p.m., when the museum normally closes, and the evening performance begins at 7:30.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "For families planning a Saturday visit, the tourism bureau lists the matinee from 3 to 5 p.m. and admission at $35 for adults, $20 for students and $10 for children ages 10 and younger. The gallery and the concert hall are at separate addresses.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/itawamba-college-art-reception-choir-tupelo-december-10-12.png",
+    "sha256": "fb3813aac1606bd4e2846c9710780062c8713661501f0cacb4de13da63b075a1",
+    "alt_text": "Art reception Thursday, December 10, from 5 to 7 p.m. Concerts Saturday, December 12, at 3 and 7:30 p.m. in Tupelo.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-07T22:14:21.432628+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 7 Pontotoc News afternoon editorial shift. Publish after the authenticated preflight and final review."
+  }
+}
