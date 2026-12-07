@@ -1,0 +1,139 @@
+{
+  "title": "Ecru sets free Santa photos for Saturday and $5 skating for December 23",
+  "excerpt": "Bring a phone to Pannell Park on December 12. Skating on December 23 will be in the parking lot across from McCoy\u2019s, at $5 per person per hour.",
+  "locality": "Ecru, Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ecru:2026-12-12:pannell-park-santa-photos",
+    "ms:ecru:2026-12-23:christmas-skating",
+    "ms:ecru:2026-12-07:main-street-sleigh-photo-display"
+  ],
+  "sources": [
+    {
+      "id": "santa",
+      "title": "Town announcement and Pannell Park Santa flyer",
+      "url": "https://www.facebook.com/1204361708550928/posts/1487668800220216",
+      "publisher": "Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-12-07T15:05:31.973356+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-12-07T02:45:22+00:00"
+    },
+    {
+      "id": "skate",
+      "title": "Town announcement and skating flyer",
+      "url": "https://www.facebook.com/1204361708550928/posts/1487685603551869",
+      "publisher": "Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-12-07T15:05:31.973356+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-12-07T03:07:12+00:00"
+    },
+    {
+      "id": "sleigh",
+      "title": "Town photo of the Main Street sleigh",
+      "url": "https://www.facebook.com/1204361708550928/posts/1488087266845036",
+      "publisher": "Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-12-07T15:05:31.973356+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-12-07T11:59:55+00:00"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Families can take their own photos with Santa for free at Pannell Park in Ecru on Saturday, December 12. The town asks visitors to bring a phone. Santa photos run from 10 a.m. to noon.",
+      "source_ids": [
+        "santa"
+      ],
+      "evidence": "The town caption gives the free admission and phone instruction. Its flyer identifies Saturday, December 12, Pannell Park and the two-hour window.",
+      "statistics": "December 12, 10 a.m. to noon, free.",
+      "date_context": "Town announcements December 6 and 7, 2026, Central time. Events December 12 and 23.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "Town of Ecru, Pannell Park and the Main Street pavilion"
+    },
+    {
+      "id": "f2",
+      "statement": "For a photo before Saturday, the town has dressed the sleigh at the Main Street pavilion with lights and extra ribbon. A photo the town shared Monday shows wooden reindeer hitched to the red sleigh.",
+      "source_ids": [
+        "sleigh"
+      ],
+      "evidence": "Inspected the municipal display photo, showing the sleigh, red trim and wooden reindeer. The caption identifies the pavilion and invites visitors to take pictures.",
+      "statistics": "None asserted.",
+      "date_context": "Town announcements December 6 and 7, 2026, Central time. Events December 12 and 23.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "Town of Ecru, Pannell Park and the Main Street pavilion"
+    },
+    {
+      "id": "f3",
+      "statement": "Skating follows on Wednesday, December 23, in the parking lot across from McCoy\u2019s. The rink will be open from 3 to 9 p.m., and one hour of skating costs $5 per person. For a family of four skating for one hour, that comes to $20.",
+      "source_ids": [
+        "skate"
+      ],
+      "evidence": "The flyer and its caption agree on date, venue, hours and the per-person hourly rate. Four people at five dollars each total twenty dollars.",
+      "statistics": "December 23, 3\u20139 p.m., $5 per person per hour, $20 for four.",
+      "date_context": "Town announcements December 6 and 7, 2026, Central time. Events December 12 and 23.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "Town of Ecru, Pannell Park and the Main Street pavilion"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Families can take their own photos with Santa for free at Pannell Park in Ecru on Saturday, December 12. The town asks visitors to bring a phone. Santa photos run from 10 a.m. to noon.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "For a photo before Saturday, the town has dressed the sleigh at the Main Street pavilion with lights and extra ribbon. A photo the town shared Monday shows wooden reindeer hitched to the red sleigh.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Skating follows on Wednesday, December 23, in the parking lot across from McCoy\u2019s. The rink will be open from 3 to 9 p.m., and one hour of skating costs $5 per person. For a family of four skating for one hour, that comes to $20.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ecru-free-santa-pictures-pannell-park-december-skating.png",
+    "sha256": "54c5f0031016d3760e9a4697bfa201059dba02fd474ecb2d94f217f2f6fdc5df",
+    "alt_text": "Santa photos at Pannell Park are free December 12. Skating across from McCoy\u2019s costs $5 per person per hour on December 23.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-07T15:05:31.973356+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 7, 2026 scheduled Pontotoc News morning editorial shift."
+  }
+}
