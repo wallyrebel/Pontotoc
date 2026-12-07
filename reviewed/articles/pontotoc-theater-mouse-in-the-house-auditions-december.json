@@ -1,0 +1,155 @@
+{
+  "title": "Pontotoc Community Theater opens \u2018Mouse in the House\u2019 auditions to ages 9 and up",
+  "excerpt": "Auditions run from 6 to 7 p.m. December 14 and 15 on North Main Street. The theater plans three March performances of the comedy.",
+  "locality": "Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc-community-theater:2026-12-14:mouse-in-the-house-auditions"
+  ],
+  "sources": [
+    {
+      "id": "call",
+      "title": "Casting announcement and audition flyer",
+      "url": "https://www.facebook.com/1413015530835728/posts/1724526526351292",
+      "publisher": "Pontotoc Community Theater",
+      "role": "event",
+      "verified_at": "2026-12-07T01:37:28.475437+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7jv1zDFal.rss",
+      "published_at": "2026-12-06T23:48:51+00:00"
+    },
+    {
+      "id": "publisher",
+      "title": "Cast size, running time and story",
+      "url": "https://www.pioneerdrama.com/SearchDetail.asp?pc=MOUSEINTHE&id=5",
+      "publisher": "Pioneer Drama Service",
+      "role": "background",
+      "verified_at": "2026-12-07T01:37:28.475437+00:00",
+      "verification_url": "https://www.pioneerdrama.com/SearchDetail.asp?pc=MOUSEINTHE&id=5",
+      "published_at": null
+    },
+    {
+      "id": "contact",
+      "title": "Contact the theater",
+      "url": "https://pontotoccommunitytheater.org/contact/",
+      "publisher": "Pontotoc Community Theater",
+      "role": "background",
+      "verified_at": "2026-12-07T01:37:28.475437+00:00",
+      "verification_url": "https://pontotoccommunitytheater.org/contact/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Children as young as 9 can audition alongside adults for Pontotoc Community Theater\u2019s first play of 2027. The theater will hold auditions for \u201cMouse in the House\u201d from 6 to 7 p.m. Monday, December 14, and Tuesday, December 15, at 106A North Main Street in Pontotoc.",
+      "source_ids": [
+        "call"
+      ],
+      "evidence": "Read the ages, street address, two dates and one-hour time window on the theater\u2019s December 6 graphic. Both Sunday posts show the same call.",
+      "statistics": "Ages 9 through adult, 6\u20137 p.m., December 14 and 15, 106A North Main.",
+      "date_context": "Casting announcement Sunday, December 6, 2026. Auditions December 14 and 15, 2026. Performances March 5\u20137, 2027.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc Community Theater, playwright Todd Wallinger and Pioneer Drama Service"
+    },
+    {
+      "id": "f2",
+      "statement": "The company has set performances for Friday through Sunday, March 5, 6 and 7. The audition call went out while the theater was preparing for its December production of \u201cA Dickens Christmas Carol.\u201d The March dates belong to the new comedy.",
+      "source_ids": [
+        "call"
+      ],
+      "evidence": "The performance dates and first-play designation are on the flyer. The company\u2019s accompanying text identifies the separate December production.",
+      "statistics": "March 5, 6 and 7, 2027.",
+      "date_context": "Casting announcement Sunday, December 6, 2026. Auditions December 14 and 15, 2026. Performances March 5\u20137, 2027.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc Community Theater, playwright Todd Wallinger and Pioneer Drama Service"
+    },
+    {
+      "id": "f3",
+      "statement": "In Todd Wallinger\u2019s play, a mouse turns up just before Jeff and Quinn open a Victorian house to prospective buyers. Pioneer Drama Service describes a flexible cast of 18 to 33 and a running time of about 70 minutes. Those numbers describe the published script. The Pontotoc flyer gives the age range for this production.",
+      "source_ids": [
+        "publisher",
+        "call"
+      ],
+      "evidence": "Publisher identifies author, two leads, open-house setup, flexible cast and duration. Flyer independently establishes local age range.",
+      "statistics": "18 to 33 performers, about 70 minutes.",
+      "date_context": "Casting announcement Sunday, December 6, 2026. Auditions December 14 and 15, 2026. Performances March 5\u20137, 2027.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc Community Theater, playwright Todd Wallinger and Pioneer Drama Service"
+    },
+    {
+      "id": "f4",
+      "statement": "Anyone with a question about auditioning can reach Pontotoc Community Theater at 662-760-9125 or pontotoccommunitytheater@gmail.com.",
+      "source_ids": [
+        "contact"
+      ],
+      "evidence": "The theater lists its public phone number and organizational email on its contact page.",
+      "statistics": "662-760-9125.",
+      "date_context": "Casting announcement Sunday, December 6, 2026. Auditions December 14 and 15, 2026. Performances March 5\u20137, 2027.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc Community Theater, playwright Todd Wallinger and Pioneer Drama Service"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Children as young as 9 can audition alongside adults for Pontotoc Community Theater\u2019s first play of 2027. The theater will hold auditions for \u201cMouse in the House\u201d from 6 to 7 p.m. Monday, December 14, and Tuesday, December 15, at 106A North Main Street in Pontotoc.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The company has set performances for Friday through Sunday, March 5, 6 and 7. The audition call went out while the theater was preparing for its December production of \u201cA Dickens Christmas Carol.\u201d The March dates belong to the new comedy.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "In Todd Wallinger\u2019s play, a mouse turns up just before Jeff and Quinn open a Victorian house to prospective buyers. Pioneer Drama Service describes a flexible cast of 18 to 33 and a running time of about 70 minutes. Those numbers describe the published script. The Pontotoc flyer gives the age range for this production.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Anyone with a question about auditioning can reach Pontotoc Community Theater at 662-760-9125 or pontotoccommunitytheater@gmail.com.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-theater-mouse-in-the-house-auditions-december.png",
+    "sha256": "819104caebb11c92a6e8f1f5e1195cd42badc5250c7ea85da06a80ae6fb4045d",
+    "alt_text": "Auditions at 106A North Main Street run from 6 to 7 p.m. December 14 and 15 for ages 9 through adult.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-07T01:37:28.475437+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Reviewed for the December 6 evening edition of Pontotoc News."
+  }
+}
