@@ -1,6 +1,6 @@
 {
-  "title": "Bids due Monday for workforce training project that includes Itawamba Community College",
-  "excerpt": "Northwest will take proposals until 2 p.m. for a technical coordinator. Itawamba is one of 15 colleges working on short-term programs that could qualify for Pell grants.",
+  "title": "Workforce Pell plan projects 40 automation trainees at Itawamba as coordinator bids close",
+  "excerpt": "The plan calls for 10 trainees a year at Itawamba Community College. Northwest is taking bids until 2 p.m. Monday for someone to help colleges carry it out.",
   "locality": "Itawamba Community College and the statewide Mississippi community college system",
   "schema_version": 1,
   "event_keys": [
@@ -13,18 +13,18 @@
       "url": "https://www.northwestmsbids.com/projects/21224/details/27-012-06-technical-coordinator",
       "publisher": "Northwest Mississippi Community College",
       "role": "event",
-      "verified_at": "2026-12-07T15:10:27.195393+00:00",
+      "verified_at": "2026-12-07T15:27:28.478606+00:00",
       "verification_url": "https://www.northwestmsbids.com/projects/21224/details/27-012-06-technical-coordinator",
       "published_at": null
     },
     {
-      "id": "work",
-      "title": "College partners, project director and work plan",
-      "url": "https://www.northwestms.edu/financial-aid/grants/mississippi-scc6",
+      "id": "plan",
+      "title": "College grant application, Itawamba projections in tables 5 and 6",
+      "url": "https://resources.finalsite.net/images/v1790695626/northwestmsedu/jsre7vbuuhlkyfdylfxv/SCC6ApplicationforWeb.pdf",
       "publisher": "Northwest Mississippi Community College",
-      "role": "event",
-      "verified_at": "2026-12-07T15:10:27.195393+00:00",
-      "verification_url": "https://www.northwestms.edu/financial-aid/grants/mississippi-scc6",
+      "role": "background",
+      "verified_at": "2026-12-07T15:27:28.478606+00:00",
+      "verification_url": "https://resources.finalsite.net/images/v1790695626/northwestmsedu/jsre7vbuuhlkyfdylfxv/SCC6ApplicationforWeb.pdf",
       "published_at": null
     },
     {
@@ -33,7 +33,7 @@
       "url": "https://governorreeves.ms.gov/mississippi-deploying-8-5-million-to-strengthen-workforce-pell-training/",
       "publisher": "Office of the Governor of Mississippi",
       "role": "background",
-      "verified_at": "2026-12-07T15:10:27.195393+00:00",
+      "verified_at": "2026-12-07T15:27:28.478606+00:00",
       "verification_url": "https://governorreeves.ms.gov/mississippi-deploying-8-5-million-to-strengthen-workforce-pell-training/",
       "published_at": null
     },
@@ -43,7 +43,7 @@
       "url": "https://www.mccb.edu/colleges/itawamba-community-college",
       "publisher": "Mississippi Community College Board",
       "role": "background",
-      "verified_at": "2026-12-07T15:10:27.195393+00:00",
+      "verified_at": "2026-12-07T15:27:28.478606+00:00",
       "verification_url": "https://www.mccb.edu/colleges/itawamba-community-college",
       "published_at": null
     }
@@ -51,21 +51,33 @@
   "facts": [
     {
       "id": "f1",
-      "statement": "Itawamba Community College, which serves Pontotoc County, is one of 15 Mississippi public colleges preparing short-term job training programs to qualify for federal Pell grants. The next step comes Monday, December 7, when Northwest Mississippi Community College closes bidding at 2 p.m. for a technical coordinator to help colleges put the plan into practice.",
+      "statement": "Itawamba Community College would train 10 automation technicians a year under Mississippi\u2019s Workforce Pell plan. The college, which serves Pontotoc County, is listed for a new certificate of completion. The grant application projects 40 students over four years.",
       "source_ids": [
-        "bid",
-        "work",
-        "state",
+        "plan",
         "district"
       ],
-      "evidence": "The purchasing notice sets the deadline and Northwest lists Itawamba as a partner. The state identifies all 15 colleges. Its community college board lists Pontotoc among the counties Itawamba serves.",
-      "statistics": "15 colleges; December 7 at 2 p.m. Central.",
-      "date_context": "Bid deadline Monday, December 7, 2026, Central time. Project director effective December 1. Federal grant announced in September.",
+      "evidence": "Inspected the Itawamba row of tables 5 and 6 on PDF pages 25 and 26. The certificate and enrollment projections are distinct. The state board includes Pontotoc in the college\u2019s service area.",
+      "statistics": "10 projected enrollees per year for four years; 40 total projected enrollees.",
+      "date_context": "Bid deadline Monday, December 7, 2026, Central time. Four-year enrollment projection from the grant application. Federal grant announced in September.",
       "locality": "Itawamba Community College and the statewide Mississippi community college system",
-      "identities": "Northwest Mississippi Community College, Itawamba Community College, AccelerateMS and Caleb Durden"
+      "identities": "Northwest Mississippi Community College, Itawamba Community College and the Mississippi Community College Board"
     },
     {
       "id": "f2",
+      "statement": "Northwest Mississippi Community College, which leads the 15-college initiative, is taking bids until 2 p.m. Monday, December 7, for a technical coordinator. The coordinator would help colleges add noncredit trainees to their student records so the state can track who enrolls, who finishes and who finds work.",
+      "source_ids": [
+        "bid",
+        "plan",
+        "state"
+      ],
+      "evidence": "Bid notice supplies the deadline. Pages 4 and 25\u201326 of the grant application describe the coordinator\u2019s systems duties and participant tracking. The state confirms the lead and 15-college partnership.",
+      "statistics": "15 public colleges; December 7 at 2 p.m. Central.",
+      "date_context": "Bid deadline Monday, December 7, 2026, Central time. Four-year enrollment projection from the grant application. Federal grant announced in September.",
+      "locality": "Itawamba Community College and the statewide Mississippi community college system",
+      "identities": "Northwest Mississippi Community College, Itawamba Community College and the Mississippi Community College Board"
+    },
+    {
+      "id": "f3",
       "statement": "The grant covers $8,544,213 in project costs statewide. The state expects the initiative to serve more than 1,500 people and support at least 19 training programs seeking Pell eligibility. Those figures are statewide targets. The participating colleges will work with employers in fields including advanced manufacturing, shipbuilding, construction and health care.",
       "source_ids": [
         "bid",
@@ -73,21 +85,9 @@
       ],
       "evidence": "Read the total federal funding in the bid disclosure and the projected participants, programs and sectors in the state announcement.",
       "statistics": "Total $8,544,213, more than 1,500 expected participants, at least 19 programs.",
-      "date_context": "Bid deadline Monday, December 7, 2026, Central time. Project director effective December 1. Federal grant announced in September.",
+      "date_context": "Bid deadline Monday, December 7, 2026, Central time. Four-year enrollment projection from the grant application. Federal grant announced in September.",
       "locality": "Itawamba Community College and the statewide Mississippi community college system",
-      "identities": "Northwest Mississippi Community College, Itawamba Community College, AccelerateMS and Caleb Durden"
-    },
-    {
-      "id": "f3",
-      "statement": "For colleges offering noncredit training, one task is to follow students from enrollment through completion and into employment. Northwest named Caleb Durden project director effective December 1. The technical coordinator will support AccelerateMS and the Mississippi Community College Board as they set up a common process for helping colleges implement Workforce Pell.",
-      "source_ids": [
-        "work"
-      ],
-      "evidence": "Northwest explains participant tracking, dates the director appointment and names the coordinator and state board in its technical assistance work plan.",
-      "statistics": "December 1.",
-      "date_context": "Bid deadline Monday, December 7, 2026, Central time. Project director effective December 1. Federal grant announced in September.",
-      "locality": "Itawamba Community College and the statewide Mississippi community college system",
-      "identities": "Northwest Mississippi Community College, Itawamba Community College, AccelerateMS and Caleb Durden"
+      "identities": "Northwest Mississippi Community College, Itawamba Community College and the Mississippi Community College Board"
     },
     {
       "id": "f4",
@@ -97,26 +97,26 @@
       ],
       "evidence": "Read both submission methods, the office location and solicitation number from the purchasing notice.",
       "statistics": "102 Administration Circle, second floor; 27-012-06.",
-      "date_context": "Bid deadline Monday, December 7, 2026, Central time. Project director effective December 1. Federal grant announced in September.",
+      "date_context": "Bid deadline Monday, December 7, 2026, Central time. Four-year enrollment projection from the grant application. Federal grant announced in September.",
       "locality": "Itawamba Community College and the statewide Mississippi community college system",
-      "identities": "Northwest Mississippi Community College, Itawamba Community College, AccelerateMS and Caleb Durden"
+      "identities": "Northwest Mississippi Community College, Itawamba Community College and the Mississippi Community College Board"
     }
   ],
   "paragraphs": [
     {
-      "text": "Itawamba Community College, which serves Pontotoc County, is one of 15 Mississippi public colleges preparing short-term job training programs to qualify for federal Pell grants. The next step comes Monday, December 7, when Northwest Mississippi Community College closes bidding at 2 p.m. for a technical coordinator to help colleges put the plan into practice.",
+      "text": "Itawamba Community College would train 10 automation technicians a year under Mississippi\u2019s Workforce Pell plan. The college, which serves Pontotoc County, is listed for a new certificate of completion. The grant application projects 40 students over four years.",
       "fact_ids": [
         "f1"
       ]
     },
     {
-      "text": "The grant covers $8,544,213 in project costs statewide. The state expects the initiative to serve more than 1,500 people and support at least 19 training programs seeking Pell eligibility. Those figures are statewide targets. The participating colleges will work with employers in fields including advanced manufacturing, shipbuilding, construction and health care.",
+      "text": "Northwest Mississippi Community College, which leads the 15-college initiative, is taking bids until 2 p.m. Monday, December 7, for a technical coordinator. The coordinator would help colleges add noncredit trainees to their student records so the state can track who enrolls, who finishes and who finds work.",
       "fact_ids": [
         "f2"
       ]
     },
     {
-      "text": "For colleges offering noncredit training, one task is to follow students from enrollment through completion and into employment. Northwest named Caleb Durden project director effective December 1. The technical coordinator will support AccelerateMS and the Mississippi Community College Board as they set up a common process for helping colleges implement Workforce Pell.",
+      "text": "The grant covers $8,544,213 in project costs statewide. The state expects the initiative to serve more than 1,500 people and support at least 19 training programs seeking Pell eligibility. Those figures are statewide targets. The participating colleges will work with employers in fields including advanced manufacturing, shipbuilding, construction and health care.",
       "fact_ids": [
         "f3"
       ]
@@ -130,15 +130,15 @@
   ],
   "image": {
     "path": "reviewed/assets/workforce-pell-itawamba-technical-coordinator-bid.png",
-    "sha256": "42fece569c37603c09220c505022034bc06dfb1e0d5f227f00cfba7feaf790b6",
-    "alt_text": "Bids close December 7 at 2 p.m. Mississippi aims to serve more than 1,500 participants and support at least 19 programs seeking Pell eligibility.",
+    "sha256": "bbfc0f94787e236880cfa37a8769481050f3eae6bca1aa857e79bd37069609d2",
+    "alt_text": "The application projects 10 automation trainees per year at Itawamba, 40 over four years. Coordinator bids are due December 7 at 2 p.m.",
     "credit": "Pontotoc News original graphic",
     "rights": "owned",
     "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
   },
   "review": {
     "reviewer": "Pontotoc News morning desk",
-    "reviewed_at": "2026-12-07T15:10:27.195393+00:00",
+    "reviewed_at": "2026-12-07T15:27:28.478606+00:00",
     "decision": "publish",
     "checks": {
       "dates": true,
@@ -153,10 +153,12 @@
       "image_rights": true
     },
     "headline_fact_ids": [
-      "f1"
+      "f1",
+      "f2"
     ],
     "excerpt_fact_ids": [
-      "f1"
+      "f1",
+      "f2"
     ]
   },
   "submission": {
