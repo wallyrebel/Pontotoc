@@ -1,0 +1,139 @@
+{
+  "title": "Ecru sets December 10 utility bill deadline and directs customers to online payment",
+  "excerpt": "The town\u2019s December bill is due Thursday. Mississippi EZPay lists Town of Ecru among its utility providers, and town hall can answer billing questions.",
+  "locality": "Ecru, Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ecru:2026-12-10:december-utility-bills-due"
+  ],
+  "sources": [
+    {
+      "id": "town",
+      "title": "Town\u2019s December 6 utility bill reminder",
+      "url": "https://www.facebook.com/1204361708550928/posts/1487482920238804",
+      "publisher": "Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-12-07T01:37:28.475437+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-12-06T22:19:43+00:00"
+    },
+    {
+      "id": "portal",
+      "title": "Mississippi EZPay utility bill payment",
+      "url": "https://msezpay.com/",
+      "publisher": "Mississippi EZPay",
+      "role": "background",
+      "verified_at": "2026-12-07T01:37:28.475437+00:00",
+      "verification_url": "https://msezpay.com/",
+      "published_at": null
+    },
+    {
+      "id": "office",
+      "title": "Town of Ecru office address, hours and telephone",
+      "url": "https://www.mmlonline.com/members/municipalities/Ecru/",
+      "publisher": "Mississippi Municipal League",
+      "role": "background",
+      "verified_at": "2026-12-07T01:37:28.475437+00:00",
+      "verification_url": "https://www.mmlonline.com/members/municipalities/Ecru/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Ecru residents have until Thursday, December 10, to pay their town utility bills. The town announced the due date Sunday and linked customers to Mississippi EZPay for online payments. Its December reminder gives a date without specifying a cutoff hour.",
+      "source_ids": [
+        "town"
+      ],
+      "evidence": "The town\u2019s complete caption says all Ecru utility bills are due Thursday, December 10, and links to EZPay. The accompanying image reads Utility Bill Reminder.",
+      "statistics": "December 6 and 10.",
+      "date_context": "December 6 reminder for Thursday, December 10, 2026.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "Town of Ecru, Mississippi EZPay and Mississippi Municipal League"
+    },
+    {
+      "id": "f2",
+      "statement": "Customers paying online can use the \u201cPay utility bill\u201d option and select \u201cTown of Ecru\u201d from the list of providers. The same website handles court fines through a separate option.",
+      "source_ids": [
+        "portal",
+        "town"
+      ],
+      "evidence": "The linked portal offers Pay utility bill and View/Pay court fine separately and lists the Town of Ecru.",
+      "statistics": "No fee or payment processing time asserted.",
+      "date_context": "December 6 reminder for Thursday, December 10, 2026.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "Town of Ecru, Mississippi EZPay and Mississippi Municipal League"
+    },
+    {
+      "id": "f3",
+      "statement": "For questions about an account, the town\u2019s listed phone number is 662-489-3881. The Mississippi Municipal League lists the Ecru office at 176 Main Street, with regular weekday hours of 8 a.m. to 5 p.m.",
+      "source_ids": [
+        "office"
+      ],
+      "evidence": "The municipal directory confirms physical address, public business phone and Monday\u2013Friday office hours.",
+      "statistics": "176 Main Street, 662-489-3881, 8 a.m.\u20135 p.m.",
+      "date_context": "December 6 reminder for Thursday, December 10, 2026.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "Town of Ecru, Mississippi EZPay and Mississippi Municipal League"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Ecru residents have until Thursday, December 10, to pay their town utility bills. The town announced the due date Sunday and linked customers to Mississippi EZPay for online payments. Its December reminder gives a date without specifying a cutoff hour.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Customers paying online can use the \u201cPay utility bill\u201d option and select \u201cTown of Ecru\u201d from the list of providers. The same website handles court fines through a separate option.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For questions about an account, the town\u2019s listed phone number is 662-489-3881. The Mississippi Municipal League lists the Ecru office at 176 Main Street, with regular weekday hours of 8 a.m. to 5 p.m.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ecru-december-utility-bill-due-date-online-payment.png",
+    "sha256": "c7dd47c16827a357228a9fbcb21de6fee02fc2d4c2a0c55bee503ccff5cab31c",
+    "alt_text": "Ecru utility bills are due Thursday, December 10. The municipal office number is 662-489-3881.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-07T01:37:28.475437+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Reviewed for the December 6 evening edition of Pontotoc News."
+  }
+}
