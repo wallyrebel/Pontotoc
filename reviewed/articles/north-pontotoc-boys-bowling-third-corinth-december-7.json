@@ -1,0 +1,161 @@
+{
+  "title": "North Pontotoc boys bowl 2,343 for third place in three-team match",
+  "excerpt": "The Vikings finished third Monday after beating New Albany last week. North Pontotoc and Alcorn Central list different starting times for their Thursday match.",
+  "locality": "Ecru, Mississippi, and Alcorn County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:north-pontotoc:2026-12-07:three-team-varsity-boys-bowling"
+  ],
+  "sources": [
+    {
+      "id": "north",
+      "title": "North Pontotoc results and schedule: December 3, 7 and 10",
+      "url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/bowling/winter/schedule/",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-08T19:48:49.115733+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/bowling/winter/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "cor",
+      "title": "Corinth boys December 7 match: select View Details for the three team totals",
+      "url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/bowling/winter/schedule/",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-08T19:48:49.115733+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/bowling/winter/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "alcorn",
+      "title": "Alcorn Central boys December schedule",
+      "url": "https://www.maxpreps.com/ms/glen/alcorn-central-golden-bears/bowling/winter/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-08T19:48:49.115733+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/glen/alcorn-central-golden-bears/bowling/winter/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "roster",
+      "title": "North Pontotoc varsity bowling roster",
+      "url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/bowling/winter/roster/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-08T19:48:49.115733+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/bowling/winter/roster/",
+      "published_at": null
+    },
+    {
+      "id": "new",
+      "title": "New Albany boys December schedule",
+      "url": "https://www.maxpreps.com/ms/new-albany/new-albany-bulldogs/bowling/winter/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-08T19:48:49.115733+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/new-albany/new-albany-bulldogs/bowling/winter/schedule/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "North Pontotoc\u2019s boys bowling team totaled 2,343 pins Monday and finished third in a three-team match. The Vikings\u2019 schedule gives their placing for December 7. Corinth\u2019s match sheet supplies the pin total and credits the Warriors with 3,080, a difference of 737 pins.",
+      "source_ids": [
+        "north",
+        "cor"
+      ],
+      "evidence": "Corinth\u2019s dated result detail reads CHS 3080 and N. Pontotoc 2343. North Pontotoc independently records third place. The schedules differ on the name of the other team, which is omitted.",
+      "statistics": "3,080 minus 2,343 equals 737.",
+      "date_context": "Results December 3 and 7, 2026. December 10 is scheduled. Times are Central.",
+      "locality": "Ecru, Mississippi, and Alcorn County, Mississippi",
+      "identities": "North Pontotoc, Corinth, Alcorn Central, New Albany and North Pontotoc senior Will Coomer"
+    },
+    {
+      "id": "f2",
+      "statement": "Four days earlier, the Vikings beat New Albany. North Pontotoc senior Will Coomer bowled a 161 in the second game, his best score of that match according to the Vikings\u2019 December 3 result. New Albany\u2019s boys schedule also lists North Pontotoc as its opponent that day.",
+      "source_ids": [
+        "north",
+        "roster",
+        "new"
+      ],
+      "evidence": "Read December 3 match detail, matched opponent and date across both schedules, and verified full name and class against the North Pontotoc roster.",
+      "statistics": "December 3, second game, 161.",
+      "date_context": "Results December 3 and 7, 2026. December 10 is scheduled. Times are Central.",
+      "locality": "Ecru, Mississippi, and Alcorn County, Mississippi",
+      "identities": "North Pontotoc, Corinth, Alcorn Central, New Albany and North Pontotoc senior Will Coomer"
+    },
+    {
+      "id": "f3",
+      "statement": "North Pontotoc travels to Alcorn Central on Thursday, December 10. Both teams list the same date and host, but families have two different times on their calendars. Alcorn Central lists 3:30 p.m. and North Pontotoc lists 4. Check with the school before leaving for the match.",
+      "source_ids": [
+        "north",
+        "alcorn"
+      ],
+      "evidence": "North Pontotoc lists the away match at 4 p.m. and Alcorn Central shows it at 3:30 p.m. The two schedules agree on the hosting school.",
+      "statistics": "December 10, 3:30 p.m. and 4 p.m.",
+      "date_context": "Results December 3 and 7, 2026. December 10 is scheduled. Times are Central.",
+      "locality": "Ecru, Mississippi, and Alcorn County, Mississippi",
+      "identities": "North Pontotoc, Corinth, Alcorn Central, New Albany and North Pontotoc senior Will Coomer"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "North Pontotoc\u2019s boys bowling team totaled 2,343 pins Monday and finished third in a three-team match. The Vikings\u2019 schedule gives their placing for December 7. Corinth\u2019s match sheet supplies the pin total and credits the Warriors with 3,080, a difference of 737 pins.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Four days earlier, the Vikings beat New Albany. North Pontotoc senior Will Coomer bowled a 161 in the second game, his best score of that match according to the Vikings\u2019 December 3 result. New Albany\u2019s boys schedule also lists North Pontotoc as its opponent that day.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "North Pontotoc travels to Alcorn Central on Thursday, December 10. Both teams list the same date and host, but families have two different times on their calendars. Alcorn Central lists 3:30 p.m. and North Pontotoc lists 4. Check with the school before leaving for the match.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/north-pontotoc-boys-bowling-third-corinth-december-7.png",
+    "sha256": "e51b899b1099605599b6f3bee150803c645f90b83a6a583324677940c5ac78e2",
+    "alt_text": "North Pontotoc finished third with 2,343 pins in the December 7 match. Corinth had 3,080.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-08T19:48:49.115733+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 8 supplemental editorial shift after reviewed dry run."
+  }
+}
