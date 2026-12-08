@@ -1,0 +1,168 @@
+{
+  "title": "Five state legislative districts include Pontotoc County. Lawmakers meet Wednesday to redraw the maps.",
+  "excerpt": "Gov. Tate Reeves called the Legislature back for 1 p.m. December 9. Three state House districts and two Senate districts currently serve parts of Pontotoc County.",
+  "locality": "Pontotoc County and Jackson, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:governor:2026-12-07:december-9-legislative-redistricting-call"
+  ],
+  "sources": [
+    {
+      "id": "call",
+      "title": "Governor\u2019s December 7 special session announcement",
+      "url": "https://x.com/tatereeves/status/2130016806035456210",
+      "publisher": "Office of Governor Tate Reeves",
+      "role": "event",
+      "verified_at": "2026-12-08T01:40:27.996476+00:00",
+      "verification_url": "https://x.com/tatereeves/status/2130016806035456210",
+      "published_at": null
+    },
+    {
+      "id": "house",
+      "title": "House district and county roster, pages 1, 6 and 9",
+      "url": "https://billstatus.ls.state.ms.us/members/h_roster.pdf",
+      "publisher": "Mississippi House of Representatives",
+      "role": "background",
+      "verified_at": "2026-12-08T01:40:27.996476+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/members/h_roster.pdf",
+      "published_at": null
+    },
+    {
+      "id": "senate",
+      "title": "Senate roster and counties represented, pages 2 and 7",
+      "url": "https://billstatus.ls.state.ms.us/members/s_roster.pdf",
+      "publisher": "Mississippi Senate",
+      "role": "background",
+      "verified_at": "2026-12-08T01:40:27.996476+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/members/s_roster.pdf",
+      "published_at": null
+    },
+    {
+      "id": "webcast",
+      "title": "Watch the House and Senate proceedings",
+      "url": "https://www.legislature.ms.gov/webcastmenu/",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-08T01:40:27.996476+00:00",
+      "verification_url": "https://www.legislature.ms.gov/webcastmenu/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County currently shares two of its three state House districts with neighboring counties. Its third, District 15, lies within Pontotoc County. The statewide House and Senate maps will be on the agenda when Mississippi lawmakers convene at 1 p.m. Wednesday, December 9, under a special session call Gov. Tate Reeves announced Monday.",
+      "source_ids": [
+        "call",
+        "house"
+      ],
+      "evidence": "The governor names the state House and Senate and the date and time. Checked the county column for each of the three House members, including the single-county entry for Waldo.",
+      "statistics": "Three House districts, including District 15. December 9 at 1 p.m.",
+      "date_context": "Governor\u2019s Monday, December 7, 2026 announcement. Session scheduled for Wednesday, December 9 at 1 p.m. Central. Rosters describe existing representation.",
+      "locality": "Pontotoc County and Jackson, Mississippi",
+      "identities": "Gov. Tate Reeves, Reps. Steve Massengill, Beth Luther Waldo and Perry Bailey, Sens. Kathy L. Chism and Benjamin Suber"
+    },
+    {
+      "id": "f2",
+      "statement": "Rep. Beth Luther Waldo holds District 15. Rep. Steve Massengill\u2019s District 13 also includes territory in Benton, Lafayette, Marshall and Union counties. Rep. Perry Bailey\u2019s District 23 stretches across county lines into Calhoun, Lafayette and Webster.",
+      "source_ids": [
+        "house"
+      ],
+      "evidence": "Read the July 7, 2026 House roster by district and county, pages 1, 6 and 9. Each county list is attached to the named member.",
+      "statistics": "Districts 13, 15 and 23.",
+      "date_context": "Governor\u2019s Monday, December 7, 2026 announcement. Session scheduled for Wednesday, December 9 at 1 p.m. Central. Rosters describe existing representation.",
+      "locality": "Pontotoc County and Jackson, Mississippi",
+      "identities": "Gov. Tate Reeves, Reps. Steve Massengill, Beth Luther Waldo and Perry Bailey, Sens. Kathy L. Chism and Benjamin Suber"
+    },
+    {
+      "id": "f3",
+      "statement": "On the Senate side, Pontotoc County is divided between Kathy L. Chism\u2019s District 3 and Benjamin Suber\u2019s District 8. Chism\u2019s district also reaches into Benton, Marshall, Prentiss and Union counties. Suber\u2019s extends into Calhoun, Chickasaw, Lafayette and Yalobusha.",
+      "source_ids": [
+        "senate"
+      ],
+      "evidence": "Read both complete county lists alongside district number and senator in the Senate roster.",
+      "statistics": "Districts 3 and 8.",
+      "date_context": "Governor\u2019s Monday, December 7, 2026 announcement. Session scheduled for Wednesday, December 9 at 1 p.m. Central. Rosters describe existing representation.",
+      "locality": "Pontotoc County and Jackson, Mississippi",
+      "identities": "Gov. Tate Reeves, Reps. Steve Massengill, Beth Luther Waldo and Perry Bailey, Sens. Kathy L. Chism and Benjamin Suber"
+    },
+    {
+      "id": "f4",
+      "statement": "The governor\u2019s announcement names the two state legislative chambers and gives the starting time. It does not say which Pontotoc precincts, if any, would move. Residents can follow the debate from home through the Legislature\u2019s webcast page, which has separate links for the House and Senate.",
+      "source_ids": [
+        "call",
+        "webcast"
+      ],
+      "evidence": "The announcement specifies the scope and opening time. The Legislature links both chamber webcasts.",
+      "statistics": "1 p.m. Wednesday.",
+      "date_context": "Governor\u2019s Monday, December 7, 2026 announcement. Session scheduled for Wednesday, December 9 at 1 p.m. Central. Rosters describe existing representation.",
+      "locality": "Pontotoc County and Jackson, Mississippi",
+      "identities": "Gov. Tate Reeves, Reps. Steve Massengill, Beth Luther Waldo and Perry Bailey, Sens. Kathy L. Chism and Benjamin Suber"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County currently shares two of its three state House districts with neighboring counties. Its third, District 15, lies within Pontotoc County. The statewide House and Senate maps will be on the agenda when Mississippi lawmakers convene at 1 p.m. Wednesday, December 9, under a special session call Gov. Tate Reeves announced Monday.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Rep. Beth Luther Waldo holds District 15. Rep. Steve Massengill\u2019s District 13 also includes territory in Benton, Lafayette, Marshall and Union counties. Rep. Perry Bailey\u2019s District 23 stretches across county lines into Calhoun, Lafayette and Webster.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "On the Senate side, Pontotoc County is divided between Kathy L. Chism\u2019s District 3 and Benjamin Suber\u2019s District 8. Chism\u2019s district also reaches into Benton, Marshall, Prentiss and Union counties. Suber\u2019s extends into Calhoun, Chickasaw, Lafayette and Yalobusha.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The governor\u2019s announcement names the two state legislative chambers and gives the starting time. It does not say which Pontotoc precincts, if any, would move. Residents can follow the debate from home through the Legislature\u2019s webcast page, which has separate links for the House and Senate.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-house-senate-districts-december-9-special-session.png",
+    "sha256": "1674e64deb7960540fdc3cdb069c8156004eee05a91d3023a6a7b3e881a4f5f2",
+    "alt_text": "Pontotoc County\u2019s current state House districts are 13, 15 and 23. Its Senate districts are 3 and 8. The special session starts December 9 at 1 p.m.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-08T01:40:27.996476+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 7 supplemental evening edition, authorized Pontotoc reviewed publishing."
+  }
+}
