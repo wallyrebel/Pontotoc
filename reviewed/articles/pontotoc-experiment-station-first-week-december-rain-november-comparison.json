@@ -1,0 +1,168 @@
+{
+  "title": "One week brought the Pontotoc Experiment Station nearly as much rain as all of November",
+  "excerpt": "The gauge measured 3.65 inches December 1\u20137, just 0.20 inch short of November\u2019s total. Sunday alone supplied more than half the week\u2019s rain.",
+  "locality": "Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:2026-12-07:experiment-station-completed-first-week-december-rainfall"
+  ],
+  "sources": [
+    {
+      "id": "station",
+      "title": "Pontotoc Experiment Station daily measurements",
+      "url": "https://deltaweather.extension.msstate.edu/30-days-daily-table/DREC-2023",
+      "publisher": "Mississippi State University Extension",
+      "role": "event",
+      "verified_at": "2026-12-08T19:41:59.821464+00:00",
+      "verification_url": "https://deltaweather.extension.msstate.edu/30-days-daily-table/DREC-2023",
+      "published_at": null
+    },
+    {
+      "id": "range",
+      "title": "Dated station report: choose Daily, Custom, November 1 to December 7, 2026",
+      "url": "https://deltaweather.extension.msstate.edu/weather-station-result/DREC-2023",
+      "publisher": "Mississippi State University Extension",
+      "role": "event",
+      "verified_at": "2026-12-08T19:41:59.821464+00:00",
+      "verification_url": "https://deltaweather.extension.msstate.edu/weather-station-result/DREC-2023",
+      "published_at": null
+    },
+    {
+      "id": "county",
+      "title": "Pontotoc County drought classifications for December 1",
+      "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=28115&startdate=12/01/2026&enddate=12/01/2026&statisticsType=1",
+      "publisher": "U.S. Drought Monitor",
+      "role": "background",
+      "verified_at": "2026-12-08T19:41:59.821464+00:00",
+      "verification_url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=28115&startdate=12/01/2026&enddate=12/01/2026&statisticsType=1",
+      "published_at": null
+    },
+    {
+      "id": "map",
+      "title": "U.S. Drought Monitor weekly map schedule",
+      "url": "https://droughtmonitor.unl.edu/",
+      "publisher": "U.S. Drought Monitor",
+      "role": "background",
+      "verified_at": "2026-12-08T19:41:59.821464+00:00",
+      "verification_url": "https://droughtmonitor.unl.edu/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "In the first seven days of December, the rain gauge at the Pontotoc Experiment Station came within a fifth of an inch of its total for all of November. Mississippi State University Extension\u2019s daily records show 3.65 inches from December 1 through 7, compared with 3.85 inches in the preceding 30 days.",
+      "source_ids": [
+        "station",
+        "range"
+      ],
+      "evidence": "Summed all seven and 30 daily precipitation values for the same station, DREC-2023, in one dated report.",
+      "statistics": "3.85 minus 3.65 equals 0.20 inch.",
+      "date_context": "Complete daily precipitation totals for December 1\u20137 and November 1\u201330, 2026. The drought map is dated December 1.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Pontotoc Experiment Station, Mississippi State University Extension and the U.S. Drought Monitor"
+    },
+    {
+      "id": "f2",
+      "statement": "Sunday, December 6, accounted for 2.08 inches. That was more rain in one day than the other six days of the week combined. Thursday and Friday together brought 1.55 inches, followed by just 0.02 inch Saturday. The gauge recorded no measurable rain on Tuesday, Wednesday or Monday.",
+      "source_ids": [
+        "station",
+        "range"
+      ],
+      "evidence": "Compared the daily series: 0, 0, 0.76, 0.79, 0.02, 2.08, 0.",
+      "statistics": "0.76 + 0.79 = 1.55, and 3.65 minus 2.08 = 1.57.",
+      "date_context": "Complete daily precipitation totals for December 1\u20137 and November 1\u201330, 2026. The drought map is dated December 1.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Pontotoc Experiment Station, Mississippi State University Extension and the U.S. Drought Monitor"
+    },
+    {
+      "id": "f3",
+      "statement": "November\u2019s largest daily reading was 1.85 inches on the 25th. Sunday exceeded it by 0.23 inch. Only seven November dates had measurable rain at the station. Four December dates had already registered rain by the end of the first week.",
+      "source_ids": [
+        "range"
+      ],
+      "evidence": "Checked the date and value of the November maximum and counts of nonzero rows in each period.",
+      "statistics": "2.08 minus 1.85 = 0.23. Seven wet days versus four.",
+      "date_context": "Complete daily precipitation totals for December 1\u20137 and November 1\u201330, 2026. The drought map is dated December 1.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Pontotoc Experiment Station, Mississippi State University Extension and the U.S. Drought Monitor"
+    },
+    {
+      "id": "f4",
+      "statement": "The county\u2019s latest published drought assessment predates those rains. On December 1, the U.S. Drought Monitor placed 87.77% of Pontotoc County in extreme drought or worse. The rain total is a measurement at one site. The next countywide assessment is due Thursday, December 10, on the monitor\u2019s weekly release schedule.",
+      "source_ids": [
+        "county",
+        "map",
+        "station"
+      ],
+      "evidence": "Verified county FIPS 28115, the D3-or-worse share in the December 1 cumulative table and the Thursday release schedule.",
+      "statistics": "87.77% on December 1. The next Thursday is December 10.",
+      "date_context": "Complete daily precipitation totals for December 1\u20137 and November 1\u201330, 2026. The drought map is dated December 1.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Pontotoc Experiment Station, Mississippi State University Extension and the U.S. Drought Monitor"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "In the first seven days of December, the rain gauge at the Pontotoc Experiment Station came within a fifth of an inch of its total for all of November. Mississippi State University Extension\u2019s daily records show 3.65 inches from December 1 through 7, compared with 3.85 inches in the preceding 30 days.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Sunday, December 6, accounted for 2.08 inches. That was more rain in one day than the other six days of the week combined. Thursday and Friday together brought 1.55 inches, followed by just 0.02 inch Saturday. The gauge recorded no measurable rain on Tuesday, Wednesday or Monday.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "November\u2019s largest daily reading was 1.85 inches on the 25th. Sunday exceeded it by 0.23 inch. Only seven November dates had measurable rain at the station. Four December dates had already registered rain by the end of the first week.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The county\u2019s latest published drought assessment predates those rains. On December 1, the U.S. Drought Monitor placed 87.77% of Pontotoc County in extreme drought or worse. The rain total is a measurement at one site. The next countywide assessment is due Thursday, December 10, on the monitor\u2019s weekly release schedule.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-experiment-station-first-week-december-rain-november-comparison.png",
+    "sha256": "11119d531f14dd819747b0d434cb04541f2af44666506aff84ecfbb1b9b04e0c",
+    "alt_text": "The Pontotoc Experiment Station recorded 3.65 inches in the first week of December and 3.85 inches in the full month of November.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-08T19:41:59.821464+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 8 supplemental editorial shift, after authenticated dry run and final review."
+  }
+}
