@@ -1,0 +1,147 @@
+{
+  "title": "25 more Pontotoc city and county third graders passed reading after retests",
+  "excerpt": "The final pass rate reached 87.0% in Pontotoc City and 84.6% in Pontotoc County. The statewide rate was 83.8%.",
+  "locality": "Pontotoc City School District and Pontotoc County School District, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:mde:2026-12-07:pontotoc-city-and-county-third-grade-reading-final-retests"
+  ],
+  "sources": [
+    {
+      "id": "release",
+      "title": "December 7 announcement, final state results and promotion rules",
+      "url": "https://mdek12.org/communications/2026/12/07/83-8-of-third-graders-pass-reading-assessment-for-2025-26-school-year/",
+      "publisher": "Mississippi Department of Education",
+      "role": "event",
+      "verified_at": "2026-12-08T22:13:04.073712+00:00",
+      "verification_url": "https://mdek12.org/communications/2026/12/07/83-8-of-third-graders-pass-reading-assessment-for-2025-26-school-year/",
+      "published_at": null
+    },
+    {
+      "id": "tables",
+      "title": "2025\u201326 Literacy-Based Promotion Act annual report: select 2025\u201326, then pages 105 and 106",
+      "url": "https://mdek12.org/publicreporting/Reports/",
+      "publisher": "Mississippi Department of Education",
+      "role": "event",
+      "verified_at": "2026-12-08T22:13:04.073712+00:00",
+      "verification_url": "https://mdek12.org/publicreporting/Reports/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Twenty-five more third graders in Pontotoc\u2019s two public school districts met Mississippi\u2019s reading requirement after retests in May and June. The final pass rate was 87.0% in Pontotoc City and 84.6% in Pontotoc County. Both finished above the statewide rate of 83.8%, which the Mississippi Department of Education announced Monday.",
+      "source_ids": [
+        "release",
+        "tables"
+      ],
+      "evidence": "Visually checked the reading assessment for promotion charts, PDF pages 105 and 106, against the state\u2019s dated release. Net increase is nine plus 16.",
+      "statistics": "City 87.0%, county 84.6%, state 83.8%; 25 additional passes.",
+      "date_context": "2025\u201326 school year. MDE released final statewide figures December 7, 2026; retests were in May and June 2026.",
+      "locality": "Pontotoc City School District and Pontotoc County School District, Mississippi",
+      "identities": "Mississippi Department of Education and third graders in the two public school districts"
+    },
+    {
+      "id": "f2",
+      "statement": "In the city district, 158 of 192 children passed on the initial test. By the end of retesting, 167 had passed. That raised the city rate from 82.3% to 87.0%. In the county district, the number rose from 214 to 230 out of 272 tested, bringing the rate up from 78.7% to 84.6%.",
+      "source_ids": [
+        "tables"
+      ],
+      "evidence": "Read the initial and final met/not-met bars on each district page. City denominator 158+34=167+25. County denominator 214+58=230+42.",
+      "statistics": "City 158 to 167 of 192; county 214 to 230 of 272.",
+      "date_context": "2025\u201326 school year. MDE released final statewide figures December 7, 2026; retests were in May and June 2026.",
+      "locality": "Pontotoc City School District and Pontotoc County School District, Mississippi",
+      "identities": "Mississippi Department of Education and third graders in the two public school districts"
+    },
+    {
+      "id": "f3",
+      "statement": "Mississippi gives students who miss the mark on the spring test up to two further attempts. Passing starts at Level 3 on the reading portion of the state English language arts assessment. The department reserves the term proficient for Level 4 and calls Level 5 advanced.",
+      "source_ids": [
+        "release"
+      ],
+      "evidence": "The December 7 announcement distinguishes the promotion threshold from proficiency and describes the spring retest schedule.",
+      "statistics": "Two retest opportunities; Levels 3, 4 and 5.",
+      "date_context": "2025\u201326 school year. MDE released final statewide figures December 7, 2026; retests were in May and June 2026.",
+      "locality": "Pontotoc City School District and Pontotoc County School District, Mississippi",
+      "identities": "Mississippi Department of Education and third graders in the two public school districts"
+    },
+    {
+      "id": "f4",
+      "statement": "After the last retest, 25 children in the city district and 42 in the county district were still below the reading threshold. Those figures alone cannot tell a family how many children repeated third grade. Districts can promote students who qualify for a good-cause exemption and also apply their local promotion policies. Readers can find the city and county charts on pages 105 and 106 of the state\u2019s 2025\u201326 literacy report.",
+      "source_ids": [
+        "tables",
+        "release"
+      ],
+      "evidence": "Used final not-met counts in charts, confirmed policies against the department release, and avoided interpreting withheld retention counts.",
+      "statistics": "City 25, county 42. Source pages 105 and 106.",
+      "date_context": "2025\u201326 school year. MDE released final statewide figures December 7, 2026; retests were in May and June 2026.",
+      "locality": "Pontotoc City School District and Pontotoc County School District, Mississippi",
+      "identities": "Mississippi Department of Education and third graders in the two public school districts"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Twenty-five more third graders in Pontotoc\u2019s two public school districts met Mississippi\u2019s reading requirement after retests in May and June. The final pass rate was 87.0% in Pontotoc City and 84.6% in Pontotoc County. Both finished above the statewide rate of 83.8%, which the Mississippi Department of Education announced Monday.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "In the city district, 158 of 192 children passed on the initial test. By the end of retesting, 167 had passed. That raised the city rate from 82.3% to 87.0%. In the county district, the number rose from 214 to 230 out of 272 tested, bringing the rate up from 78.7% to 84.6%.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Mississippi gives students who miss the mark on the spring test up to two further attempts. Passing starts at Level 3 on the reading portion of the state English language arts assessment. The department reserves the term proficient for Level 4 and calls Level 5 advanced.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "After the last retest, 25 children in the city district and 42 in the county district were still below the reading threshold. Those figures alone cannot tell a family how many children repeated third grade. Districts can promote students who qualify for a good-cause exemption and also apply their local promotion policies. Readers can find the city and county charts on pages 105 and 106 of the state\u2019s 2025\u201326 literacy report.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-city-county-third-grade-reading-final-retest-2026.png",
+    "sha256": "23c4d8df5556ce7e0bea0d510a9725e7420f51a5d3748550499208a86b944311",
+    "alt_text": "After retests, 87.0 percent of Pontotoc City third graders and 84.6 percent in Pontotoc County passed the reading assessment, compared with 83.8 percent statewide.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-08T22:13:04.073712+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 8 afternoon editorial shift. Publish the reviewed package after the authenticated dry run."
+  }
+}
