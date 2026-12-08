@@ -1,0 +1,168 @@
+{
+  "title": "Houston\u2019s Will Echoles among six Rebels and Bulldogs named All-SEC by league coaches",
+  "excerpt": "Echoles made the second team on defense for Ole Miss. Clarksdale native Kelley Jones moved up from last year\u2019s third team to the second team for Mississippi State.",
+  "locality": "Houston, Oxford and Starkville, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:sec:2026-12-08:mississippi-schools-postseason-coaches-football-teams"
+  ],
+  "sources": [
+    {
+      "id": "rebs-awards",
+      "title": "Ole Miss selections and season statistics",
+      "url": "https://olemisssports.com/news/2026/12/8/football-trio-earn-all-conference-honors-from-sec",
+      "publisher": "Ole Miss Athletics",
+      "role": "event",
+      "verified_at": "2026-12-08T22:08:30.103293+00:00",
+      "verification_url": "https://olemisssports.com/news/2026/12/8/football-trio-earn-all-conference-honors-from-sec",
+      "published_at": null
+    },
+    {
+      "id": "msu-awards",
+      "title": "Mississippi State selections and season statistics",
+      "url": "https://hailstate.com/news/2026/12/8/football-jones-evans-earn-coaches-second-team-all-sec-whitson-named-to-third-team",
+      "publisher": "Mississippi State Athletics",
+      "role": "event",
+      "verified_at": "2026-12-08T22:08:30.103293+00:00",
+      "verification_url": "https://hailstate.com/news/2026/12/8/football-jones-evans-earn-coaches-second-team-all-sec-whitson-named-to-third-team",
+      "published_at": null
+    },
+    {
+      "id": "echoles",
+      "title": "Will Echoles, Houston High School and Ole Miss",
+      "url": "https://olemisssports.com/sports/football/roster/will-echoles/6465",
+      "publisher": "Ole Miss Athletics",
+      "role": "background",
+      "verified_at": "2026-12-08T22:08:30.103293+00:00",
+      "verification_url": "https://olemisssports.com/sports/football/roster/will-echoles/6465",
+      "published_at": null
+    },
+    {
+      "id": "sec-awards",
+      "title": "December 8 coaches\u2019 all-conference announcement",
+      "url": "https://www.secsports.com/news/2026/12/2026-all-sec-football-team-presented-by-allstate-announced",
+      "publisher": "Southeastern Conference",
+      "role": "background",
+      "verified_at": "2026-12-08T22:08:30.103293+00:00",
+      "verification_url": "https://www.secsports.com/news/2026/12/2026-all-sec-football-team-presented-by-allstate-announced",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Houston High School graduate Will Echoles earned second-team All-SEC honors at defensive tackle Tuesday. He was one of three Ole Miss players and three Mississippi State players recognized when the conference released its football coaches\u2019 postseason selections. A second Mississippi native, Clarksdale cornerback Kelley Jones, made the second team for the Bulldogs.",
+      "source_ids": [
+        "rebs-awards",
+        "msu-awards",
+        "echoles",
+        "sec-awards"
+      ],
+      "evidence": "Both schools name three players. Echoles\u2019 official roster identifies Houston High School. State gives Jones\u2019 hometown.",
+      "statistics": "Three from each school, six total.",
+      "date_context": "SEC postseason coaches\u2019 selections announced Tuesday, December 8, 2026. Statistics are as of the announcement.",
+      "locality": "Houston, Oxford and Starkville, Mississippi",
+      "identities": "Will Echoles, Kelley Jones, Trinidad Chambliss, Deuce Alexander, Anthony Evans III and Will Whitson"
+    },
+    {
+      "id": "f2",
+      "statement": "Echoles had 29 tackles for the Rebels, including 7\u00bd for loss and 3\u00bd sacks. He also broke up three passes. His season included a turn on offense, when he ran for a touchdown against Auburn. Jones broke up seven passes for Mississippi State, four of them in one game against Missouri. He finished with 45 tackles and moved up from the coaches\u2019 third team a year ago.",
+      "source_ids": [
+        "rebs-awards",
+        "msu-awards"
+      ],
+      "evidence": "Checked tackles, breakups, touchdowns and Jones\u2019 prior team against the two school announcements.",
+      "statistics": "29 tackles, 7.5 for loss, 3.5 sacks, three breakups. Jones: 45 tackles, seven breakups, four against Missouri.",
+      "date_context": "SEC postseason coaches\u2019 selections announced Tuesday, December 8, 2026. Statistics are as of the announcement.",
+      "locality": "Houston, Oxford and Starkville, Mississippi",
+      "identities": "Will Echoles, Kelley Jones, Trinidad Chambliss, Deuce Alexander, Anthony Evans III and Will Whitson"
+    },
+    {
+      "id": "f3",
+      "statement": "Ole Miss quarterback Trinidad Chambliss joined Echoles on the second team after throwing for 3,090 yards and 26 touchdowns. He ran for eight more scores. Receiver Deuce Alexander, a third-team pick, led the Rebels with 62 catches for 854 yards and seven touchdowns.",
+      "source_ids": [
+        "rebs-awards"
+      ],
+      "evidence": "Ole Miss reports the two offensive selections and their passing, rushing and receiving totals.",
+      "statistics": "3,090 yards, 26 passing touchdowns, eight rushing touchdowns. Alexander: 62 receptions, 854 yards, seven touchdowns.",
+      "date_context": "SEC postseason coaches\u2019 selections announced Tuesday, December 8, 2026. Statistics are as of the announcement.",
+      "locality": "Houston, Oxford and Starkville, Mississippi",
+      "identities": "Will Echoles, Kelley Jones, Trinidad Chambliss, Deuce Alexander, Anthony Evans III and Will Whitson"
+    },
+    {
+      "id": "f4",
+      "statement": "Mississippi State receiver Anthony Evans III made the second team with 78 catches for 944 yards and six touchdowns. His five games with at least 100 receiving yards tied the school\u2019s single-season record. Defensive lineman Will Whitson made the third team after leading the Bulldogs with 11 tackles for loss, including five sacks.",
+      "source_ids": [
+        "msu-awards"
+      ],
+      "evidence": "The school lists both players\u2019 teams, Evans\u2019 single-season mark and Whitson\u2019s tackle totals.",
+      "statistics": "78 catches, 944 yards, six touchdowns, five 100-yard games. Whitson: 11 tackles for loss, five sacks.",
+      "date_context": "SEC postseason coaches\u2019 selections announced Tuesday, December 8, 2026. Statistics are as of the announcement.",
+      "locality": "Houston, Oxford and Starkville, Mississippi",
+      "identities": "Will Echoles, Kelley Jones, Trinidad Chambliss, Deuce Alexander, Anthony Evans III and Will Whitson"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Houston High School graduate Will Echoles earned second-team All-SEC honors at defensive tackle Tuesday. He was one of three Ole Miss players and three Mississippi State players recognized when the conference released its football coaches\u2019 postseason selections. A second Mississippi native, Clarksdale cornerback Kelley Jones, made the second team for the Bulldogs.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Echoles had 29 tackles for the Rebels, including 7\u00bd for loss and 3\u00bd sacks. He also broke up three passes. His season included a turn on offense, when he ran for a touchdown against Auburn. Jones broke up seven passes for Mississippi State, four of them in one game against Missouri. He finished with 45 tackles and moved up from the coaches\u2019 third team a year ago.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Ole Miss quarterback Trinidad Chambliss joined Echoles on the second team after throwing for 3,090 yards and 26 touchdowns. He ran for eight more scores. Receiver Deuce Alexander, a third-team pick, led the Rebels with 62 catches for 854 yards and seven touchdowns.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Mississippi State receiver Anthony Evans III made the second team with 78 catches for 944 yards and six touchdowns. His five games with at least 100 receiving yards tied the school\u2019s single-season record. Defensive lineman Will Whitson made the third team after leading the Bulldogs with 11 tackles for loss, including five sacks.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/houston-will-echoles-six-ole-miss-mississippi-state-all-sec.png",
+    "sha256": "2ae24347518d59dd3823df707bc377bdd972f45c776ec2a81e2efac28404a1e3",
+    "alt_text": "Houston\u2019s Will Echoles of Ole Miss and Clarksdale\u2019s Kelley Jones of Mississippi State earned second-team All-SEC honors.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-08T22:08:30.103293+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 8 afternoon editorial shift. Publish the reviewed package after the authenticated dry run."
+  }
+}
