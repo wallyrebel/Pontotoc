@@ -1,0 +1,172 @@
+{
+  "title": "Pontotoc gains four minutes of evening light before the shortest day",
+  "excerpt": "Sunset moves from 4:46 p.m. December 8 to 4:50 p.m. December 21. Sunrise moves eight minutes later over the same period.",
+  "locality": "Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:2026-12-08:december-daylight-solstice-almanac"
+  ],
+  "sources": [
+    {
+      "id": "weather",
+      "title": "December 8 weather service note on sunset and the solstice",
+      "url": "https://www.facebook.com/373092268193391/posts/1591494093019863",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-08T15:08:24.770239+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vdUpJ5VAA1j.rss",
+      "published_at": "2026-12-08T12:53:37Z"
+    },
+    {
+      "id": "day08",
+      "title": "Pontotoc sunrise and sunset for December 8",
+      "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2026-12-08&coords=34.247%2C-88.999&tz=-6",
+      "publisher": "U.S. Naval Observatory",
+      "role": "background",
+      "verified_at": "2026-12-08T15:08:24.770239+00:00",
+      "verification_url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2026-12-08&coords=34.247%2C-88.999&tz=-6",
+      "published_at": null
+    },
+    {
+      "id": "day12",
+      "title": "Pontotoc sunrise and sunset for December 12",
+      "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2026-12-12&coords=34.247%2C-88.999&tz=-6",
+      "publisher": "U.S. Naval Observatory",
+      "role": "background",
+      "verified_at": "2026-12-08T15:08:24.770239+00:00",
+      "verification_url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2026-12-12&coords=34.247%2C-88.999&tz=-6",
+      "published_at": null
+    },
+    {
+      "id": "day21",
+      "title": "Pontotoc sunrise and sunset for December 21",
+      "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2026-12-21&coords=34.247%2C-88.999&tz=-6",
+      "publisher": "U.S. Naval Observatory",
+      "role": "background",
+      "verified_at": "2026-12-08T15:08:24.770239+00:00",
+      "verification_url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2026-12-21&coords=34.247%2C-88.999&tz=-6",
+      "published_at": null
+    },
+    {
+      "id": "day31",
+      "title": "Pontotoc sunrise and sunset for December 31",
+      "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2026-12-31&coords=34.247%2C-88.999&tz=-6",
+      "publisher": "U.S. Naval Observatory",
+      "role": "background",
+      "verified_at": "2026-12-08T15:08:24.770239+00:00",
+      "verification_url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2026-12-31&coords=34.247%2C-88.999&tz=-6",
+      "published_at": null
+    },
+    {
+      "id": "why",
+      "title": "Why the earliest sunset precedes the solstice",
+      "url": "https://aa.usno.navy.mil/faq/rs_solstices",
+      "publisher": "U.S. Naval Observatory",
+      "role": "background",
+      "verified_at": "2026-12-08T15:08:24.770239+00:00",
+      "verification_url": "https://aa.usno.navy.mil/faq/rs_solstices",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The sun sets in Pontotoc at 4:46 p.m. Tuesday, December 8. By the winter solstice on Monday, December 21, it will set four minutes later. The extra light at the end of the day comes with a darker morning. Sunrise moves from 6:50 a.m. to 6:58 a.m. over those same 13 days.",
+      "source_ids": [
+        "weather",
+        "day08",
+        "day21"
+      ],
+      "evidence": "The weather service names the solstice date. The two Naval Observatory tables give Pontotoc rise and set times, which differ from the Memphis illustration.",
+      "statistics": "4:46 p.m. to 4:50 p.m. and 6:50 a.m. to 6:58 a.m.",
+      "date_context": "December 8\u201331, 2026. Times calculated for 34.247 N, 88.999 W, Central Standard Time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "U.S. Naval Observatory and National Weather Service Memphis"
+    },
+    {
+      "id": "f2",
+      "statement": "For anyone planning an afternoon outside, the change starts small. Saturday, December 12, has a 4:47 p.m. sunset. On December 21, the time between sunrise and sunset is about 9 hours and 52 minutes, down from 9 hours and 56 minutes Tuesday.",
+      "source_ids": [
+        "day08",
+        "day12",
+        "day21"
+      ],
+      "evidence": "Subtracted rounded sunrise from sunset for both dates. Saturday\u2019s table says 16:47.",
+      "statistics": "9 hours 52 minutes and 9 hours 56 minutes.",
+      "date_context": "December 8\u201331, 2026. Times calculated for 34.247 N, 88.999 W, Central Standard Time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "U.S. Naval Observatory and National Weather Service Memphis"
+    },
+    {
+      "id": "f3",
+      "statement": "The Naval Observatory explains that the sun\u2019s highest point drifts later by the clock at this time of year. That shifts both sunrise and sunset later even as the total daylight shrinks toward the solstice. By New Year\u2019s Eve in Pontotoc, sunrise will be at 7:02 a.m. and sunset at 4:56 p.m., ten minutes later in the evening than on December 8.",
+      "source_ids": [
+        "why",
+        "day08",
+        "day31"
+      ],
+      "evidence": "Observatory explains the daylight and clock effects. December 31 table lists 07:02 and 16:56.",
+      "statistics": "Ten minutes of evening change by December 31.",
+      "date_context": "December 8\u201331, 2026. Times calculated for 34.247 N, 88.999 W, Central Standard Time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "U.S. Naval Observatory and National Weather Service Memphis"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The sun sets in Pontotoc at 4:46 p.m. Tuesday, December 8. By the winter solstice on Monday, December 21, it will set four minutes later. The extra light at the end of the day comes with a darker morning. Sunrise moves from 6:50 a.m. to 6:58 a.m. over those same 13 days.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "For anyone planning an afternoon outside, the change starts small. Saturday, December 12, has a 4:47 p.m. sunset. On December 21, the time between sunrise and sunset is about 9 hours and 52 minutes, down from 9 hours and 56 minutes Tuesday.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The Naval Observatory explains that the sun\u2019s highest point drifts later by the clock at this time of year. That shifts both sunrise and sunset later even as the total daylight shrinks toward the solstice. By New Year\u2019s Eve in Pontotoc, sunrise will be at 7:02 a.m. and sunset at 4:56 p.m., ten minutes later in the evening than on December 8.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-december-sunset-sunrise-winter-solstice.png",
+    "sha256": "99eede3973b12e6fefd3d906497ed0c8bc4e1d16319e48d235d5ffb73f58ca37",
+    "alt_text": "Three Pontotoc sunrise and sunset pairs show mornings and evenings moving later from December 8 to December 31.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-08T15:08:24.770239+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 8 morning Pontotoc News editorial shift, following the reviewed publishing process."
+  }
+}
