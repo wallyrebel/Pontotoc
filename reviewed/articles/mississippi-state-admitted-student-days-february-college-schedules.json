@@ -1,0 +1,170 @@
+{
+  "title": "Mississippi State offers admitted students three February dates, with two choices for engineering",
+  "excerpt": "Admitted freshmen and transfers can visit for free. Business meets February 13, agriculture meets February 20, and engineering offers two sessions.",
+  "locality": "Pontotoc County and Starkville, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:msstate:2026-12:2027-admitted-student-days-registration"
+  ],
+  "sources": [
+    {
+      "id": "msu-visit",
+      "title": "2027 dates by college, registration and answers for admitted students",
+      "url": "https://www.admissions.msstate.edu/visit/admitted-student-days",
+      "publisher": "Mississippi State University",
+      "role": "event",
+      "verified_at": "2026-12-08T22:15:32.595333+00:00",
+      "verification_url": "https://www.admissions.msstate.edu/visit/admitted-student-days",
+      "published_at": null
+    },
+    {
+      "id": "msu-eng",
+      "title": "Bagley College of Engineering schedules",
+      "url": "https://goto.msstate.edu/register/asd_bcoe",
+      "publisher": "Mississippi State University",
+      "role": "background",
+      "verified_at": "2026-12-08T22:15:32.595333+00:00",
+      "verification_url": "https://goto.msstate.edu/register/asd_bcoe",
+      "published_at": null
+    },
+    {
+      "id": "msu-ag",
+      "title": "College of Agriculture and Life Sciences schedule",
+      "url": "https://goto.msstate.edu/register/asd_cals",
+      "publisher": "Mississippi State University",
+      "role": "background",
+      "verified_at": "2026-12-08T22:15:32.595333+00:00",
+      "verification_url": "https://goto.msstate.edu/register/asd_cals",
+      "published_at": null
+    },
+    {
+      "id": "biz",
+      "title": "College of Business visit schedule",
+      "url": "https://goto.msstate.edu/register/asd_cob",
+      "publisher": "Mississippi State University",
+      "role": "background",
+      "verified_at": "2026-12-08T22:15:32.595333+00:00",
+      "verification_url": "https://goto.msstate.edu/register/asd_cob",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County students admitted to Mississippi State can now choose a free campus visit based on the subject they want to study. The university is taking registrations for three February dates in Starkville. Incoming freshmen and transfer students can attend. Students who have yet to choose a major can sign up with the college that interests them most.",
+      "source_ids": [
+        "msu-visit"
+      ],
+      "evidence": "The 2027 admissions page links its registration portal, lists three dates, and answers eligibility, cost and undeclared-major questions.",
+      "statistics": "February 13, 19 and 20, 2027.",
+      "date_context": "Registration available at the December 8, 2026 check. Events are February 13, 19 and 20, 2027. College times are tentative and local.",
+      "locality": "Pontotoc County and Starkville, Mississippi",
+      "identities": "Mississippi State University Office of Undergraduate Admissions and its academic colleges"
+    },
+    {
+      "id": "f2",
+      "statement": "Business, arts and sciences, forest resources, and architecture, art and design meet Saturday, February 13. For prospective business students, the college\u2019s tentative schedule puts check-in at the McCool Hall atrium from 8 to 8:30 a.m. Three breakout sessions follow the welcome, with a panel on student resources at 11.",
+      "source_ids": [
+        "msu-visit",
+        "biz"
+      ],
+      "evidence": "Verified four participating colleges and the business college\u2019s tentative venue, check-in, three sessions and panel time.",
+      "statistics": "February 13, 8 to 8:30 a.m., three breakout sessions, 11 a.m.",
+      "date_context": "Registration available at the December 8, 2026 check. Events are February 13, 19 and 20, 2027. College times are tentative and local.",
+      "locality": "Pontotoc County and Starkville, Mississippi",
+      "identities": "Mississippi State University Office of Undergraduate Admissions and its academic colleges"
+    },
+    {
+      "id": "f3",
+      "statement": "Engineering students can choose Friday, February 19, or Saturday, February 20. The Bagley College of Engineering offers the same program twice and asks students to register for one session. Friday\u2019s tentative schedule has check-in at the Colvard Student Union from 12:30 to 1:30 p.m. On Saturday, check-in there runs from 8 to 9 a.m. Both sessions include tours of engineering departments.",
+      "source_ids": [
+        "msu-visit",
+        "msu-eng"
+      ],
+      "evidence": "Both session dates, check-in windows, venue, content and tour slots verified against the college program.",
+      "statistics": "February 19 and 20; 12:30\u20131:30 p.m. and 8\u20139 a.m.",
+      "date_context": "Registration available at the December 8, 2026 check. Events are February 13, 19 and 20, 2027. College times are tentative and local.",
+      "locality": "Pontotoc County and Starkville, Mississippi",
+      "identities": "Mississippi State University Office of Undergraduate Admissions and its academic colleges"
+    },
+    {
+      "id": "f4",
+      "statement": "Agriculture and life sciences, education, and integrative studies also meet February 20. Agriculture students check in at the Old Main Academic Building between 7:30 and 8:30 a.m. Its tentative program includes departmental showcases from 9 to 11:30. The admissions page has the registration link and gives 662-325-2334 for questions or disability accommodations.",
+      "source_ids": [
+        "msu-visit",
+        "msu-ag"
+      ],
+      "evidence": "Admissions confirms the Saturday colleges, registration and public office number. The agriculture program supplies the building and time windows.",
+      "statistics": "February 20. Check-in 7:30\u20138:30 a.m., showcases 9\u201311:30 a.m., office phone verified.",
+      "date_context": "Registration available at the December 8, 2026 check. Events are February 13, 19 and 20, 2027. College times are tentative and local.",
+      "locality": "Pontotoc County and Starkville, Mississippi",
+      "identities": "Mississippi State University Office of Undergraduate Admissions and its academic colleges"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County students admitted to Mississippi State can now choose a free campus visit based on the subject they want to study. The university is taking registrations for three February dates in Starkville. Incoming freshmen and transfer students can attend. Students who have yet to choose a major can sign up with the college that interests them most.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Business, arts and sciences, forest resources, and architecture, art and design meet Saturday, February 13. For prospective business students, the college\u2019s tentative schedule puts check-in at the McCool Hall atrium from 8 to 8:30 a.m. Three breakout sessions follow the welcome, with a panel on student resources at 11.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Engineering students can choose Friday, February 19, or Saturday, February 20. The Bagley College of Engineering offers the same program twice and asks students to register for one session. Friday\u2019s tentative schedule has check-in at the Colvard Student Union from 12:30 to 1:30 p.m. On Saturday, check-in there runs from 8 to 9 a.m. Both sessions include tours of engineering departments.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Agriculture and life sciences, education, and integrative studies also meet February 20. Agriculture students check in at the Old Main Academic Building between 7:30 and 8:30 a.m. Its tentative program includes departmental showcases from 9 to 11:30. The admissions page has the registration link and gives 662-325-2334 for questions or disability accommodations.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-state-admitted-student-days-february-college-schedules.png",
+    "sha256": "02b611a5c589ed9b3d1ca1e75fc85ba024150cde2d8388a62bae0a7e4fbd681d",
+    "alt_text": "Mississippi State admitted student visits take place February 13, 19 and 20. Engineering offers its program on both February 19 and 20.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-08T22:15:32.595333+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 8 afternoon editorial shift. Publish the reviewed package after the authenticated dry run."
+  }
+}
