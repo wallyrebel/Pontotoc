@@ -1,0 +1,156 @@
+{
+  "title": "Aberdeen tornado crossed Highway 45 with winds estimated at 95 mph",
+  "excerpt": "The December 6 tornado damaged homes in Monroe County. Pontotoc County residents with storm damage can report it through their own county\u2019s form.",
+  "locality": "Aberdeen, Monroe County, and Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:monroe:2026-12-06:aberdeen-ef1-tornado-survey"
+  ],
+  "sources": [
+    {
+      "id": "survey",
+      "title": "December 7 preliminary Aberdeen tornado survey",
+      "url": "https://partnerservices.nws.noaa.gov/products/cache/341-2026/PNSMEG/e07efc7ff882abb83b9b66f4f204b24a",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-08T15:14:38.460956+00:00",
+      "verification_url": "https://partnerservices.nws.noaa.gov/products/cache/341-2026/PNSMEG/e07efc7ff882abb83b9b66f4f204b24a",
+      "published_at": "2026-12-07T19:50:00+00:00"
+    },
+    {
+      "id": "report",
+      "title": "Mississippi county damage-reporting forms",
+      "url": "https://msema.org/report-damage",
+      "publisher": "Mississippi Emergency Management Agency",
+      "role": "background",
+      "verified_at": "2026-12-08T15:14:38.460956+00:00",
+      "verification_url": "https://msema.org/report-damage",
+      "published_at": null
+    },
+    {
+      "id": "local",
+      "title": "County emergency management directory",
+      "url": "https://msema.org/get-assistance/county-emergency-management-contacts",
+      "publisher": "Mississippi Emergency Management Agency",
+      "role": "background",
+      "verified_at": "2026-12-08T15:14:38.460956+00:00",
+      "verification_url": "https://msema.org/get-assistance/county-emergency-management-contacts",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "A tornado snapped pine trees along Highway 45 and caused minor damage to several homes near Cheryl Drive on the western outskirts of Aberdeen on Sunday morning. The National Weather Service in Memphis rated the Monroe County tornado EF1 in a preliminary survey issued Monday. It estimated peak winds of 95 mph and reported no injuries or deaths.",
+      "source_ids": [
+        "survey"
+      ],
+      "evidence": "Survey narrative identifies the road, homes and damage. The event heading and the office\u2019s illustrated survey both date the tornado to December 6. Peak wind is an estimate.",
+      "statistics": "95 mph, EF1, zero injuries and fatalities.",
+      "date_context": "Sunday, December 6, 2026 tornado. Preliminary survey released Monday, December 7 at 1:50 p.m. Central. Reporting contacts verified December 8.",
+      "locality": "Aberdeen, Monroe County, and Pontotoc County, Mississippi",
+      "identities": "National Weather Service Memphis and Mississippi Emergency Management Agency"
+    },
+    {
+      "id": "f2",
+      "statement": "Surveyors traced a 1.71-mile path from Old Highway 8, just west of Highway 45. The tornado moved north-northeast through woods, crossed the highway and snapped more large trees in the residential area. It lifted in woods north of Highway 8. At its widest, the damage path measured 350 yards.",
+      "source_ids": [
+        "survey"
+      ],
+      "evidence": "Confirmed direction, crossing, endpoint and maximum width in the original survey. The article avoids an inconsistent end-date field in the bulletin.",
+      "statistics": "1.71 miles long, up to 350 yards wide.",
+      "date_context": "Sunday, December 6, 2026 tornado. Preliminary survey released Monday, December 7 at 1:50 p.m. Central. Reporting contacts verified December 8.",
+      "locality": "Aberdeen, Monroe County, and Pontotoc County, Mississippi",
+      "identities": "National Weather Service Memphis and Mississippi Emergency Management Agency"
+    },
+    {
+      "id": "f3",
+      "statement": "For Pontotoc County residents who sustained damage from the weekend storms, the Mississippi Emergency Management Agency has a separate county reporting form. On its damage-reporting page, choose Pontotoc County from the menu. The agency also lists the Pontotoc County emergency management office at 662-509-8585 for storm damage or unmet needs.",
+      "source_ids": [
+        "report",
+        "local"
+      ],
+      "evidence": "County name is in MEMA\u2019s dropdown. Directory pairs this number with Pontotoc County and directs people with storm damage or unmet needs to their local office.",
+      "statistics": "Pontotoc County office 662-509-8585.",
+      "date_context": "Sunday, December 6, 2026 tornado. Preliminary survey released Monday, December 7 at 1:50 p.m. Central. Reporting contacts verified December 8.",
+      "locality": "Aberdeen, Monroe County, and Pontotoc County, Mississippi",
+      "identities": "National Weather Service Memphis and Mississippi Emergency Management Agency"
+    },
+    {
+      "id": "f4",
+      "statement": "MEMA uses the reports for damage assessments. People seeking financial assistance must apply separately. For an immediate threat to life, MEMA directs residents to call 911.",
+      "source_ids": [
+        "report"
+      ],
+      "evidence": "MEMA explains the report\u2019s purpose, the distinction from applying for aid and when to use 911.",
+      "statistics": "911 for an immediate threat to life.",
+      "date_context": "Sunday, December 6, 2026 tornado. Preliminary survey released Monday, December 7 at 1:50 p.m. Central. Reporting contacts verified December 8.",
+      "locality": "Aberdeen, Monroe County, and Pontotoc County, Mississippi",
+      "identities": "National Weather Service Memphis and Mississippi Emergency Management Agency"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "A tornado snapped pine trees along Highway 45 and caused minor damage to several homes near Cheryl Drive on the western outskirts of Aberdeen on Sunday morning. The National Weather Service in Memphis rated the Monroe County tornado EF1 in a preliminary survey issued Monday. It estimated peak winds of 95 mph and reported no injuries or deaths.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Surveyors traced a 1.71-mile path from Old Highway 8, just west of Highway 45. The tornado moved north-northeast through woods, crossed the highway and snapped more large trees in the residential area. It lifted in woods north of Highway 8. At its widest, the damage path measured 350 yards.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For Pontotoc County residents who sustained damage from the weekend storms, the Mississippi Emergency Management Agency has a separate county reporting form. On its damage-reporting page, choose Pontotoc County from the menu. The agency also lists the Pontotoc County emergency management office at 662-509-8585 for storm damage or unmet needs.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "MEMA uses the reports for damage assessments. People seeking financial assistance must apply separately. For an immediate threat to life, MEMA directs residents to call 911.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/aberdeen-tornado-survey-pontotoc-county-damage-reports.png",
+    "sha256": "d965be62d6e02068ddbd1cf12f4973c9c2b0bd1baef4c8dc334302dda4ed44ef",
+    "alt_text": "The preliminary Aberdeen tornado survey reports estimated 95 mph peak winds, a 1.71-mile path and a maximum width of 350 yards.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-08T15:14:38.460956+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 8 morning Pontotoc News editorial shift, following the reviewed publishing process."
+  }
+}
