@@ -1,0 +1,146 @@
+{
+  "title": "Mississippi opens 100 places for a two-day farm drone course in the Delta",
+  "excerpt": "Growers and aerial applicators can register through February 24 for the March 3\u20134 course. The first day is in Cleveland and the second in Stoneville.",
+  "locality": "Mississippi, including growers in Pontotoc County, and host sites in Cleveland and Stoneville",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:extension:2027-03-03:spray-drone-short-course-cleveland-stoneville"
+  ],
+  "sources": [
+    {
+      "id": "course",
+      "title": "December 7 course announcement and eligibility",
+      "url": "https://www.msstate.edu/newsroom/article/2026/12/msu-cohost-spray-drone-training-certification-workshop",
+      "publisher": "Mississippi State University",
+      "role": "event",
+      "verified_at": "2026-12-08T15:14:38.461167+00:00",
+      "verification_url": "https://www.msstate.edu/newsroom/article/2026/12/msu-cohost-spray-drone-training-certification-workshop",
+      "published_at": "2026-12-07T14:44:58-06:00"
+    },
+    {
+      "id": "signup",
+      "title": "Register for the course and see the daily locations",
+      "url": "https://reg.extension.msstate.edu/reg/event_page.aspx?ek=0081-0004-3B53689D0CC34DBE8C318DDF092A5C23",
+      "publisher": "Mississippi State University Extension Service",
+      "role": "event",
+      "verified_at": "2026-12-08T15:14:38.461167+00:00",
+      "verification_url": "https://reg.extension.msstate.edu/reg/event_page.aspx?ek=0081-0004-3B53689D0CC34DBE8C318DDF092A5C23",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County growers considering a spray drone can join licensed aerial applicators at a new two-day course in the Mississippi Delta. Mississippi State and Delta State have opened registration for 100 attendees. Growers and other agricultural professionals can attend even if they are not seeking certification.",
+      "source_ids": [
+        "course"
+      ],
+      "evidence": "December 7 announcement lists growers, other professionals and operators seeking initial certification or recertification, with a 100-person limit.",
+      "statistics": "Capacity 100.",
+      "date_context": "Registration announced December 7, 2026. The deadline and both course dates fall in 2027.",
+      "locality": "Mississippi, including growers in Pontotoc County, and host sites in Cleveland and Stoneville",
+      "identities": "Mississippi State University, Delta State University, Mississippi aerial applicators and growers"
+    },
+    {
+      "id": "f2",
+      "statement": "The course changes locations overnight. On Wednesday, March 3, 2027, participants meet on the first floor of Ewing Hall at Delta State, 1002 W. Sunflower Road in Cleveland. Thursday\u2019s session is at the Capps Center at Mississippi State\u2019s Delta Research and Extension Center, 82 Stoneville Road in Stoneville.",
+      "source_ids": [
+        "signup"
+      ],
+      "evidence": "Checked both dates, building names, street addresses and first-floor conference center against the Extension listing.",
+      "statistics": "March 3\u20134, 2027. Street numbers 1002 and 82.",
+      "date_context": "Registration announced December 7, 2026. The deadline and both course dates fall in 2027.",
+      "locality": "Mississippi, including growers in Pontotoc County, and host sites in Cleveland and Stoneville",
+      "identities": "Mississippi State University, Delta State University, Mississippi aerial applicators and growers"
+    },
+    {
+      "id": "f3",
+      "statement": "The course covers how agricultural drone operators share airspace with other pilots and which aviation and agricultural rules apply to their work. Mississippi State Extension lists the course as approved for Mississippi aerial applicator license renewal.",
+      "source_ids": [
+        "course",
+        "signup"
+      ],
+      "evidence": "The university describes aviation and agricultural safety, state and federal rules, and coordination involving crewed and uncrewed aircraft. The registration page confirms renewal approval.",
+      "statistics": "None asserted.",
+      "date_context": "Registration announced December 7, 2026. The deadline and both course dates fall in 2027.",
+      "locality": "Mississippi, including growers in Pontotoc County, and host sites in Cleveland and Stoneville",
+      "identities": "Mississippi State University, Delta State University, Mississippi aerial applicators and growers"
+    },
+    {
+      "id": "f4",
+      "statement": "The Extension registration portal lists a deadline of 10:59 p.m. Central on Wednesday, February 24, 2027. The same page has the registration button and maps for both days, so participants can plan the trip to each campus before signing up.",
+      "source_ids": [
+        "signup"
+      ],
+      "evidence": "Portal gives closing date, time zone, registration control and separate location maps.",
+      "statistics": "February 24, 2027 at 10:59 p.m. Central.",
+      "date_context": "Registration announced December 7, 2026. The deadline and both course dates fall in 2027.",
+      "locality": "Mississippi, including growers in Pontotoc County, and host sites in Cleveland and Stoneville",
+      "identities": "Mississippi State University, Delta State University, Mississippi aerial applicators and growers"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County growers considering a spray drone can join licensed aerial applicators at a new two-day course in the Mississippi Delta. Mississippi State and Delta State have opened registration for 100 attendees. Growers and other agricultural professionals can attend even if they are not seeking certification.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The course changes locations overnight. On Wednesday, March 3, 2027, participants meet on the first floor of Ewing Hall at Delta State, 1002 W. Sunflower Road in Cleveland. Thursday\u2019s session is at the Capps Center at Mississippi State\u2019s Delta Research and Extension Center, 82 Stoneville Road in Stoneville.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The course covers how agricultural drone operators share airspace with other pilots and which aviation and agricultural rules apply to their work. Mississippi State Extension lists the course as approved for Mississippi aerial applicator license renewal.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The Extension registration portal lists a deadline of 10:59 p.m. Central on Wednesday, February 24, 2027. The same page has the registration button and maps for both days, so participants can plan the trip to each campus before signing up.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-spray-drone-course-cleveland-stoneville-registration.png",
+    "sha256": "48918372311a27b12bb2d1395c5cf6b9f8173ec8d83f819f7307b9a5033110c2",
+    "alt_text": "The spray drone course opens in Cleveland on March 3 and moves to Stoneville on March 4. Registration closes February 24, 2027.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-08T15:14:38.461167+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 8 morning Pontotoc News editorial shift, following the reviewed publishing process."
+  }
+}
