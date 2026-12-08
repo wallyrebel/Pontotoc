@@ -1,0 +1,144 @@
+{
+  "title": "Cotton growers test a new way to move 5,000-pound modules at a Mississippi gin",
+  "excerpt": "About 20 growers tested Mississippi State and John Deere\u2019s prototype in Macon. Pontotoc County harvested 7,705 acres of cotton in the 2022 farm census.",
+  "locality": "Macon and Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:msu:2026-12-07:macon-cotton-module-handling-field-trial"
+  ],
+  "sources": [
+    {
+      "id": "test",
+      "title": "December 7 report on the cotton module field test",
+      "url": "https://www.msstate.edu/newsroom/article/2026/12/msu-john-deere-research-innovates-cotton-module-collection",
+      "publisher": "Mississippi State University",
+      "role": "event",
+      "verified_at": "2026-12-08T15:14:38.461167+00:00",
+      "verification_url": "https://www.msstate.edu/newsroom/article/2026/12/msu-john-deere-research-innovates-cotton-module-collection",
+      "published_at": "2026-12-07T15:46:36-06:00"
+    },
+    {
+      "id": "county",
+      "title": "Pontotoc County farm census, crop acreage and sales on page 2",
+      "url": "https://data.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/County_Profiles/Mississippi/cp28115.pdf",
+      "publisher": "USDA National Agricultural Statistics Service",
+      "role": "background",
+      "verified_at": "2026-12-08T15:14:38.461167+00:00",
+      "verification_url": "https://data.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/County_Profiles/Mississippi/cp28115.pdf",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Before harvested cotton can leave a field, a tractor driver has to line up with a module weighing about 5,000 pounds and move it without damaging the crop. At Bogue Chitto Gin in Macon in November, about 20 farmers took turns testing a prototype designed to automate that part of the harvest, Mississippi State University reported Monday.",
+      "source_ids": [
+        "test"
+      ],
+      "evidence": "University identifies the module weight, tractor alignment problem, gin, approximate count, month and prototype purpose.",
+      "statistics": "About 5,000 pounds per module and about 20 participating growers.",
+      "date_context": "University report issued December 7, 2026, about a November 2026 field day. County sales and acreage are 2022 census figures.",
+      "locality": "Macon and Pontotoc County, Mississippi",
+      "identities": "Mississippi State University, John Deere, Bogue Chitto Gin and participating cotton farmers"
+    },
+    {
+      "id": "f2",
+      "statement": "It is a job familiar in Pontotoc County, where farms harvested 7,705 acres of cotton in 2022. Cotton and cottonseed sales totaled about $7.46 million that year, ranking the county 20th in Mississippi for those sales, according to the U.S. Department of Agriculture\u2019s county profile.",
+      "source_ids": [
+        "county"
+      ],
+      "evidence": "The 2022 county profile lists cotton acres and $7,458 thousand in cotton and cottonseed sales with a state rank of 20.",
+      "statistics": "7,705 acres, $7.458 million rounded to $7.46 million, 20th in Mississippi.",
+      "date_context": "University report issued December 7, 2026, about a November 2026 field day. County sales and acreage are 2022 census figures.",
+      "locality": "Macon and Pontotoc County, Mississippi",
+      "identities": "Mississippi State University, John Deere, Bogue Chitto Gin and participating cotton farmers"
+    },
+    {
+      "id": "f3",
+      "statement": "Mississippi State\u2019s Agricultural Autonomy Institute and its Agricultural and Forestry Experiment Station spent a year on the project with John Deere. Moving a module poses a different problem from picking the cotton. From the tractor seat, the driver has to judge the load\u2019s position and weight distribution with a limited view.",
+      "source_ids": [
+        "test"
+      ],
+      "evidence": "The university describes a year of development and identifies visibility, positioning and weight distribution as challenges.",
+      "statistics": "One year of development.",
+      "date_context": "University report issued December 7, 2026, about a November 2026 field day. County sales and acreage are 2022 census figures.",
+      "locality": "Macon and Pontotoc County, Mississippi",
+      "identities": "Mississippi State University, John Deere, Bogue Chitto Gin and participating cotton farmers"
+    },
+    {
+      "id": "f4",
+      "statement": "The farmers who tried the system came from Mississippi, Alabama, Arkansas and Tennessee. Deere\u2019s engineering lead, Matt Hansen, said getting growers behind the controls gave the team feedback while it was still developing the equipment. The university described the machine at the field day as a prototype.",
+      "source_ids": [
+        "test"
+      ],
+      "evidence": "Four states named in the field-day account. Hansen identified as company technical lead and describes gathering early customer input.",
+      "statistics": "Farmers from four states.",
+      "date_context": "University report issued December 7, 2026, about a November 2026 field day. County sales and acreage are 2022 census figures.",
+      "locality": "Macon and Pontotoc County, Mississippi",
+      "identities": "Mississippi State University, John Deere, Bogue Chitto Gin and participating cotton farmers"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Before harvested cotton can leave a field, a tractor driver has to line up with a module weighing about 5,000 pounds and move it without damaging the crop. At Bogue Chitto Gin in Macon in November, about 20 farmers took turns testing a prototype designed to automate that part of the harvest, Mississippi State University reported Monday.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "It is a job familiar in Pontotoc County, where farms harvested 7,705 acres of cotton in 2022. Cotton and cottonseed sales totaled about $7.46 million that year, ranking the county 20th in Mississippi for those sales, according to the U.S. Department of Agriculture\u2019s county profile.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Mississippi State\u2019s Agricultural Autonomy Institute and its Agricultural and Forestry Experiment Station spent a year on the project with John Deere. Moving a module poses a different problem from picking the cotton. From the tractor seat, the driver has to judge the load\u2019s position and weight distribution with a limited view.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The farmers who tried the system came from Mississippi, Alabama, Arkansas and Tennessee. Deere\u2019s engineering lead, Matt Hansen, said getting growers behind the controls gave the team feedback while it was still developing the equipment. The university described the machine at the field day as a prototype.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-cotton-module-field-test-pontotoc-farms.png",
+    "sha256": "5056045c6651ab1b4f227cf6c2d00446b1c288ece6a809840f3135e47cb0db83",
+    "alt_text": "The cotton module prototype was tested by about 20 growers. A module weighs about 5,000 pounds. Pontotoc County grew 7,705 cotton acres in 2022.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-08T15:14:38.461167+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 8 morning Pontotoc News editorial shift, following the reviewed publishing process."
+  }
+}
