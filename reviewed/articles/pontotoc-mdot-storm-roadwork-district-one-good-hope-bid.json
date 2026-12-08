@@ -1,0 +1,179 @@
+{
+  "title": "Seven companies bid to clear roads after storms in the highway district that includes Pontotoc",
+  "excerpt": "Good Hope Recovery of Natchez bid $385,192 for on-call storm work. The contract covers a district, and MDOT decides where crews go after a storm.",
+  "locality": "Pontotoc County and Mississippi Department of Transportation District 1",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:mdot:2026-12-08:commission-district-one-emergency-road-maintenance-310486301"
+  ],
+  "sources": [
+    {
+      "id": "commission-awards",
+      "title": "December 8 approved commission agenda, item 15 on page 5",
+      "url": "https://mdot.ms.gov/documents/Commission/Approved%20Commission%20Agenda--December%208,%202026.pdf",
+      "publisher": "Mississippi Transportation Commission",
+      "role": "event",
+      "verified_at": "2026-12-08T22:20:06.458297+00:00",
+      "verification_url": "https://mdot.ms.gov/documents/Commission/Approved%20Commission%20Agenda--December%208,%202026.pdf",
+      "published_at": null
+    },
+    {
+      "id": "results1",
+      "title": "December 1 checked bid results, District 1",
+      "url": "https://mdot.ms.gov/bidsystem_data/20261201/LETDOCS/20261201CheckedBidResults.pdf",
+      "publisher": "Mississippi Department of Transportation",
+      "role": "event",
+      "verified_at": "2026-12-08T22:20:06.458297+00:00",
+      "verification_url": "https://mdot.ms.gov/bidsystem_data/20261201/LETDOCS/20261201CheckedBidResults.pdf",
+      "published_at": null
+    },
+    {
+      "id": "proposal1",
+      "title": "District 1 proposal, scope of work on PDF pages 54\u201358",
+      "url": "https://mdot.ms.gov/bidsystem_data/20261201/PROPOSALS/310486301000.pdf",
+      "publisher": "Mississippi Department of Transportation",
+      "role": "background",
+      "verified_at": "2026-12-08T22:20:06.458297+00:00",
+      "verification_url": "https://mdot.ms.gov/bidsystem_data/20261201/PROPOSALS/310486301000.pdf",
+      "published_at": null
+    },
+    {
+      "id": "district-map",
+      "title": "State highway maintenance districts and counties",
+      "url": "https://mdot.ms.gov/documents/Planning/Maps/MDOT%20Commission%20and%20Maintenance%20Districts/MDOT%20Commission%20and%20Maintenance%20Districts.pdf",
+      "publisher": "Mississippi Department of Transportation",
+      "role": "background",
+      "verified_at": "2026-12-08T22:20:06.458297+00:00",
+      "verification_url": "https://mdot.ms.gov/documents/Planning/Maps/MDOT%20Commission%20and%20Maintenance%20Districts/MDOT%20Commission%20and%20Maintenance%20Districts.pdf",
+      "published_at": null
+    },
+    {
+      "id": "letting-dec1",
+      "title": "December 1 projects and completion dates",
+      "url": "https://mdot.ms.gov/Applications/BidSystem/lettingInfo.aspx?r=1&date=December%2001,%202026",
+      "publisher": "Mississippi Department of Transportation",
+      "role": "background",
+      "verified_at": "2026-12-08T22:20:06.458297+00:00",
+      "verification_url": "https://mdot.ms.gov/Applications/BidSystem/lettingInfo.aspx?r=1&date=December%2001,%202026",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "A Natchez company submitted the lowest of seven bids to help reopen roads after storms in the state highway district that includes Pontotoc County. Good Hope Recovery bid $385,192 for the on-call work. The Mississippi Transportation Commission listed awards from the December 1 bidding on its approved agenda Tuesday.",
+      "source_ids": [
+        "commission-awards",
+        "results1",
+        "district-map"
+      ],
+      "evidence": "Read item 15 and checked all seven District 1 rows on the original results sheet. Verified Pontotoc on the official district map. Identifies the low bidder only.",
+      "statistics": "Seven bidders. Lowest bid $385,192. December 1 letting, December 8 commission agenda.",
+      "date_context": "December 1, 2026 bids and December 8, 2026 approved agenda. Project completion date June 30, 2027.",
+      "locality": "Pontotoc County and Mississippi Department of Transportation District 1",
+      "identities": "Mississippi Transportation Commission, Mississippi Department of Transportation, Good Hope Recovery and TFR Enterprises"
+    },
+    {
+      "id": "f2",
+      "statement": "The Mississippi Department of Transportation estimated the districtwide work at $1,297,020. Good Hope\u2019s bid came in 70.3 percent below that figure. The next lowest was $502,007.60 from TFR Enterprises of Leander, Texas. The bid covers the district as a whole. MDOT did not assign any of that amount to Pontotoc County in the bid results.",
+      "source_ids": [
+        "results1",
+        "district-map"
+      ],
+      "evidence": "Read the District 1 section, state estimate, percentage and second bidder on the checked sheet. No county allocation appears.",
+      "statistics": "State estimate $1,297,020. Low bid 70.30% under. Second bid $502,007.60.",
+      "date_context": "December 1, 2026 bids and December 8, 2026 approved agenda. Project completion date June 30, 2027.",
+      "locality": "Pontotoc County and Mississippi Department of Transportation District 1",
+      "identities": "Mississippi Transportation Commission, Mississippi Department of Transportation, Good Hope Recovery and TFR Enterprises"
+    },
+    {
+      "id": "f3",
+      "statement": "MDOT can call for crews before a storm to stage equipment or send them afterward to push snow and ice off a road, clear fallen trees or remove mud and debris. The agency picks the roads and sets the order of work. The proposal also allows crews to restore drainage along a shoulder where water cannot drain away from travel lanes.",
+      "source_ids": [
+        "proposal1"
+      ],
+      "evidence": "Read Notice to Bidders 8516, including scope, drainage and coordination with MDOT. Used only assigned activities.",
+      "statistics": "Proposal pages 54\u201357.",
+      "date_context": "December 1, 2026 bids and December 8, 2026 approved agenda. Project completion date June 30, 2027.",
+      "locality": "Pontotoc County and Mississippi Department of Transportation District 1",
+      "identities": "Mississippi Transportation Commission, Mississippi Department of Transportation, Good Hope Recovery and TFR Enterprises"
+    },
+    {
+      "id": "f4",
+      "statement": "The advertised completion date is June 30, 2027. The proposal guarantees no minimum amount of work. If MDOT calls out a crew and later cancels the assignment, the contractor can seek payment for the authorized hours it can document for people and equipment already mobilized.",
+      "source_ids": [
+        "letting-dec1",
+        "proposal1"
+      ],
+      "evidence": "Verified the completion date for call 01, no guaranteed quantities, and canceled-activation compensation based on documented hours.",
+      "statistics": "June 30, 2027.",
+      "date_context": "December 1, 2026 bids and December 8, 2026 approved agenda. Project completion date June 30, 2027.",
+      "locality": "Pontotoc County and Mississippi Department of Transportation District 1",
+      "identities": "Mississippi Transportation Commission, Mississippi Department of Transportation, Good Hope Recovery and TFR Enterprises"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "A Natchez company submitted the lowest of seven bids to help reopen roads after storms in the state highway district that includes Pontotoc County. Good Hope Recovery bid $385,192 for the on-call work. The Mississippi Transportation Commission listed awards from the December 1 bidding on its approved agenda Tuesday.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Mississippi Department of Transportation estimated the districtwide work at $1,297,020. Good Hope\u2019s bid came in 70.3 percent below that figure. The next lowest was $502,007.60 from TFR Enterprises of Leander, Texas. The bid covers the district as a whole. MDOT did not assign any of that amount to Pontotoc County in the bid results.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "MDOT can call for crews before a storm to stage equipment or send them afterward to push snow and ice off a road, clear fallen trees or remove mud and debris. The agency picks the roads and sets the order of work. The proposal also allows crews to restore drainage along a shoulder where water cannot drain away from travel lanes.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The advertised completion date is June 30, 2027. The proposal guarantees no minimum amount of work. If MDOT calls out a crew and later cancels the assignment, the contractor can seek payment for the authorized hours it can document for people and equipment already mobilized.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-mdot-storm-roadwork-district-one-good-hope-bid.png",
+    "sha256": "cf1c8aa5458c3fa96e997d4cd807edf115dcf1ab6013c2228265c9e8e18c54a6",
+    "alt_text": "The lowest District 1 storm-response bid was $385,192, followed by $502,007.60. MDOT estimated $1,297,020.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-08T22:20:06.458297+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 8 afternoon editorial shift. Publish the reviewed package after the authenticated dry run."
+  }
+}
