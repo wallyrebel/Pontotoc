@@ -1,0 +1,172 @@
+{
+  "title": "Pontotoc girls take Corinth to a shootout as boys fall 2\u20130 on the road",
+  "excerpt": "The girls were even at 1\u20131 after both teams scored in the second half Monday. Pontotoc plays at Columbus Tuesday and West Point Thursday.",
+  "locality": "Pontotoc and Corinth, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:2026-12-07:corinth-pontotoc-girls-varsity-soccer",
+    "ms:pontotoc:2026-12-07:corinth-pontotoc-boys-varsity-soccer"
+  ],
+  "sources": [
+    {
+      "id": "girls",
+      "title": "Girls final, half scores and shootout",
+      "url": "https://www.maxpreps.com/ms/soccer/girls/match/corinth-vs-pontotoc/12-7-2026/?c=c1591296-dda1-463e-b845-c985dd30b154",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-08T15:08:24.770239+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/soccer/girls/match/corinth-vs-pontotoc/12-7-2026/?c=c1591296-dda1-463e-b845-c985dd30b154",
+      "published_at": null
+    },
+    {
+      "id": "boys",
+      "title": "Boys final at Corinth",
+      "url": "https://www.maxpreps.com/ms/soccer/match/corinth-vs-pontotoc/12-7-2026/?c=3f3b62d1-112d-433e-8857-f1e3eb62345d",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-08T15:08:24.770239+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/soccer/match/corinth-vs-pontotoc/12-7-2026/?c=3f3b62d1-112d-433e-8857-f1e3eb62345d",
+      "published_at": null
+    },
+    {
+      "id": "psg",
+      "title": "Pontotoc girls schedule",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/soccer/girls/winter/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-08T15:08:24.770239+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/soccer/girls/winter/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "psb",
+      "title": "Pontotoc boys schedule",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/soccer/winter/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-08T15:08:24.770239+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/soccer/winter/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "lopez",
+      "title": "Sophia Lopez, Corinth soccer",
+      "url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/athletes/sophia-lopez/?careerid=qu7h76v9h59m6",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-08T15:08:24.770239+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/athletes/sophia-lopez/?careerid=qu7h76v9h59m6",
+      "published_at": null
+    },
+    {
+      "id": "brooks",
+      "title": "Marleigh Brooks, Corinth soccer",
+      "url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/athletes/marleigh-brooks/?careerid=i6v4qgctr7qvf",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-08T15:08:24.770239+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/athletes/marleigh-brooks/?careerid=i6v4qgctr7qvf",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc and Corinth went to halftime without a goal in their girls soccer match Monday in Corinth. Each team scored once in the second half. Corinth won the shootout 2\u20131 after the 1\u20131 tie. In the boys game that followed, Corinth shut out Pontotoc 2\u20130.",
+      "source_ids": [
+        "girls",
+        "boys"
+      ],
+      "evidence": "Girls line by half and shootout, boys final and site. Both schools\u2019 season schedules match both results.",
+      "statistics": "0\u20130 halftime, 1\u20131 regulation, 2\u20131 shootout, 2\u20130 boys.",
+      "date_context": "Monday, December 7, 2026 results. Tuesday and Thursday times are scheduled Central times.",
+      "locality": "Pontotoc and Corinth, Mississippi",
+      "identities": "Pontotoc and Corinth varsity teams, Sophia Lopez and Marleigh Brooks"
+    },
+    {
+      "id": "f2",
+      "statement": "Corinth\u2019s Sophia Lopez scored its second-half goal, and goalkeeper Marleigh Brooks made six saves. The girls match record lists 14 shots for Corinth.",
+      "source_ids": [
+        "girls",
+        "lopez",
+        "brooks"
+      ],
+      "evidence": "Match summary identifies the goal, shots and saves. Each linked athlete profile identifies the full name and school.",
+      "statistics": "1 goal, 14 shots, 6 saves.",
+      "date_context": "Monday, December 7, 2026 results. Tuesday and Thursday times are scheduled Central times.",
+      "locality": "Pontotoc and Corinth, Mississippi",
+      "identities": "Pontotoc and Corinth varsity teams, Sophia Lopez and Marleigh Brooks"
+    },
+    {
+      "id": "f3",
+      "statement": "The Pontotoc girls have now played two close road games in four days. The Warriors lost 2\u20131 at Lafayette on Friday. Both Pontotoc teams return to district play Tuesday, December 8, at Columbus. The girls kick off at 5 p.m. and the boys at 7. They travel to West Point on Thursday for the same pair of start times.",
+      "source_ids": [
+        "psg",
+        "psb",
+        "girls"
+      ],
+      "evidence": "Both Pontotoc schedules identify the district games, dates and kickoff times. Girls schedule identifies the December 4 result.",
+      "statistics": "December 4, 7, 8 and 10. Kickoffs at 5 and 7 p.m.",
+      "date_context": "Monday, December 7, 2026 results. Tuesday and Thursday times are scheduled Central times.",
+      "locality": "Pontotoc and Corinth, Mississippi",
+      "identities": "Pontotoc and Corinth varsity teams, Sophia Lopez and Marleigh Brooks"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc and Corinth went to halftime without a goal in their girls soccer match Monday in Corinth. Each team scored once in the second half. Corinth won the shootout 2\u20131 after the 1\u20131 tie. In the boys game that followed, Corinth shut out Pontotoc 2\u20130.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Corinth\u2019s Sophia Lopez scored its second-half goal, and goalkeeper Marleigh Brooks made six saves. The girls match record lists 14 shots for Corinth.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The Pontotoc girls have now played two close road games in four days. The Warriors lost 2\u20131 at Lafayette on Friday. Both Pontotoc teams return to district play Tuesday, December 8, at Columbus. The girls kick off at 5 p.m. and the boys at 7. They travel to West Point on Thursday for the same pair of start times.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-corinth-girls-soccer-shootout-boys-final.png",
+    "sha256": "db1af3332ad71e562e8b448bd4f1f581fec2e17f91e6ee4de81250e6d1ef0df6",
+    "alt_text": "Pontotoc and Corinth tied 1\u20131 in girls soccer before Corinth won the shootout 2\u20131. Corinth won the boys game 2\u20130.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-08T15:08:24.770239+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 8 morning Pontotoc News editorial shift, following the reviewed publishing process."
+  }
+}
