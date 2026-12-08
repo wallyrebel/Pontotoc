@@ -1,6 +1,6 @@
 {
-  "title": "Mississippi shipped 3,000 fewer sweet potato cartons last week as prices held steady",
-  "excerpt": "USDA counted 1.48 million pounds in Mississippi truck shipments for the week ending December 5. The most common price for No. 1s stayed at $22 to $23 per 40-pound carton.",
+  "title": "Mississippi sweet potato truck shipments fall for a second week, to 1.48 million pounds",
+  "excerpt": "USDA counted 37,000 forty-pound cartons shipped by truck in the week ending December 5, down 3,000 cartons from Thanksgiving week.",
   "locality": "Mississippi statewide shipping points and Pontotoc Ridge-Flatwoods Branch",
   "schema_version": 1,
   "event_keys": [
@@ -10,51 +10,41 @@
   "sources": [
     {
       "id": "move",
-      "title": "USDA daily truck movement report, December 7 issue, page 45 (link updates daily)",
+      "title": "USDA national truck movement report, December 7 issue, Mississippi row on page 45 (latest release)",
       "url": "https://www.ams.usda.gov/mnreports/wa_fv175.pdf",
       "publisher": "USDA Agricultural Marketing Service",
       "role": "event",
-      "verified_at": "2026-12-08T02:03:42.654492+00:00",
+      "verified_at": "2026-12-08T02:07:27.238745+00:00",
       "verification_url": "https://www.ams.usda.gov/mnreports/wa_fv175.pdf",
       "published_at": null
     },
     {
-      "id": "prev",
-      "title": "USDA refrigerated truck volumes, dated Mississippi sweet potato records through November 28",
+      "id": "volume",
+      "title": "USDA refrigerated truck volumes, dated Mississippi sweet potato records for November",
       "url": "https://agtransport.usda.gov/resource/rfpn-7etz.json?%24where=upper%28origin%29%3D%27MISSISSIPPI%27+AND+upper%28commodity%29%3D%27SWEET+POTATOES%27+AND+date+between+%272026-11-01T00%3A00%3A00%27+and+%272026-12-07T00%3A00%3A00%27&%24order=date+desc",
       "publisher": "USDA Agricultural Marketing Service",
       "role": "background",
-      "verified_at": "2026-12-08T02:03:42.654912+00:00",
+      "verified_at": "2026-12-08T02:07:27.238745+00:00",
       "verification_url": "https://agtransport.usda.gov/resource/rfpn-7etz.json?%24where=upper%28origin%29%3D%27MISSISSIPPI%27+AND+upper%28commodity%29%3D%27SWEET+POTATOES%27+AND+date+between+%272026-11-01T00%3A00%3A00%27+and+%272026-12-07T00%3A00%3A00%27&%24order=date+desc",
       "published_at": null
     },
     {
-      "id": "price",
-      "title": "USDA Mississippi shipping-point prices, December 7 issue (link updates with each release)",
-      "url": "https://www.ams.usda.gov/mnreports/th_fv120.pdf",
-      "publisher": "USDA Agricultural Marketing Service",
-      "role": "event",
-      "verified_at": "2026-12-08T02:03:42.660950+00:00",
-      "verification_url": "https://www.ams.usda.gov/mnreports/th_fv120.pdf",
-      "published_at": null
-    },
-    {
-      "id": "priorprice",
-      "title": "USDA National Shipping Point Trends, December 1 issue, page 15 (link updates weekly)",
-      "url": "https://www.ams.usda.gov/mnreports/fvwtrds.pdf",
-      "publisher": "USDA Agricultural Marketing Service",
+      "id": "prior",
+      "title": "November 24 coverage of USDA\u2019s pre-Thanksgiving price report",
+      "url": "https://pontotocnews.com/pontotoc-news/mississippi-sweet-potato-shipping-prices-thanksgiving-november-23/",
+      "publisher": "Pontotoc News",
       "role": "background",
-      "verified_at": "2026-12-08T02:03:42.661354+00:00",
-      "verification_url": "https://www.ams.usda.gov/mnreports/fvwtrds.pdf",
+      "verified_at": "2026-12-08T02:07:27.238745+00:00",
+      "verification_url": "https://pontotocnews.com/pontotoc-news/mississippi-sweet-potato-shipping-prices-thanksgiving-november-23/",
       "published_at": null
     },
     {
       "id": "branch",
-      "title": "Pontotoc sweet potato research and greenhouse improvements",
+      "title": "Sweet potato planting material at the Pontotoc Ridge-Flatwoods Branch",
       "url": "https://www.msstate.edu/newsroom/article/2026/11/keeping-thanksgiving-sweet-msus-mafes-pontotoc-experiment-station-receives",
       "publisher": "Mississippi State University",
       "role": "background",
-      "verified_at": "2026-12-08T02:03:42.661360+00:00",
+      "verified_at": "2026-12-08T02:07:27.238745+00:00",
       "verification_url": "https://www.msstate.edu/newsroom/article/2026/11/keeping-thanksgiving-sweet-msus-mafes-pontotoc-experiment-station-receives",
       "published_at": null
     }
@@ -62,79 +52,78 @@
   "facts": [
     {
       "id": "f1",
-      "statement": "Mississippi shippers moved 37,000 forty-pound cartons of sweet potatoes by truck in the week ending Saturday, December 5, down from 40,000 the week before. The U.S. Department of Agriculture reported the smaller volume Monday, even as the most common price for a carton of No. 1 orange sweet potatoes held at $22 to $23.",
+      "statement": "Mississippi shippers moved 1.48 million pounds of sweet potatoes by truck in the week ending December 5, the second consecutive weekly decline in federal freight records. The total works out to 37,000 forty-pound cartons, down 3,000 cartons from Thanksgiving week.",
       "source_ids": [
         "move",
-        "prev",
-        "price",
-        "priorprice"
+        "volume"
       ],
-      "evidence": "The December 7 USDA movement report identifies the count, pounds and 40-pound cartons. USDA\u2019s dated freight series confirms 160 units of 10,000 pounds November 28. The prior detailed movement sheet also explicitly lists 40,000 cartons. Both pricing publications give the same most common price for No. 1s.",
-      "statistics": "37,000 and 40,000 cartons; $22\u2013$23 for No. 1.",
-      "date_context": "Truck shipments for weeks ending November 28 and December 5, 2026. Prior pricing published in December 1 USDA trends, current pricing released December 7.",
+      "evidence": "The dated movement row lists 37,000 cartons and 1,480,000 pounds. The previous two weekly USDA transport rows establish consecutive declines.",
+      "statistics": "37,000 cartons and 1,480,000 pounds.",
+      "date_context": "Truck volume for weeks ending November 21, November 28 and December 5, 2026. Historical pricing is from the pre-Thanksgiving report of November 23.",
       "locality": "Mississippi statewide shipping points and Pontotoc Ridge-Flatwoods Branch",
       "identities": "USDA Agricultural Marketing Service and Mississippi State University"
     },
     {
       "id": "f2",
-      "statement": "The difference amounts to 120,000 pounds. USDA recorded 1.48 million pounds in the latest week and 1.6 million pounds in the week that included Thanksgiving, a decline of 7.5%. Those figures cover shipments USDA reported for Mississippi as a whole. The agency does not break out Pontotoc County in the table.",
+      "statement": "Most of the drop came during Thanksgiving week. Truck volume fell from 3.68 million pounds in the week ending November 21 to 1.60 million in the week ending November 28. The following week\u2019s decline was smaller, at 120,000 pounds, or 7.5%. Over the two weeks, Mississippi\u2019s reported truck shipments fell by 2.2 million pounds.",
       "source_ids": [
         "move",
-        "prev"
+        "volume"
       ],
-      "evidence": "December 7 movement report page 45, dated November 28 USDA freight series row and November 30 detailed movement report page 50 checked together. The change of 120,000 pounds is 7.5% of the previous 1.6 million.",
-      "statistics": "1,480,000 versus 1,600,000 pounds.",
-      "date_context": "Truck shipments for weeks ending November 28 and December 5, 2026. Prior pricing published in December 1 USDA trends, current pricing released December 7.",
+      "evidence": "USDA truck volumes are published in units of 10,000 pounds. Multiplied the rows of 368 and 160 by 10,000, then compared with the new report. Calculated (1,600,000\u22121,480,000)/1,600,000.",
+      "statistics": "3.68 million, 1.60 million, 1.48 million pounds.",
+      "date_context": "Truck volume for weeks ending November 21, November 28 and December 5, 2026. Historical pricing is from the pre-Thanksgiving report of November 23.",
       "locality": "Mississippi statewide shipping points and Pontotoc Ridge-Flatwoods Branch",
       "identities": "USDA Agricultural Marketing Service and Mississippi State University"
     },
     {
       "id": "f3",
-      "statement": "On December 7, the full price range for No. 1 cartons was $21 to $25. Most No. 2 cartons brought $14 to $15, and most ungraded jumbo cartons brought $13.50 to $15.50. All three usual ranges matched those in USDA\u2019s December 1 national shipping-point report. These are prices paid to first handlers, with freight excluded.",
+      "statement": "The freight series counts loads by state of origin. It gives a Mississippi total for the week and no separate figure for Pontotoc County. Prices are tracked separately. As Thanksgiving week began, Mississippi\u2019s No. 1 orange sweet potatoes generally brought $22 to $24 a carton before freight, according to the November 23 USDA report covered by Pontotoc News.",
       "source_ids": [
-        "price",
-        "priorprice"
+        "move",
+        "volume",
+        "prior"
       ],
-      "evidence": "Compared the Mississippi orange sweet potato rows in the December 7 shipping-point price report and the December 1 national trends report on page 15. The current price sheet gives the full U.S. One range and explains its first-handler pricing.",
-      "statistics": "40 pounds per carton; $21\u2013$25, $14\u2013$15, $13.50\u2013$15.50.",
-      "date_context": "Truck shipments for weeks ending November 28 and December 5, 2026. Prior pricing published in December 1 USDA trends, current pricing released December 7.",
+      "evidence": "The freight row specifies Mississippi. The November 24 local story quotes and dates the historical price range, which is explicitly attributed to November 23.",
+      "statistics": "November 23, $22\u2013$24 per 40-pound carton.",
+      "date_context": "Truck volume for weeks ending November 21, November 28 and December 5, 2026. Historical pricing is from the pre-Thanksgiving report of November 23.",
       "locality": "Mississippi statewide shipping points and Pontotoc Ridge-Flatwoods Branch",
       "identities": "USDA Agricultural Marketing Service and Mississippi State University"
     },
     {
       "id": "f4",
-      "statement": "Pontotoc County\u2019s connection to that market starts well before packing. Mississippi State\u2019s Pontotoc Ridge-Flatwoods Branch supports the planting material that sweet potato growers rely on. The university said in November that improvements there would include a backup generator and replacement of two greenhouses to protect the plants used in production and research.",
+      "statement": "Pontotoc County supplies some of the planting material behind that trade. Mississippi State University\u2019s Pontotoc Ridge-Flatwoods Branch maintains sweet potato plants for growers and researchers. In November the university announced plans for two replacement greenhouses and a backup generator to protect that work during power outages.",
       "source_ids": [
         "branch"
       ],
-      "evidence": "The university describes its work supplying clean planting material and identifies the backup generator and two greenhouse replacements at its Pontotoc branch.",
-      "statistics": "Two greenhouses. Year 2026.",
-      "date_context": "Truck shipments for weeks ending November 28 and December 5, 2026. Prior pricing published in December 1 USDA trends, current pricing released December 7.",
+      "evidence": "The November 19 MSU account describes its planting stock, greenhouse replacements and backup power.",
+      "statistics": "Two replacement greenhouses.",
+      "date_context": "Truck volume for weeks ending November 21, November 28 and December 5, 2026. Historical pricing is from the pre-Thanksgiving report of November 23.",
       "locality": "Mississippi statewide shipping points and Pontotoc Ridge-Flatwoods Branch",
       "identities": "USDA Agricultural Marketing Service and Mississippi State University"
     }
   ],
   "paragraphs": [
     {
-      "text": "Mississippi shippers moved 37,000 forty-pound cartons of sweet potatoes by truck in the week ending Saturday, December 5, down from 40,000 the week before. The U.S. Department of Agriculture reported the smaller volume Monday, even as the most common price for a carton of No. 1 orange sweet potatoes held at $22 to $23.",
+      "text": "Mississippi shippers moved 1.48 million pounds of sweet potatoes by truck in the week ending December 5, the second consecutive weekly decline in federal freight records. The total works out to 37,000 forty-pound cartons, down 3,000 cartons from Thanksgiving week.",
       "fact_ids": [
         "f1"
       ]
     },
     {
-      "text": "The difference amounts to 120,000 pounds. USDA recorded 1.48 million pounds in the latest week and 1.6 million pounds in the week that included Thanksgiving, a decline of 7.5%. Those figures cover shipments USDA reported for Mississippi as a whole. The agency does not break out Pontotoc County in the table.",
+      "text": "Most of the drop came during Thanksgiving week. Truck volume fell from 3.68 million pounds in the week ending November 21 to 1.60 million in the week ending November 28. The following week\u2019s decline was smaller, at 120,000 pounds, or 7.5%. Over the two weeks, Mississippi\u2019s reported truck shipments fell by 2.2 million pounds.",
       "fact_ids": [
         "f2"
       ]
     },
     {
-      "text": "On December 7, the full price range for No. 1 cartons was $21 to $25. Most No. 2 cartons brought $14 to $15, and most ungraded jumbo cartons brought $13.50 to $15.50. All three usual ranges matched those in USDA\u2019s December 1 national shipping-point report. These are prices paid to first handlers, with freight excluded.",
+      "text": "The freight series counts loads by state of origin. It gives a Mississippi total for the week and no separate figure for Pontotoc County. Prices are tracked separately. As Thanksgiving week began, Mississippi\u2019s No. 1 orange sweet potatoes generally brought $22 to $24 a carton before freight, according to the November 23 USDA report covered by Pontotoc News.",
       "fact_ids": [
         "f3"
       ]
     },
     {
-      "text": "Pontotoc County\u2019s connection to that market starts well before packing. Mississippi State\u2019s Pontotoc Ridge-Flatwoods Branch supports the planting material that sweet potato growers rely on. The university said in November that improvements there would include a backup generator and replacement of two greenhouses to protect the plants used in production and research.",
+      "text": "Pontotoc County supplies some of the planting material behind that trade. Mississippi State University\u2019s Pontotoc Ridge-Flatwoods Branch maintains sweet potato plants for growers and researchers. In November the university announced plans for two replacement greenhouses and a backup generator to protect that work during power outages.",
       "fact_ids": [
         "f4"
       ]
@@ -150,7 +139,7 @@
   },
   "review": {
     "reviewer": "Pontotoc News evening desk",
-    "reviewed_at": "2026-12-08T02:03:42.661367+00:00",
+    "reviewed_at": "2026-12-08T02:07:33.067163+00:00",
     "decision": "publish",
     "checks": {
       "dates": true,
@@ -166,8 +155,7 @@
     },
     "headline_fact_ids": [
       "f1",
-      "f2",
-      "f3"
+      "f2"
     ],
     "excerpt_fact_ids": [
       "f1",
