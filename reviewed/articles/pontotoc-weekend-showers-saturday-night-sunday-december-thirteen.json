@@ -1,0 +1,139 @@
+{
+  "title": "Pontotoc\u2019s weekend rain chance rises to 80% Saturday night and 90% Sunday",
+  "excerpt": "Saturday looks mostly sunny in Pontotoc County. The National Weather Service expects showers after midnight, with a slight chance of thunder.",
+  "locality": "Pontotoc and Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:nws:2026-12-08:pontotoc-county-december-12-14-frontal-rain-forecast"
+  ],
+  "sources": [
+    {
+      "id": "zone",
+      "title": "Tuesday afternoon county forecast, Pontotoc section",
+      "url": "https://api.weather.gov/products/03e55c9f-3824-42e1-a77f-27c4109d6dc5",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-08T22:20:06.458297+00:00",
+      "verification_url": "https://api.weather.gov/products/03e55c9f-3824-42e1-a77f-27c4109d6dc5",
+      "published_at": null
+    },
+    {
+      "id": "discussion",
+      "title": "December 8 regional forecast discussion at 1 p.m. Central",
+      "url": "https://api.weather.gov/products/62bc253d-38ea-4b49-b094-fb8a983f31f2",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-08T22:20:06.458297+00:00",
+      "verification_url": "https://api.weather.gov/products/62bc253d-38ea-4b49-b094-fb8a983f31f2",
+      "published_at": null
+    },
+    {
+      "id": "point",
+      "title": "Current forecast for the city of Pontotoc",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-08T22:20:06.458297+00:00",
+      "verification_url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Saturday daytime looks like the drier part of the weekend in Pontotoc County. The National Weather Service\u2019s Tuesday afternoon forecast calls for mostly sunny skies and highs in the upper 50s on December 12. It puts the chance of rain at 80 percent Saturday night and 90 percent Sunday.",
+      "source_ids": [
+        "zone",
+        "point"
+      ],
+      "evidence": "Compared Saturday, Saturday night and Sunday in the Pontotoc county zone with the city point forecast. All probabilities use the published forecast prose.",
+      "statistics": "December 12\u201313. Saturday highs in the upper 50s. Rain chances 80% at night, 90% Sunday.",
+      "date_context": "Forecast issued Tuesday afternoon, December 8, 2026, for December 12\u201314. All times Central.",
+      "locality": "Pontotoc and Pontotoc County, Mississippi",
+      "identities": "National Weather Service Memphis forecast office"
+    },
+    {
+      "id": "f2",
+      "statement": "For anyone making plans Saturday evening, the county forecast allows for showers before midnight and calls for rain after midnight. Thunderstorms are possible, with temperatures falling into the lower 40s. A cold front moving across the Mid-South could bring rain elsewhere in the region as early as Saturday afternoon, according to forecasters in Memphis.",
+      "source_ids": [
+        "zone",
+        "discussion"
+      ],
+      "evidence": "Distinguished county Saturday-night timing from the regional discussion, which projects widespread rain and isolated storms developing regionally Saturday afternoon.",
+      "statistics": "Midnight Saturday night. Lows in the lower 40s.",
+      "date_context": "Forecast issued Tuesday afternoon, December 8, 2026, for December 12\u201314. All times Central.",
+      "locality": "Pontotoc and Pontotoc County, Mississippi",
+      "identities": "National Weather Service Memphis forecast office"
+    },
+    {
+      "id": "f3",
+      "statement": "Sunday\u2019s forecast keeps the high in the upper 50s. The rain chance drops to 70 percent Sunday night, when the low should be around 40. Travelers heading out early Monday still have a 30 percent chance of showers in the morning. The forecast turns partly sunny that afternoon.",
+      "source_ids": [
+        "zone",
+        "point"
+      ],
+      "evidence": "County forecast specifies Sunday temperature and rain chances through Monday morning. City detailed forecast also says before noon Monday.",
+      "statistics": "Sunday night 70%, low around 40; Monday morning 30%.",
+      "date_context": "Forecast issued Tuesday afternoon, December 8, 2026, for December 12\u201314. All times Central.",
+      "locality": "Pontotoc and Pontotoc County, Mississippi",
+      "identities": "National Weather Service Memphis forecast office"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Saturday daytime looks like the drier part of the weekend in Pontotoc County. The National Weather Service\u2019s Tuesday afternoon forecast calls for mostly sunny skies and highs in the upper 50s on December 12. It puts the chance of rain at 80 percent Saturday night and 90 percent Sunday.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "For anyone making plans Saturday evening, the county forecast allows for showers before midnight and calls for rain after midnight. Thunderstorms are possible, with temperatures falling into the lower 40s. A cold front moving across the Mid-South could bring rain elsewhere in the region as early as Saturday afternoon, according to forecasters in Memphis.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Sunday\u2019s forecast keeps the high in the upper 50s. The rain chance drops to 70 percent Sunday night, when the low should be around 40. Travelers heading out early Monday still have a 30 percent chance of showers in the morning. The forecast turns partly sunny that afternoon.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-weekend-showers-saturday-night-sunday-december-thirteen.png",
+    "sha256": "e22b36f30e7b18caea612778f603046504ca636944f2645d2ab1b66362b3e0b8",
+    "alt_text": "Pontotoc County rain chances are 80 percent Saturday night, 90 percent Sunday and 70 percent Sunday night.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-08T22:20:06.458297+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 8 afternoon editorial shift. Publish the reviewed package after the authenticated dry run."
+  }
+}
