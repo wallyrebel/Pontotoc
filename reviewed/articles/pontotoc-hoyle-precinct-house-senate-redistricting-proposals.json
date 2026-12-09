@@ -1,0 +1,149 @@
+{
+  "title": "Mississippi House proposal would split Hoyle and place Bethel and Sherman in District 18",
+  "excerpt": "The House plan puts all five numbered Pontotoc precincts in District 15. A separate Senate proposal puts Pontotoc 4 in District 8 and the other four in District 3.",
+  "locality": "Pontotoc County, Mississippi, and the Mississippi Legislature in Jackson.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:legislature:2026-12-09:third-extraordinary:jr1-jr201-pontotoc-precinct-proposals"
+  ],
+  "sources": [
+    {
+      "id": "leg-0",
+      "title": "Joint Resolution 1, House districts as introduced",
+      "url": "https://billstatus.ls.state.ms.us/documents/20263E/html/JR/JR0001IN.htm",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2026-12-09T19:54:22.348878+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/documents/20263E/html/JR/JR0001IN.htm",
+      "published_at": null
+    },
+    {
+      "id": "leg-1",
+      "title": "Joint Resolution 201, Senate districts as introduced",
+      "url": "https://billstatus.ls.state.ms.us/documents/20263E/html/JR/JR0201IN.htm",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2026-12-09T19:54:22.348878+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/documents/20263E/html/JR/JR0201IN.htm",
+      "published_at": null
+    },
+    {
+      "id": "leg-0-history",
+      "title": "House resolution action history",
+      "url": "https://billstatus.ls.state.ms.us/20263E/pdf/history/JR/JR0001.xml",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-09T19:54:22.348878+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/20263E/pdf/history/JR/JR0001.xml",
+      "published_at": null
+    },
+    {
+      "id": "leg-1-history",
+      "title": "Senate resolution action history",
+      "url": "https://billstatus.ls.state.ms.us/20263E/pdf/history/JR/JR0201.xml",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-09T19:54:22.348878+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/20263E/pdf/history/JR/JR0201.xml",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The Hoyle voting precinct would be divided between state House districts 15 and 22 under a proposal filed Wednesday at the Mississippi Capitol. Bethel and Sherman would both fall in House District 18. The introduced House resolution lists Pontotoc County precincts in House districts 13, 15, 18 and 22.",
+      "source_ids": [
+        "leg-0",
+        "leg-0-history"
+      ],
+      "evidence": "Read the House bill\u2019s introduced HTML with struck-out text removed and underlined additions retained. Hoyle carries a split-precinct asterisk in both 15 and 22. Bethel and Sherman are in 18. The deleted District 23 line is excluded.",
+      "statistics": "House districts 13, 15, 18 and 22.",
+      "date_context": "Introduced versions in the Legislature\u2019s third extraordinary session on Wednesday, Dec. 9, 2026.",
+      "locality": "Pontotoc County, Mississippi, and the Mississippi Legislature in Jackson.",
+      "identities": "Pontotoc County voting precincts, Mississippi House Joint Resolution 1 and Senate Joint Resolution 201."
+    },
+    {
+      "id": "f2",
+      "statement": "House District 13 would take in Hurricane and Thaxton. District 15 would include Randolph, Robbs, Toccopola and Turnpike, along with all five numbered Pontotoc precincts. Beckham, Troy, Woodland and Zion would join part of Hoyle in District 22. The resolution calls for a separate list of census blocks to identify the parts of split precincts.",
+      "source_ids": [
+        "leg-0"
+      ],
+      "evidence": "The operative House descriptions list these precincts. The concluding split-precinct clause directs filing of the Split Precinct Block List. No street-level assignment is inferred.",
+      "statistics": "Pontotoc 1 through 5; House districts 13, 15 and 22.",
+      "date_context": "Introduced versions in the Legislature\u2019s third extraordinary session on Wednesday, Dec. 9, 2026.",
+      "locality": "Pontotoc County, Mississippi, and the Mississippi Legislature in Jackson.",
+      "identities": "Pontotoc County voting precincts, Mississippi House Joint Resolution 1 and Senate Joint Resolution 201."
+    },
+    {
+      "id": "f3",
+      "statement": "The Senate proposal draws a different line through the numbered precincts. It places Pontotoc 4 in Senate District 8 with Algoma, Randolph, Robbs and Toccopola. Pontotoc 1, 2, 3 and 5 would be in Senate District 3 with Ecru, Hoyle and Sherman. These assignments come from the two resolutions as introduced Dec. 9. Early Wednesday afternoon, the House action log showed a referral to the Rules Committee. The Senate log recorded a committee recommendation to adopt its plan.",
+      "source_ids": [
+        "leg-1",
+        "leg-1-history",
+        "leg-0-history"
+      ],
+      "evidence": "The Senate bill explicitly names all five numbered precincts across districts 3 and 8, and lists the other examples. The House history records referral to Rules. The Senate history records referral and the committee recommendation, Title Suff Do Be Adopted. The histories were rechecked early Wednesday afternoon.",
+      "statistics": "Senate districts 3 and 8; Pontotoc precincts 1, 2, 3, 4 and 5.",
+      "date_context": "Introduced versions in the Legislature\u2019s third extraordinary session on Wednesday, Dec. 9, 2026.",
+      "locality": "Pontotoc County, Mississippi, and the Mississippi Legislature in Jackson.",
+      "identities": "Pontotoc County voting precincts, Mississippi House Joint Resolution 1 and Senate Joint Resolution 201."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The Hoyle voting precinct would be divided between state House districts 15 and 22 under a proposal filed Wednesday at the Mississippi Capitol. Bethel and Sherman would both fall in House District 18. The introduced House resolution lists Pontotoc County precincts in House districts 13, 15, 18 and 22.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "House District 13 would take in Hurricane and Thaxton. District 15 would include Randolph, Robbs, Toccopola and Turnpike, along with all five numbered Pontotoc precincts. Beckham, Troy, Woodland and Zion would join part of Hoyle in District 22. The resolution calls for a separate list of census blocks to identify the parts of split precincts.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The Senate proposal draws a different line through the numbered precincts. It places Pontotoc 4 in Senate District 8 with Algoma, Randolph, Robbs and Toccopola. Pontotoc 1, 2, 3 and 5 would be in Senate District 3 with Ecru, Hoyle and Sherman. These assignments come from the two resolutions as introduced Dec. 9. Early Wednesday afternoon, the House action log showed a referral to the Rules Committee. The Senate log recorded a committee recommendation to adopt its plan.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-hoyle-precinct-house-senate-redistricting-proposals.png",
+    "sha256": "77ce6c702d5081a4f6f2a74351d05275275a2044fba724456130ddfefe59d7bb",
+    "alt_text": "The House proposal splits Hoyle between Districts 15 and 22. The Senate proposal places Hoyle in District 3.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-09T19:54:22.348878+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 9 supplemental editorial shift. Publish the identical reviewed article after authenticated preflight."
+  }
+}
