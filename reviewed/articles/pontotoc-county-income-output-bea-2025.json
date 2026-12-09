@@ -1,0 +1,182 @@
+{
+  "title": "Pontotoc County income per person rose to $46,039 as local economic output fell",
+  "excerpt": "Income per resident rose $1,786 in 2025. The value of goods and services produced in the county fell 1.7% after adjusting for inflation.",
+  "locality": "Pontotoc County, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:bea:2026-12-02:2025-county-income-and-production"
+  ],
+  "sources": [
+    {
+      "id": "bea",
+      "title": "December 2 county economic accounts release",
+      "url": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
+      "publisher": "U.S. Bureau of Economic Analysis",
+      "role": "event",
+      "verified_at": "2026-12-09T22:03:46.137515+00:00",
+      "verification_url": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
+      "published_at": null
+    },
+    {
+      "id": "income-page",
+      "title": "Pontotoc County income per resident",
+      "url": "https://fred.stlouisfed.org/series/PCPI28115",
+      "publisher": "BEA via Federal Reserve Bank of St. Louis",
+      "role": "background",
+      "verified_at": "2026-12-09T22:03:46.137515+00:00",
+      "verification_url": "https://fred.stlouisfed.org/series/PCPI28115",
+      "published_at": null
+    },
+    {
+      "id": "state-page",
+      "title": "Mississippi per capita personal income",
+      "url": "https://fred.stlouisfed.org/series/MSPCPI",
+      "publisher": "BEA via Federal Reserve Bank of St. Louis",
+      "role": "background",
+      "verified_at": "2026-12-09T22:03:46.137515+00:00",
+      "verification_url": "https://fred.stlouisfed.org/series/MSPCPI",
+      "published_at": null
+    },
+    {
+      "id": "total-page",
+      "title": "Total personal income in Pontotoc County",
+      "url": "https://fred.stlouisfed.org/series/PI28115",
+      "publisher": "BEA via Federal Reserve Bank of St. Louis",
+      "role": "background",
+      "verified_at": "2026-12-09T22:03:46.137515+00:00",
+      "verification_url": "https://fred.stlouisfed.org/series/PI28115",
+      "published_at": null
+    },
+    {
+      "id": "gdp-page",
+      "title": "Inflation-adjusted county output",
+      "url": "https://fred.stlouisfed.org/series/REALGDPALL28115",
+      "publisher": "BEA via Federal Reserve Bank of St. Louis",
+      "role": "background",
+      "verified_at": "2026-12-09T22:03:46.137515+00:00",
+      "verification_url": "https://fred.stlouisfed.org/series/REALGDPALL28115",
+      "published_at": null
+    },
+    {
+      "id": "nominal-page",
+      "title": "County output in current dollars",
+      "url": "https://fred.stlouisfed.org/series/GDPALL28115",
+      "publisher": "BEA via Federal Reserve Bank of St. Louis",
+      "role": "background",
+      "verified_at": "2026-12-09T22:03:46.137515+00:00",
+      "verification_url": "https://fred.stlouisfed.org/series/GDPALL28115",
+      "published_at": null
+    },
+    {
+      "id": "bea-detail",
+      "title": "Definitions of personal income and gross domestic product",
+      "url": "https://www.bea.gov/news/lagdppi-release-additional-information",
+      "publisher": "U.S. Bureau of Economic Analysis",
+      "role": "background",
+      "verified_at": "2026-12-09T22:03:46.137515+00:00",
+      "verification_url": "https://www.bea.gov/news/lagdppi-release-additional-information",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Personal income in Pontotoc County averaged $46,039 per resident in 2025, up $1,786 from the year before. At the same time, the county produced fewer goods and services after accounting for price changes. Its inflation-adjusted gross domestic product fell 1.7%, according to county estimates released Dec. 2 by the U.S. Bureau of Economic Analysis.",
+      "source_ids": [
+        "bea",
+        "income-page",
+        "gdp-page"
+      ],
+      "evidence": "Per capita income rose from 44,253 to 46,039 dollars. Real GDP fell from 930,603 thousand to 914,604 thousand chained 2017 dollars. Both are calendar-year observations from the same release.",
+      "statistics": "$1,786 increase; real GDP declined 1.719%.",
+      "date_context": "Calendar 2025 estimates compared with revised 2024 data in the Dec. 2, 2026, county release.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "Pontotoc County residents and producers, the Bureau of Economic Analysis and the Federal Reserve Bank of St. Louis."
+    },
+    {
+      "id": "f2",
+      "statement": "Across the county, residents received nearly $1.48 billion in personal income, up about $62 million from 2024. That measure includes earnings, income from owning property and investments, and transfers such as government benefits. Dividing it by the population gives an average per person. Mississippi\u2019s average was $54,433, or $8,394 above Pontotoc County\u2019s.",
+      "source_ids": [
+        "total-page",
+        "income-page",
+        "state-page",
+        "bea-detail"
+      ],
+      "evidence": "County totals are 1,477,669 and 1,415,685 thousand dollars. The state and county per capita series are measured in current dollars; difference 54,433 minus 46,039. BEA includes earnings, property income and transfers.",
+      "statistics": "$1.478 billion; $61.984 million increase; $54,433 state average; $8,394 gap.",
+      "date_context": "Calendar 2025 estimates compared with revised 2024 data in the Dec. 2, 2026, county release.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "Pontotoc County residents and producers, the Bureau of Economic Analysis and the Federal Reserve Bank of St. Louis."
+    },
+    {
+      "id": "f3",
+      "statement": "The production figures show how much prices matter to the comparison. At the prices in effect each year, the county\u2019s output rose from $1.253 billion to $1.270 billion. On the agency\u2019s inflation-adjusted scale, it went the other way, from $930.6 million to $914.6 million in chained 2017 dollars. GDP measures what is produced inside the county. Personal income follows the people who live there.",
+      "source_ids": [
+        "gdp-page",
+        "nominal-page",
+        "bea-detail"
+      ],
+      "evidence": "Current-dollar GDP and chained-dollar GDP are separate annual series. Verified units and both years. Personal income is measured at place of residence.",
+      "statistics": "2024 and 2025 current GDP $1.253 and $1.270 billion; real GDP $930.6 and $914.6 million.",
+      "date_context": "Calendar 2025 estimates compared with revised 2024 data in the Dec. 2, 2026, county release.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "Pontotoc County residents and producers, the Bureau of Economic Analysis and the Federal Reserve Bank of St. Louis."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Personal income in Pontotoc County averaged $46,039 per resident in 2025, up $1,786 from the year before. At the same time, the county produced fewer goods and services after accounting for price changes. Its inflation-adjusted gross domestic product fell 1.7%, according to county estimates released Dec. 2 by the U.S. Bureau of Economic Analysis.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Across the county, residents received nearly $1.48 billion in personal income, up about $62 million from 2024. That measure includes earnings, income from owning property and investments, and transfers such as government benefits. Dividing it by the population gives an average per person. Mississippi\u2019s average was $54,433, or $8,394 above Pontotoc County\u2019s.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The production figures show how much prices matter to the comparison. At the prices in effect each year, the county\u2019s output rose from $1.253 billion to $1.270 billion. On the agency\u2019s inflation-adjusted scale, it went the other way, from $930.6 million to $914.6 million in chained 2017 dollars. GDP measures what is produced inside the county. Personal income follows the people who live there.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-county-income-output-bea-2025.png",
+    "sha256": "71012fb22336d02f485c563085ef0b81ae3a56b75e045a3ef62511406e8a0076",
+    "alt_text": "Pontotoc County personal income per resident increased from $44,253 in 2024 to $46,039 in 2025.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-09T22:03:46.137515+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 9 Pontotoc afternoon edition. Publish the identical reviewed package following a verified authenticated dry run."
+  }
+}
