@@ -1,0 +1,120 @@
+{
+  "title": "Pontotoc\u2019s Markarri Rucker to sign with Northeast volleyball Wednesday",
+  "excerpt": "The senior outside hitter\u2019s signing is scheduled for 1 p.m. Dec. 9 in the Pontotoc High School library. Family, friends and supporters are invited.",
+  "locality": "Pontotoc High School, Pontotoc, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:volleyball:2026-12-09:markarri-rucker-northeast-signing"
+  ],
+  "sources": [
+    {
+      "id": "signing",
+      "title": "School invitation to Markarri Rucker\u2019s signing",
+      "url": "https://www.facebook.com/1409956404473934/posts/1724162223053349",
+      "publisher": "Pontotoc Athletics",
+      "role": "event",
+      "verified_at": "2026-12-09T15:04:11.734547+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7kh8MV2fT.rss",
+      "published_at": "2026-12-08T21:20:58+00:00"
+    },
+    {
+      "id": "vball",
+      "title": "Pontotoc varsity volleyball roster",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/volleyball/roster/",
+      "publisher": "Pontotoc team roster on MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-09T15:04:11.734547+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/volleyball/roster/",
+      "published_at": null
+    },
+    {
+      "id": "rucker-bio",
+      "title": "Markarri Rucker\u2019s Oct. 8 match statistics",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/athletes/markarri-rucker/?careerid=q4th9dh62quo8",
+      "publisher": "Pontotoc player records on MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-09T15:04:11.734547+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/athletes/markarri-rucker/?careerid=q4th9dh62quo8",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc senior Markarri Rucker is scheduled to sign with Northeast Mississippi Community College to play volleyball. The school has invited family, friends and supporters to the Pontotoc High School library at 1 p.m. Wednesday, Dec. 9.",
+      "source_ids": [
+        "signing",
+        "vball"
+      ],
+      "evidence": "The announcement identifies Rucker and the college, opens the ceremony to supporters and gives the library, date and time. The varsity roster confirms her class.",
+      "statistics": "1 p.m. on Dec. 9.",
+      "date_context": "The signing was announced Dec. 8 for Dec. 9, 2026, Central time. The Caledonia match was Oct. 8, 2026.",
+      "locality": "Pontotoc High School, Pontotoc, Mississippi.",
+      "identities": "Markarri Rucker, Pontotoc volleyball and Northeast Mississippi Community College."
+    },
+    {
+      "id": "f2",
+      "statement": "Rucker wore No. 11 and played outside hitter for the Lady Warriors. In Pontotoc\u2019s Class 5A playoff match against Caledonia on Oct. 8, she recorded seven kills and 16 digs in three sets, according to her varsity match record.",
+      "source_ids": [
+        "vball",
+        "rucker-bio"
+      ],
+      "evidence": "The volleyball roster lists No. 11, Sr., OH. The dated athlete entry explicitly assigns the kills, digs and sets to the Caledonia playoff match.",
+      "statistics": "No. 11; seven kills, 16 digs, three sets.",
+      "date_context": "The signing was announced Dec. 8 for Dec. 9, 2026, Central time. The Caledonia match was Oct. 8, 2026.",
+      "locality": "Pontotoc High School, Pontotoc, Mississippi.",
+      "identities": "Markarri Rucker, Pontotoc volleyball and Northeast Mississippi Community College."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc senior Markarri Rucker is scheduled to sign with Northeast Mississippi Community College to play volleyball. The school has invited family, friends and supporters to the Pontotoc High School library at 1 p.m. Wednesday, Dec. 9.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Rucker wore No. 11 and played outside hitter for the Lady Warriors. In Pontotoc\u2019s Class 5A playoff match against Caledonia on Oct. 8, she recorded seven kills and 16 digs in three sets, according to her varsity match record.",
+      "fact_ids": [
+        "f2"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/markarri-rucker-northeast-volleyball-signing.png",
+    "sha256": "ea0983c70b220bb49936c6ba9f1e9deb342beb17f9d0cbfe37a9558d274346aa",
+    "alt_text": "Markarri Rucker\u2019s volleyball signing is at 1 p.m. Dec. 9 in the Pontotoc High School library.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-09T15:04:11.734547+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 9 Pontotoc News morning editorial shift. Publish the reviewed article following its authenticated dry run."
+  }
+}
