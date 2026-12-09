@@ -1,0 +1,110 @@
+{
+  "title": "Cairo Baptist asks for names by Monday for free holiday meals in Ecru",
+  "excerpt": "Call or text Wendy Fine by 5 p.m. Dec. 14 to request a plate. Deliveries begin Friday, Dec. 18, and meals can also be picked up at the church.",
+  "locality": "Cairo Baptist Church in Ecru, Pontotoc County, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ecru:cairo-baptist:2026-12-18:passing-the-blessing-meals"
+  ],
+  "sources": [
+    {
+      "id": "meal",
+      "title": "Cairo Baptist holiday meal flyer shared by the Town of Ecru",
+      "url": "https://www.facebook.com/1204361708550928/posts/1489712163349213",
+      "publisher": "Cairo Baptist Church via Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-12-09T15:06:29.145077+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-12-08T21:36:02+00:00"
+    },
+    {
+      "id": "church-directory",
+      "title": "Local church directory and Cairo Road address",
+      "url": "https://pontotocchamber.com/relocation/",
+      "publisher": "Pontotoc County Chamber of Commerce",
+      "role": "background",
+      "verified_at": "2026-12-09T15:06:29.145077+00:00",
+      "verification_url": "https://pontotocchamber.com/relocation/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Cairo Baptist Church is offering a free holiday meal to anyone in need. To request a plate, call or text Wendy Fine at 662-253-2649 by 5 p.m. Monday, Dec. 14. The Town of Ecru shared the church\u2019s invitation Tuesday.",
+      "source_ids": [
+        "meal"
+      ],
+      "evidence": "The flyer names Wendy Fine as the contact, gives her call-or-text number specifically for this service and sets the deadline for submitting names.",
+      "statistics": "662-253-2649; 5 p.m. Dec. 14.",
+      "date_context": "The Town of Ecru shared the flyer Dec. 8, 2026. Names are due Monday, Dec. 14. Deliveries begin Friday, Dec. 18, Central time.",
+      "locality": "Cairo Baptist Church in Ecru, Pontotoc County, Mississippi.",
+      "identities": "Cairo Baptist Church and Wendy Fine, the publicly designated meal contact."
+    },
+    {
+      "id": "f2",
+      "statement": "The church says it will start delivering plates at 3 p.m. Friday, Dec. 18. Anyone who prefers to pick up a meal can do so at the church, which the Pontotoc County Chamber of Commerce lists at 2610 Cairo Road in Ecru.",
+      "source_ids": [
+        "meal",
+        "church-directory"
+      ],
+      "evidence": "The flyer states the start of delivery and offers pickup at the church. The Chamber lists Cairo Baptist by name at 2610 Cairo Road, Ecru.",
+      "statistics": "3 p.m. Dec. 18; 2610 Cairo Road.",
+      "date_context": "The Town of Ecru shared the flyer Dec. 8, 2026. Names are due Monday, Dec. 14. Deliveries begin Friday, Dec. 18, Central time.",
+      "locality": "Cairo Baptist Church in Ecru, Pontotoc County, Mississippi.",
+      "identities": "Cairo Baptist Church and Wendy Fine, the publicly designated meal contact."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Cairo Baptist Church is offering a free holiday meal to anyone in need. To request a plate, call or text Wendy Fine at 662-253-2649 by 5 p.m. Monday, Dec. 14. The Town of Ecru shared the church\u2019s invitation Tuesday.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The church says it will start delivering plates at 3 p.m. Friday, Dec. 18. Anyone who prefers to pick up a meal can do so at the church, which the Pontotoc County Chamber of Commerce lists at 2610 Cairo Road in Ecru.",
+      "fact_ids": [
+        "f2"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/cairo-baptist-ecru-holiday-meal-requests.png",
+    "sha256": "a2ca3bc92d02fe67b6c755cd9cce179d33acc12e8c5c0234d2f0fd5220dac691",
+    "alt_text": "Request a free holiday meal by Dec. 14 at 5 p.m. Deliveries start Dec. 18 at 3 p.m.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-09T15:06:29.145077+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 9 Pontotoc News morning editorial shift. Publish the reviewed article following its authenticated dry run."
+  }
+}
