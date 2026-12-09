@@ -1,0 +1,158 @@
+{
+  "title": "Natchez Trace detour toward Jackson now listed through mid-2027",
+  "excerpt": "Southbound travelers leave the parkway at Mississippi 16 and return at Mississippi 43. River Bend Picnic Area and Cypress Swamp are closed during the work.",
+  "locality": "Northeast Mississippi travel toward Jackson via the Natchez Trace Parkway in Madison and Leake counties",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:nps:2026-12-07:natchez-trace-ms16-ms43-reconstruction-detour-status"
+  ],
+  "sources": [
+    {
+      "id": "update",
+      "title": "December 7 road status, closures and detour directions",
+      "url": "https://www.nps.gov/natr/planyourvisit/road-and-site-status.htm",
+      "publisher": "National Park Service",
+      "role": "event",
+      "verified_at": "2026-12-09T01:45:57.284118+00:00",
+      "verification_url": "https://www.nps.gov/natr/planyourvisit/road-and-site-status.htm",
+      "published_at": null
+    },
+    {
+      "id": "project",
+      "title": "November 30 project announcement and limits",
+      "url": "https://www.nps.gov/natr/learn/news/natr-reopens-6-mile-section-as-roadwork-advances.htm",
+      "publisher": "National Park Service",
+      "role": "event",
+      "verified_at": "2026-12-09T01:45:57.284118+00:00",
+      "verification_url": "https://www.nps.gov/natr/learn/news/natr-reopens-6-mile-section-as-roadwork-advances.htm",
+      "published_at": null
+    },
+    {
+      "id": "contact",
+      "title": "Parkway visitor center information and contact",
+      "url": "https://www.nps.gov/natt/planyourvisit/hours.htm",
+      "publisher": "National Park Service",
+      "role": "background",
+      "verified_at": "2026-12-09T01:45:57.284118+00:00",
+      "verification_url": "https://www.nps.gov/natt/planyourvisit/hours.htm",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Drivers heading south from northeast Mississippi toward Jackson on the Natchez Trace Parkway should plan to leave the parkway at Mississippi 16. The National Park Service now lists the closure between Mississippi 16 and Mississippi 43 through mid-2027. Its November 30 announcement had said crews expected work on that stretch to continue through January.",
+      "source_ids": [
+        "update",
+        "project"
+      ],
+      "evidence": "Checked the December 7 status entry against the original construction announcement. The two specify the same highway endpoints. Mid-2027 is the current published window.",
+      "statistics": "December 2 closure; January 2027 earlier estimate; mid-2027 current listing.",
+      "date_context": "Work began December 2, 2026. NPS updated the road status December 7. End date is an estimate.",
+      "locality": "Northeast Mississippi travel toward Jackson via the Natchez Trace Parkway in Madison and Leake counties",
+      "identities": "National Park Service and Natchez Trace Parkway travelers"
+    },
+    {
+      "id": "f2",
+      "statement": "From the parkway, the southbound detour follows Mississippi 16 east for 4.7 miles, then Mississippi 25 south for 21.6 miles. Take the Mississippi 43 exit toward Sandhill and Canton. Follow 43 north for 6.3 miles to get back on the parkway. The three legs add up to about 33 miles of driving on the detour itself.",
+      "source_ids": [
+        "update"
+      ],
+      "evidence": "Checked every direction against the current southbound instructions; added 4.7, 21.6 and 6.3. Distance is total on detour roads, not extra mileage.",
+      "statistics": "4.7 + 21.6 + 6.3 = 32.6 miles.",
+      "date_context": "Work began December 2, 2026. NPS updated the road status December 7. End date is an estimate.",
+      "locality": "Northeast Mississippi travel toward Jackson via the Natchez Trace Parkway in Madison and Leake counties",
+      "identities": "National Park Service and Natchez Trace Parkway travelers"
+    },
+    {
+      "id": "f3",
+      "statement": "River Bend Picnic Area and Cypress Swamp are closed during construction. Cyclists should arrange a ride around the closure or choose another route. The park says the signed vehicle detour is unsuitable for bicycle travel. Crews are rebuilding the roadway, repairing bridges, improving drainage and repaving.",
+      "source_ids": [
+        "update",
+        "project"
+      ],
+      "evidence": "The current notice specifies closed visitor sites. The original release describes the bicycle detour limitation and work scope.",
+      "statistics": "Two named visitor sites.",
+      "date_context": "Work began December 2, 2026. NPS updated the road status December 7. End date is an estimate.",
+      "locality": "Northeast Mississippi travel toward Jackson via the Natchez Trace Parkway in Madison and Leake counties",
+      "identities": "National Park Service and Natchez Trace Parkway travelers"
+    },
+    {
+      "id": "f4",
+      "statement": "Northbound motorists leave the parkway at Mississippi 43, follow 43 south to Mississippi 25 north, then take Mississippi 16 west back to the parkway. The park\u2019s road-status page lists the turns for both directions. Travelers can also call the parkway visitor center in Tupelo at 662-680-4027 for current information.",
+      "source_ids": [
+        "update",
+        "contact"
+      ],
+      "evidence": "Verified the northbound route sequence and the public visitor-center phone in the park\u2019s contact information.",
+      "statistics": "Mississippi 43, 25 and 16; visitor center 662-680-4027.",
+      "date_context": "Work began December 2, 2026. NPS updated the road status December 7. End date is an estimate.",
+      "locality": "Northeast Mississippi travel toward Jackson via the Natchez Trace Parkway in Madison and Leake counties",
+      "identities": "National Park Service and Natchez Trace Parkway travelers"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Drivers heading south from northeast Mississippi toward Jackson on the Natchez Trace Parkway should plan to leave the parkway at Mississippi 16. The National Park Service now lists the closure between Mississippi 16 and Mississippi 43 through mid-2027. Its November 30 announcement had said crews expected work on that stretch to continue through January.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "From the parkway, the southbound detour follows Mississippi 16 east for 4.7 miles, then Mississippi 25 south for 21.6 miles. Take the Mississippi 43 exit toward Sandhill and Canton. Follow 43 north for 6.3 miles to get back on the parkway. The three legs add up to about 33 miles of driving on the detour itself.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "River Bend Picnic Area and Cypress Swamp are closed during construction. Cyclists should arrange a ride around the closure or choose another route. The park says the signed vehicle detour is unsuitable for bicycle travel. Crews are rebuilding the roadway, repairing bridges, improving drainage and repaving.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Northbound motorists leave the parkway at Mississippi 43, follow 43 south to Mississippi 25 north, then take Mississippi 16 west back to the parkway. The park\u2019s road-status page lists the turns for both directions. Travelers can also call the parkway visitor center in Tupelo at 662-680-4027 for current information.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/natchez-trace-highway-detour-mississippi-reconstruction-cypress-swamp.png",
+    "sha256": "a130eb5abb9445c1f93345f306877d92459d8a50a6c9a57fcd265c89811844e5",
+    "alt_text": "Southbound detour travels 4.7 miles on Mississippi 16 east, 21.6 miles on Mississippi 25 south and 6.3 miles on Mississippi 43 north.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-09T01:45:57.284118+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 8 evening supplemental edition, following read-only preflight of this reviewed package."
+  }
+}
