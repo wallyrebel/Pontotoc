@@ -1,0 +1,164 @@
+{
+  "title": "Pontotoc sweeps Oxford as girls win 64\u201349 and boys hold a four-point edge",
+  "excerpt": "The Lady Warriors improved to 8\u20131 and the boys reached 10\u20131 with Tuesday\u2019s home wins. Both teams play at Muscle Shoals on Friday.",
+  "locality": "Pontotoc High School, Pontotoc, Mississippi. The next games are at Muscle Shoals, Alabama.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:girls-basketball:2026-12-08:oxford-at-pontotoc",
+    "ms:pontotoc:boys-basketball:2026-12-08:oxford-at-pontotoc"
+  ],
+  "sources": [
+    {
+      "id": "school",
+      "title": "Lady Warriors final score and record (school scorecard)",
+      "url": "https://www.facebook.com/1409956404473934/posts/1724571353012436",
+      "publisher": "Pontotoc Athletics",
+      "role": "event",
+      "verified_at": "2026-12-09T15:08:08.815777+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7kh8MV2fT.rss",
+      "published_at": "2026-12-09T04:44:39+00:00"
+    },
+    {
+      "id": "girls-final",
+      "title": "Dec. 8 girls varsity game sheet",
+      "url": "https://www.maxpreps.com/ms/basketball/girls/game/oxford-vs-pontotoc/12-8-2026/?c=92fe92ca-c4e8-45c8-b958-7d94fc9e2ac9",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-09T15:08:08.815777+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/girls/game/oxford-vs-pontotoc/12-8-2026/?c=92fe92ca-c4e8-45c8-b958-7d94fc9e2ac9",
+      "published_at": null
+    },
+    {
+      "id": "boys-final",
+      "title": "Dec. 8 boys varsity game sheet",
+      "url": "https://www.maxpreps.com/ms/basketball/game/oxford-vs-pontotoc/12-8-2026/?c=13d62f77-25dd-4d95-b9cb-ed7128008f8b",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-09T15:08:08.815777+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/game/oxford-vs-pontotoc/12-8-2026/?c=13d62f77-25dd-4d95-b9cb-ed7128008f8b",
+      "published_at": null
+    },
+    {
+      "id": "girls-sched",
+      "title": "Pontotoc girls season schedule and record",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/girls/schedule/",
+      "publisher": "Pontotoc team schedule on MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-09T15:08:08.815777+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "boys-sched",
+      "title": "Pontotoc boys season schedule and record",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/schedule/",
+      "publisher": "Pontotoc team schedule on MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-09T15:08:08.815777+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/schedule/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc won both varsity basketball games against Oxford at home Tuesday. The Lady Warriors beat the Lady Chargers 64\u201349 to move to 8\u20131. The boys won 58\u201354, their 10th victory in 11 games.",
+      "source_ids": [
+        "school",
+        "girls-final",
+        "boys-final",
+        "boys-sched"
+      ],
+      "evidence": "The school\u2019s girls scorecard and both teams\u2019 dated game sheets agree on the girls final. The boys sheet and both boys schedules agree on the four-point result. The Pontotoc schedules list 8\u20131 and 10\u20131.",
+      "statistics": "64\u201349 and 8\u20131 girls; 58\u201354 and 10\u20131 boys.",
+      "date_context": "The two finals were Tuesday, Dec. 8, 2026. The next games are Friday, Dec. 11, Central time.",
+      "locality": "Pontotoc High School, Pontotoc, Mississippi. The next games are at Muscle Shoals, Alabama.",
+      "identities": "Pontotoc Warriors and Lady Warriors, Oxford Chargers and Lady Chargers, Muscle Shoals varsity teams."
+    },
+    {
+      "id": "f2",
+      "statement": "The girls have won three straight against Houston, New Albany and Oxford. For the boys, the Oxford game was their second close win in four days. They beat Ridgeland 73\u201366 on Saturday before taking Tuesday\u2019s game by four.",
+      "source_ids": [
+        "girls-sched",
+        "boys-sched",
+        "boys-final"
+      ],
+      "evidence": "The consecutive Dec. 1, 4 and 8 girls results are wins. The boys schedule lists Saturday\u2019s Ridgeland result followed by Tuesday\u2019s Oxford final.",
+      "statistics": "Three straight wins for the girls; boys won by seven and four.",
+      "date_context": "The two finals were Tuesday, Dec. 8, 2026. The next games are Friday, Dec. 11, Central time.",
+      "locality": "Pontotoc High School, Pontotoc, Mississippi. The next games are at Muscle Shoals, Alabama.",
+      "identities": "Pontotoc Warriors and Lady Warriors, Oxford Chargers and Lady Chargers, Muscle Shoals varsity teams."
+    },
+    {
+      "id": "f3",
+      "statement": "Both teams travel to Muscle Shoals, Alabama, on Friday, Dec. 11. The girls are scheduled to tip off at 6 p.m., followed by the boys at 7:30 p.m.",
+      "source_ids": [
+        "girls-sched",
+        "boys-sched",
+        "school"
+      ],
+      "evidence": "Both Pontotoc schedules show a road game Dec. 11 and give their separate times. The girls school graphic also identifies the Friday road trip.",
+      "statistics": "6 p.m. girls, 7:30 p.m. boys.",
+      "date_context": "The two finals were Tuesday, Dec. 8, 2026. The next games are Friday, Dec. 11, Central time.",
+      "locality": "Pontotoc High School, Pontotoc, Mississippi. The next games are at Muscle Shoals, Alabama.",
+      "identities": "Pontotoc Warriors and Lady Warriors, Oxford Chargers and Lady Chargers, Muscle Shoals varsity teams."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc won both varsity basketball games against Oxford at home Tuesday. The Lady Warriors beat the Lady Chargers 64\u201349 to move to 8\u20131. The boys won 58\u201354, their 10th victory in 11 games.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The girls have won three straight against Houston, New Albany and Oxford. For the boys, the Oxford game was their second close win in four days. They beat Ridgeland 73\u201366 on Saturday before taking Tuesday\u2019s game by four.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Both teams travel to Muscle Shoals, Alabama, on Friday, Dec. 11. The girls are scheduled to tip off at 6 p.m., followed by the boys at 7:30 p.m.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-varsity-basketball-sweeps-oxford.png",
+    "sha256": "c8d0528470e46466a441ededa275e88b7a183800ca101c8037083680a8e3c579",
+    "alt_text": "Pontotoc defeated Oxford 64\u201349 in the girls game and 58\u201354 in the boys game.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-09T15:08:08.815777+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 9 Pontotoc News morning editorial shift. Publish the reviewed article following its authenticated dry run."
+  }
+}
