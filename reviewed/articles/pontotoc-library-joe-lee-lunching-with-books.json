@@ -1,0 +1,109 @@
+{
+  "title": "Author Joe Lee joins a free lunch at the Pontotoc County Library on Thursday",
+  "excerpt": "Lunching with Books begins at noon Dec. 10 at 111 North Main Street. Donna Patton will provide music, and Cornerstone Caregiving will provide lunch.",
+  "locality": "Pontotoc County Library, Pontotoc, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:county-library:2026-12-10:lunching-with-books-joe-lee"
+  ],
+  "sources": [
+    {
+      "id": "flyer",
+      "title": "Pontotoc County Library\u2019s Lunching with Books flyer and invitation",
+      "url": "https://www.facebook.com/1204361708550928/posts/1490422629944833",
+      "publisher": "Pontotoc County Library via Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-12-09T19:40:17.360010+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-12-09T12:44:12+00:00"
+    },
+    {
+      "id": "library-location",
+      "title": "Pontotoc County Library location and phone",
+      "url": "https://www.dixie.lib.ms.us/locations/pontotoc-county-library/",
+      "publisher": "Dixie Regional Library System",
+      "role": "background",
+      "verified_at": "2026-12-09T19:40:17.360010+00:00",
+      "verification_url": "https://www.dixie.lib.ms.us/locations/pontotoc-county-library/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Author Joe Lee will be the guest speaker at Lunching with Books at noon Thursday, Dec. 10, at the Pontotoc County Library. The program is free and open to the public. The library\u2019s invitation, shared by the Town of Ecru, pictures Lee alongside his novel \u201cNever Let Go.\u201d",
+      "source_ids": [
+        "flyer"
+      ],
+      "evidence": "Visually checked the event flyer for the speaker, book cover, venue, weekday, date and exact start time. The announcement text confirms free public admission.",
+      "statistics": "Noon Dec. 10.",
+      "date_context": "Wednesday announcement for noon Thursday, Dec. 10, 2026, Central time.",
+      "locality": "Pontotoc County Library, Pontotoc, Mississippi.",
+      "identities": "Joe Lee, Donna Patton, Cornerstone Caregiving and the Pontotoc County Library."
+    },
+    {
+      "id": "f2",
+      "statement": "Cornerstone Caregiving will provide lunch, and Donna Patton will provide music. The library is at 111 North Main Street in Pontotoc. Its branch phone number is 662-489-3960.",
+      "source_ids": [
+        "flyer",
+        "library-location"
+      ],
+      "evidence": "The flyer credits the meal and music. The official branch directory lists the street address and branch telephone.",
+      "statistics": "111 North Main Street; 662-489-3960.",
+      "date_context": "Wednesday announcement for noon Thursday, Dec. 10, 2026, Central time.",
+      "locality": "Pontotoc County Library, Pontotoc, Mississippi.",
+      "identities": "Joe Lee, Donna Patton, Cornerstone Caregiving and the Pontotoc County Library."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Author Joe Lee will be the guest speaker at Lunching with Books at noon Thursday, Dec. 10, at the Pontotoc County Library. The program is free and open to the public. The library\u2019s invitation, shared by the Town of Ecru, pictures Lee alongside his novel \u201cNever Let Go.\u201d",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Cornerstone Caregiving will provide lunch, and Donna Patton will provide music. The library is at 111 North Main Street in Pontotoc. Its branch phone number is 662-489-3960.",
+      "fact_ids": [
+        "f2"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-library-joe-lee-lunching-with-books.png",
+    "sha256": "14afcfd645357c0781a34531c7542a2e4db369c69cf7d169bf5b6bb86387a152",
+    "alt_text": "Joe Lee speaks at noon Dec. 10 at Pontotoc County Library, 111 North Main Street.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-09T19:40:17.360010+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 9 supplemental editorial shift. Publish the identical reviewed article after authenticated preflight."
+  }
+}
