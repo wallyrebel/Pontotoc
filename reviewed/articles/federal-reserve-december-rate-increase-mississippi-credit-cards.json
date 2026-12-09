@@ -1,0 +1,139 @@
+{
+  "title": "Fed raises rates a quarter point. A Mississippi State professor explains which borrowers feel it first",
+  "excerpt": "The benchmark rate is now 4% to 4.25%. Variable-rate credit cards can respond quickly, while long-term mortgage rates follow a different market.",
+  "locality": "Mississippi households, including Pontotoc County borrowers; Mississippi State University in Starkville.",
+  "schema_version": 1,
+  "event_keys": [
+    "us:federal-reserve:2026-12-09:fomc-decision-mississippi-borrowing"
+  ],
+  "sources": [
+    {
+      "id": "fed-release",
+      "title": "December 9 Federal Open Market Committee rate decision",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "publisher": "Board of Governors of the Federal Reserve System",
+      "role": "event",
+      "verified_at": "2026-12-09T22:03:46.137515+00:00",
+      "verification_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "published_at": null
+    },
+    {
+      "id": "fed-explainer",
+      "title": "D. Brian Blank on credit card and mortgage rates",
+      "url": "https://www.msstate.edu/newsroom/article/2026/12/msus-blank-conversation-how-federal-reserves-rate-hike-will-affect-your",
+      "publisher": "Mississippi State University",
+      "role": "event",
+      "verified_at": "2026-12-09T22:03:46.137515+00:00",
+      "verification_url": "https://www.msstate.edu/newsroom/article/2026/12/msus-blank-conversation-how-federal-reserves-rate-hike-will-affect-your",
+      "published_at": null
+    },
+    {
+      "id": "consumer-rates",
+      "title": "How to identify a variable credit card APR",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-fixed-apr-and-a-variable-apr-en-45/",
+      "publisher": "Consumer Financial Protection Bureau",
+      "role": "background",
+      "verified_at": "2026-12-09T22:03:46.137515+00:00",
+      "verification_url": "https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-fixed-apr-and-a-variable-apr-en-45/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Borrowers carrying a balance on a variable-rate credit card are among those likely to feel Wednesday\u2019s Federal Reserve decision first, according to Mississippi State University finance professor D. Brian Blank. The central bank raised its benchmark interest rate by a quarter of a percentage point, bringing the target range to 4% to 4.25%. All 12 members voting on the decision supported it.",
+      "source_ids": [
+        "fed-release",
+        "fed-explainer"
+      ],
+      "evidence": "The committee records a 12\u20130 vote and a quarter-percentage-point increase to 4\u20134\u00bc percent. Blank describes the sensitivity of adjustable-rate card debt to changes in short-term rates.",
+      "statistics": "12\u20130 vote; 0.25 percentage point; 4%\u20134.25%.",
+      "date_context": "Federal Reserve decision released Wednesday, Dec. 9, 2026, at 2 p.m. Eastern; Mississippi State published Blank\u2019s analysis the same day.",
+      "locality": "Mississippi households, including Pontotoc County borrowers; Mississippi State University in Starkville.",
+      "identities": "Federal Open Market Committee, Mississippi State University finance professor D. Brian Blank and the Consumer Financial Protection Bureau."
+    },
+    {
+      "id": "f2",
+      "statement": "The rate on a particular card depends on its terms. A card agreement may tie its annual percentage rate to an index such as the prime rate. When that index moves, the card\u2019s variable rate moves with it. Cardholders can find the formula in their agreement, according to the Consumer Financial Protection Bureau.",
+      "source_ids": [
+        "consumer-rates",
+        "fed-explainer"
+      ],
+      "evidence": "The consumer bureau explains that variable APR changes with an index such as prime and the agreement sets out how it can change. The passage makes no prediction for an individual account.",
+      "statistics": "No new amount asserted.",
+      "date_context": "Federal Reserve decision released Wednesday, Dec. 9, 2026, at 2 p.m. Eastern; Mississippi State published Blank\u2019s analysis the same day.",
+      "locality": "Mississippi households, including Pontotoc County borrowers; Mississippi State University in Starkville.",
+      "identities": "Federal Open Market Committee, Mississippi State University finance professor D. Brian Blank and the Consumer Financial Protection Bureau."
+    },
+    {
+      "id": "f3",
+      "statement": "Homebuyers face a different calculation. Blank said rates on 30-year mortgages tend to follow the yield on the 10-year U.S. Treasury note more closely than the Fed\u2019s overnight rate. Expectations for inflation and growth over many years help determine what lenders charge on a new mortgage. A homeowner who already has a fixed-rate mortgage keeps the rate set in that loan.",
+      "source_ids": [
+        "fed-explainer"
+      ],
+      "evidence": "Blank distinguishes mortgages from short-term credit, identifies the ten-year Treasury relationship, lists long-term investor expectations and describes the benefit of locking in a fixed borrowing rate.",
+      "statistics": "30-year mortgage; 10-year Treasury note.",
+      "date_context": "Federal Reserve decision released Wednesday, Dec. 9, 2026, at 2 p.m. Eastern; Mississippi State published Blank\u2019s analysis the same day.",
+      "locality": "Mississippi households, including Pontotoc County borrowers; Mississippi State University in Starkville.",
+      "identities": "Federal Open Market Committee, Mississippi State University finance professor D. Brian Blank and the Consumer Financial Protection Bureau."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Borrowers carrying a balance on a variable-rate credit card are among those likely to feel Wednesday\u2019s Federal Reserve decision first, according to Mississippi State University finance professor D. Brian Blank. The central bank raised its benchmark interest rate by a quarter of a percentage point, bringing the target range to 4% to 4.25%. All 12 members voting on the decision supported it.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The rate on a particular card depends on its terms. A card agreement may tie its annual percentage rate to an index such as the prime rate. When that index moves, the card\u2019s variable rate moves with it. Cardholders can find the formula in their agreement, according to the Consumer Financial Protection Bureau.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Homebuyers face a different calculation. Blank said rates on 30-year mortgages tend to follow the yield on the 10-year U.S. Treasury note more closely than the Fed\u2019s overnight rate. Expectations for inflation and growth over many years help determine what lenders charge on a new mortgage. A homeowner who already has a fixed-rate mortgage keeps the rate set in that loan.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/federal-reserve-december-rate-increase-mississippi-credit-cards.png",
+    "sha256": "2246c2a7f35bd6b54de7b51af7f4febc71f218327f928aadccf9b39801f43d93",
+    "alt_text": "The Fed voted 12\u20130 on Dec. 9 to raise its benchmark target by a quarter point to 4%\u20134.25%.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-09T22:03:46.137515+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 9 Pontotoc afternoon edition. Publish the identical reviewed package following a verified authenticated dry run."
+  }
+}
