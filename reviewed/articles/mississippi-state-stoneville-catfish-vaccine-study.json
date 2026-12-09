@@ -1,0 +1,126 @@
+{
+  "title": "Mississippi State begins two-year study of a vaccine for a disease affecting farmed catfish",
+  "excerpt": "Researchers in Stoneville will study how long protection lasts. The disease can kill fish and put pressure on hatcheries that depend on healthy breeding stock.",
+  "locality": "Stoneville, Mississippi, and the state\u2019s commercial catfish industry.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:stoneville:msu:2026-12-09:catfish-health-vaccine-study"
+  ],
+  "sources": [
+    {
+      "id": "aquaculture",
+      "title": "Mississippi State announces Stoneville catfish health research",
+      "url": "https://www.msstate.edu/newsroom/article/2026/12/msu-aquaculture-researchers-developing-vaccine-prevent-catfish-disease",
+      "publisher": "Mississippi State University",
+      "role": "event",
+      "verified_at": "2026-12-09T22:06:57.101051+00:00",
+      "verification_url": "https://www.msstate.edu/newsroom/article/2026/12/msu-aquaculture-researchers-developing-vaccine-prevent-catfish-disease",
+      "published_at": null
+    },
+    {
+      "id": "nass",
+      "title": "July 2026 catfish production survey, water surface acreage on page 2",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/795980/cfpd0726.pdf",
+      "publisher": "USDA National Agricultural Statistics Service",
+      "role": "background",
+      "verified_at": "2026-12-09T22:06:57.101051+00:00",
+      "verification_url": "https://esmis.nal.usda.gov/sites/default/release-files/795980/cfpd0726.pdf",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Mississippi State University researchers in Stoneville have begun a two-year study of a vaccine for streptococcosis in farmed catfish. The illness can kill fish and put stress on breeding stock, which can mean fewer eggs hatch. The university announced the project Wednesday.",
+      "source_ids": [
+        "aquaculture"
+      ],
+      "evidence": "The Dec. 9 university announcement identifies the disease, research center, project length and effects on fish and hatch rates. The report makes no claim of an available product.",
+      "statistics": "Two-year study.",
+      "date_context": "University announcement Dec. 9, 2026. USDA acreage figures were published July 15 for July through December 2026.",
+      "locality": "Stoneville, Mississippi, and the state\u2019s commercial catfish industry.",
+      "identities": "Taylor Heckman, Mississippi State University\u2019s Thad Cochran National Warm Water Aquaculture Center and USDA\u2019s National Institute of Food and Agriculture."
+    },
+    {
+      "id": "f2",
+      "statement": "Taylor Heckman, who heads the aquatic health laboratory at the Thad Cochran National Warm Water Aquaculture Center, is leading the work. The first year is devoted to vaccine development. In the second, researchers plan to assess safety and how long the protection lasts. The U.S. Department of Agriculture\u2019s National Institute of Food and Agriculture is funding the project.",
+      "source_ids": [
+        "aquaculture"
+      ],
+      "evidence": "The announcement identifies the laboratory head, funding agency and two distinct research years. Safety and duration are study questions.",
+      "statistics": "First and second years.",
+      "date_context": "University announcement Dec. 9, 2026. USDA acreage figures were published July 15 for July through December 2026.",
+      "locality": "Stoneville, Mississippi, and the state\u2019s commercial catfish industry.",
+      "identities": "Taylor Heckman, Mississippi State University\u2019s Thad Cochran National Warm Water Aquaculture Center and USDA\u2019s National Institute of Food and Agriculture."
+    },
+    {
+      "id": "f3",
+      "statement": "Mississippi accounts for about two-thirds of the pond acreage in the three states USDA tracks in its midyear catfish survey. Producers in Mississippi reported plans to use 27,900 acres of water for catfish in the second half of 2026, compared with 9,700 in Alabama and 3,500 in Arkansas. Mississippi\u2019s total for the same period in 2025 was 28,100 acres.",
+      "source_ids": [
+        "nass"
+      ],
+      "evidence": "Page 2 lists planned July\u2013December water-surface acreage of 27,900 out of the three-state total of 41,100. Alabama and Arkansas figures and the prior Mississippi year are in the same table.",
+      "statistics": "27,900 of 41,100 acres (67.9%); Alabama 9,700; Arkansas 3,500; Mississippi in 2025 28,100.",
+      "date_context": "University announcement Dec. 9, 2026. USDA acreage figures were published July 15 for July through December 2026.",
+      "locality": "Stoneville, Mississippi, and the state\u2019s commercial catfish industry.",
+      "identities": "Taylor Heckman, Mississippi State University\u2019s Thad Cochran National Warm Water Aquaculture Center and USDA\u2019s National Institute of Food and Agriculture."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Mississippi State University researchers in Stoneville have begun a two-year study of a vaccine for streptococcosis in farmed catfish. The illness can kill fish and put stress on breeding stock, which can mean fewer eggs hatch. The university announced the project Wednesday.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Taylor Heckman, who heads the aquatic health laboratory at the Thad Cochran National Warm Water Aquaculture Center, is leading the work. The first year is devoted to vaccine development. In the second, researchers plan to assess safety and how long the protection lasts. The U.S. Department of Agriculture\u2019s National Institute of Food and Agriculture is funding the project.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Mississippi accounts for about two-thirds of the pond acreage in the three states USDA tracks in its midyear catfish survey. Producers in Mississippi reported plans to use 27,900 acres of water for catfish in the second half of 2026, compared with 9,700 in Alabama and 3,500 in Arkansas. Mississippi\u2019s total for the same period in 2025 was 28,100 acres.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-state-stoneville-catfish-vaccine-study.png",
+    "sha256": "12ad343d3d1e7c81538de040bb20048afb50f95b68b066fd249d43237ea4622f",
+    "alt_text": "USDA\u2019s July survey lists 27,900 acres of catfish water in Mississippi, 9,700 in Alabama and 3,500 in Arkansas.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-09T22:06:57.101051+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 9 Pontotoc afternoon edition. Publish the identical reviewed package following a verified authenticated dry run."
+  }
+}
