@@ -1,0 +1,151 @@
+{
+  "title": "Frankie Moorman helps lead Pontotoc parade. City school choir is next up for Mistletoe Madness",
+  "excerpt": "Pontotoc Electric\u2019s general manager took part as Man of the Year. The Chamber has announced when readers can hear the city school choir on Court Square on Dec. 17.",
+  "locality": "Downtown Pontotoc and Court Square, Pontotoc, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:2026-12-07:frankie-moorman-man-of-the-year-parade-appearance",
+    "ms:pontotoc:chamber:2026-12-17:city-school-choir-court-square-caroling"
+  ],
+  "sources": [
+    {
+      "id": "pepa",
+      "title": "Pontotoc Electric\u2019s account of the parade and Man of the Year",
+      "url": "https://www.facebook.com/1527354935929168/posts/1862379582426700",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "event",
+      "verified_at": "2026-12-09T15:09:06.968532+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7nECOb1qN.rss",
+      "published_at": "2026-12-08T03:36:09+00:00"
+    },
+    {
+      "id": "pepa-contact",
+      "title": "Pontotoc Electric management directory",
+      "url": "https://pepa.com/contact/",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "background",
+      "verified_at": "2026-12-09T15:09:06.968532+00:00",
+      "verification_url": "https://pepa.com/contact/",
+      "published_at": null
+    },
+    {
+      "id": "choir",
+      "title": "City school choir schedule for Mistletoe Madness",
+      "url": "https://www.facebook.com/1162843435852264/posts/1809962204473714",
+      "publisher": "Pontotoc County Chamber and Main Street Association",
+      "role": "event",
+      "verified_at": "2026-12-09T15:09:06.968532+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7lo1260by.rss",
+      "published_at": "2026-12-08T15:55:00+00:00"
+    },
+    {
+      "id": "chamber",
+      "title": "Chamber calendar for the parade and Mistletoe Madness",
+      "url": "https://pontotocchamber.com/event-page-in-progress/",
+      "publisher": "Pontotoc County Chamber of Commerce",
+      "role": "background",
+      "verified_at": "2026-12-09T15:09:06.968532+00:00",
+      "verification_url": "https://pontotocchamber.com/event-page-in-progress/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Frankie Moorman, general manager of Pontotoc Electric Power Association, helped lead Monday night\u2019s Christmas parade as Pontotoc\u2019s Man of the Year. The cooperative said two of its trucks also took part in the Dec. 7 parade.",
+      "source_ids": [
+        "pepa",
+        "pepa-contact",
+        "chamber"
+      ],
+      "evidence": "The cooperative identified Moorman and his parade role after the event and counted two company trucks. Its staff directory verifies his title. The Chamber calendar confirms the date.",
+      "statistics": "Two trucks; Dec. 7.",
+      "date_context": "The parade was Monday evening, Dec. 7, 2026. The Chamber posted its choir announcement Dec. 8 for Thursday, Dec. 17, Central time.",
+      "locality": "Downtown Pontotoc and Court Square, Pontotoc, Mississippi.",
+      "identities": "Frankie Moorman, Pontotoc Electric Power Association, Pontotoc City School Choir and Pontotoc County Chamber and Main Street Association."
+    },
+    {
+      "id": "f2",
+      "statement": "Music returns to Court Square on Thursday, Dec. 17, during Mistletoe Madness. The Pontotoc City School Choir will lead caroling from 5:30 to 6:30 p.m., according to the Chamber\u2019s Tuesday announcement.",
+      "source_ids": [
+        "choir"
+      ],
+      "evidence": "The Chamber specifically names the choir, the Court Square and the hour of caroling. Its accompanying graphic dates Mistletoe Madness Dec. 17.",
+      "statistics": "5:30 to 6:30 p.m. Dec. 17.",
+      "date_context": "The parade was Monday evening, Dec. 7, 2026. The Chamber posted its choir announcement Dec. 8 for Thursday, Dec. 17, Central time.",
+      "locality": "Downtown Pontotoc and Court Square, Pontotoc, Mississippi.",
+      "identities": "Frankie Moorman, Pontotoc Electric Power Association, Pontotoc City School Choir and Pontotoc County Chamber and Main Street Association."
+    },
+    {
+      "id": "f3",
+      "statement": "The shopping event runs from 4 to 7 p.m., leaving time to visit stores before or after the choir sings. Participating stores will offer free gift wrapping with a purchase, the Chamber says.",
+      "source_ids": [
+        "choir",
+        "chamber"
+      ],
+      "evidence": "The printed December 17 flyer specifies the shopping hours and gift-wrapping condition. The Chamber event calendar independently lists both.",
+      "statistics": "4 to 7 p.m.",
+      "date_context": "The parade was Monday evening, Dec. 7, 2026. The Chamber posted its choir announcement Dec. 8 for Thursday, Dec. 17, Central time.",
+      "locality": "Downtown Pontotoc and Court Square, Pontotoc, Mississippi.",
+      "identities": "Frankie Moorman, Pontotoc Electric Power Association, Pontotoc City School Choir and Pontotoc County Chamber and Main Street Association."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Frankie Moorman, general manager of Pontotoc Electric Power Association, helped lead Monday night\u2019s Christmas parade as Pontotoc\u2019s Man of the Year. The cooperative said two of its trucks also took part in the Dec. 7 parade.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Music returns to Court Square on Thursday, Dec. 17, during Mistletoe Madness. The Pontotoc City School Choir will lead caroling from 5:30 to 6:30 p.m., according to the Chamber\u2019s Tuesday announcement.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The shopping event runs from 4 to 7 p.m., leaving time to visit stores before or after the choir sings. Participating stores will offer free gift wrapping with a purchase, the Chamber says.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/frankie-moorman-pontotoc-parade-court-square-caroling.png",
+    "sha256": "238df49caf3925c93e6811ce00618c13387156e1ee8971a8a30fb8bb1c3ffd5b",
+    "alt_text": "The city school choir will sing on Court Square from 5:30 to 6:30 p.m. during Mistletoe Madness on Dec. 17.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-09T15:09:06.968532+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 9 Pontotoc News morning editorial shift. Publish the reviewed article following its authenticated dry run."
+  }
+}
