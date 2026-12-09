@@ -1,0 +1,186 @@
+{
+  "title": "South Pontotoc girls hold a second straight opponent to 19, beat Baldwyn for 11th win",
+  "excerpt": "The Cougars beat Baldwyn 59\u201319 Tuesday after a 55\u201319 win over East Webster on Monday. They open district play Friday at home against New Albany.",
+  "locality": "South Pontotoc High School, Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:hoops:2026-12-08:south-pontotoc-baldwyn-girls-varsity-final"
+  ],
+  "sources": [
+    {
+      "id": "tue",
+      "title": "December 8 Baldwyn at South Pontotoc final",
+      "url": "https://www.maxpreps.com/ms/basketball/girls/game/baldwyn-vs-south-pontotoc/12-8-2026/?c=5a400306-51ba-4159-81e7-67d12492de89",
+      "publisher": "School basketball records on MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-09T01:37:16.082860+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/girls/game/baldwyn-vs-south-pontotoc/12-8-2026/?c=5a400306-51ba-4159-81e7-67d12492de89",
+      "published_at": null
+    },
+    {
+      "id": "cougars",
+      "title": "South Pontotoc girls schedule",
+      "url": "https://www.maxpreps.com/ms/pontotoc/south-pontotoc-cougars/basketball/girls/schedule/",
+      "publisher": "School basketball records on MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-09T01:37:16.082860+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/south-pontotoc-cougars/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "baldwyn",
+      "title": "Baldwyn girls schedule",
+      "url": "https://www.maxpreps.com/ms/baldwyn/baldwyn-bearcats/basketball/girls/schedule/",
+      "publisher": "School basketball records on MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-09T01:37:16.082860+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/baldwyn/baldwyn-bearcats/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "mon",
+      "title": "December 7 East Webster game",
+      "url": "https://www.maxpreps.com/ms/basketball/girls/game/east-webster-maben-vs-south-pontotoc/12-7-2026/?c=39b0c8b7-6def-46f7-b291-b3f600c3d29b",
+      "publisher": "School basketball records on MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-09T01:37:16.082860+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/girls/game/east-webster-maben-vs-south-pontotoc/12-7-2026/?c=39b0c8b7-6def-46f7-b291-b3f600c3d29b",
+      "published_at": null
+    },
+    {
+      "id": "webster",
+      "title": "East Webster girls schedule",
+      "url": "https://www.maxpreps.com/ms/maben/east-webster-wolverines/basketball/girls/schedule/",
+      "publisher": "School basketball records on MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-09T01:37:16.082860+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/maben/east-webster-wolverines/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "bulldogs",
+      "title": "New Albany girls schedule",
+      "url": "https://www.maxpreps.com/ms/new-albany/new-albany-bulldogs/basketball/girls/schedule/",
+      "publisher": "School basketball records on MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-09T01:37:16.082860+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/new-albany/new-albany-bulldogs/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "ashland",
+      "title": "November 7 game against Ashland",
+      "url": "https://www.maxpreps.com/ms/basketball/girls/game/ashland-vs-south-pontotoc/11-7-2026/?c=634d1cc2-abdb-4d12-82cf-90e946611c77",
+      "publisher": "School basketball records on MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-09T01:37:16.082860+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/girls/game/ashland-vs-south-pontotoc/11-7-2026/?c=634d1cc2-abdb-4d12-82cf-90e946611c77",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "South Pontotoc\u2019s girls held an opponent to 19 points for the second night in a row Tuesday. The Cougars beat Baldwyn 59\u201319 at home, moving to 11\u20130 ahead of their first district game Friday against New Albany.",
+      "source_ids": [
+        "tue",
+        "cougars",
+        "baldwyn",
+        "mon"
+      ],
+      "evidence": "Final and location agree on both teams\u2019 schedules and the dated game sheet. Counted 11 wins with no loss. Monday\u2019s game sheet also gives 19 for the visitor.",
+      "statistics": "59\u201319; 11\u20130.",
+      "date_context": "December 7\u20138, 2026 finals. Friday district opener is December 11.",
+      "locality": "South Pontotoc High School, Pontotoc County, Mississippi",
+      "identities": "South Pontotoc Cougars, Baldwyn Bearcats, East Webster and New Albany varsity girls"
+    },
+    {
+      "id": "f2",
+      "statement": "East Webster had scored 19 in a 55\u201319 loss at South Pontotoc on Monday. The Cougars outscored the two visitors 114\u201338 over the back-to-back games. Only once in its first nine games had South Pontotoc allowed fewer points than it did on either night, when Ashland scored 16 on November 7.",
+      "source_ids": [
+        "mon",
+        "webster",
+        "tue",
+        "cougars",
+        "ashland"
+      ],
+      "evidence": "Checked dated Monday final with East Webster schedule; added 55 and 59 for the hosts and 19 twice for the visitors. Compared the opponents\u2019 point totals in nine earlier completed entries.",
+      "statistics": "114\u201338 combined. Ashland scored 16 on November 7.",
+      "date_context": "December 7\u20138, 2026 finals. Friday district opener is December 11.",
+      "locality": "South Pontotoc High School, Pontotoc County, Mississippi",
+      "identities": "South Pontotoc Cougars, Baldwyn Bearcats, East Webster and New Albany varsity girls"
+    },
+    {
+      "id": "f3",
+      "statement": "New Albany visits at 6 p.m. Friday, December 11. The teams\u2019 schedules mark it as a district game. South Pontotoc stays home for a 3 p.m. Saturday game against Germantown, giving the Cougars four home games in six days, from Monday\u2019s meeting with East Webster through Saturday.",
+      "source_ids": [
+        "cougars",
+        "bulldogs",
+        "mon"
+      ],
+      "evidence": "Both schools confirm Friday\u2019s start; South Pontotoc lists Saturday\u2019s game and four home fixtures December 7, 8, 11 and 12.",
+      "statistics": "6 p.m. Friday. 3 p.m. Saturday. Four home games in six calendar days.",
+      "date_context": "December 7\u20138, 2026 finals. Friday district opener is December 11.",
+      "locality": "South Pontotoc High School, Pontotoc County, Mississippi",
+      "identities": "South Pontotoc Cougars, Baldwyn Bearcats, East Webster and New Albany varsity girls"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "South Pontotoc\u2019s girls held an opponent to 19 points for the second night in a row Tuesday. The Cougars beat Baldwyn 59\u201319 at home, moving to 11\u20130 ahead of their first district game Friday against New Albany.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "East Webster had scored 19 in a 55\u201319 loss at South Pontotoc on Monday. The Cougars outscored the two visitors 114\u201338 over the back-to-back games. Only once in its first nine games had South Pontotoc allowed fewer points than it did on either night, when Ashland scored 16 on November 7.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "New Albany visits at 6 p.m. Friday, December 11. The teams\u2019 schedules mark it as a district game. South Pontotoc stays home for a 3 p.m. Saturday game against Germantown, giving the Cougars four home games in six days, from Monday\u2019s meeting with East Webster through Saturday.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/south-pontotoc-girls-limit-baldwyn-east-webster-nineteen-eleventh-win.png",
+    "sha256": "c311886c2cc89cec4d785b0d1c6a9e423899c996c8664dcc63ae02e893cb7cdd",
+    "alt_text": "South Pontotoc beat East Webster 55\u201319 on Monday and Baldwyn 59\u201319 on Tuesday to open the season 11\u20130.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-09T01:37:16.082860+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 8 evening supplemental edition, following read-only preflight of this reviewed package."
+  }
+}
