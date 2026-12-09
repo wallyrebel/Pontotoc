@@ -1,0 +1,159 @@
+{
+  "title": "Free farm outlook meeting in Starkville will cover equipment costs, land and crop markets",
+  "excerpt": "Registration for the January 12 meeting runs through January 5. Pontotoc County farms reported $43.3 million in production expenses in the 2022 federal census.",
+  "locality": "Pontotoc County and Starkville, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:msu-extension:2027-01-12:mississippi-agricultural-outlook-conference"
+  ],
+  "sources": [
+    {
+      "id": "release",
+      "title": "December 7 conference announcement and speakers",
+      "url": "https://extension.msstate.edu/news/feature-story/2026/ag-outlook-conference-scheduled-for-jan-12",
+      "publisher": "Mississippi State University Extension Service",
+      "role": "event",
+      "verified_at": "2026-12-09T01:42:18.717595+00:00",
+      "verification_url": "https://extension.msstate.edu/news/feature-story/2026/ag-outlook-conference-scheduled-for-jan-12",
+      "published_at": null
+    },
+    {
+      "id": "reg",
+      "title": "January 12 conference registration, venue and listed topics",
+      "url": "https://reg.extension.msstate.edu/reg/event_page.aspx?ek=0081-0004-7d5c63474c6344249143f2476accc0db",
+      "publisher": "Mississippi State University Extension Service",
+      "role": "event",
+      "verified_at": "2026-12-09T01:42:18.717595+00:00",
+      "verification_url": "https://reg.extension.msstate.edu/reg/event_page.aspx?ek=0081-0004-7d5c63474c6344249143f2476accc0db",
+      "published_at": null
+    },
+    {
+      "id": "county",
+      "title": "Pontotoc County profile, 2022 Census of Agriculture",
+      "url": "https://data.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/County_Profiles/Mississippi/cp28115.pdf",
+      "publisher": "USDA National Agricultural Statistics Service",
+      "role": "background",
+      "verified_at": "2026-12-09T01:42:18.717595+00:00",
+      "verification_url": "https://data.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/County_Profiles/Mississippi/cp28115.pdf",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County farmers planning for next season can hear what economists expect for equipment, labor and farmland costs at a free January 12 meeting in Starkville. Registration for the Mississippi Agricultural Outlook Conference is open through January 5. Walk-in registration begins at 8:30 a.m. at The Mill, 600 Russell Street, and the program starts at 9. Lunch is included.",
+      "source_ids": [
+        "release",
+        "reg"
+      ],
+      "evidence": "Verified town, street address, registration, dates, program start and lunch. The announcement and registration site give different end times, so none is stated.",
+      "statistics": "January 5 and 12, 2027; 8:30 and 9 a.m.",
+      "date_context": "MSU announced details December 7, 2026. Registration through January 5 and event on January 12, 2027. County figures refer to 2022.",
+      "locality": "Pontotoc County and Starkville, Mississippi",
+      "identities": "Pontotoc County producers, Mississippi State University Extension, Mykel Taylor and Duane Dunlap"
+    },
+    {
+      "id": "f2",
+      "statement": "The costs on that agenda are a substantial part of the local farm economy. In the 2022 Census of Agriculture, Pontotoc County\u2019s 647 farms reported $43.3 million in total production expenses, an average of $66,930 per farm. Crops accounted for 83 percent of the county\u2019s farm sales. Livestock, poultry and their products accounted for the other 17 percent.",
+      "source_ids": [
+        "county",
+        "reg"
+      ],
+      "evidence": "Read the county profile\u2019s expense and sales share tables. Kept the census year explicit and distinguished county expenses from sales.",
+      "statistics": "647 farms, $43,303,000 total production expenses, $66,930 average, 83% crops and 17% livestock, poultry and products.",
+      "date_context": "MSU announced details December 7, 2026. Registration through January 5 and event on January 12, 2027. County figures refer to 2022.",
+      "locality": "Pontotoc County and Starkville, Mississippi",
+      "identities": "Pontotoc County producers, Mississippi State University Extension, Mykel Taylor and Duane Dunlap"
+    },
+    {
+      "id": "f3",
+      "statement": "Mykel Taylor of Auburn University will discuss how producers see the rural economy. Duane Dunlap of DNS Commodities will look at how biofuel policy affects soybean and canola markets in the Mid-South. Mississippi State Extension economists will also cover farm finance, machinery, labor, forestry, row crops and livestock.",
+      "source_ids": [
+        "release",
+        "reg"
+      ],
+      "evidence": "Confirmed speaker spellings, affiliations, topics and Extension presentations in the event announcement and portal.",
+      "statistics": "Two named keynote speakers.",
+      "date_context": "MSU announced details December 7, 2026. Registration through January 5 and event on January 12, 2027. County figures refer to 2022.",
+      "locality": "Pontotoc County and Starkville, Mississippi",
+      "identities": "Pontotoc County producers, Mississippi State University Extension, Mykel Taylor and Duane Dunlap"
+    },
+    {
+      "id": "f4",
+      "statement": "Mississippi State\u2019s Extension Service and Department of Agricultural Economics are hosting. Farmers can use the registration page to reserve a place. The organizers list 662-325-2676 for questions or disability accommodations.",
+      "source_ids": [
+        "reg",
+        "release"
+      ],
+      "evidence": "Both official pages publish the organizer\u2019s contact number. The Extension announcement specifies disability accommodations.",
+      "statistics": "Office number 662-325-2676.",
+      "date_context": "MSU announced details December 7, 2026. Registration through January 5 and event on January 12, 2027. County figures refer to 2022.",
+      "locality": "Pontotoc County and Starkville, Mississippi",
+      "identities": "Pontotoc County producers, Mississippi State University Extension, Mykel Taylor and Duane Dunlap"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County farmers planning for next season can hear what economists expect for equipment, labor and farmland costs at a free January 12 meeting in Starkville. Registration for the Mississippi Agricultural Outlook Conference is open through January 5. Walk-in registration begins at 8:30 a.m. at The Mill, 600 Russell Street, and the program starts at 9. Lunch is included.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The costs on that agenda are a substantial part of the local farm economy. In the 2022 Census of Agriculture, Pontotoc County\u2019s 647 farms reported $43.3 million in total production expenses, an average of $66,930 per farm. Crops accounted for 83 percent of the county\u2019s farm sales. Livestock, poultry and their products accounted for the other 17 percent.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Mykel Taylor of Auburn University will discuss how producers see the rural economy. Duane Dunlap of DNS Commodities will look at how biofuel policy affects soybean and canola markets in the Mid-South. Mississippi State Extension economists will also cover farm finance, machinery, labor, forestry, row crops and livestock.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Mississippi State\u2019s Extension Service and Department of Agricultural Economics are hosting. Farmers can use the registration page to reserve a place. The organizers list 662-325-2676 for questions or disability accommodations.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-farm-costs-mississippi-agricultural-outlook-registration.png",
+    "sha256": "43539a73c29fb5f2c0d11e69a28aaf76e90f061013e5fa5f4f00ae43ff1c20d9",
+    "alt_text": "Registration for the free January 12 farm outlook meeting runs through January 5. Walk-in registration begins at 8:30 a.m. and the program starts at 9.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-09T01:42:18.717595+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 8 evening supplemental edition, following read-only preflight of this reviewed package."
+  }
+}
