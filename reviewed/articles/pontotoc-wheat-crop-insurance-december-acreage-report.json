@@ -1,0 +1,139 @@
+{
+  "title": "Pontotoc County wheat growers have until Tuesday to report acres to their crop insurer",
+  "excerpt": "Dec. 15 is the reporting deadline for wheat insured for the 2027 crop year. Growers will need planting dates, field locations and their share of the crop.",
+  "locality": "Wheat acreage in Pontotoc County, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:usda:2026-12-15:insured-wheat-acreage-reporting"
+  ],
+  "sources": [
+    {
+      "id": "rma-2027",
+      "title": "USDA 2027 county crop insurance records",
+      "url": "https://pubfs-rma.fpac.usda.gov/pub/References/actuarial_data_master/2027/index.html",
+      "publisher": "USDA Risk Management Agency",
+      "role": "event",
+      "verified_at": "2026-12-09T22:13:36.199631+00:00",
+      "verification_url": "https://pubfs-rma.fpac.usda.gov/pub/References/actuarial_data_master/2027/index.html",
+      "published_at": null
+    },
+    {
+      "id": "rma-lookup",
+      "title": "Look up wheat insurance dates by crop year and county",
+      "url": "https://aibpf-rma.fpac.usda.gov/apps/ActuarialInformationBrowser/CropCriteria.aspx",
+      "publisher": "USDA Risk Management Agency",
+      "role": "background",
+      "verified_at": "2026-12-09T22:13:36.199631+00:00",
+      "verification_url": "https://aibpf-rma.fpac.usda.gov/apps/ActuarialInformationBrowser/CropCriteria.aspx",
+      "published_at": null
+    },
+    {
+      "id": "rma-cycle",
+      "title": "What to report to a crop insurance provider",
+      "url": "https://www.rma.usda.gov/about-crop-insurance/managing-your-farm-risk/insurance-cycle",
+      "publisher": "USDA Risk Management Agency",
+      "role": "background",
+      "verified_at": "2026-12-09T22:13:36.199631+00:00",
+      "verification_url": "https://www.rma.usda.gov/about-crop-insurance/managing-your-farm-risk/insurance-cycle",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County growers who insured their wheat for the 2027 crop year have until Tuesday, Dec. 15, to report acreage to their crop insurance provider. The U.S. Department of Agriculture lists Dec. 15 for wheat in the county. The sales deadline for that coverage was Sept. 30. Tuesday\u2019s filing tells the insurer what went into the ground this fall.",
+      "source_ids": [
+        "rma-2027",
+        "rma-cycle"
+      ],
+      "evidence": "The USDA A00200 Date table lists Dec. 15 as both the standard and adjusted acreage reporting date in all 54 active 2027 wheat entries for Mississippi county 115. The sales closing date in those rows was Sept. 30, 2026. RMA distinguishes sales from reporting.",
+      "statistics": "2027 crop year; Sept. 30 and Dec. 15, 2026.",
+      "date_context": "The 2027 wheat crop year includes wheat planted in fall 2026. County insurance dates fall on Sept. 30 and Dec. 15, 2026.",
+      "locality": "Wheat acreage in Pontotoc County, Mississippi.",
+      "identities": "Wheat policyholders in Pontotoc County and the USDA Risk Management Agency."
+    },
+    {
+      "id": "f2",
+      "statement": "A grower preparing the report should have the location and acreage of each field, the planting date, the wheat type or variety, the farming practices used and the grower\u2019s share of the crop. USDA asks policyholders to report both insurable and uninsurable planted acres. If the policy provides prevented-planting coverage, the report also accounts for acres the grower could not plant.",
+      "source_ids": [
+        "rma-cycle"
+      ],
+      "evidence": "The acreage-reporting section lists the annual policyholder inputs, including insurable and uninsurable acres and the condition for reporting prevented planting.",
+      "statistics": "No additional figures.",
+      "date_context": "The 2027 wheat crop year includes wheat planted in fall 2026. County insurance dates fall on Sept. 30 and Dec. 15, 2026.",
+      "locality": "Wheat acreage in Pontotoc County, Mississippi.",
+      "identities": "Wheat policyholders in Pontotoc County and the USDA Risk Management Agency."
+    },
+    {
+      "id": "f3",
+      "statement": "The acreage report helps set both the amount of insurance and the premium. USDA says an insurer may deny coverage on a late report. After processing a timely report, the provider sends the grower a summary showing the insured acres and coverage for each insurance unit. Growers can check their county dates in USDA\u2019s Actuarial Information Browser by selecting 2027, Mississippi, Pontotoc and wheat.",
+      "source_ids": [
+        "rma-cycle",
+        "rma-lookup",
+        "rma-2027"
+      ],
+      "evidence": "USDA explains the coverage and premium calculation, possible denial after late reporting, and the summary the provider sends after processing. The crop browser is the agency\u2019s public county lookup.",
+      "statistics": "2027 crop year.",
+      "date_context": "The 2027 wheat crop year includes wheat planted in fall 2026. County insurance dates fall on Sept. 30 and Dec. 15, 2026.",
+      "locality": "Wheat acreage in Pontotoc County, Mississippi.",
+      "identities": "Wheat policyholders in Pontotoc County and the USDA Risk Management Agency."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County growers who insured their wheat for the 2027 crop year have until Tuesday, Dec. 15, to report acreage to their crop insurance provider. The U.S. Department of Agriculture lists Dec. 15 for wheat in the county. The sales deadline for that coverage was Sept. 30. Tuesday\u2019s filing tells the insurer what went into the ground this fall.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "A grower preparing the report should have the location and acreage of each field, the planting date, the wheat type or variety, the farming practices used and the grower\u2019s share of the crop. USDA asks policyholders to report both insurable and uninsurable planted acres. If the policy provides prevented-planting coverage, the report also accounts for acres the grower could not plant.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The acreage report helps set both the amount of insurance and the premium. USDA says an insurer may deny coverage on a late report. After processing a timely report, the provider sends the grower a summary showing the insured acres and coverage for each insurance unit. Growers can check their county dates in USDA\u2019s Actuarial Information Browser by selecting 2027, Mississippi, Pontotoc and wheat.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-wheat-crop-insurance-december-acreage-report.png",
+    "sha256": "5be00e1bdd374e1ffc6ab04f14ddfcae995b807c3a112e4c00b9b4432483c8c7",
+    "alt_text": "Pontotoc County 2027 wheat insurance dates. Sales closed Sept. 30, 2026. Acreage reports are due Dec. 15, 2026.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-09T22:13:36.199631+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 9 Pontotoc afternoon edition. Publish the identical reviewed package following a verified authenticated dry run."
+  }
+}
