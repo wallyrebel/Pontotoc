@@ -1,0 +1,152 @@
+{
+  "title": "Pontotoc girls beat Tupelo on the mat. Boys shut out French Camp and fall to Tupelo",
+  "excerpt": "The Lady Warriors won 36\u201318 in Tupelo. Pontotoc\u2019s boys beat French Camp 75\u20130 before leaving the double dual at 7\u20131 overall.",
+  "locality": "Pontotoc High School teams competed in Tupelo, Mississippi. Oxford hosts the upcoming Charger Challenge.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:girls-wrestling:2026-12-08:tupelo-dual",
+    "ms:pontotoc:boys-wrestling:2026-12-08:tupelo-dual",
+    "ms:pontotoc:boys-wrestling:2026-12-08:french-camp-dual"
+  ],
+  "sources": [
+    {
+      "id": "girls",
+      "title": "Lady Warriors\u2019 final score against Tupelo",
+      "url": "https://www.facebook.com/1409956404473934/posts/1724570979679140",
+      "publisher": "Pontotoc Athletics",
+      "role": "event",
+      "verified_at": "2026-12-09T15:08:08.815777+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7kh8MV2fT.rss",
+      "published_at": "2026-12-09T04:44:11+00:00"
+    },
+    {
+      "id": "boys",
+      "title": "Warriors\u2019 two dual scores and tournament update",
+      "url": "https://www.facebook.com/1409956404473934/posts/1724552146347690",
+      "publisher": "Pontotoc Athletics",
+      "role": "event",
+      "verified_at": "2026-12-09T15:08:08.815777+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7kh8MV2fT.rss",
+      "published_at": "2026-12-09T04:21:31+00:00"
+    },
+    {
+      "id": "venue",
+      "title": "Pontotoc wrestling schedule for the meet at Tupelo",
+      "url": "https://www.facebook.com/1409956404473934/posts/1724106873058884",
+      "publisher": "Pontotoc Athletics",
+      "role": "event",
+      "verified_at": "2026-12-09T15:08:08.815777+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7kh8MV2fT.rss",
+      "published_at": "2026-12-08T20:13:16+00:00"
+    },
+    {
+      "id": "ox-wrestle",
+      "title": "Oxford High School wrestling calendar",
+      "url": "https://ohs.oxfordsd.org/arts-and-activities/activities-at-ohs/ohs-wrestling/schedule",
+      "publisher": "Oxford School District",
+      "role": "background",
+      "verified_at": "2026-12-09T15:08:08.815777+00:00",
+      "verification_url": "https://ohs.oxfordsd.org/arts-and-activities/activities-at-ohs/ohs-wrestling/schedule",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The Pontotoc girls wrestling team beat Tupelo 36\u201318 on the road Tuesday. The Warriors also picked up a win on the boys side, shutting out French Camp 75\u20130 in the same meet at Tupelo.",
+      "source_ids": [
+        "girls",
+        "boys",
+        "venue"
+      ],
+      "evidence": "Two separate Pontotoc Athletics scorecards give the girls and boys results. The dated meet graphic identifies Tupelo as the site and lists the opponents.",
+      "statistics": "Girls 36\u201318; boys 75\u20130.",
+      "date_context": "All three dual results were posted Tuesday night, Dec. 8, 2026, Central time. The school points to the following weekend for the individual tournament.",
+      "locality": "Pontotoc High School teams competed in Tupelo, Mississippi. Oxford hosts the upcoming Charger Challenge.",
+      "identities": "Pontotoc High School, Tupelo High School and French Camp wrestling teams."
+    },
+    {
+      "id": "f2",
+      "statement": "Tupelo beat the Pontotoc boys 49\u201323 in their other dual. Pontotoc Athletics listed the Warriors at 7\u20131 overall and 4\u20131 in division competition after the split.",
+      "source_ids": [
+        "boys"
+      ],
+      "evidence": "The boys scorecard separately lists the loss, overall record and division record.",
+      "statistics": "49\u201323 loss; 7\u20131 overall and 4\u20131 in division.",
+      "date_context": "All three dual results were posted Tuesday night, Dec. 8, 2026, Central time. The school points to the following weekend for the individual tournament.",
+      "locality": "Pontotoc High School teams competed in Tupelo, Mississippi. Oxford hosts the upcoming Charger Challenge.",
+      "identities": "Pontotoc High School, Tupelo High School and French Camp wrestling teams."
+    },
+    {
+      "id": "f3",
+      "statement": "The boys turn from team duals to individual competition this weekend. Pontotoc said its next stop is the Charger Challenge in Oxford, which Oxford High School lists as a home tournament.",
+      "source_ids": [
+        "boys",
+        "ox-wrestle"
+      ],
+      "evidence": "The boys team announcement names the next event and the individual format. The Oxford school lists it as a home event.",
+      "statistics": "None asserted.",
+      "date_context": "All three dual results were posted Tuesday night, Dec. 8, 2026, Central time. The school points to the following weekend for the individual tournament.",
+      "locality": "Pontotoc High School teams competed in Tupelo, Mississippi. Oxford hosts the upcoming Charger Challenge.",
+      "identities": "Pontotoc High School, Tupelo High School and French Camp wrestling teams."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The Pontotoc girls wrestling team beat Tupelo 36\u201318 on the road Tuesday. The Warriors also picked up a win on the boys side, shutting out French Camp 75\u20130 in the same meet at Tupelo.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Tupelo beat the Pontotoc boys 49\u201323 in their other dual. Pontotoc Athletics listed the Warriors at 7\u20131 overall and 4\u20131 in division competition after the split.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The boys turn from team duals to individual competition this weekend. Pontotoc said its next stop is the Charger Challenge in Oxford, which Oxford High School lists as a home tournament.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-wrestling-tupelo-french-camp-duals.png",
+    "sha256": "312695735fa5a5e2b966290daa941aed457b9e1afd56debd98421779b39958f0",
+    "alt_text": "Pontotoc girls beat Tupelo. The boys beat French Camp and lost to Tupelo.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-09T15:08:08.815777+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 9 Pontotoc News morning editorial shift. Publish the reviewed article following its authenticated dry run."
+  }
+}
