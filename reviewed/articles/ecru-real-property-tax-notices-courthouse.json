@@ -1,0 +1,137 @@
+{
+  "title": "Ecru says real property tax notices are in the mail. Here\u2019s where to pay",
+  "excerpt": "Ecru directs property owners to the courthouse in Pontotoc. The 2026 notice gives Feb. 1, 2027, as the last day before payments become delinquent.",
+  "locality": "Ecru and the Pontotoc County Courthouse in Pontotoc, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ecru:2026-12-07:mailed-real-property-tax-notices"
+  ],
+  "sources": [
+    {
+      "id": "notice",
+      "title": "Ecru mailing announcement and 2026 real property tax notice",
+      "url": "https://www.facebook.com/1204361708550928/posts/1488708743449555",
+      "publisher": "Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-12-09T15:06:29.145077+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-12-08T00:36:53+00:00"
+    },
+    {
+      "id": "court",
+      "title": "Pontotoc County Courthouse location",
+      "url": "https://www.firstcircuitcourt.ms.gov/courthouse-locations",
+      "publisher": "Mississippi First Circuit Court",
+      "role": "background",
+      "verified_at": "2026-12-09T15:06:29.145077+00:00",
+      "verification_url": "https://www.firstcircuitcourt.ms.gov/courthouse-locations",
+      "published_at": null
+    },
+    {
+      "id": "directory",
+      "title": "2026 county officials directory, Pontotoc County tax collector",
+      "url": "https://www.sos.ms.gov/sites/default/files/publications/County%20Offices%20and%20Directory_2026.pdf",
+      "publisher": "Mississippi Secretary of State",
+      "role": "background",
+      "verified_at": "2026-12-09T15:06:29.145077+00:00",
+      "verification_url": "https://www.sos.ms.gov/sites/default/files/publications/County%20Offices%20and%20Directory_2026.pdf",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Ecru says the 2026 real property tax notices have been mailed and directs residents to pay at the courthouse in Pontotoc. The county tax collector\u2019s office is at 11 E. Washington St. The notice says taxes become delinquent after Feb. 1, 2027.",
+      "source_ids": [
+        "notice",
+        "directory",
+        "court"
+      ],
+      "evidence": "The town caption identifies the payment location and mailing. The printed notice supplies the tax year and delinquency date. The state directory lists the tax collector at 11 E. Washington St.",
+      "statistics": "2026 tax year; 11 E. Washington St.; after Feb. 1, 2027.",
+      "date_context": "Ecru posted Monday evening, Dec. 7, 2026, Central time. The notice covers 2026 taxes and sets a Feb. 1, 2027, cutoff.",
+      "locality": "Ecru and the Pontotoc County Courthouse in Pontotoc, Mississippi.",
+      "identities": "Town of Ecru and Pontotoc County property owners."
+    },
+    {
+      "id": "f2",
+      "statement": "The notice covers land and permanent structures on the property. It asks owners to keep the bottom portion for their records and return the top portion with payment. Owners whose mortgage company normally pays the tax are responsible for making sure the payment goes through.",
+      "source_ids": [
+        "notice"
+      ],
+      "evidence": "The pictured notice defines real property, gives instructions for the top and bottom portions and addresses the owner\u2019s responsibility when a mortgage company pays.",
+      "statistics": "None asserted.",
+      "date_context": "Ecru posted Monday evening, Dec. 7, 2026, Central time. The notice covers 2026 taxes and sets a Feb. 1, 2027, cutoff.",
+      "locality": "Ecru and the Pontotoc County Courthouse in Pontotoc, Mississippi.",
+      "identities": "Town of Ecru and Pontotoc County property owners."
+    },
+    {
+      "id": "f3",
+      "statement": "For questions about a notice, the Mississippi secretary of state\u2019s 2026 directory lists the Pontotoc County tax collector\u2019s office at 662-489-3904.",
+      "source_ids": [
+        "directory"
+      ],
+      "evidence": "The current state county directory lists this public office number for the tax collector on the Pontotoc County page.",
+      "statistics": "662-489-3904.",
+      "date_context": "Ecru posted Monday evening, Dec. 7, 2026, Central time. The notice covers 2026 taxes and sets a Feb. 1, 2027, cutoff.",
+      "locality": "Ecru and the Pontotoc County Courthouse in Pontotoc, Mississippi.",
+      "identities": "Town of Ecru and Pontotoc County property owners."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Ecru says the 2026 real property tax notices have been mailed and directs residents to pay at the courthouse in Pontotoc. The county tax collector\u2019s office is at 11 E. Washington St. The notice says taxes become delinquent after Feb. 1, 2027.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The notice covers land and permanent structures on the property. It asks owners to keep the bottom portion for their records and return the top portion with payment. Owners whose mortgage company normally pays the tax are responsible for making sure the payment goes through.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For questions about a notice, the Mississippi secretary of state\u2019s 2026 directory lists the Pontotoc County tax collector\u2019s office at 662-489-3904.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ecru-real-property-tax-notices-courthouse.png",
+    "sha256": "527a0cd9b5db814efc241bdfa7a6c35cfe3c9012301b72ad8d303228a4ed8e91",
+    "alt_text": "Payment address, February deadline and county tax collector\u2019s phone number for Ecru property owners.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-09T15:06:29.145077+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 9 Pontotoc News morning editorial shift. Publish the reviewed article following its authenticated dry run."
+  }
+}
