@@ -40,13 +40,23 @@
       "published_at": "2026-12-08T20:13:16+00:00"
     },
     {
-      "id": "ox-wrestle",
-      "title": "Oxford High School wrestling calendar",
-      "url": "https://ohs.oxfordsd.org/arts-and-activities/activities-at-ohs/ohs-wrestling/schedule",
-      "publisher": "Oxford School District",
+      "id": "week",
+      "title": "Pontotoc\u2019s weekly athletics schedule, Dec. 7\u201312",
+      "url": "https://www.facebook.com/1409956404473934/posts/1721435059992732",
+      "publisher": "Pontotoc Athletics",
       "role": "background",
-      "verified_at": "2026-12-09T15:08:08.815777+00:00",
-      "verification_url": "https://ohs.oxfordsd.org/arts-and-activities/activities-at-ohs/ohs-wrestling/schedule",
+      "verified_at": "2026-12-09T15:42:36.919010+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7kh8MV2fT.rss",
+      "published_at": "2026-12-06T17:01:02+00:00"
+    },
+    {
+      "id": "charger-listing",
+      "title": "Dec. 12 Charger Challenge tournament listing",
+      "url": "https://www.wrestlingtournaments.org/view.cfm?ID=118798",
+      "publisher": "WrestlingTournaments.org",
+      "role": "background",
+      "verified_at": "2026-12-09T15:42:36.919010+00:00",
+      "verification_url": "https://www.wrestlingtournaments.org/view.cfm?ID=118798",
       "published_at": null
     }
   ],
@@ -79,13 +89,14 @@
     },
     {
       "id": "f3",
-      "statement": "The boys turn from team duals to individual competition this weekend. Pontotoc said its next stop is the Charger Challenge in Oxford, which Oxford High School lists as a home tournament.",
+      "statement": "The boys turn from team duals to individual competition Saturday, Dec. 12, at the Charger Challenge. Pontotoc\u2019s weekly schedule puts the Warriors in Oxford that day. The tournament listing gives the venue as Oxford High School, 101 Charger Loop.",
       "source_ids": [
         "boys",
-        "ox-wrestle"
+        "week",
+        "charger-listing"
       ],
-      "evidence": "The boys team announcement names the next event and the individual format. The Oxford school lists it as a home event.",
-      "statistics": "None asserted.",
+      "evidence": "The boys team\u2019s result announcement names the Charger Challenge and identifies it as individual competition. The school\u2019s weekly graphic lists wrestling at Oxford on Saturday, Dec. 12. The dated tournament listing identifies the format and gives Oxford High School and 101 Charger Loop.",
+      "statistics": "Dec. 12, 2026; 101 Charger Loop.",
       "date_context": "All three dual results were posted Tuesday night, Dec. 8, 2026, Central time. The school points to the following weekend for the individual tournament.",
       "locality": "Pontotoc High School teams competed in Tupelo, Mississippi. Oxford hosts the upcoming Charger Challenge.",
       "identities": "Pontotoc High School, Tupelo High School and French Camp wrestling teams."
@@ -105,7 +116,7 @@
       ]
     },
     {
-      "text": "The boys turn from team duals to individual competition this weekend. Pontotoc said its next stop is the Charger Challenge in Oxford, which Oxford High School lists as a home tournament.",
+      "text": "The boys turn from team duals to individual competition Saturday, Dec. 12, at the Charger Challenge. Pontotoc\u2019s weekly schedule puts the Warriors in Oxford that day. The tournament listing gives the venue as Oxford High School, 101 Charger Loop.",
       "fact_ids": [
         "f3"
       ]
@@ -121,7 +132,7 @@
   },
   "review": {
     "reviewer": "Pontotoc News morning desk",
-    "reviewed_at": "2026-12-09T15:08:08.815777+00:00",
+    "reviewed_at": "2026-12-09T15:42:36.919010+00:00",
     "decision": "publish",
     "checks": {
       "dates": true,
