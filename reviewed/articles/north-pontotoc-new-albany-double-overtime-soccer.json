@@ -1,0 +1,176 @@
+{
+  "title": "North Pontotoc boys take first loss in double overtime at New Albany",
+  "excerpt": "The Vikings led at halftime before New Albany won 4\u20133. The North Pontotoc girls lost 4\u20130. Both teams host Corinth on Thursday in Ecru.",
+  "locality": "North Pontotoc High School in Ecru and New Albany, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ecru:north-pontotoc:new-albany:2026-12-08:varsity-boys-soccer",
+    "ms:ecru:north-pontotoc:new-albany:2026-12-08:varsity-girls-soccer"
+  ],
+  "sources": [
+    {
+      "id": "soc-b-last-game",
+      "title": "Dec. 8 boys match and overtime scoring",
+      "url": "https://www.maxpreps.com/ms/soccer/match/new-albany-vs-north-pontotoc-ecru/12-8-2026/?c=21af9091-d951-4584-aaf2-af34c7681d48",
+      "publisher": "Varsity team records on MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-09T19:40:17.360010+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/soccer/match/new-albany-vs-north-pontotoc-ecru/12-8-2026/?c=21af9091-d951-4584-aaf2-af34c7681d48",
+      "published_at": null
+    },
+    {
+      "id": "soc-g-last-game",
+      "title": "Dec. 8 girls match and scoring by half",
+      "url": "https://www.maxpreps.com/ms/soccer/girls/match/new-albany-vs-north-pontotoc-ecru/12-8-2026/?c=2d40522e-bb22-45a1-80b8-dfad2203cede",
+      "publisher": "Varsity team records on MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-09T19:40:17.360010+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/soccer/girls/match/new-albany-vs-north-pontotoc-ecru/12-8-2026/?c=2d40522e-bb22-45a1-80b8-dfad2203cede",
+      "published_at": null
+    },
+    {
+      "id": "soc-b-last-opp",
+      "title": "North Pontotoc boys schedule",
+      "url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/soccer/winter/schedule/",
+      "publisher": "Varsity team records on MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-09T19:40:17.360010+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/soccer/winter/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "soc-g-last-opp",
+      "title": "North Pontotoc girls schedule",
+      "url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/soccer/girls/winter/schedule/",
+      "publisher": "Varsity team records on MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-09T19:40:17.360010+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/soccer/girls/winter/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "new-soccer-winter",
+      "title": "New Albany boys schedule",
+      "url": "https://www.maxpreps.com/ms/new-albany/new-albany-bulldogs/soccer/winter/schedule/",
+      "publisher": "Varsity team records on MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-09T19:40:17.360010+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/new-albany/new-albany-bulldogs/soccer/winter/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "new-soccer-girls-winter",
+      "title": "New Albany girls schedule",
+      "url": "https://www.maxpreps.com/ms/new-albany/new-albany-bulldogs/soccer/girls/winter/schedule/",
+      "publisher": "Varsity team records on MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-09T19:40:17.360010+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/new-albany/new-albany-bulldogs/soccer/girls/winter/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "viking-b-next-opp",
+      "title": "Corinth boys schedule",
+      "url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/soccer/winter/schedule/",
+      "publisher": "Varsity team records on MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-09T19:40:17.360010+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/soccer/winter/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "viking-g-next-opp",
+      "title": "Corinth girls schedule",
+      "url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/soccer/girls/winter/schedule/",
+      "publisher": "Varsity team records on MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-09T19:40:17.360010+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/soccer/girls/winter/schedule/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "North Pontotoc led New Albany 2\u20131 at halftime Tuesday and left regulation tied at three. Neither team scored in the first overtime. New Albany scored the only goal in the second to beat the visiting Vikings 4\u20133 in their district opener. It was North Pontotoc\u2019s first loss after six wins.",
+      "source_ids": [
+        "soc-b-last-game",
+        "soc-b-last-opp",
+        "new-soccer-winter"
+      ],
+      "evidence": "Both team schedules agree on the date, site, 4\u20133 result and double overtime. The Vikings opened with six listed wins. The dated sheet shows North Pontotoc 2/1/0/0 and New Albany 1/2/0/1.",
+      "statistics": "2\u20131 at halftime, 3\u20133 after regulation, 4\u20133 in two overtimes; six previous wins.",
+      "date_context": "Tuesday, Dec. 8, finals and upcoming Thursday, Dec. 10, district matches in 2026, Central time.",
+      "locality": "North Pontotoc High School in Ecru and New Albany, Mississippi.",
+      "identities": "North Pontotoc Vikings, New Albany Bulldogs and Corinth Warriors varsity soccer teams."
+    },
+    {
+      "id": "f2",
+      "statement": "In the girls game, North Pontotoc held New Albany to one goal before halftime. The Bulldogs added three in the second half for a 4\u20130 win. Both Vikings teams return to Ecru to play Corinth on Thursday, Dec. 10. The girls start at 5 p.m. and the boys at 7 p.m.",
+      "source_ids": [
+        "soc-g-last-game",
+        "soc-g-last-opp",
+        "new-soccer-girls-winter",
+        "soc-b-last-opp",
+        "viking-b-next-opp",
+        "viking-g-next-opp"
+      ],
+      "evidence": "The girls match sheet and both teams\u2019 schedules agree on the shutout. The half scores reconcile. Both schools list the same times and venue for Thursday.",
+      "statistics": "1\u20130 halftime, 4\u20130 final; Dec. 10 at 5 and 7 p.m.",
+      "date_context": "Tuesday, Dec. 8, finals and upcoming Thursday, Dec. 10, district matches in 2026, Central time.",
+      "locality": "North Pontotoc High School in Ecru and New Albany, Mississippi.",
+      "identities": "North Pontotoc Vikings, New Albany Bulldogs and Corinth Warriors varsity soccer teams."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "North Pontotoc led New Albany 2\u20131 at halftime Tuesday and left regulation tied at three. Neither team scored in the first overtime. New Albany scored the only goal in the second to beat the visiting Vikings 4\u20133 in their district opener. It was North Pontotoc\u2019s first loss after six wins.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "In the girls game, North Pontotoc held New Albany to one goal before halftime. The Bulldogs added three in the second half for a 4\u20130 win. Both Vikings teams return to Ecru to play Corinth on Thursday, Dec. 10. The girls start at 5 p.m. and the boys at 7 p.m.",
+      "fact_ids": [
+        "f2"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/north-pontotoc-new-albany-double-overtime-soccer.png",
+    "sha256": "b453b7c09073ab945e2347fd3eae3186b11b1a24348c89db9808392026c9613d",
+    "alt_text": "New Albany won 4\u20133 in double overtime in boys soccer and 4\u20130 in girls soccer against North Pontotoc.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-09T19:40:17.360010+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 9 supplemental editorial shift. Publish the identical reviewed article after authenticated preflight."
+  }
+}
