@@ -1,0 +1,156 @@
+{
+  "title": "Pontotoc draws ninth spot in 13-team Class 5A Game Day cheer field",
+  "excerpt": "The Warriors perform between Northeast Jones and Purvis in their division Saturday. Brookhaven opens the 5A competition at 7:18 p.m. in Jackson.",
+  "locality": "Pontotoc High School in Pontotoc and the Mississippi Coliseum in Jackson.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:mhsaa:2026-12-10:pontotoc-class-5a-state-cheer-performance-order"
+  ],
+  "sources": [
+    {
+      "id": "cheer",
+      "title": "Official 2026 state cheer championship performance order",
+      "url": "https://www.misshsaa.com/2026/12/10/2026-mhsaa-cheer-championship-schedule/",
+      "publisher": "Mississippi High School Activities Association",
+      "role": "event",
+      "verified_at": "2026-12-10T22:09:38.179846+00:00",
+      "verification_url": "https://www.misshsaa.com/2026/12/10/2026-mhsaa-cheer-championship-schedule/",
+      "published_at": null
+    },
+    {
+      "id": "venue",
+      "title": "Mississippi Coliseum championship listing",
+      "url": "https://fairgrounds.mdac.ms.gov/upcoming-events/",
+      "publisher": "Mississippi Department of Agriculture and Commerce",
+      "role": "background",
+      "verified_at": "2026-12-10T22:09:38.179846+00:00",
+      "verification_url": "https://fairgrounds.mdac.ms.gov/upcoming-events/",
+      "published_at": null
+    },
+    {
+      "id": "cheer-dates",
+      "title": "State competition dates for cheer and dance",
+      "url": "https://www.misshsaa.com/2026/06/18/spirit-dates-for-2026-2027-school-year/",
+      "publisher": "Mississippi High School Activities Association",
+      "role": "background",
+      "verified_at": "2026-12-10T22:09:38.179846+00:00",
+      "verification_url": "https://www.misshsaa.com/2026/06/18/spirit-dates-for-2026-2027-school-year/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc will be the ninth of 13 schools to perform in the Class 5A varsity Game Day cheer competition Saturday at the Mississippi Coliseum in Jackson. The order released Thursday puts the Warriors at 8:30 p.m., between Northeast Jones at 8:22 and Purvis at 8:38 in the same division.",
+      "source_ids": [
+        "cheer",
+        "venue",
+        "cheer-dates"
+      ],
+      "evidence": "Counted the 13 named 5A Game Day school rows only. Pontotoc is ninth, schedule entry 165, bracketed within 5A by entries 163 and 167. Venue and association confirm Saturday cheer competition.",
+      "statistics": "Ninth of 13; 8:22, 8:30 and 8:38 p.m.",
+      "date_context": "December 10 official performance order for Saturday, December 12, 2026.",
+      "locality": "Pontotoc High School in Pontotoc and the Mississippi Coliseum in Jackson.",
+      "identities": "Mississippi High School Activities Association, Pontotoc High School and the 5A Game Day field."
+    },
+    {
+      "id": "f2",
+      "statement": "Fans who want to see the whole 5A field can start with Brookhaven at 7:18 p.m. Caledonia, East Central and Florence follow. Lafayette is scheduled for 7:50, Columbus for 7:58 and New Hope for 8:06 before Northeast Jones takes the floor.",
+      "source_ids": [
+        "cheer"
+      ],
+      "evidence": "Read the performance column, not check-in, for all first eight 5A entries.",
+      "statistics": "7:18, 7:50, 7:58, 8:06 p.m.",
+      "date_context": "December 10 official performance order for Saturday, December 12, 2026.",
+      "locality": "Pontotoc High School in Pontotoc and the Mississippi Coliseum in Jackson.",
+      "identities": "Mississippi High School Activities Association, Pontotoc High School and the 5A Game Day field."
+    },
+    {
+      "id": "f3",
+      "statement": "The statewide order mixes Class 4A and 5A routines. New Albany, a 4A entry, performs at 8:26, just before Pontotoc. The Warriors\u2019 own check-in is at 7:56, with warm-up stations at 8:04 and 8:12 before the public performance.",
+      "source_ids": [
+        "cheer"
+      ],
+      "evidence": "Schedule distinguishes warm-up check-in, Station I, Station II and Perform. New Albany is entry 164, in Class 4A.",
+      "statistics": "8:26, 7:56, 8:04 and 8:12 p.m.",
+      "date_context": "December 10 official performance order for Saturday, December 12, 2026.",
+      "locality": "Pontotoc High School in Pontotoc and the Mississippi Coliseum in Jackson.",
+      "identities": "Mississippi High School Activities Association, Pontotoc High School and the 5A Game Day field."
+    },
+    {
+      "id": "f4",
+      "statement": "After Purvis, the last three Class 5A schools are Stone at 8:46, Vancleave at 8:54 and Wayne County at 9:02. That puts an hour and 44 minutes between the first and last scheduled routines in Pontotoc\u2019s division.",
+      "source_ids": [
+        "cheer"
+      ],
+      "evidence": "Final three 5A rows and times. From 7:18 to 9:02 is 104 minutes.",
+      "statistics": "8:46, 8:54 and 9:02 p.m.; 1 hour 44 minutes.",
+      "date_context": "December 10 official performance order for Saturday, December 12, 2026.",
+      "locality": "Pontotoc High School in Pontotoc and the Mississippi Coliseum in Jackson.",
+      "identities": "Mississippi High School Activities Association, Pontotoc High School and the 5A Game Day field."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc will be the ninth of 13 schools to perform in the Class 5A varsity Game Day cheer competition Saturday at the Mississippi Coliseum in Jackson. The order released Thursday puts the Warriors at 8:30 p.m., between Northeast Jones at 8:22 and Purvis at 8:38 in the same division.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Fans who want to see the whole 5A field can start with Brookhaven at 7:18 p.m. Caledonia, East Central and Florence follow. Lafayette is scheduled for 7:50, Columbus for 7:58 and New Hope for 8:06 before Northeast Jones takes the floor.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The statewide order mixes Class 4A and 5A routines. New Albany, a 4A entry, performs at 8:26, just before Pontotoc. The Warriors\u2019 own check-in is at 7:56, with warm-up stations at 8:04 and 8:12 before the public performance.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "After Purvis, the last three Class 5A schools are Stone at 8:46, Vancleave at 8:54 and Wayne County at 9:02. That puts an hour and 44 minutes between the first and last scheduled routines in Pontotoc\u2019s division.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-ninth-thirteen-teams-state-cheer-game-day-field.png",
+    "sha256": "6402af986558830bb4a97ce5524b9b5cbfd307386465f81f9df1784e850192db",
+    "alt_text": "Northeast Jones, Pontotoc and Purvis are consecutive Class 5A Game Day entries at 8:22, 8:30 and 8:38 p.m.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-10T22:09:38.179846+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 10 Pontotoc News afternoon edition. Publish after the authenticated dry run verifies the reviewed package."
+  }
+}
