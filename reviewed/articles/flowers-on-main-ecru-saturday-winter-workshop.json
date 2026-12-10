@@ -1,0 +1,139 @@
+{
+  "title": "Flowers On Main in Ecru sets a four-hour drop-in window for Saturday\u2019s $20 winter workshop",
+  "excerpt": "The December 12 workshop runs from 10 a.m. to 2 p.m. at 399 Main Street. The flyer shows evergreen arrangements tied with red bows.",
+  "locality": "Flowers On Main in Ecru, Pontotoc County, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ecru:flowers-on-main:2026-12-12:winter-workshop"
+  ],
+  "sources": [
+    {
+      "id": "notice",
+      "title": "Winter workshop flyer and price shared by the Town of Ecru",
+      "url": "https://www.facebook.com/1204361708550928/posts/1491618569825239",
+      "publisher": "Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-12-10T22:02:44.797839+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-12-10T15:15:45+00:00"
+    },
+    {
+      "id": "flower-dir",
+      "title": "Flowers On Main address and phone listing",
+      "url": "https://www.flowershopdirectory.com/ms/ecru/flowers-on-main.html",
+      "publisher": "Flower Shop Directory",
+      "role": "background",
+      "verified_at": "2026-12-10T22:02:44.797839+00:00",
+      "verification_url": "https://www.flowershopdirectory.com/ms/ecru/flowers-on-main.html",
+      "published_at": null
+    },
+    {
+      "id": "shop-location",
+      "title": "Flowers On Main in Ecru",
+      "url": "https://www.bestprosintown.com/ms/ecru/flowers-on-main-/",
+      "publisher": "BestProsInTown",
+      "role": "background",
+      "verified_at": "2026-12-10T22:02:44.797839+00:00",
+      "verification_url": "https://www.bestprosintown.com/ms/ecru/flowers-on-main-/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Flowers On Main in Ecru will hold a $20 winter workshop Saturday, Dec. 12. Visitors can drop in between 10 a.m. and 2 p.m., according to the flyer the Town of Ecru shared Thursday.",
+      "source_ids": [
+        "notice"
+      ],
+      "evidence": "Caption explicitly states $20 per person. Inspected image names Flowers On Main and confirms the date, hours and come-and-go format.",
+      "statistics": "$20 per person; December 12; 10 a.m. to 2 p.m.",
+      "date_context": "Saturday, December 12, 2026, Central time.",
+      "locality": "Flowers On Main in Ecru, Pontotoc County, Mississippi.",
+      "identities": "Flowers On Main and the Town of Ecru."
+    },
+    {
+      "id": "f2",
+      "statement": "The flyer shows evergreen arrangements dressed with red bows, including one accented with berries. It lists a single four-hour window for visitors to come and go, so there is no single class start time to plan around.",
+      "source_ids": [
+        "notice"
+      ],
+      "evidence": "Visual inspection confirms evergreen sprigs, berries and red bows. Text on image states come and go as you please.",
+      "statistics": "Four hours.",
+      "date_context": "Saturday, December 12, 2026, Central time.",
+      "locality": "Flowers On Main in Ecru, Pontotoc County, Mississippi.",
+      "identities": "Flowers On Main and the Town of Ecru."
+    },
+    {
+      "id": "f3",
+      "statement": "The shop is at 399 Main Street in Ecru. For questions about what the fee covers or what to bring, the shop\u2019s listed number is 662-200-2676.",
+      "source_ids": [
+        "flower-dir",
+        "shop-location"
+      ],
+      "evidence": "Two independent directory listings agree on the shop name, physical Ecru address and business phone.",
+      "statistics": "399 Main Street; 662-200-2676.",
+      "date_context": "Saturday, December 12, 2026, Central time.",
+      "locality": "Flowers On Main in Ecru, Pontotoc County, Mississippi.",
+      "identities": "Flowers On Main and the Town of Ecru."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Flowers On Main in Ecru will hold a $20 winter workshop Saturday, Dec. 12. Visitors can drop in between 10 a.m. and 2 p.m., according to the flyer the Town of Ecru shared Thursday.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The flyer shows evergreen arrangements dressed with red bows, including one accented with berries. It lists a single four-hour window for visitors to come and go, so there is no single class start time to plan around.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The shop is at 399 Main Street in Ecru. For questions about what the fee covers or what to bring, the shop\u2019s listed number is 662-200-2676.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/flowers-on-main-ecru-saturday-winter-workshop.png",
+    "sha256": "92def53d887dae79104f11bc3e22663b8df65a0552530fa1b01247e74f4f0359",
+    "alt_text": "Flowers On Main winter workshop in Ecru is scheduled for 10 a.m. to 2 p.m. Saturday at $20 per person.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-10T22:02:44.797839+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 10 Pontotoc News afternoon edition. Publish after the authenticated dry run verifies the reviewed package."
+  }
+}
