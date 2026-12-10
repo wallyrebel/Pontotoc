@@ -1,0 +1,128 @@
+{
+  "title": "Bring a can for a train ride at Pontotoc\u2019s Christmas party. Here\u2019s what families can find downtown",
+  "excerpt": "The Chamber\u2019s guide lists ten stops, including Grinch photos at Anna Jade and a snowball game at Bookends. The food drive ends at 7 p.m. Thursday.",
+  "locality": "Downtown Pontotoc, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:chamber:2026-12-09:merchant-activity-guide-and-canned-food-train-exchange"
+  ],
+  "sources": [
+    {
+      "id": "guide",
+      "title": "Chamber activity guide and one-can train-ride offer",
+      "url": "https://www.facebook.com/1162843435852264/posts/1812902460846355",
+      "publisher": "Pontotoc County Chamber Main Street",
+      "role": "event",
+      "verified_at": "2026-12-10T15:09:29.162438+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7lo1260by.rss",
+      "published_at": "2026-12-09T21:00:44+00:00"
+    },
+    {
+      "id": "invitation",
+      "title": "Earlier report on the party location and donation times",
+      "url": "https://pontotocnews.com/pontotoc-news/pontotoc-christmas-party-canned-food-drive-hours/",
+      "publisher": "Pontotoc News, citing the Chamber",
+      "role": "background",
+      "verified_at": "2026-12-10T15:09:29.162438+00:00",
+      "verification_url": "https://pontotocnews.com/pontotoc-news/pontotoc-christmas-party-canned-food-drive-hours/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Families can trade one can of food for one train ride during Thursday\u2019s Merry Little Christmas Party on the court square in Pontotoc. The Chamber\u2019s new activity guide gives the exchange rate and lists ten downtown stops. The canned food drive runs from 5 to 7 p.m. The party continues until 8 p.m.",
+      "source_ids": [
+        "guide",
+        "invitation"
+      ],
+      "evidence": "The first Chamber graphic says one can equals one free train ride during the 5\u20137 p.m. food drive. The second names ten stops and shows 5\u20138 p.m. for the party.",
+      "statistics": "One can per ride; ten stops; 5\u20137 and 5\u20138 p.m.",
+      "date_context": "The Chamber posted the activity guide on Wednesday, Dec. 9, for the Thursday, Dec. 10, 2026 event.",
+      "locality": "Downtown Pontotoc, Mississippi.",
+      "identities": "Pontotoc County Chamber Main Street and the ten participating downtown shops."
+    },
+    {
+      "id": "f2",
+      "statement": "For a photo with the Grinch, head to Anna Jade. Bookends is hosting a snowball game, and City Mercantile is offering letters to Santa and cotton candy. The Carousel lists reindeer food and handprint plates. At The Red Door, the activities include cottage ornaments and apple cider.",
+      "source_ids": [
+        "guide"
+      ],
+      "evidence": "Upper-right and lower-left vendor cells in the organizer\u2019s illustrated activity guide identify each activity and merchant.",
+      "statistics": "Five named stops.",
+      "date_context": "The Chamber posted the activity guide on Wednesday, Dec. 9, for the Thursday, Dec. 10, 2026 event.",
+      "locality": "Downtown Pontotoc, Mississippi.",
+      "identities": "Pontotoc County Chamber Main Street and the ten participating downtown shops."
+    },
+    {
+      "id": "f3",
+      "statement": "Ace & Co. lists a candy bar. Elizabeth James Clothing Co. lists a T-shirt bar, permanent jewelry and hand ornaments. R&R Cookies has goody bags, True Blue has Grinch juice, and The Rack lists hot chocolate and cookies.",
+      "source_ids": [
+        "guide"
+      ],
+      "evidence": "Remaining five vendor cells were read directly from the poster, with names cross-checked against the accompanying caption.",
+      "statistics": "Five additional stops.",
+      "date_context": "The Chamber posted the activity guide on Wednesday, Dec. 9, for the Thursday, Dec. 10, 2026 event.",
+      "locality": "Downtown Pontotoc, Mississippi.",
+      "identities": "Pontotoc County Chamber Main Street and the ten participating downtown shops."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Families can trade one can of food for one train ride during Thursday\u2019s Merry Little Christmas Party on the court square in Pontotoc. The Chamber\u2019s new activity guide gives the exchange rate and lists ten downtown stops. The canned food drive runs from 5 to 7 p.m. The party continues until 8 p.m.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "For a photo with the Grinch, head to Anna Jade. Bookends is hosting a snowball game, and City Mercantile is offering letters to Santa and cotton candy. The Carousel lists reindeer food and handprint plates. At The Red Door, the activities include cottage ornaments and apple cider.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Ace & Co. lists a candy bar. Elizabeth James Clothing Co. lists a T-shirt bar, permanent jewelry and hand ornaments. R&R Cookies has goody bags, True Blue has Grinch juice, and The Rack lists hot chocolate and cookies.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-christmas-party-train-ride-can-downtown-stops.png",
+    "sha256": "d27af4baa7754559c8992462483b27e06ab98576833f18dfdb14750e974ce59d",
+    "alt_text": "One can of food gets one train ride during the 5\u20137 p.m. drive. The downtown party ends at 8 p.m.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-10T15:09:29.162438+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 10 Pontotoc News morning editorial shift. Publish the reviewed article following its authenticated dry run."
+  }
+}
