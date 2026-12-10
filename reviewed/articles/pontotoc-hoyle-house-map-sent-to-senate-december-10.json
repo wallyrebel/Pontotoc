@@ -1,0 +1,182 @@
+{
+  "title": "House sends map splitting Hoyle to Mississippi Senate after motion to reconsider is tabled",
+  "excerpt": "The House plan puts Bethel and Sherman in District 18. A separate Senate map and a proposed substitute group Pontotoc County\u2019s precincts the same way.",
+  "locality": "Pontotoc County and the Mississippi Legislature in Jackson.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:legislature:jr1:2026-12-10:motion-tabled-house-map-transmitted-to-senate"
+  ],
+  "sources": [
+    {
+      "id": "act-today",
+      "title": "Thursday\u2019s House floor actions",
+      "url": "https://billstatus.ls.state.ms.us/20263E/pdf/daily_action/12102026.xml",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2026-12-10T19:34:11.082284+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/20263E/pdf/daily_action/12102026.xml",
+      "published_at": null
+    },
+    {
+      "id": "leg-0-history",
+      "title": "House map action history",
+      "url": "https://billstatus.ls.state.ms.us/20263E/pdf/history/JR/JR0001.xml",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-10T19:34:11.082284+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/20263E/pdf/history/JR/JR0001.xml",
+      "published_at": null
+    },
+    {
+      "id": "house-text",
+      "title": "House-passed district descriptions",
+      "url": "https://billstatus.ls.state.ms.us/documents/20263E/html/JR/JR0001PS.htm",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-10T19:34:11.082284+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/documents/20263E/html/JR/JR0001PS.htm",
+      "published_at": null
+    },
+    {
+      "id": "amend-base",
+      "title": "Introduced Senate district descriptions",
+      "url": "https://billstatus.ls.state.ms.us/documents/20263E/html/JR/JR0201IN.htm",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-10T19:34:11.082284+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/documents/20263E/html/JR/JR0201IN.htm",
+      "published_at": null
+    },
+    {
+      "id": "senate-amend-1",
+      "title": "Sen. Simmons\u2019 proposed Senate amendment",
+      "url": "https://billstatus.ls.state.ms.us/documents/20263E/html/sam/JR0201_S_Amend_01.htm",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2026-12-10T19:34:11.082284+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/documents/20263E/html/sam/JR0201_S_Amend_01.htm",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The Mississippi House sent its redistricting plan to the Senate on Thursday after tabling a motion to reconsider Wednesday\u2019s vote. The version sent across the Capitol splits Pontotoc County\u2019s Hoyle precinct between House districts 15 and 22 and places Bethel and Sherman together in District 18.",
+      "source_ids": [
+        "act-today",
+        "leg-0-history",
+        "house-text"
+      ],
+      "evidence": "The December 10 action report lists the motion, tabling and transmission in sequence. The passed map lists Hoyle in two districts and Bethel and Sherman under 18.",
+      "statistics": "House districts 15, 18 and 22.",
+      "date_context": "Dec. 9\u201310, 2026, third extraordinary session.",
+      "locality": "Pontotoc County and the Mississippi Legislature in Jackson.",
+      "identities": "Mississippi House and Senate, Hoyle, Bethel and Sherman precincts."
+    },
+    {
+      "id": "f2",
+      "statement": "Reps. Hawkins, Shanks and Clark entered the motion to reconsider Joint Resolution 1. Thursday\u2019s House action left Wednesday\u2019s district descriptions in place. A Hoyle voter looking up a House district would need a more precise location than the precinct name alone. The resolution marks Hoyle with an asterisk in both district lists.",
+      "source_ids": [
+        "act-today",
+        "leg-0-history",
+        "house-text"
+      ],
+      "evidence": "Read the three names on the motion and the asterisk in both Hoyle entries.",
+      "statistics": "Joint Resolution 1.",
+      "date_context": "Dec. 9\u201310, 2026, third extraordinary session.",
+      "locality": "Pontotoc County and the Mississippi Legislature in Jackson.",
+      "identities": "Mississippi House and Senate, Hoyle, Bethel and Sherman precincts."
+    },
+    {
+      "id": "f3",
+      "statement": "The Senate is also considering a map for its own seats under Joint Resolution 201. A substitute proposed by Sen. Simmons of the 12th District uses the same two lists of Pontotoc County precincts as the introduced Senate plan. Both place Ecru, Hoyle, Sherman and Pontotoc precincts 1, 2, 3 and 5 in Senate District 3.",
+      "source_ids": [
+        "senate-amend-1",
+        "amend-base"
+      ],
+      "evidence": "Compared the complete Pontotoc County entries under Senate districts 3 and 8 in both texts. The amendment identifies Simmons (12th).",
+      "statistics": "Senate districts 3 and 8.",
+      "date_context": "Dec. 9\u201310, 2026, third extraordinary session.",
+      "locality": "Pontotoc County and the Mississippi Legislature in Jackson.",
+      "identities": "Mississippi House and Senate, Hoyle, Bethel and Sherman precincts."
+    },
+    {
+      "id": "f4",
+      "statement": "Pontotoc 4 falls in Senate District 8 in both versions, alongside Algoma, Beckham, Judah, Randolph, Robbs, Springville, Thaxton, Toccopola, Troy, Woodland and Zion. The House and Senate district numbers refer to different seats. A resident of Hoyle, for example, can find the precinct under one proposed Senate district even though the House plan divides it.",
+      "source_ids": [
+        "amend-base",
+        "senate-amend-1",
+        "house-text"
+      ],
+      "evidence": "Read the entire District 8 Pontotoc County list in both Senate texts and compared the treatment of Hoyle with the House-passed text.",
+      "statistics": "Pontotoc 4; Senate District 8.",
+      "date_context": "Dec. 9\u201310, 2026, third extraordinary session.",
+      "locality": "Pontotoc County and the Mississippi Legislature in Jackson.",
+      "identities": "Mississippi House and Senate, Hoyle, Bethel and Sherman precincts."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The Mississippi House sent its redistricting plan to the Senate on Thursday after tabling a motion to reconsider Wednesday\u2019s vote. The version sent across the Capitol splits Pontotoc County\u2019s Hoyle precinct between House districts 15 and 22 and places Bethel and Sherman together in District 18.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Reps. Hawkins, Shanks and Clark entered the motion to reconsider Joint Resolution 1. Thursday\u2019s House action left Wednesday\u2019s district descriptions in place. A Hoyle voter looking up a House district would need a more precise location than the precinct name alone. The resolution marks Hoyle with an asterisk in both district lists.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The Senate is also considering a map for its own seats under Joint Resolution 201. A substitute proposed by Sen. Simmons of the 12th District uses the same two lists of Pontotoc County precincts as the introduced Senate plan. Both place Ecru, Hoyle, Sherman and Pontotoc precincts 1, 2, 3 and 5 in Senate District 3.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Pontotoc 4 falls in Senate District 8 in both versions, alongside Algoma, Beckham, Judah, Randolph, Robbs, Springville, Thaxton, Toccopola, Troy, Woodland and Zion. The House and Senate district numbers refer to different seats. A resident of Hoyle, for example, can find the precinct under one proposed Senate district even though the House plan divides it.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-hoyle-house-map-sent-to-senate-december-10.png",
+    "sha256": "09e3fbc96ef6b727c16d419df7370b53c030058c1dd6e23894c0402250897e29",
+    "alt_text": "The House plan sent to the Senate splits Hoyle between districts 15 and 22 and puts Bethel and Sherman in 18.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-10T19:34:11.082284+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 10 county edition, after the identical reviewed package passes authenticated preflight."
+  }
+}
