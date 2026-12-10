@@ -1,0 +1,137 @@
+{
+  "title": "Ecru restores water service near QT Todd and Cairo after line work",
+  "excerpt": "The town reported the repair complete at 12:50 p.m. Thursday. Residents still experiencing a service problem can reach the Ecru water office at 662-489-3881.",
+  "locality": "QT Todd and Cairo area in Ecru, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ecru:water:2026-12-10:qt-todd-cairo-service-restoration"
+  ],
+  "sources": [
+    {
+      "id": "notice",
+      "title": "Town water line notice, photographs and restoration update",
+      "url": "https://www.facebook.com/1204361708550928/posts/1491587819828314",
+      "publisher": "Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-12-10T21:58:50.205309+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-12-10T14:39:54+00:00"
+    },
+    {
+      "id": "water-contacts",
+      "title": "Local water system contact numbers",
+      "url": "https://pontotocchamber.com/about-us/important-phone-numbers/",
+      "publisher": "Pontotoc County Chamber",
+      "role": "background",
+      "verified_at": "2026-12-10T21:58:50.205309+00:00",
+      "verification_url": "https://pontotocchamber.com/about-us/important-phone-numbers/",
+      "published_at": null
+    },
+    {
+      "id": "mml",
+      "title": "Town of Ecru municipal office directory",
+      "url": "https://www.mmlonline.com/members/municipalities/Ecru/",
+      "publisher": "Mississippi Municipal League",
+      "role": "background",
+      "verified_at": "2026-12-10T21:58:50.205309+00:00",
+      "verification_url": "https://www.mmlonline.com/members/municipalities/Ecru/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Water service was back near QT Todd and Cairo by 12:50 p.m. Thursday, according to the Town of Ecru. The town added the restoration time to the same notice it had used to alert customers about the line work.",
+      "source_ids": [
+        "notice"
+      ],
+      "evidence": "Update gives 12:50 p.m., says work complete and service restored; initial message locates work near QT Todd and Cairo.",
+      "statistics": "12:50 p.m.",
+      "date_context": "Thursday, December 10, 2026, Central time.",
+      "locality": "QT Todd and Cairo area in Ecru, Mississippi.",
+      "identities": "Town of Ecru and Pontotoc County Chamber."
+    },
+    {
+      "id": "f2",
+      "statement": "During the work, Ecru had warned nearby customers they might lose water, see pressure drop or notice sediment stirred up in their water. Photos released by the town show exposed pipes and valves in a water-filled excavation.",
+      "source_ids": [
+        "notice"
+      ],
+      "evidence": "Original notice lists no water, low pressure and stirred water. The two original photographs show the excavation, pipes, valves and pooled water.",
+      "statistics": "None asserted.",
+      "date_context": "Thursday, December 10, 2026, Central time.",
+      "locality": "QT Todd and Cairo area in Ecru, Mississippi.",
+      "identities": "Town of Ecru and Pontotoc County Chamber."
+    },
+    {
+      "id": "f3",
+      "statement": "Customers still having trouble can report it at 662-489-3881, the number the Pontotoc County Chamber lists for Ecru water service. The municipal office is at 176 Main Street and keeps weekday hours of 8 a.m. to 5 p.m.",
+      "source_ids": [
+        "water-contacts",
+        "mml"
+      ],
+      "evidence": "Chamber directory names Ecru water and its number; Mississippi Municipal League confirms the physical address, number and office hours.",
+      "statistics": "662-489-3881; 176 Main Street; 8 a.m. to 5 p.m.",
+      "date_context": "Thursday, December 10, 2026, Central time.",
+      "locality": "QT Todd and Cairo area in Ecru, Mississippi.",
+      "identities": "Town of Ecru and Pontotoc County Chamber."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Water service was back near QT Todd and Cairo by 12:50 p.m. Thursday, according to the Town of Ecru. The town added the restoration time to the same notice it had used to alert customers about the line work.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "During the work, Ecru had warned nearby customers they might lose water, see pressure drop or notice sediment stirred up in their water. Photos released by the town show exposed pipes and valves in a water-filled excavation.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Customers still having trouble can report it at 662-489-3881, the number the Pontotoc County Chamber lists for Ecru water service. The municipal office is at 176 Main Street and keeps weekday hours of 8 a.m. to 5 p.m.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ecru-water-service-restored-qt-todd-cairo.png",
+    "sha256": "97b6e7e0973bf3dff3391f074f8213606280c06a96ec8ec94836933eeba25b18",
+    "alt_text": "Water service was restored near QT Todd and Cairo at 12:50 p.m. The Ecru water office number is 662-489-3881.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-10T21:58:50.205309+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 10 Pontotoc News afternoon edition. Publish after the authenticated dry run verifies the reviewed package."
+  }
+}
