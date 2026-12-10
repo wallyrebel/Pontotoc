@@ -1,0 +1,138 @@
+{
+  "title": "Doors open at noon Friday for Pontotoc County\u2019s Strongest meet. Admission is $8",
+  "excerpt": "Lifting begins at 1 p.m. at the Pontotoc Agri Center. The Warriors host North Pontotoc and South Pontotoc, with awards after the competition.",
+  "locality": "Pontotoc Agri Center, Pontotoc County, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:powerlifting:2026-12-09:county-strongest-admission-doors-and-start"
+  ],
+  "sources": [
+    {
+      "id": "hours",
+      "title": "Pontotoc Athletics meet-day hours and admission bulletin",
+      "url": "https://www.facebook.com/1409956404473934/posts/1725782812891290",
+      "publisher": "Pontotoc Athletics",
+      "role": "event",
+      "verified_at": "2026-12-10T15:10:08.355077+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7kh8MV2fT.rss",
+      "published_at": "2026-12-10T03:54:57+00:00"
+    },
+    {
+      "id": "field",
+      "title": "Earlier announcement of the three-school field and venue",
+      "url": "https://pontotocnews.com/pontotoc-news/pontotoc-county-powerlifting-invitational-december-11-2026/",
+      "publisher": "Pontotoc News, citing Pontotoc Athletics",
+      "role": "background",
+      "verified_at": "2026-12-10T15:10:08.355077+00:00",
+      "verification_url": "https://pontotocnews.com/pontotoc-news/pontotoc-county-powerlifting-invitational-december-11-2026/",
+      "published_at": null
+    },
+    {
+      "id": "citymeet",
+      "title": "The separate city invitational schedule",
+      "url": "https://pontotocnews.com/pontotoc-news/pontotoc-city-powerlifting-invitational-eight-schools-december-17-18/",
+      "publisher": "Pontotoc News, citing Pontotoc Athletics",
+      "role": "background",
+      "verified_at": "2026-12-10T15:10:08.355077+00:00",
+      "verification_url": "https://pontotocnews.com/pontotoc-news/pontotoc-city-powerlifting-invitational-eight-schools-december-17-18/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Spectators can enter the Pontotoc Agri Center at noon Friday, Dec. 11, for the Pontotoc County\u2019s Strongest powerlifting meet. Admission is $8. Lifting begins at 1 p.m., according to the schedule Pontotoc Athletics shared Wednesday night.",
+      "source_ids": [
+        "hours",
+        "field"
+      ],
+      "evidence": "Host notice gives $8 admission, doors at noon and first lifting at 1. Earlier host reporting identifies the venue.",
+      "statistics": "Noon; 1 p.m.; $8.",
+      "date_context": "The meet-day bulletin was posted late Wednesday, Dec. 9, for Friday, Dec. 11. The later city invitational takes place Dec. 17\u201318.",
+      "locality": "Pontotoc Agri Center, Pontotoc County, Mississippi.",
+      "identities": "Pontotoc Athletics, Pontotoc Warriors, North Pontotoc Vikings and South Pontotoc Cougars."
+    },
+    {
+      "id": "f2",
+      "statement": "The Pontotoc Warriors host North Pontotoc and South Pontotoc in the county competition. Fans who want to see the awards can stay after the lifting ends. The host places the ceremony after the lifting without a separate start time.",
+      "source_ids": [
+        "hours",
+        "field"
+      ],
+      "evidence": "Poster identifies the Warriors as hosts; earlier announcement lists all three teams. Caption says award ceremony following.",
+      "statistics": "Three schools.",
+      "date_context": "The meet-day bulletin was posted late Wednesday, Dec. 9, for Friday, Dec. 11. The later city invitational takes place Dec. 17\u201318.",
+      "locality": "Pontotoc Agri Center, Pontotoc County, Mississippi.",
+      "identities": "Pontotoc Athletics, Pontotoc Warriors, North Pontotoc Vikings and South Pontotoc Cougars."
+    },
+    {
+      "id": "f3",
+      "statement": "The Agri Center will host a second invitational the following week. That eight-school meet has the girls lifting Thursday, Dec. 17, and the boys Friday, Dec. 18. The announced start for those two days is 9 a.m.",
+      "source_ids": [
+        "citymeet"
+      ],
+      "evidence": "Separate city meet coverage links the athletics announcement of the eight-school field, dates and 9 a.m. start.",
+      "statistics": "Eight schools; Dec. 17 and 18; 9 a.m.",
+      "date_context": "The meet-day bulletin was posted late Wednesday, Dec. 9, for Friday, Dec. 11. The later city invitational takes place Dec. 17\u201318.",
+      "locality": "Pontotoc Agri Center, Pontotoc County, Mississippi.",
+      "identities": "Pontotoc Athletics, Pontotoc Warriors, North Pontotoc Vikings and South Pontotoc Cougars."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Spectators can enter the Pontotoc Agri Center at noon Friday, Dec. 11, for the Pontotoc County\u2019s Strongest powerlifting meet. Admission is $8. Lifting begins at 1 p.m., according to the schedule Pontotoc Athletics shared Wednesday night.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Pontotoc Warriors host North Pontotoc and South Pontotoc in the county competition. Fans who want to see the awards can stay after the lifting ends. The host places the ceremony after the lifting without a separate start time.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The Agri Center will host a second invitational the following week. That eight-school meet has the girls lifting Thursday, Dec. 17, and the boys Friday, Dec. 18. The announced start for those two days is 9 a.m.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-county-strongest-lifting-start-admission.png",
+    "sha256": "3fde6ca0a4ed40617bfbef55d3d713ab55718675bc0bad28e065d73da4df3401",
+    "alt_text": "Friday\u2019s county powerlifting meet opens to fans at noon. Lifting begins at 1 p.m. and admission is $8.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-10T15:10:08.355077+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 10 Pontotoc News morning editorial shift. Publish the reviewed article following its authenticated dry run."
+  }
+}
