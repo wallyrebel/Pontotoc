@@ -1,0 +1,159 @@
+{
+  "title": "Pontotoc\u2019s forecast calls for weekend rain as the better chance of Monday snow stays north of I-40",
+  "excerpt": "Rain chances reach 80% Sunday and 90% Sunday night in Pontotoc. The city forecast still calls for showers Monday morning.",
+  "locality": "Pontotoc, Mississippi, and the National Weather Service Memphis forecast area.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:nws-memphis:2026-12-10:weekend-rain-monday-northern-snow-potential"
+  ],
+  "sources": [
+    {
+      "id": "map",
+      "title": "Memphis forecast office map of Monday rain, mixed precipitation and snow",
+      "url": "https://www.facebook.com/373092268193391/posts/1594347972734475",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-10T22:02:44.797839+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vdUpJ5VAA1j.rss",
+      "published_at": "2026-12-10T20:46:13+00:00"
+    },
+    {
+      "id": "discussion",
+      "title": "December 10 afternoon forecast discussion",
+      "url": "https://api.weather.gov/products/528eab9c-69ff-4908-8584-f20aa6bae047",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-10T22:02:44.797839+00:00",
+      "verification_url": "https://api.weather.gov/products/528eab9c-69ff-4908-8584-f20aa6bae047",
+      "published_at": "2026-12-10T18:49:00+00:00"
+    },
+    {
+      "id": "local-nws",
+      "title": "Updated point forecast for Pontotoc",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "publisher": "National Weather Service Memphis",
+      "role": "background",
+      "verified_at": "2026-12-10T22:02:44.797839+00:00",
+      "verification_url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "A regional snow outlook shared Thursday afternoon puts the better chance of accumulation north of Interstate 40. In Pontotoc, the National Weather Service\u2019s 3:05 p.m. forecast calls for rain this weekend and a 40% chance of showers Monday, mainly before noon.",
+      "source_ids": [
+        "map",
+        "discussion",
+        "local-nws"
+      ],
+      "evidence": "Inspected weather office graphic showing northern snow and southern rain, forecast discussion and the city forecast updated at 3:05 p.m. CST.",
+      "statistics": "I-40; 3:05 p.m.; 40%.",
+      "date_context": "Thursday afternoon, December 10 forecast for Saturday, December 12 through Monday night, December 14.",
+      "locality": "Pontotoc, Mississippi, and the National Weather Service Memphis forecast area.",
+      "identities": "National Weather Service Memphis."
+    },
+    {
+      "id": "f2",
+      "statement": "Saturday looks partly sunny in Pontotoc with a high near 58. The chance of showers rises to 60% Saturday night, then to 80% Sunday. A thunderstorm is possible Sunday morning. Sunday night has the highest rain chance in the city forecast at 90%, with a low near 44.",
+      "source_ids": [
+        "local-nws"
+      ],
+      "evidence": "Verified Saturday through Sunday night against the detailed point forecast. Sunday morning has a possible thunderstorm between 9 and noon.",
+      "statistics": "58 degrees; 60%, 80% and 90%; 44 degrees.",
+      "date_context": "Thursday afternoon, December 10 forecast for Saturday, December 12 through Monday night, December 14.",
+      "locality": "Pontotoc, Mississippi, and the National Weather Service Memphis forecast area.",
+      "identities": "National Weather Service Memphis."
+    },
+    {
+      "id": "f3",
+      "statement": "For people driving north early Monday, the forecast changes along the route. The Memphis office put the chance of at least half an inch of snow at 20% to 50% north of I-40. Forecasters said the amount depends on how long precipitation lasts after cold air arrives. Their afternoon map places the Tupelo area in the rain zone.",
+      "source_ids": [
+        "discussion",
+        "map"
+      ],
+      "evidence": "Dated forecast discussion gives 20\u201350% probability of at least half an inch north of I-40. Inspected map legend, Tupelo\u2019s position and uncertainty about timing of the switch.",
+      "statistics": "Half an inch; 20% to 50%.",
+      "date_context": "Thursday afternoon, December 10 forecast for Saturday, December 12 through Monday night, December 14.",
+      "locality": "Pontotoc, Mississippi, and the National Weather Service Memphis forecast area.",
+      "identities": "National Weather Service Memphis."
+    },
+    {
+      "id": "f4",
+      "statement": "Pontotoc\u2019s forecast high Monday is 52. The sharper drop in the city forecast comes Monday night, with a low near 26 and partly cloudy skies after the wet part of the system moves away.",
+      "source_ids": [
+        "local-nws",
+        "discussion"
+      ],
+      "evidence": "Point forecast high 52 and Monday night low 26, partly cloudy. The area discussion describes precipitation clearing by Monday night.",
+      "statistics": "52 and 26 degrees.",
+      "date_context": "Thursday afternoon, December 10 forecast for Saturday, December 12 through Monday night, December 14.",
+      "locality": "Pontotoc, Mississippi, and the National Weather Service Memphis forecast area.",
+      "identities": "National Weather Service Memphis."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "A regional snow outlook shared Thursday afternoon puts the better chance of accumulation north of Interstate 40. In Pontotoc, the National Weather Service\u2019s 3:05 p.m. forecast calls for rain this weekend and a 40% chance of showers Monday, mainly before noon.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Saturday looks partly sunny in Pontotoc with a high near 58. The chance of showers rises to 60% Saturday night, then to 80% Sunday. A thunderstorm is possible Sunday morning. Sunday night has the highest rain chance in the city forecast at 90%, with a low near 44.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For people driving north early Monday, the forecast changes along the route. The Memphis office put the chance of at least half an inch of snow at 20% to 50% north of I-40. Forecasters said the amount depends on how long precipitation lasts after cold air arrives. Their afternoon map places the Tupelo area in the rain zone.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Pontotoc\u2019s forecast high Monday is 52. The sharper drop in the city forecast comes Monday night, with a low near 26 and partly cloudy skies after the wet part of the system moves away.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-weekend-rain-monday-snow-risk-north-interstate-forty.png",
+    "sha256": "148833c5b74f485d3e44bd4ccb2cc7a9b80b50cce8060f3525adabef5095f1de",
+    "alt_text": "Pontotoc rain chances rise from 60% Saturday night to 80% Sunday and 90% Sunday night.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-10T22:02:44.797839+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 10 Pontotoc News afternoon edition. Publish after the authenticated dry run verifies the reviewed package."
+  }
+}
