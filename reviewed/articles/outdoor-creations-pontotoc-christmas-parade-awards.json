@@ -1,0 +1,117 @@
+{
+  "title": "Outdoor Creations takes top honor in Pontotoc\u2019s Christmas parade",
+  "excerpt": "St. Christopher placed first among noncommercial entries, and Circle of Friends led the commercial division. The Chamber announced the results Wednesday.",
+  "locality": "Pontotoc, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:chamber:2026-12-09:christmas-parade-awards"
+  ],
+  "sources": [
+    {
+      "id": "winners",
+      "title": "Official parade results and winners graphic",
+      "url": "https://www.facebook.com/1162843435852264/posts/1812682747534993",
+      "publisher": "Pontotoc County Chamber Main Street",
+      "role": "event",
+      "verified_at": "2026-12-10T15:05:38.912296+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7lo1260by.rss",
+      "published_at": "2026-12-09T17:02:54+00:00"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Outdoor Creations won the overall award in Pontotoc\u2019s 2026 Christmas parade, according to results the Pontotoc County Chamber Main Street released Wednesday. The Chamber named winners in two divisions in addition to the overall award.",
+      "source_ids": [
+        "winners"
+      ],
+      "evidence": "Caption announces the 2026 parade winners. Graphic places Outdoor Creations above two three-place division lists.",
+      "statistics": "One overall winner and two divisions.",
+      "date_context": "Parade held Dec. 7. The Chamber posted the winners on Dec. 9, 2026.",
+      "locality": "Pontotoc, Mississippi.",
+      "identities": "Pontotoc County Chamber Main Street and the seven listed parade entries."
+    },
+    {
+      "id": "f2",
+      "statement": "St. Christopher took first place in the noncommercial division. Andi Washington and Sophia Golden shared the second-place listing, and Ryan Roberts placed third.",
+      "source_ids": [
+        "winners"
+      ],
+      "evidence": "Left column of the inspected Chamber graphic lists all three places, with Washington and Golden on one entry.",
+      "statistics": "First through third.",
+      "date_context": "Parade held Dec. 7. The Chamber posted the winners on Dec. 9, 2026.",
+      "locality": "Pontotoc, Mississippi.",
+      "identities": "Pontotoc County Chamber Main Street and the seven listed parade entries."
+    },
+    {
+      "id": "f3",
+      "statement": "Circle of Friends won the commercial division. Wade Inc. finished second and Bill\u2019s Septic Tank placed third.",
+      "source_ids": [
+        "winners"
+      ],
+      "evidence": "The graphic\u2019s right column records Circle of Friends, Wade Inc. and Bill\u2019s Septic Tank in that order.",
+      "statistics": "First through third.",
+      "date_context": "Parade held Dec. 7. The Chamber posted the winners on Dec. 9, 2026.",
+      "locality": "Pontotoc, Mississippi.",
+      "identities": "Pontotoc County Chamber Main Street and the seven listed parade entries."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Outdoor Creations won the overall award in Pontotoc\u2019s 2026 Christmas parade, according to results the Pontotoc County Chamber Main Street released Wednesday. The Chamber named winners in two divisions in addition to the overall award.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "St. Christopher took first place in the noncommercial division. Andi Washington and Sophia Golden shared the second-place listing, and Ryan Roberts placed third.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Circle of Friends won the commercial division. Wade Inc. finished second and Bill\u2019s Septic Tank placed third.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/outdoor-creations-pontotoc-christmas-parade-awards.png",
+    "sha256": "5675ed930365fefed8ce2bfea51eee012ed0eb8e9362411534bebc1ff320cf34",
+    "alt_text": "Christmas parade results show Outdoor Creations overall, St. Christopher first in noncommercial and Circle of Friends first in commercial.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-10T15:05:38.912296+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 10 Pontotoc News morning editorial shift. Publish the reviewed article following its authenticated dry run."
+  }
+}
