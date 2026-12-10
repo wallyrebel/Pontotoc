@@ -1,0 +1,169 @@
+{
+  "title": "Pontotoc County\u2019s last median rent estimate was $864. Census aims for January housing update",
+  "excerpt": "The five-year survey also put median gross rent at $803 in Pontotoc and $797 in Ecru. The six-dollar difference falls well inside both margins of error.",
+  "locality": "Pontotoc County, the city of Pontotoc and the town of Ecru, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:ecru:acs-five-year-housing-release-timing:2026-12-04"
+  ],
+  "sources": [
+    {
+      "id": "acs-notice",
+      "title": "Census statement on the next five-year estimates",
+      "url": "https://www.census.gov/newsroom/press-releases/2026/statement-on-2021-2025-acs-5-year.html",
+      "publisher": "U.S. Census Bureau",
+      "role": "event",
+      "verified_at": "2026-12-10T19:40:51.267540+00:00",
+      "verification_url": "https://www.census.gov/newsroom/press-releases/2026/statement-on-2021-2025-acs-5-year.html",
+      "published_at": null
+    },
+    {
+      "id": "acs-data",
+      "title": "Census Bureau source files, B25064 for rents and B25077 for home values",
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/",
+      "publisher": "U.S. Census Bureau",
+      "role": "background",
+      "verified_at": "2026-12-10T19:40:51.267540+00:00",
+      "verification_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/",
+      "published_at": null
+    },
+    {
+      "id": "acs-summary",
+      "title": "Guide to the estimates and margins of error",
+      "url": "https://www.census.gov/programs-surveys/acs/data/summary-file.2024.html",
+      "publisher": "U.S. Census Bureau",
+      "role": "background",
+      "verified_at": "2026-12-10T19:40:51.267540+00:00",
+      "verification_url": "https://www.census.gov/programs-surveys/acs/data/summary-file.2024.html",
+      "published_at": null
+    },
+    {
+      "id": "acs-method",
+      "title": "How the five-year estimates work",
+      "url": "https://www.census.gov/programs-surveys/acs/guidance/estimates.html",
+      "publisher": "U.S. Census Bureau",
+      "role": "background",
+      "verified_at": "2026-12-10T19:40:51.267540+00:00",
+      "verification_url": "https://www.census.gov/programs-surveys/acs/guidance/estimates.html",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The last Census Bureau estimate put median monthly gross rent in Pontotoc County at $864. In a Dec. 4 statement, the bureau said it was working toward a January 2027 release for its 2021\u201325 American Community Survey estimates. It gave no specific day.",
+      "source_ids": [
+        "acs-data",
+        "acs-notice",
+        "acs-summary"
+      ],
+      "evidence": "Verified the county row of B25064 and the date and wording of the bureau release statement.",
+      "statistics": "$864 per month; January 2027 target.",
+      "date_context": "2020\u201324 estimates. Dec. 4, 2026 release notice for the 2021\u201325 survey.",
+      "locality": "Pontotoc County, the city of Pontotoc and the town of Ecru, Mississippi.",
+      "identities": "U.S. Census Bureau, renter households and owner-occupied homes."
+    },
+    {
+      "id": "f2",
+      "statement": "The 2020\u201324 rent table gives separate estimates of $803 for the city of Pontotoc and $797 for Ecru. That six-dollar gap is too small to establish that renters in one community paid more. The bureau lists margins of error of $218 for the city and $173 for Ecru, compared with $55 for the whole county.",
+      "source_ids": [
+        "acs-data",
+        "acs-summary"
+      ],
+      "evidence": "Original B25064 estimates and margins matched to the county and two Census place identifiers.",
+      "statistics": "$803 \u00b1 $218; $797 \u00b1 $173; county \u00b1 $55.",
+      "date_context": "2020\u201324 estimates. Dec. 4, 2026 release notice for the 2021\u201325 survey.",
+      "locality": "Pontotoc County, the city of Pontotoc and the town of Ecru, Mississippi.",
+      "identities": "U.S. Census Bureau, renter households and owner-occupied homes."
+    },
+    {
+      "id": "f3",
+      "statement": "For owner-occupied homes, the countywide median value was $157,100, with a margin of error of $11,824. The estimates were $155,800 in the city of Pontotoc and $196,700 in Ecru. The margin for the city alone was $68,797, large enough that the two local estimates overlap.",
+      "source_ids": [
+        "acs-data",
+        "acs-summary"
+      ],
+      "evidence": "Verified the three B25077 rows and their margins. The Ecru margin is $34,885.",
+      "statistics": "$157,100; $155,800; $196,700.",
+      "date_context": "2020\u201324 estimates. Dec. 4, 2026 release notice for the 2021\u201325 survey.",
+      "locality": "Pontotoc County, the city of Pontotoc and the town of Ecru, Mississippi.",
+      "identities": "U.S. Census Bureau, renter households and owner-occupied homes."
+    },
+    {
+      "id": "f4",
+      "statement": "Each estimate combines 60 months of survey responses. The current figures describe the period from 2020 through 2024. The next tables will cover 2021 through 2025, so four years of responses will be common to both releases. A reader looking for today\u2019s asking rent or a price for an individual house would need a more recent, property-specific figure.",
+      "source_ids": [
+        "acs-method",
+        "acs-notice",
+        "acs-data"
+      ],
+      "evidence": "The bureau defines five-year estimates as 60 months of collection. Both table vintages and their four years of overlap were compared.",
+      "statistics": "60 months; four calendar years in common.",
+      "date_context": "2020\u201324 estimates. Dec. 4, 2026 release notice for the 2021\u201325 survey.",
+      "locality": "Pontotoc County, the city of Pontotoc and the town of Ecru, Mississippi.",
+      "identities": "U.S. Census Bureau, renter households and owner-occupied homes."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The last Census Bureau estimate put median monthly gross rent in Pontotoc County at $864. In a Dec. 4 statement, the bureau said it was working toward a January 2027 release for its 2021\u201325 American Community Survey estimates. It gave no specific day.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The 2020\u201324 rent table gives separate estimates of $803 for the city of Pontotoc and $797 for Ecru. That six-dollar gap is too small to establish that renters in one community paid more. The bureau lists margins of error of $218 for the city and $173 for Ecru, compared with $55 for the whole county.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For owner-occupied homes, the countywide median value was $157,100, with a margin of error of $11,824. The estimates were $155,800 in the city of Pontotoc and $196,700 in Ecru. The margin for the city alone was $68,797, large enough that the two local estimates overlap.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Each estimate combines 60 months of survey responses. The current figures describe the period from 2020 through 2024. The next tables will cover 2021 through 2025, so four years of responses will be common to both releases. A reader looking for today\u2019s asking rent or a price for an individual house would need a more recent, property-specific figure.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-ecru-median-rent-census-january-housing-update.png",
+    "sha256": "80a08004bc9554baeca5194f241606488fa79324cd42d4a978f30224934aa7a0",
+    "alt_text": "Median monthly gross rent in the 2020\u201324 survey was $864 in Pontotoc County, $803 in the city and $797 in Ecru.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-10T19:40:51.267540+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 10 county edition, after the identical reviewed package passes authenticated preflight."
+  }
+}
