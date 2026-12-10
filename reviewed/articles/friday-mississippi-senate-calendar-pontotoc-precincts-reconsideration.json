@@ -1,0 +1,169 @@
+{
+  "title": "Friday\u2019s Senate calendar puts the map dividing Pontotoc County between two districts back before senators",
+  "excerpt": "The Senate adopted its map Thursday. A motion to reconsider it and a separate proposal for House seats both appear on the December 11 calendar.",
+  "locality": "Pontotoc County precincts and the Mississippi Capitol.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:legislature:senate:2026-12-11:friday-calendar-jr201-reconsider-and-jr1-rules"
+  ],
+  "sources": [
+    {
+      "id": "calendar",
+      "title": "December 11 Senate calendar, items 1 and 2",
+      "url": "https://billstatus.ls.state.ms.us/20263E/pdf/misc/s_cal.htm",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2026-12-10T22:02:44.797839+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/20263E/pdf/misc/s_cal.htm",
+      "published_at": null
+    },
+    {
+      "id": "measure",
+      "title": "Joint Resolution 201 action and amendment history",
+      "url": "https://billstatus.ls.state.ms.us/20263E/pdf/history/JR/JR0201.xml",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-10T22:02:44.797839+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/20263E/pdf/history/JR/JR0201.xml",
+      "published_at": null
+    },
+    {
+      "id": "state-map",
+      "title": "Senate district precinct lists, especially districts 3 and 8",
+      "url": "https://billstatus.ls.state.ms.us/documents/20263E/html/JR/JR0201IN.htm",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-10T22:02:44.797839+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/documents/20263E/html/JR/JR0201IN.htm",
+      "published_at": null
+    },
+    {
+      "id": "floor",
+      "title": "December 10 floor and committee actions",
+      "url": "https://billstatus.ls.state.ms.us/20263E/pdf/daily_action/12102026.xml",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-10T22:02:44.797839+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/20263E/pdf/daily_action/12102026.xml",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "A motion to reconsider the state Senate map is on Friday\u2019s calendar at the Mississippi Capitol. Senators adopted the map Thursday, then entered the motion. For Pontotoc County voters, the proposal draws a distinction within the city\u2019s numbered precincts. Pontotoc 4 would be in Senate District 8, while Pontotoc 1, 2, 3 and 5 would be in District 3.",
+      "source_ids": [
+        "calendar",
+        "measure",
+        "state-map"
+      ],
+      "evidence": "Friday calendar item 2 is the reconsideration motion for JR 201. Action history lists adoption followed by reconsideration. Compared numbered precincts in districts 3 and 8.",
+      "statistics": "Calendar item 2; district and precinct numbers.",
+      "date_context": "The December 11, 2026, calendar follows December 10 floor actions.",
+      "locality": "Pontotoc County precincts and the Mississippi Capitol.",
+      "identities": "Mississippi Senate, Mississippi House of Representatives and Pontotoc County precincts."
+    },
+    {
+      "id": "f2",
+      "statement": "Ecru, Hoyle and Sherman also appear in Senate District 3. The District 8 list includes Algoma, Beckham, Judah, Randolph, Robbs, Springville, Thaxton, Toccopola, Troy, Woodland and Zion along with Pontotoc 4.",
+      "source_ids": [
+        "state-map"
+      ],
+      "evidence": "Checked the spelling and placement of the named precincts against the county entries in the legislation.",
+      "statistics": "Districts 3 and 8.",
+      "date_context": "The December 11, 2026, calendar follows December 10 floor actions.",
+      "locality": "Pontotoc County precincts and the Mississippi Capitol.",
+      "identities": "Mississippi Senate, Mississippi House of Representatives and Pontotoc County precincts."
+    },
+    {
+      "id": "f3",
+      "statement": "Thursday\u2019s Senate record marks all five proposed amendments to Joint Resolution 201 as lost. Friday\u2019s calendar lists reconsideration as item two. Appearance on the calendar sets out the business before senators and leaves the outcome of the motion open.",
+      "source_ids": [
+        "measure",
+        "calendar"
+      ],
+      "evidence": "History lists amendments 1\u20135 as Lost; calendar number 2, December 11, item 2 under Motion to Reconsider.",
+      "statistics": "Five amendments; item two.",
+      "date_context": "The December 11, 2026, calendar follows December 10 floor actions.",
+      "locality": "Pontotoc County precincts and the Mississippi Capitol.",
+      "identities": "Mississippi Senate, Mississippi House of Representatives and Pontotoc County precincts."
+    },
+    {
+      "id": "f4",
+      "statement": "The first item on Friday\u2019s calendar concerns a different set of seats. It is Joint Resolution 1, the House redistricting plan. The Senate referred that measure to its Rules Committee on Thursday, and the committee recommended adoption.",
+      "source_ids": [
+        "calendar",
+        "floor"
+      ],
+      "evidence": "Friday item one is House reapportionment under Rules. Thursday report shows Senate referral to Rules and favorable committee report.",
+      "statistics": "Item one, Joint Resolution 1.",
+      "date_context": "The December 11, 2026, calendar follows December 10 floor actions.",
+      "locality": "Pontotoc County precincts and the Mississippi Capitol.",
+      "identities": "Mississippi Senate, Mississippi House of Representatives and Pontotoc County precincts."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "A motion to reconsider the state Senate map is on Friday\u2019s calendar at the Mississippi Capitol. Senators adopted the map Thursday, then entered the motion. For Pontotoc County voters, the proposal draws a distinction within the city\u2019s numbered precincts. Pontotoc 4 would be in Senate District 8, while Pontotoc 1, 2, 3 and 5 would be in District 3.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Ecru, Hoyle and Sherman also appear in Senate District 3. The District 8 list includes Algoma, Beckham, Judah, Randolph, Robbs, Springville, Thaxton, Toccopola, Troy, Woodland and Zion along with Pontotoc 4.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Thursday\u2019s Senate record marks all five proposed amendments to Joint Resolution 201 as lost. Friday\u2019s calendar lists reconsideration as item two. Appearance on the calendar sets out the business before senators and leaves the outcome of the motion open.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The first item on Friday\u2019s calendar concerns a different set of seats. It is Joint Resolution 1, the House redistricting plan. The Senate referred that measure to its Rules Committee on Thursday, and the committee recommended adoption.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/friday-mississippi-senate-calendar-pontotoc-precincts-reconsideration.png",
+    "sha256": "2633a665700dab868902217e4d7f802ccddc190b96160c54eab0551e5a9ba22b",
+    "alt_text": "Friday\u2019s Senate calendar lists the House district map first and a motion to reconsider the Senate map second.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-10T22:02:44.797839+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 10 Pontotoc News afternoon edition. Publish after the authenticated dry run verifies the reviewed package."
+  }
+}
