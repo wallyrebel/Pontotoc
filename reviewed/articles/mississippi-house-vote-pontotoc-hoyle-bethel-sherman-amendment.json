@@ -1,0 +1,180 @@
+{
+  "title": "Mississippi House votes to split Hoyle after rejecting a map that kept the precinct together",
+  "excerpt": "The two maps also differed on Bethel and Sherman. Both precincts are in District 18 in the version the House adopted Wednesday.",
+  "locality": "Pontotoc County, Mississippi, and the Mississippi House in Jackson.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:legislature:2026-12-09:house-floor-adoption-jr1-and-defeat-johnson-scott-amendment"
+  ],
+  "sources": [
+    {
+      "id": "daily-house-action",
+      "title": "December 9 House floor actions and Senate committee report",
+      "url": "https://billstatus.ls.state.ms.us/20263E/pdf/daily_action/12092026.xml",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2026-12-10T01:41:15.843077+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/20263E/pdf/daily_action/12092026.xml",
+      "published_at": null
+    },
+    {
+      "id": "house-amendment",
+      "title": "Johnson\u2013Scott floor amendment, marked lost",
+      "url": "https://billstatus.ls.state.ms.us/documents/20263E/html/ham/JR0001_H_Amend_01.htm",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2026-12-10T01:41:15.843077+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/documents/20263E/html/ham/JR0001_H_Amend_01.htm",
+      "published_at": null
+    },
+    {
+      "id": "jr1-text",
+      "title": "House district descriptions and split-precinct instructions",
+      "url": "https://billstatus.ls.state.ms.us/documents/20263E/html/JR/JR0001IN.htm",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-10T01:41:15.843077+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/documents/20263E/html/JR/JR0001IN.htm",
+      "published_at": null
+    },
+    {
+      "id": "leg-0-history",
+      "title": "Action history for Joint Resolution 1",
+      "url": "https://billstatus.ls.state.ms.us/20263E/pdf/history/JR/JR0001.xml",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-10T01:41:15.843077+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/20263E/pdf/history/JR/JR0001.xml",
+      "published_at": null
+    },
+    {
+      "id": "leg-1-history",
+      "title": "Action history for the separate Senate map",
+      "url": "https://billstatus.ls.state.ms.us/20263E/pdf/history/JR/JR0201.xml",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-10T01:41:15.843077+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/20263E/pdf/history/JR/JR0201.xml",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The Mississippi House voted Wednesday to divide Pontotoc County\u2019s Hoyle precinct between House districts 15 and 22. Before adopting Joint Resolution 1, representatives rejected an alternative that would have kept all of Hoyle in District 15. The Legislature\u2019s Dec. 9 action report records the failed amendment and then the vote to adopt the House plan.",
+      "source_ids": [
+        "daily-house-action",
+        "house-amendment",
+        "jr1-text",
+        "leg-0-history"
+      ],
+      "evidence": "Matched the floor sequence to the resolution history. The text the House adopted lists Hoyle with split markers in districts 15 and 22. Amendment No. 1 lists Hoyle once, without the split marker, in district 15.",
+      "statistics": "December 9; districts 15 and 22.",
+      "date_context": "Wednesday evening, Dec. 9, 2026, during the third extraordinary session.",
+      "locality": "Pontotoc County, Mississippi, and the Mississippi House in Jackson.",
+      "identities": "Hoyle, Bethel, Sherman and Turnpike precincts; Mississippi House of Representatives and Senate."
+    },
+    {
+      "id": "f2",
+      "statement": "Bethel and Sherman also changed districts between the two versions. The alternative from Reps. Johnson and Scott placed both precincts in District 15. In the map the House adopted, both are in District 18. The amendment grouped Turnpike with Hurricane and Thaxton in District 13, while the adopted version places it in District 15.",
+      "source_ids": [
+        "house-amendment",
+        "jr1-text",
+        "daily-house-action"
+      ],
+      "evidence": "Read the Pontotoc County entries under districts 13, 15, 18 and 22 in each text. The amendment lists Turnpike in district 13, the adopted text in district 15.",
+      "statistics": "House districts 13, 15 and 18.",
+      "date_context": "Wednesday evening, Dec. 9, 2026, during the third extraordinary session.",
+      "locality": "Pontotoc County, Mississippi, and the Mississippi House in Jackson.",
+      "identities": "Hoyle, Bethel, Sherman and Turnpike precincts; Mississippi House of Representatives and Senate."
+    },
+    {
+      "id": "f3",
+      "statement": "For a Hoyle resident, the precinct name alone does not show which side of the line a home falls on. The resolution calls for a separate list identifying the census blocks in each part of a split precinct and directs the joint reapportionment committee to help counties identify the boundaries. All five numbered Pontotoc precincts are grouped together in House District 15.",
+      "source_ids": [
+        "jr1-text"
+      ],
+      "evidence": "Verified the asterisk convention, the split precinct block list, assistance to counties and Pontotoc 1\u20135 under district 15. No voter or street assignment inferred.",
+      "statistics": "Pontotoc 1 through 5.",
+      "date_context": "Wednesday evening, Dec. 9, 2026, during the third extraordinary session.",
+      "locality": "Pontotoc County, Mississippi, and the Mississippi House in Jackson.",
+      "identities": "Hoyle, Bethel, Sherman and Turnpike precincts; Mississippi House of Representatives and Senate."
+    },
+    {
+      "id": "f4",
+      "statement": "The state Senate has its own district map under Joint Resolution 201. As of Wednesday evening, the Senate action history showed a Rules Committee recommendation to adopt it. The daily report listed no Senate floor vote on that resolution.",
+      "source_ids": [
+        "leg-1-history",
+        "daily-house-action"
+      ],
+      "evidence": "Read the separate Senate referral and committee recommendation and the dated daily action report. No Senate floor disposition was recorded at review time.",
+      "statistics": "Joint Resolution 201.",
+      "date_context": "Wednesday evening, Dec. 9, 2026, during the third extraordinary session.",
+      "locality": "Pontotoc County, Mississippi, and the Mississippi House in Jackson.",
+      "identities": "Hoyle, Bethel, Sherman and Turnpike precincts; Mississippi House of Representatives and Senate."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The Mississippi House voted Wednesday to divide Pontotoc County\u2019s Hoyle precinct between House districts 15 and 22. Before adopting Joint Resolution 1, representatives rejected an alternative that would have kept all of Hoyle in District 15. The Legislature\u2019s Dec. 9 action report records the failed amendment and then the vote to adopt the House plan.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Bethel and Sherman also changed districts between the two versions. The alternative from Reps. Johnson and Scott placed both precincts in District 15. In the map the House adopted, both are in District 18. The amendment grouped Turnpike with Hurricane and Thaxton in District 13, while the adopted version places it in District 15.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For a Hoyle resident, the precinct name alone does not show which side of the line a home falls on. The resolution calls for a separate list identifying the census blocks in each part of a split precinct and directs the joint reapportionment committee to help counties identify the boundaries. All five numbered Pontotoc precincts are grouped together in House District 15.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The state Senate has its own district map under Joint Resolution 201. As of Wednesday evening, the Senate action history showed a Rules Committee recommendation to adopt it. The daily report listed no Senate floor vote on that resolution.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-house-vote-pontotoc-hoyle-bethel-sherman-amendment.png",
+    "sha256": "ffe0c4814f41744bff811b16c33ccf6a290c7c2566c494afd593501646a79e39",
+    "alt_text": "The adopted House plan splits Hoyle between districts 15 and 22. The rejected amendment kept Hoyle in District 15.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-10T01:41:15.843077+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 9 supplemental evening edition; publish the identical package after authenticated dry run."
+  }
+}
