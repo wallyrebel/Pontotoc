@@ -1,0 +1,190 @@
+{
+  "title": "Pontotoc boys take nine straight wins to Muscle Shoals. The girls bring six.",
+  "excerpt": "The varsity girls play at 6 p.m. Friday in Alabama, followed by the boys at 7:30. Both Pontotoc teams extended their streaks against Oxford on Tuesday.",
+  "locality": "Pontotoc, Mississippi, and Muscle Shoals, Alabama.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:basketball:2026-12-11:varsity-boys-at-muscle-shoals-preview",
+    "ms:pontotoc:basketball:2026-12-11:varsity-girls-at-muscle-shoals-preview"
+  ],
+  "sources": [
+    {
+      "id": "fixture-g",
+      "title": "Girls game time and venue at Muscle Shoals",
+      "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/muscle-shoals-al-vs-pontotoc-ms/12-11-2026/?c=5a763cd0-26f4-46f3-9944-02da012958f9",
+      "publisher": "Varsity team game listing on MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-10T15:09:29.162438+00:00",
+      "verification_url": "https://www.maxpreps.com/inter-state/basketball/girls/game/muscle-shoals-al-vs-pontotoc-ms/12-11-2026/?c=5a763cd0-26f4-46f3-9944-02da012958f9",
+      "published_at": null
+    },
+    {
+      "id": "fixture-b",
+      "title": "Boys game time and venue at Muscle Shoals",
+      "url": "https://www.maxpreps.com/inter-state/basketball/game/muscle-shoals-al-vs-pontotoc-ms/12-11-2026/?c=cadfda8a-d1ae-4e00-9b2f-77ed55f92334",
+      "publisher": "Varsity team game listing on MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-10T15:09:29.162438+00:00",
+      "verification_url": "https://www.maxpreps.com/inter-state/basketball/game/muscle-shoals-al-vs-pontotoc-ms/12-11-2026/?c=cadfda8a-d1ae-4e00-9b2f-77ed55f92334",
+      "published_at": null
+    },
+    {
+      "id": "pt-b",
+      "title": "Pontotoc boys varsity results",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/schedule/",
+      "publisher": "Pontotoc team schedule on MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-10T15:09:29.162438+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "pt-g",
+      "title": "Pontotoc girls varsity results",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/girls/schedule/",
+      "publisher": "Pontotoc team schedule on MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-10T15:09:29.162438+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "muscle-b",
+      "title": "Muscle Shoals boys varsity results",
+      "url": "https://www.maxpreps.com/al/muscle-shoals/muscle-shoals-trojans/basketball/schedule/",
+      "publisher": "Muscle Shoals team schedule on MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-10T15:09:29.162438+00:00",
+      "verification_url": "https://www.maxpreps.com/al/muscle-shoals/muscle-shoals-trojans/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "muscle-g",
+      "title": "Muscle Shoals girls varsity results",
+      "url": "https://www.maxpreps.com/al/muscle-shoals/muscle-shoals-trojans/basketball/girls/schedule/",
+      "publisher": "Muscle Shoals team schedule on MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-10T15:09:29.162438+00:00",
+      "verification_url": "https://www.maxpreps.com/al/muscle-shoals/muscle-shoals-trojans/basketball/girls/schedule/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc will take two winning streaks across the Alabama line Friday, Dec. 11. The girls have won six straight heading into their 6 p.m. game at Muscle Shoals. The boys have won nine in a row and play at 7:30 p.m. Both schools list the varsity doubleheader at Muscle Shoals.",
+      "source_ids": [
+        "fixture-g",
+        "fixture-b",
+        "pt-b",
+        "pt-g"
+      ],
+      "evidence": "Both teams\u2019 schedules agree on Friday evening\u2019s two starts and site. Boys posted nine wins since Nov. 10; girls posted six since Nov. 14.",
+      "statistics": "Six and nine consecutive wins; 6 and 7:30 p.m. Central.",
+      "date_context": "Records through Wednesday, Dec. 9. The non-region games are scheduled for Friday, Dec. 11, 2026, Central time.",
+      "locality": "Pontotoc, Mississippi, and Muscle Shoals, Alabama.",
+      "identities": "Pontotoc Warriors, Muscle Shoals Trojans and their varsity opponents."
+    },
+    {
+      "id": "f2",
+      "statement": "The Warriors boys are 10\u20131. Their last two wins were among their closest of the season. They beat Ridgeland 73\u201366 on Saturday, then held off Oxford 58\u201354 at home Tuesday. The four-point margin against Oxford was their smallest of the streak. They won by five at Tupelo on Nov. 19.",
+      "source_ids": [
+        "pt-b"
+      ],
+      "evidence": "Pontotoc\u2019s nine-game run includes 59\u201354 at Tupelo, 57\u201349 against Grissom, 73\u201366 over Ridgeland, 58\u201354 over Oxford; all other wins in the run had double-digit margins.",
+      "statistics": "10\u20131; wins by 7, 4 and 5 points.",
+      "date_context": "Records through Wednesday, Dec. 9. The non-region games are scheduled for Friday, Dec. 11, 2026, Central time.",
+      "locality": "Pontotoc, Mississippi, and Muscle Shoals, Alabama.",
+      "identities": "Pontotoc Warriors, Muscle Shoals Trojans and their varsity opponents."
+    },
+    {
+      "id": "f3",
+      "statement": "Muscle Shoals is 3\u20134 on the boys side. The Trojans\u2019 three recorded December losses came against Hartselle, Madison Central and Bob Jones. Bob Jones won 73\u201353 on Tuesday. The Trojans beat Loretto 60\u201356 on Nov. 27.",
+      "source_ids": [
+        "muscle-b"
+      ],
+      "evidence": "Host schedule shows December finals of 69\u201341, 81\u201346 and 73\u201353, plus a four-point November win over Loretto.",
+      "statistics": "3\u20134; 73\u201353 and 60\u201356.",
+      "date_context": "Records through Wednesday, Dec. 9. The non-region games are scheduled for Friday, Dec. 11, 2026, Central time.",
+      "locality": "Pontotoc, Mississippi, and Muscle Shoals, Alabama.",
+      "identities": "Pontotoc Warriors, Muscle Shoals Trojans and their varsity opponents."
+    },
+    {
+      "id": "f4",
+      "statement": "The Pontotoc girls are 8\u20131 after beating Oxford 64\u201349. Muscle Shoals comes in at 6\u20133 and has played two very different games in the past week. The Trojans held Vinemont to eight points in a 44\u20138 home win Friday, then lost 75\u201331 at Bob Jones on Tuesday.",
+      "source_ids": [
+        "pt-g",
+        "muscle-g"
+      ],
+      "evidence": "The two girls schedules list the records and all three finals with their dates, sites and opponents.",
+      "statistics": "8\u20131 and 6\u20133; 64\u201349, 44\u20138 and 75\u201331.",
+      "date_context": "Records through Wednesday, Dec. 9. The non-region games are scheduled for Friday, Dec. 11, 2026, Central time.",
+      "locality": "Pontotoc, Mississippi, and Muscle Shoals, Alabama.",
+      "identities": "Pontotoc Warriors, Muscle Shoals Trojans and their varsity opponents."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc will take two winning streaks across the Alabama line Friday, Dec. 11. The girls have won six straight heading into their 6 p.m. game at Muscle Shoals. The boys have won nine in a row and play at 7:30 p.m. Both schools list the varsity doubleheader at Muscle Shoals.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Warriors boys are 10\u20131. Their last two wins were among their closest of the season. They beat Ridgeland 73\u201366 on Saturday, then held off Oxford 58\u201354 at home Tuesday. The four-point margin against Oxford was their smallest of the streak. They won by five at Tupelo on Nov. 19.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Muscle Shoals is 3\u20134 on the boys side. The Trojans\u2019 three recorded December losses came against Hartselle, Madison Central and Bob Jones. Bob Jones won 73\u201353 on Tuesday. The Trojans beat Loretto 60\u201356 on Nov. 27.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The Pontotoc girls are 8\u20131 after beating Oxford 64\u201349. Muscle Shoals comes in at 6\u20133 and has played two very different games in the past week. The Trojans held Vinemont to eight points in a 44\u20138 home win Friday, then lost 75\u201331 at Bob Jones on Tuesday.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-muscle-shoals-friday-basketball-road-streaks.png",
+    "sha256": "ec569a96c39f1410b81ff5729fa11a04a10f9b4ae2efe5f9a8bfa758735e6a24",
+    "alt_text": "Pontotoc\u2019s 8\u20131 girls play at 6 p.m. and the 10\u20131 boys at 7:30 p.m. Friday in Muscle Shoals, Alabama.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-10T15:09:29.162438+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 10 Pontotoc News morning editorial shift. Publish the reviewed article following its authenticated dry run."
+  }
+}
