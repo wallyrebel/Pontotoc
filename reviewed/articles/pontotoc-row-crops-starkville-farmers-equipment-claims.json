@@ -1,0 +1,168 @@
+{
+  "title": "Two farmers show Mississippi growers how they used AI on a sprayer repair and a grain claim",
+  "excerpt": "At MSU\u2019s row crop meeting, a Mississippi grower traced a sprayer problem and a Texas grower compared two ways to file for rain losses. The course drew 785 people.",
+  "locality": "Starkville and Pontotoc County, Mississippi, with a Texas farm case presented in Starkville.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:msu-extension:2026-12-09:row-crop-short-course-grower-case-reports"
+  ],
+  "sources": [
+    {
+      "id": "crop",
+      "title": "MSU Extension\u2019s December 10 report from the course",
+      "url": "https://extension.msstate.edu/news/feature-story/2026/msu-short-course-overviews-row-crops",
+      "publisher": "Mississippi State University Extension Service",
+      "role": "event",
+      "verified_at": "2026-12-10T22:04:30.506964+00:00",
+      "verification_url": "https://extension.msstate.edu/news/feature-story/2026/msu-short-course-overviews-row-crops",
+      "published_at": null
+    },
+    {
+      "id": "county-crops",
+      "title": "Pontotoc County crop acreage, 2022 Census of Agriculture, page 2",
+      "url": "https://data.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/County_Profiles/Mississippi/cp28115.pdf",
+      "publisher": "USDA National Agricultural Statistics Service",
+      "role": "background",
+      "verified_at": "2026-12-10T22:04:30.506964+00:00",
+      "verification_url": "https://data.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/County_Profiles/Mississippi/cp28115.pdf",
+      "published_at": null
+    },
+    {
+      "id": "county-office",
+      "title": "Pontotoc County Extension office and agriculture staff",
+      "url": "https://extension.msstate.edu/msu-extension-pontotoc-county",
+      "publisher": "Mississippi State University Extension Service",
+      "role": "background",
+      "verified_at": "2026-12-10T22:04:30.506964+00:00",
+      "verification_url": "https://extension.msstate.edu/msu-extension-pontotoc-county",
+      "published_at": null
+    },
+    {
+      "id": "row-course",
+      "title": "Official 2026 Row Crop Short Course program",
+      "url": "https://extension.msstate.edu/events/2026/2026-row-crop-short-course",
+      "publisher": "Mississippi State University Extension Service",
+      "role": "background",
+      "verified_at": "2026-12-10T22:04:30.506964+00:00",
+      "verification_url": "https://extension.msstate.edu/events/2026/2026-row-crop-short-course",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "A sprayer boom on Jeremy Jack\u2019s Mississippi farm was folding too fast. At Mississippi State\u2019s Row Crop Short Course in Starkville, the Belzoni grower described using an artificial intelligence tool to read the equipment specifications and examine a photo of the hydraulics. Jack told the audience the adjustment he made afterward solved the problem.",
+      "source_ids": [
+        "crop"
+      ],
+      "evidence": "MSU reported what Jack told attendees about his sprayer, specifications, photograph and repair. The result is attributed to the grower.",
+      "statistics": "None asserted.",
+      "date_context": "Course held December 7\u20139, 2026. MSU reported the results on December 10. Local acreages are from the 2022 Census of Agriculture.",
+      "locality": "Starkville and Pontotoc County, Mississippi, with a Texas farm case presented in Starkville.",
+      "identities": "Mississippi State University Extension Service, Jeremy Jack, Andrew Miller, Whitney Crow and USDA."
+    },
+    {
+      "id": "f2",
+      "statement": "Andrew Miller of Odem, Texas, brought a different problem. Rain had damaged grain, and he needed to compare filing one claim across his operation with filing by the load. Miller said the elevator settlement sheets covered 450,000 bushels. He put the difference between the two calculations at $60,000. The figure described the choices he was weighing before filing.",
+      "source_ids": [
+        "crop"
+      ],
+      "evidence": "MSU account identifies Sodville Farm Services, Odem, the volume, alternatives and calculated difference; it gives no realized payout.",
+      "statistics": "450,000 bushels; $60,000.",
+      "date_context": "Course held December 7\u20139, 2026. MSU reported the results on December 10. Local acreages are from the 2022 Census of Agriculture.",
+      "locality": "Starkville and Pontotoc County, Mississippi, with a Texas farm case presented in Starkville.",
+      "identities": "Mississippi State University Extension Service, Jeremy Jack, Andrew Miller, Whitney Crow and USDA."
+    },
+    {
+      "id": "f3",
+      "statement": "The examples came from a three-day course that drew 785 people Dec. 7\u20139. Whitney Crow, the MSU Extension entomologist who organized the event, said questions from farmers and consultants help set the program. Growers\u2019 questions about AI had become frequent enough to earn it a place this year.",
+      "source_ids": [
+        "crop",
+        "row-course"
+      ],
+      "evidence": "Organizer gives 785 attendees at Dec. 7\u20139 program; MSU describes how summer and grower questions inform subjects.",
+      "statistics": "785; three days.",
+      "date_context": "Course held December 7\u20139, 2026. MSU reported the results on December 10. Local acreages are from the 2022 Census of Agriculture.",
+      "locality": "Starkville and Pontotoc County, Mississippi, with a Texas farm case presented in Starkville.",
+      "identities": "Mississippi State University Extension Service, Jeremy Jack, Andrew Miller, Whitney Crow and USDA."
+    },
+    {
+      "id": "f4",
+      "statement": "In Pontotoc County, the 2022 Census of Agriculture counted 42,516 acres of soybeans for beans and 2,689 acres of corn for grain. Local growers with crop questions can reach MSU Extension\u2019s county office at 662-489-3910 and ask for the agriculture and natural resources agent.",
+      "source_ids": [
+        "county-crops",
+        "county-office"
+      ],
+      "evidence": "County profile lists soybean and corn acres on page 2. MSU lists the office phone and agriculture and natural resources specialization.",
+      "statistics": "42,516 acres; 2,689 acres; 662-489-3910.",
+      "date_context": "Course held December 7\u20139, 2026. MSU reported the results on December 10. Local acreages are from the 2022 Census of Agriculture.",
+      "locality": "Starkville and Pontotoc County, Mississippi, with a Texas farm case presented in Starkville.",
+      "identities": "Mississippi State University Extension Service, Jeremy Jack, Andrew Miller, Whitney Crow and USDA."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "A sprayer boom on Jeremy Jack\u2019s Mississippi farm was folding too fast. At Mississippi State\u2019s Row Crop Short Course in Starkville, the Belzoni grower described using an artificial intelligence tool to read the equipment specifications and examine a photo of the hydraulics. Jack told the audience the adjustment he made afterward solved the problem.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Andrew Miller of Odem, Texas, brought a different problem. Rain had damaged grain, and he needed to compare filing one claim across his operation with filing by the load. Miller said the elevator settlement sheets covered 450,000 bushels. He put the difference between the two calculations at $60,000. The figure described the choices he was weighing before filing.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The examples came from a three-day course that drew 785 people Dec. 7\u20139. Whitney Crow, the MSU Extension entomologist who organized the event, said questions from farmers and consultants help set the program. Growers\u2019 questions about AI had become frequent enough to earn it a place this year.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "In Pontotoc County, the 2022 Census of Agriculture counted 42,516 acres of soybeans for beans and 2,689 acres of corn for grain. Local growers with crop questions can reach MSU Extension\u2019s county office at 662-489-3910 and ask for the agriculture and natural resources agent.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-row-crops-starkville-farmers-equipment-claims.png",
+    "sha256": "df335f299a29efbe3d3178f17f4bb4b598779ead0d6018300f2dfa5c5ba1d271",
+    "alt_text": "MSU counted 785 at the short course. A grower compared records for 450,000 bushels. The county Extension phone is 662-489-3910.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-10T22:04:30.506964+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 10 Pontotoc News afternoon edition. Publish after the authenticated dry run verifies the reviewed package."
+  }
+}
