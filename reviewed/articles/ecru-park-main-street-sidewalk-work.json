@@ -1,0 +1,127 @@
+{
+  "title": "Ecru lays out a new sidewalk between the park and Main Street",
+  "excerpt": "The town shared photos of the route Wednesday. Wooden forms mark a stretch of bare ground alongside the street.",
+  "locality": "Town of Ecru in Pontotoc County, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ecru:town:2026-12-09:park-main-street-sidewalk-construction"
+  ],
+  "sources": [
+    {
+      "id": "sidewalk",
+      "title": "Town announcement and four photographs of the sidewalk work",
+      "url": "https://www.facebook.com/1204361708550928/posts/1490820759905020",
+      "publisher": "Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-12-10T15:08:27.144880+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-12-09T20:32:50+00:00"
+    },
+    {
+      "id": "mml",
+      "title": "Town of Ecru municipal office directory",
+      "url": "https://www.mmlonline.com/members/municipalities/Ecru/",
+      "publisher": "Mississippi Municipal League",
+      "role": "background",
+      "verified_at": "2026-12-10T15:08:27.144880+00:00",
+      "verification_url": "https://www.mmlonline.com/members/municipalities/Ecru/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Ecru is building a sidewalk to connect the park to Main Street. The town announced the project Wednesday and shared four photos showing the path taking shape.",
+      "source_ids": [
+        "sidewalk"
+      ],
+      "evidence": "Town caption identifies the park and Main Street as the two ends. Four distinct project photographs were inspected.",
+      "statistics": "Four photos.",
+      "date_context": "The town published the construction update Wednesday, Dec. 9, 2026.",
+      "locality": "Town of Ecru in Pontotoc County, Mississippi.",
+      "identities": "Town of Ecru and Mississippi Municipal League."
+    },
+    {
+      "id": "f2",
+      "statement": "The photographs show parallel wooden forms along a strip of bare ground beside the street. A pile of soil sits near one end. The town has yet to announce when the sidewalk will open to pedestrians.",
+      "source_ids": [
+        "sidewalk"
+      ],
+      "evidence": "The images show the forms, exposed ground and soil. The announcement says coming soon and gives no opening date.",
+      "statistics": "No date announced.",
+      "date_context": "The town published the construction update Wednesday, Dec. 9, 2026.",
+      "locality": "Town of Ecru in Pontotoc County, Mississippi.",
+      "identities": "Town of Ecru and Mississippi Municipal League."
+    },
+    {
+      "id": "f3",
+      "statement": "Residents with questions about the work can reach Ecru\u2019s municipal office at 662-489-3881. The Mississippi Municipal League lists the office at 176 Main Street, open from 8 a.m. to 5 p.m. on weekdays.",
+      "source_ids": [
+        "mml"
+      ],
+      "evidence": "The municipal directory gives the physical address, weekday business hours and town phone number.",
+      "statistics": "176 Main Street; 8 a.m. to 5 p.m.; 662-489-3881.",
+      "date_context": "The town published the construction update Wednesday, Dec. 9, 2026.",
+      "locality": "Town of Ecru in Pontotoc County, Mississippi.",
+      "identities": "Town of Ecru and Mississippi Municipal League."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Ecru is building a sidewalk to connect the park to Main Street. The town announced the project Wednesday and shared four photos showing the path taking shape.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The photographs show parallel wooden forms along a strip of bare ground beside the street. A pile of soil sits near one end. The town has yet to announce when the sidewalk will open to pedestrians.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Residents with questions about the work can reach Ecru\u2019s municipal office at 662-489-3881. The Mississippi Municipal League lists the office at 176 Main Street, open from 8 a.m. to 5 p.m. on weekdays.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ecru-park-main-street-sidewalk-work.png",
+    "sha256": "2c43ffa8eeb1591a78e581ba1f480934c8fb4a2ed2e452cc4685b86f585ac8a1",
+    "alt_text": "Ecru\u2019s new park-to-Main Street sidewalk and the town office phone number for project questions.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-10T15:08:27.144880+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 10 Pontotoc News morning editorial shift. Publish the reviewed article following its authenticated dry run."
+  }
+}
