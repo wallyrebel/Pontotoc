@@ -1,0 +1,127 @@
+{
+  "title": "Pontotoc Electric warns of callers offering a $400 rebate for a bank account number",
+  "excerpt": "The co-op says the offer is a scam. Members can check a call by contacting the Pontotoc office directly at 662-489-3211.",
+  "locality": "Pontotoc Electric Power Association service area in Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:pepa:2026-12-10:four-hundred-dollar-rebate-impersonation"
+  ],
+  "sources": [
+    {
+      "id": "alert",
+      "title": "December 10 alert about a caller offering a rebate",
+      "url": "https://www.facebook.com/1527354935929168/posts/1866025782062080",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "event",
+      "verified_at": "2026-12-10T21:58:50.205309+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7nECOb1qN.rss",
+      "published_at": "2026-12-10T17:29:59+00:00"
+    },
+    {
+      "id": "pepa-contacts",
+      "title": "Co-op office addresses and telephone numbers",
+      "url": "https://pepa.com/contact/",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "background",
+      "verified_at": "2026-12-10T21:58:50.205309+00:00",
+      "verification_url": "https://pepa.com/contact/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "A caller claiming to represent Pontotoc Electric Power Association is offering a $400 rebate and asking for a bank account number to make the deposit. The co-op warned members Thursday that the offer is a scam.",
+      "source_ids": [
+        "alert"
+      ],
+      "evidence": "The co-op says it was notified of a caller claiming to be from PEPA and asking for account details for a $400 deposit. Its graphic identifies the warning as a PEPA scam alert.",
+      "statistics": "$400.",
+      "date_context": "Thursday, December 10, 2026.",
+      "locality": "Pontotoc Electric Power Association service area in Mississippi.",
+      "identities": "Pontotoc Electric Power Association."
+    },
+    {
+      "id": "f2",
+      "statement": "Members who receive the offer can hang up and check it with the co-op directly before sharing any banking information. The Pontotoc office lists 662-489-3211 as its main number. Members who prefer to ask in person can visit the office at 12 South Main Street.",
+      "source_ids": [
+        "alert",
+        "pepa-contacts"
+      ],
+      "evidence": "Co-op recommends calling to verify. Official office directory supplies the Pontotoc street address and main office number.",
+      "statistics": "662-489-3211; 12 South Main Street.",
+      "date_context": "Thursday, December 10, 2026.",
+      "locality": "Pontotoc Electric Power Association service area in Mississippi.",
+      "identities": "Pontotoc Electric Power Association."
+    },
+    {
+      "id": "f3",
+      "statement": "Members served by the Bruce office can reach it at 662-983-2727. For Pontotoc calls after hours, on weekends or on holidays, the co-op lists a separate number, 662-489-6711.",
+      "source_ids": [
+        "pepa-contacts"
+      ],
+      "evidence": "The directory distinguishes the Bruce office number from the separate after-hours Pontotoc line.",
+      "statistics": "662-983-2727 and 662-489-6711.",
+      "date_context": "Thursday, December 10, 2026.",
+      "locality": "Pontotoc Electric Power Association service area in Mississippi.",
+      "identities": "Pontotoc Electric Power Association."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "A caller claiming to represent Pontotoc Electric Power Association is offering a $400 rebate and asking for a bank account number to make the deposit. The co-op warned members Thursday that the offer is a scam.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Members who receive the offer can hang up and check it with the co-op directly before sharing any banking information. The Pontotoc office lists 662-489-3211 as its main number. Members who prefer to ask in person can visit the office at 12 South Main Street.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Members served by the Bruce office can reach it at 662-983-2727. For Pontotoc calls after hours, on weekends or on holidays, the co-op lists a separate number, 662-489-6711.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-electric-rebate-call-bank-account-warning.png",
+    "sha256": "fdf2ea71defe373f076d0d3ce49273726cb195d633ab17b89ded82f50d2ebc60",
+    "alt_text": "Pontotoc Electric\u2019s published office numbers for checking a call about a supposed $400 rebate.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-10T21:58:50.205309+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 10 Pontotoc News afternoon edition. Publish after the authenticated dry run verifies the reviewed package."
+  }
+}
