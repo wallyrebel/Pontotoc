@@ -1,0 +1,182 @@
+{
+  "title": "Rylan Kentner and Mason Verrell score 42 of North Pontotoc\u2019s 64 at New Albany",
+  "excerpt": "Kentner had eight rebounds and six assists. Verrell hit four of the Vikings\u2019 five three-pointers in their four-point district loss.",
+  "locality": "North Pontotoc High School in Ecru and New Albany, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:north-pontotoc:new-albany:boys-varsity:2026-12-08:individual-box-score"
+  ],
+  "sources": [
+    {
+      "id": "new-basketball-stats",
+      "title": "North Pontotoc\u2019s individual game statistics",
+      "url": "https://www.maxpreps.com/ms/basketball/game/new-albany-vs-north-pontotoc-ecru/12-8-2026/?c=ce23ba56-3e1c-4a1c-9948-6558a6dd0052&tab=stats",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-10T19:34:11.082284+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/game/new-albany-vs-north-pontotoc-ecru/12-8-2026/?c=ce23ba56-3e1c-4a1c-9948-6558a6dd0052&tab=stats",
+      "published_at": null
+    },
+    {
+      "id": "north-box-game",
+      "title": "Dec. 8 varsity game sheet",
+      "url": "https://www.maxpreps.com/ms/basketball/game/new-albany-vs-north-pontotoc-ecru/12-8-2026/?c=ce23ba56-3e1c-4a1c-9948-6558a6dd0052",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-10T19:34:11.082284+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/game/new-albany-vs-north-pontotoc-ecru/12-8-2026/?c=ce23ba56-3e1c-4a1c-9948-6558a6dd0052",
+      "published_at": null
+    },
+    {
+      "id": "north-roster-bb",
+      "title": "North Pontotoc varsity roster",
+      "url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/basketball/roster/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-10T19:34:11.082284+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/basketball/roster/",
+      "published_at": null
+    },
+    {
+      "id": "north-basketball",
+      "title": "North Pontotoc schedule",
+      "url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-10T19:34:11.082284+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "north-box-opp",
+      "title": "New Albany schedule",
+      "url": "https://www.maxpreps.com/ms/new-albany/new-albany-bulldogs/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-10T19:34:11.082284+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/new-albany/new-albany-bulldogs/basketball/schedule/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "North Pontotoc seniors Rylan Kentner and Mason Verrell combined for 42 points in Tuesday\u2019s 68\u201364 loss at New Albany. Kentner scored 22, all from two-point baskets and free throws. Verrell scored 20, getting 12 of them from behind the arc.",
+      "source_ids": [
+        "new-basketball-stats",
+        "north-roster-bb",
+        "north-box-game",
+        "north-basketball",
+        "north-box-opp"
+      ],
+      "evidence": "The individual shooting sheet credits Kentner with eight twos and six free throws, Verrell with four threes. Both schedules confirm the final.",
+      "statistics": "22 and 20 points; 68\u201364 final.",
+      "date_context": "Tuesday, Dec. 8, 2026, and Friday, Dec. 11.",
+      "locality": "North Pontotoc High School in Ecru and New Albany, Mississippi.",
+      "identities": "Rylan Kentner, Mason Verrell and the North Pontotoc boys varsity team."
+    },
+    {
+      "id": "f2",
+      "statement": "Kentner made eight of nine two-point attempts and all six of his free throws. He also led the Vikings in rebounds with eight and assists with six. All eight of his rebounds came at the defensive end. Verrell made four of seven three-point attempts and all four of his free throws. He had five rebounds and three assists.",
+      "source_ids": [
+        "new-basketball-stats",
+        "north-roster-bb"
+      ],
+      "evidence": "Checked field goals by distance, free throws, and the separate rebound and assist table for roster numbers 2 and 3.",
+      "statistics": "Kentner 8 rebounds and 6 assists; Verrell 5 rebounds and 3 assists.",
+      "date_context": "Tuesday, Dec. 8, 2026, and Friday, Dec. 11.",
+      "locality": "North Pontotoc High School in Ecru and New Albany, Mississippi.",
+      "identities": "Rylan Kentner, Mason Verrell and the North Pontotoc boys varsity team."
+    },
+    {
+      "id": "f3",
+      "statement": "Bradley Burchfield was the third Viking in double figures with 10 points. Camden Palmer made all three of his field-goal attempts, including North Pontotoc\u2019s other three-pointer, and a free throw for eight points. Ladarrius Adkins scored four and assisted on four baskets.",
+      "source_ids": [
+        "new-basketball-stats",
+        "north-roster-bb"
+      ],
+      "evidence": "Matched each name to his roster number, scored shots and assists. All five scoring totals sum to the final 64.",
+      "statistics": "10, 8 and 4 points.",
+      "date_context": "Tuesday, Dec. 8, 2026, and Friday, Dec. 11.",
+      "locality": "North Pontotoc High School in Ecru and New Albany, Mississippi.",
+      "identities": "Rylan Kentner, Mason Verrell and the North Pontotoc boys varsity team."
+    },
+    {
+      "id": "f4",
+      "statement": "North Pontotoc finished 23 of 36 from the floor and 13 of 15 at the line. The Vikings recorded 19 assists and 19 turnovers. They head to Corinth on Friday for another district game, with the boys scheduled to tip at 7:30 p.m.",
+      "source_ids": [
+        "new-basketball-stats",
+        "north-basketball"
+      ],
+      "evidence": "Team totals from the shooting and ballhandling tables. Friday\u2019s time is in the North Pontotoc schedule.",
+      "statistics": "23 of 36; 13 of 15; 19 assists; 19 turnovers.",
+      "date_context": "Tuesday, Dec. 8, 2026, and Friday, Dec. 11.",
+      "locality": "North Pontotoc High School in Ecru and New Albany, Mississippi.",
+      "identities": "Rylan Kentner, Mason Verrell and the North Pontotoc boys varsity team."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "North Pontotoc seniors Rylan Kentner and Mason Verrell combined for 42 points in Tuesday\u2019s 68\u201364 loss at New Albany. Kentner scored 22, all from two-point baskets and free throws. Verrell scored 20, getting 12 of them from behind the arc.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Kentner made eight of nine two-point attempts and all six of his free throws. He also led the Vikings in rebounds with eight and assists with six. All eight of his rebounds came at the defensive end. Verrell made four of seven three-point attempts and all four of his free throws. He had five rebounds and three assists.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Bradley Burchfield was the third Viking in double figures with 10 points. Camden Palmer made all three of his field-goal attempts, including North Pontotoc\u2019s other three-pointer, and a free throw for eight points. Ladarrius Adkins scored four and assisted on four baskets.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "North Pontotoc finished 23 of 36 from the floor and 13 of 15 at the line. The Vikings recorded 19 assists and 19 turnovers. They head to Corinth on Friday for another district game, with the boys scheduled to tip at 7:30 p.m.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/north-pontotoc-rylan-kentner-mason-verrell-new-albany-box-score.png",
+    "sha256": "11baac295a4ce6d9cb789fdd1bbd0c5a70cde0dba47222163484e54ce56c695d",
+    "alt_text": "Rylan Kentner scored 22 points and had eight rebounds. Mason Verrell had 20 points with four three-pointers.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-10T19:34:11.082284+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 10 county edition, after the identical reviewed package passes authenticated preflight."
+  }
+}
