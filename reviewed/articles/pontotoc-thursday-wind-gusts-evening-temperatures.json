@@ -1,0 +1,163 @@
+{
+  "title": "Pontotoc could see 30 mph gusts Thursday and a drop to 44 degrees by 8 p.m.",
+  "excerpt": "Thursday\u2019s hourly forecast puts winds near 20 mph at 1 and 2 p.m. The wind should ease as temperatures fall below freezing overnight.",
+  "locality": "Pontotoc, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:nws-memphis:2026-12-10:front-afternoon-gusts-and-evening-temperatures"
+  ],
+  "sources": [
+    {
+      "id": "discussion",
+      "title": "Thursday morning Memphis forecast discussion",
+      "url": "https://api.weather.gov/products/ed783bcd-adb9-4f95-af5b-2955e02c1253",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-10T15:08:27.144880+00:00",
+      "verification_url": "https://api.weather.gov/products/ed783bcd-adb9-4f95-af5b-2955e02c1253",
+      "published_at": "2026-12-10T11:55:00+00:00"
+    },
+    {
+      "id": "local-nws",
+      "title": "Forecast for Pontotoc",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "publisher": "National Weather Service Memphis",
+      "role": "background",
+      "verified_at": "2026-12-10T15:08:27.144880+00:00",
+      "verification_url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "published_at": null
+    },
+    {
+      "id": "hourly",
+      "title": "Hourly forecast at Pontotoc",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "publisher": "National Weather Service Memphis",
+      "role": "background",
+      "verified_at": "2026-12-10T15:08:27.144880+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "published_at": null
+    },
+    {
+      "id": "wind",
+      "title": "Memphis wind bulletin issued Wednesday evening",
+      "url": "https://www.facebook.com/373092268193391/posts/1593424492826823",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-10T15:08:27.144880+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vdUpJ5VAA1j.rss",
+      "published_at": "2026-12-10T02:38:29+00:00"
+    },
+    {
+      "id": "party",
+      "title": "Downtown Christmas party and food-drive hours",
+      "url": "https://pontotocnews.com/pontotoc-news/pontotoc-christmas-party-canned-food-drive-hours/",
+      "publisher": "Pontotoc News, citing the Chamber",
+      "role": "background",
+      "verified_at": "2026-12-10T15:08:27.144880+00:00",
+      "verification_url": "https://pontotocnews.com/pontotoc-news/pontotoc-christmas-party-canned-food-drive-hours/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Gusts could reach 30 mph in Pontotoc on Thursday, Dec. 10, as a cold front brings west to northwest winds. The National Weather Service forecast calls for a high near 54. Its hourly forecast puts sustained winds near 20 mph at 1 and 2 p.m. The Memphis office advises tying down loose outdoor items.",
+      "source_ids": [
+        "discussion",
+        "local-nws",
+        "hourly",
+        "wind"
+      ],
+      "evidence": "Thursday discussion identifies cold front and gusty winds. City point forecast gives high 54 and gusts up to 30, hourly table gives 20 mph for both hours. Inspected office graphic advises securing loose items.",
+      "statistics": "30 mph gusts; 20 mph at 1 and 2; high near 54.",
+      "date_context": "Thursday morning forecast for Dec. 10 through Friday, Dec. 11, in Central time. The Wednesday evening wind bulletin refers to Thursday.",
+      "locality": "Pontotoc, Mississippi.",
+      "identities": "National Weather Service Memphis and Pontotoc County Chamber Main Street."
+    },
+    {
+      "id": "f2",
+      "statement": "Anyone spending the evening on the court square for the Merry Little Christmas Party can expect a colder walk home. The hourly forecast puts Pontotoc near 50 degrees when the party opens at 5 p.m., 47 when its canned food drive ends at 7 and 44 when the party wraps up at 8. Winds are forecast to ease from about 15 mph to 10 mph over those three hours.",
+      "source_ids": [
+        "hourly",
+        "party"
+      ],
+      "evidence": "Point forecast for 5, 7 and 8 p.m. matched to the Chamber\u2019s published party and donation windows.",
+      "statistics": "50, 47 and 44 degrees; 15 to 10 mph.",
+      "date_context": "Thursday morning forecast for Dec. 10 through Friday, Dec. 11, in Central time. The Wednesday evening wind bulletin refers to Thursday.",
+      "locality": "Pontotoc, Mississippi.",
+      "identities": "National Weather Service Memphis and Pontotoc County Chamber Main Street."
+    },
+    {
+      "id": "f3",
+      "statement": "The forecast calls for a clear night with a low near 31. Friday should be sunny with a high near 57 and southwest winds of 5 mph or less. A separate system brings rain back into the forecast over the weekend.",
+      "source_ids": [
+        "local-nws",
+        "discussion"
+      ],
+      "evidence": "Thursday night low 31, Friday high 57 with 0\u20135 mph wind; Thursday discussion describes next system Saturday through Monday.",
+      "statistics": "31 and 57 degrees; winds up to 5 mph Friday.",
+      "date_context": "Thursday morning forecast for Dec. 10 through Friday, Dec. 11, in Central time. The Wednesday evening wind bulletin refers to Thursday.",
+      "locality": "Pontotoc, Mississippi.",
+      "identities": "National Weather Service Memphis and Pontotoc County Chamber Main Street."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Gusts could reach 30 mph in Pontotoc on Thursday, Dec. 10, as a cold front brings west to northwest winds. The National Weather Service forecast calls for a high near 54. Its hourly forecast puts sustained winds near 20 mph at 1 and 2 p.m. The Memphis office advises tying down loose outdoor items.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Anyone spending the evening on the court square for the Merry Little Christmas Party can expect a colder walk home. The hourly forecast puts Pontotoc near 50 degrees when the party opens at 5 p.m., 47 when its canned food drive ends at 7 and 44 when the party wraps up at 8. Winds are forecast to ease from about 15 mph to 10 mph over those three hours.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The forecast calls for a clear night with a low near 31. Friday should be sunny with a high near 57 and southwest winds of 5 mph or less. A separate system brings rain back into the forecast over the weekend.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-thursday-wind-gusts-evening-temperatures.png",
+    "sha256": "03958ecbc19ff15cb9d5c79b4e78ae8a4b295ae1b2cf10577113434110e67f31",
+    "alt_text": "Pontotoc\u2019s Thursday forecast calls for gusts to 30 mph and temperatures falling from 50 at 5 p.m. to 44 at 8 p.m.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-10T15:08:27.144880+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 10 Pontotoc News morning editorial shift. Publish the reviewed article following its authenticated dry run."
+  }
+}
