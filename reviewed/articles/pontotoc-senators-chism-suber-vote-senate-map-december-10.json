@@ -1,0 +1,179 @@
+{
+  "title": "Chism and Suber vote yes as Mississippi Senate adopts district map 28\u201318",
+  "excerpt": "Both senators who represent part of Pontotoc County voted for the map. A motion to reconsider remains on Friday\u2019s Senate calendar.",
+  "locality": "Pontotoc County and the Mississippi Senate in Jackson.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:legislature:jr201:2026-12-10:adoption-roll-call-pontotoc-delegation"
+  ],
+  "sources": [
+    {
+      "id": "senate-roll",
+      "title": "Senate roll call on adoption of Joint Resolution 201",
+      "url": "https://billstatus.ls.state.ms.us/20263E/pdf/votes/senate/0020008.pdf",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2026-12-11T01:40:08.920094+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/20263E/pdf/votes/senate/0020008.pdf",
+      "published_at": null
+    },
+    {
+      "id": "senate-roster",
+      "title": "Senate roster with the counties each member represents",
+      "url": "https://billstatus.ls.state.ms.us/members/s_roster.pdf",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-11T01:40:08.920094+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/members/s_roster.pdf",
+      "published_at": null
+    },
+    {
+      "id": "leg-1-history",
+      "title": "Action history for Joint Resolution 201",
+      "url": "https://billstatus.ls.state.ms.us/20263E/pdf/history/JR/JR0201.xml",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-11T01:40:08.920094+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/20263E/pdf/history/JR/JR0201.xml",
+      "published_at": null
+    },
+    {
+      "id": "senate-map",
+      "title": "District-by-district precinct descriptions",
+      "url": "https://billstatus.ls.state.ms.us/documents/20263E/html/JR/JR0201IN.htm",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-11T01:40:08.920094+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/documents/20263E/html/JR/JR0201IN.htm",
+      "published_at": null
+    },
+    {
+      "id": "calendar",
+      "title": "Friday\u2019s Senate calendar",
+      "url": "https://billstatus.ls.state.ms.us/20263E/pdf/misc/s_cal.htm",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-11T01:40:08.920094+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/20263E/pdf/misc/s_cal.htm",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Both state senators who represent Pontotoc County voted Thursday for the proposed map of Mississippi Senate districts. Kathy L. Chism of District 3 and Benjamin Suber of District 8 appear among the 28 yeas on Joint Resolution 201. Eighteen senators voted against it.",
+      "source_ids": [
+        "senate-roll",
+        "senate-roster",
+        "leg-1-history"
+      ],
+      "evidence": "Compared the official adoption ballot and Senate roster entries for the two legislators serving Pontotoc County.",
+      "statistics": "28 yeas and 18 nays. Districts 3 and 8.",
+      "date_context": "Dec. 10 and 11, 2026, third extraordinary session.",
+      "locality": "Pontotoc County and the Mississippi Senate in Jackson.",
+      "identities": "Sens. Kathy L. Chism and Benjamin Suber, Pontotoc County precincts and the state Senate."
+    },
+    {
+      "id": "f2",
+      "statement": "The roll call records one additional senator, Hill, as voting present. Three senators were listed as absent or not voting, and two seats were vacant. The vote was on the resolution itself after senators took up the measure on a motion by Sen. Kirby.",
+      "source_ids": [
+        "senate-roll"
+      ],
+      "evidence": "Verified the ballot heading, separate present category and remaining counts.",
+      "statistics": "One present, three absent or not voting, two vacancies.",
+      "date_context": "Dec. 10 and 11, 2026, third extraordinary session.",
+      "locality": "Pontotoc County and the Mississippi Senate in Jackson.",
+      "identities": "Sens. Kathy L. Chism and Benjamin Suber, Pontotoc County precincts and the state Senate."
+    },
+    {
+      "id": "f3",
+      "statement": "The proposed boundary puts Pontotoc 4 in District 8, alongside Algoma, Randolph and Toccopola. The city\u2019s other four numbered precincts are in District 3, along with Ecru, Hoyle and Sherman. The precinct lists describe the proposed seats. The Senate roster identifies who represents the county today.",
+      "source_ids": [
+        "senate-map",
+        "senate-roster"
+      ],
+      "evidence": "Located both Pontotoc County lists in the adopted measure and compared them with the roster.",
+      "statistics": "Pontotoc 1, 2, 3 and 5 in District 3; Pontotoc 4 in District 8.",
+      "date_context": "Dec. 10 and 11, 2026, third extraordinary session.",
+      "locality": "Pontotoc County and the Mississippi Senate in Jackson.",
+      "identities": "Sens. Kathy L. Chism and Benjamin Suber, Pontotoc County precincts and the state Senate."
+    },
+    {
+      "id": "f4",
+      "statement": "Senators entered a motion to reconsider after the adoption vote. Friday\u2019s calendar gives that motion the second spot. The first item is a separate resolution covering House districts. A vote to reconsider the Senate map would be a different vote from Thursday\u2019s 28\u201318 roll call.",
+      "source_ids": [
+        "leg-1-history",
+        "calendar",
+        "senate-roll"
+      ],
+      "evidence": "History lists adoption then reconsideration entered. Calendar identifies the House measure as item one and the Senate motion as item two.",
+      "statistics": "Dec. 11 calendar items one and two.",
+      "date_context": "Dec. 10 and 11, 2026, third extraordinary session.",
+      "locality": "Pontotoc County and the Mississippi Senate in Jackson.",
+      "identities": "Sens. Kathy L. Chism and Benjamin Suber, Pontotoc County precincts and the state Senate."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Both state senators who represent Pontotoc County voted Thursday for the proposed map of Mississippi Senate districts. Kathy L. Chism of District 3 and Benjamin Suber of District 8 appear among the 28 yeas on Joint Resolution 201. Eighteen senators voted against it.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The roll call records one additional senator, Hill, as voting present. Three senators were listed as absent or not voting, and two seats were vacant. The vote was on the resolution itself after senators took up the measure on a motion by Sen. Kirby.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The proposed boundary puts Pontotoc 4 in District 8, alongside Algoma, Randolph and Toccopola. The city\u2019s other four numbered precincts are in District 3, along with Ecru, Hoyle and Sherman. The precinct lists describe the proposed seats. The Senate roster identifies who represents the county today.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Senators entered a motion to reconsider after the adoption vote. Friday\u2019s calendar gives that motion the second spot. The first item is a separate resolution covering House districts. A vote to reconsider the Senate map would be a different vote from Thursday\u2019s 28\u201318 roll call.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-senators-chism-suber-vote-senate-map-december-10.png",
+    "sha256": "271279b0047ece30a6d4e5281366b9f52d126962d412178140a12ece540527e4",
+    "alt_text": "Kathy L. Chism and Benjamin Suber both voted yes. The Mississippi Senate adopted the map 28 to 18.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-11T01:40:08.920094+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 10 evening edition. Publish the identical reviewed package following authenticated preflight."
+  }
+}
