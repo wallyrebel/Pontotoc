@@ -1,0 +1,158 @@
+{
+  "title": "Mississippi gins handled 38,800 more cotton bales by Dec. 1 than a year earlier",
+  "excerpt": "USDA projects a larger Mississippi crop even with a lower yield per acre. Pontotoc County farms reported 7,705 acres of cotton in the last farm census.",
+  "locality": "Mississippi, with Pontotoc County farm census context.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:usda-nass:2026-12-10:cotton-ginnings-december-first",
+    "ms:usda-nass:2026-12-10:mississippi-cotton-production"
+  ],
+  "sources": [
+    {
+      "id": "gin-dec",
+      "title": "December 1 running-bale count by state",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/796183/ctgn5026.txt",
+      "publisher": "USDA National Agricultural Statistics Service",
+      "role": "event",
+      "verified_at": "2026-12-11T15:12:17.523015+00:00",
+      "verification_url": "https://esmis.nal.usda.gov/sites/default/release-files/796183/ctgn5026.txt",
+      "published_at": null
+    },
+    {
+      "id": "crop-dec",
+      "title": "December 10 crop production report, cotton by state",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/796184/crop1226_0.txt",
+      "publisher": "USDA National Agricultural Statistics Service",
+      "role": "event",
+      "verified_at": "2026-12-11T15:12:17.523015+00:00",
+      "verification_url": "https://esmis.nal.usda.gov/sites/default/release-files/796184/crop1226_0.txt",
+      "published_at": null
+    },
+    {
+      "id": "farm-profile",
+      "title": "Pontotoc County farm census, cotton acreage and sales on page two",
+      "url": "https://data.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/County_Profiles/Mississippi/cp28115.pdf",
+      "publisher": "USDA National Agricultural Statistics Service",
+      "role": "background",
+      "verified_at": "2026-12-11T15:12:17.523015+00:00",
+      "verification_url": "https://data.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/County_Profiles/Mississippi/cp28115.pdf",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Mississippi cotton gins had processed 726,200 bales from the 2026 crop by Dec. 1, up from 687,400 at the same point last year. That is 38,800 more bales, an increase of about 5.6%, according to figures the U.S. Department of Agriculture released Thursday.",
+      "source_ids": [
+        "gin-dec"
+      ],
+      "evidence": "Compared Mississippi\u2019s 2025 and 2026 running-bale counts through the same date. 38,800 divided by 687,400 rounds to 5.6%.",
+      "statistics": "726,200 versus 687,400; up 38,800 or about 5.6%.",
+      "date_context": "Dec. 1, 2025 and 2026 counts, December 10, 2026 releases and 2022 census.",
+      "locality": "Mississippi, with Pontotoc County farm census context.",
+      "identities": "Mississippi cotton gins and growers and the National Agricultural Statistics Service."
+    },
+    {
+      "id": "f2",
+      "statement": "A separate USDA report puts Mississippi\u2019s full crop at 850,000 standard 480-pound bales, up from 790,000 last year. The agency expects cotton to be harvested from 355,000 acres, up 30,000. That larger area accounts for the higher production estimate even as the forecast yield falls from 1,167 pounds per acre last year to 1,149 this year.",
+      "source_ids": [
+        "crop-dec"
+      ],
+      "evidence": "Compared the state acreage, yield and production columns in the December all-cotton table.",
+      "statistics": "355,000 and 325,000 acres; 1,149 and 1,167 pounds; 850,000 and 790,000 standard bales.",
+      "date_context": "Dec. 1, 2025 and 2026 counts, December 10, 2026 releases and 2022 census.",
+      "locality": "Mississippi, with Pontotoc County farm census context.",
+      "identities": "Mississippi cotton gins and growers and the National Agricultural Statistics Service."
+    },
+    {
+      "id": "f3",
+      "statement": "The two USDA counts answer different questions. The ginning figure counts individual bales already processed by Dec. 1. The production forecast expresses the expected weight of the entire crop in 480-pound units. Dividing the ginning count by the production estimate would mix those two measures.",
+      "source_ids": [
+        "gin-dec",
+        "crop-dec"
+      ],
+      "evidence": "Ginnings table specifies running bales through December 1; crop table footnote defines 480-pound net-weight bales and forecasts full-crop production.",
+      "statistics": "480 pounds per standard production bale.",
+      "date_context": "Dec. 1, 2025 and 2026 counts, December 10, 2026 releases and 2022 census.",
+      "locality": "Mississippi, with Pontotoc County farm census context.",
+      "identities": "Mississippi cotton gins and growers and the National Agricultural Statistics Service."
+    },
+    {
+      "id": "f4",
+      "statement": "In Pontotoc County, the 2022 Census of Agriculture recorded 7,705 acres of cotton. Farms reported $7.46 million in cotton and cottonseed sales that year. The December releases give statewide totals, so the county census remains a separate benchmark for the local crop.",
+      "source_ids": [
+        "farm-profile",
+        "gin-dec",
+        "crop-dec"
+      ],
+      "evidence": "Verified county cotton acreage and $7,458,000 in sales in the 2022 county profile. The current reports tabulate state totals.",
+      "statistics": "7,705 acres; $7.458 million rounded to $7.46 million.",
+      "date_context": "Dec. 1, 2025 and 2026 counts, December 10, 2026 releases and 2022 census.",
+      "locality": "Mississippi, with Pontotoc County farm census context.",
+      "identities": "Mississippi cotton gins and growers and the National Agricultural Statistics Service."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Mississippi cotton gins had processed 726,200 bales from the 2026 crop by Dec. 1, up from 687,400 at the same point last year. That is 38,800 more bales, an increase of about 5.6%, according to figures the U.S. Department of Agriculture released Thursday.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "A separate USDA report puts Mississippi\u2019s full crop at 850,000 standard 480-pound bales, up from 790,000 last year. The agency expects cotton to be harvested from 355,000 acres, up 30,000. That larger area accounts for the higher production estimate even as the forecast yield falls from 1,167 pounds per acre last year to 1,149 this year.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The two USDA counts answer different questions. The ginning figure counts individual bales already processed by Dec. 1. The production forecast expresses the expected weight of the entire crop in 480-pound units. Dividing the ginning count by the production estimate would mix those two measures.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "In Pontotoc County, the 2022 Census of Agriculture recorded 7,705 acres of cotton. Farms reported $7.46 million in cotton and cottonseed sales that year. The December releases give statewide totals, so the county census remains a separate benchmark for the local crop.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-cotton-gins-december-pontotoc-crop.png",
+    "sha256": "6d933eca7f1017666ac0b89e2ddd0466cd765c3fb90db47279573bc547cc33b4",
+    "alt_text": "Mississippi gins processed 687,400 running bales by December 1 last year and 726,200 this year.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-11T15:12:17.523015+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 11 morning edition. Publish this reviewed package following authenticated preflight."
+  }
+}
