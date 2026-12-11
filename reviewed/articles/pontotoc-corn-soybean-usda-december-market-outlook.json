@@ -9,23 +9,23 @@
   "sources": [
     {
       "id": "wasde-dec",
-      "title": "December USDA supply and demand tables for corn and soybeans",
-      "url": "https://www.usda.gov/oce/commodity/wasde/wasde1226.txt",
+      "title": "December supply and demand tables, USDA National Agricultural Library",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/796182/wasde1226.txt",
       "publisher": "USDA World Agricultural Outlook Board",
       "role": "event",
-      "verified_at": "2026-12-11T15:12:17.523015+00:00",
-      "verification_url": "https://www.usda.gov/oce/commodity/wasde/wasde1226.txt",
-      "published_at": null
+      "verified_at": "2026-12-11T15:47:38.757810+00:00",
+      "verification_url": "https://esmis.nal.usda.gov/sites/default/release-files/796182/wasde1226.txt",
+      "published_at": "2026-12-10T17:00:00+00:00"
     },
     {
       "id": "wasde",
-      "title": "December report release and monthly publication schedule",
-      "url": "https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report",
-      "publisher": "U.S. Department of Agriculture",
+      "title": "December 10 report and notes, USDA National Agricultural Library (PDF)",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/796182/wasde1226.pdf",
+      "publisher": "USDA World Agricultural Outlook Board",
       "role": "background",
-      "verified_at": "2026-12-11T15:12:17.523015+00:00",
-      "verification_url": "https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report",
-      "published_at": null
+      "verified_at": "2026-12-11T15:47:38.757810+00:00",
+      "verification_url": "https://esmis.nal.usda.gov/sites/default/release-files/796182/wasde1226.pdf",
+      "published_at": "2026-12-10T17:00:00+00:00"
     },
     {
       "id": "farm-profile",
@@ -126,7 +126,7 @@
   },
   "review": {
     "reviewer": "Pontotoc News morning desk",
-    "reviewed_at": "2026-12-11T15:12:17.523015+00:00",
+    "reviewed_at": "2026-12-11T15:47:38.757810+00:00",
     "decision": "publish",
     "checks": {
       "dates": true,
