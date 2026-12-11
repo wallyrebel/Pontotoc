@@ -1,0 +1,180 @@
+{
+  "title": "Health Connect America is leaving Magnolia\u2019s Mississippi network. Patients have until Tuesday to request a plan change",
+  "excerpt": "The provider gives March 7 as its network exit date. Families using its Oxford office can check their options during Medicaid managed-care open enrollment.",
+  "locality": "Pontotoc County and nearby Oxford, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:health-connect-america:2026-12-15:magnolia-network-open-enrollment"
+  ],
+  "sources": [
+    {
+      "id": "med-plans",
+      "title": "Health Connect America\u2019s Mississippi member notice and timeline",
+      "url": "https://www.healthconnectamerica.com/msplans/",
+      "publisher": "Health Connect America",
+      "role": "event",
+      "verified_at": "2026-12-11T15:19:04.629307+00:00",
+      "verification_url": "https://www.healthconnectamerica.com/msplans/",
+      "published_at": null
+    },
+    {
+      "id": "hca-oxford",
+      "title": "Oxford regional office address and telephone",
+      "url": "https://www.healthconnectamerica.com/offices/oxford-regional-office/",
+      "publisher": "Health Connect America",
+      "role": "background",
+      "verified_at": "2026-12-11T15:19:04.629307+00:00",
+      "verification_url": "https://www.healthconnectamerica.com/offices/oxford-regional-office/",
+      "published_at": null
+    },
+    {
+      "id": "med-home",
+      "title": "Mississippi Medicaid\u2019s 2026 enrollment link and member helpline",
+      "url": "https://www.medicaid.ms.gov/",
+      "publisher": "Mississippi Division of Medicaid",
+      "role": "background",
+      "verified_at": "2026-12-11T15:19:04.629307+00:00",
+      "verification_url": "https://www.medicaid.ms.gov/",
+      "published_at": null
+    },
+    {
+      "id": "med-form",
+      "title": "Official MississippiCAN and CHIP plan-change form",
+      "url": "https://portal.ms-medicaid-mesa.com/openenrollment/",
+      "publisher": "Mississippi Division of Medicaid",
+      "role": "background",
+      "verified_at": "2026-12-11T15:19:04.629307+00:00",
+      "verification_url": "https://portal.ms-medicaid-mesa.com/openenrollment/",
+      "published_at": null
+    },
+    {
+      "id": "med-resources",
+      "title": "State comparison charts for MississippiCAN and CHIP",
+      "url": "https://www.medicaid.ms.gov/resources",
+      "publisher": "Mississippi Division of Medicaid",
+      "role": "background",
+      "verified_at": "2026-12-11T15:19:04.629307+00:00",
+      "verification_url": "https://www.medicaid.ms.gov/resources",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc-area families who see a Health Connect America provider through Magnolia Health have a decision to make before Tuesday, Dec. 15. Health Connect America says it will leave Magnolia\u2019s Mississippi network effective March 7, 2027. Members who want to keep seeing the provider can request a different Medicaid managed-care plan during the current enrollment period.",
+      "source_ids": [
+        "med-plans",
+        "med-home"
+      ],
+      "evidence": "The provider names the plans, the Dec. 15 deadline and the March 7 network exit. The state links to its current 2026 managed-care enrollment form.",
+      "statistics": "Dec. 15, 2026 and March 7, 2027.",
+      "date_context": "December 15, 2026 and January 1 and March 7, 2027.",
+      "locality": "Pontotoc County and nearby Oxford, Mississippi.",
+      "identities": "Health Connect America, Magnolia Health and Mississippi managed-care members."
+    },
+    {
+      "id": "f2",
+      "statement": "Health Connect America identifies Molina Healthcare of Mississippi and TrueCare as options for members who want to continue with it. The provider says changes requested during open enrollment take effect Jan. 1. Members can also stay with Magnolia and arrange care with another provider. The network change concerns Health Connect America\u2019s services.",
+      "source_ids": [
+        "med-plans",
+        "med-form"
+      ],
+      "evidence": "Compared the provider\u2019s member options and Jan. 1 date with the names on the state plan-choice form.",
+      "statistics": "Jan. 1, 2027.",
+      "date_context": "December 15, 2026 and January 1 and March 7, 2027.",
+      "locality": "Pontotoc County and nearby Oxford, Mississippi.",
+      "identities": "Health Connect America, Magnolia Health and Mississippi managed-care members."
+    },
+    {
+      "id": "f3",
+      "statement": "The Mississippi Division of Medicaid publishes separate plan comparison charts for MississippiCAN and the Children\u2019s Health Insurance Program, or CHIP. Its website links to the official change form under \u201cManaged Care Open Enrollment 2026.\u201d Members who want help finding a provider or checking coverage can reach the state at 800-421-2408.",
+      "source_ids": [
+        "med-home",
+        "med-resources",
+        "med-form"
+      ],
+      "evidence": "Confirmed the link text, member assistance phone and two distinct comparison charts on the state website.",
+      "statistics": "800-421-2408.",
+      "date_context": "December 15, 2026 and January 1 and March 7, 2027.",
+      "locality": "Pontotoc County and nearby Oxford, Mississippi.",
+      "identities": "Health Connect America, Magnolia Health and Mississippi managed-care members."
+    },
+    {
+      "id": "f4",
+      "statement": "For families who use the Oxford regional office, Health Connect America lists 662-638-6624 and an address of 1210 Office Park Drive, Suite 102. The provider also lists a separate number, 601-531-4603, for questions about the Mississippi network change.",
+      "source_ids": [
+        "hca-oxford",
+        "med-plans"
+      ],
+      "evidence": "Compared the Oxford office listing with the plan-change help line in the provider notice.",
+      "statistics": "662-638-6624 and 601-531-4603; suite 102.",
+      "date_context": "December 15, 2026 and January 1 and March 7, 2027.",
+      "locality": "Pontotoc County and nearby Oxford, Mississippi.",
+      "identities": "Health Connect America, Magnolia Health and Mississippi managed-care members."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc-area families who see a Health Connect America provider through Magnolia Health have a decision to make before Tuesday, Dec. 15. Health Connect America says it will leave Magnolia\u2019s Mississippi network effective March 7, 2027. Members who want to keep seeing the provider can request a different Medicaid managed-care plan during the current enrollment period.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Health Connect America identifies Molina Healthcare of Mississippi and TrueCare as options for members who want to continue with it. The provider says changes requested during open enrollment take effect Jan. 1. Members can also stay with Magnolia and arrange care with another provider. The network change concerns Health Connect America\u2019s services.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The Mississippi Division of Medicaid publishes separate plan comparison charts for MississippiCAN and the Children\u2019s Health Insurance Program, or CHIP. Its website links to the official change form under \u201cManaged Care Open Enrollment 2026.\u201d Members who want help finding a provider or checking coverage can reach the state at 800-421-2408.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "For families who use the Oxford regional office, Health Connect America lists 662-638-6624 and an address of 1210 Office Park Drive, Suite 102. The provider also lists a separate number, 601-531-4603, for questions about the Mississippi network change.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-medicaid-health-connect-magnolia-plan-change-december.png",
+    "sha256": "0531c9b9d3d9419e18dfddd4a7154c9b3ec081e7dabecf4c4db0b3a1c015aa30",
+    "alt_text": "December 15 is the plan-change deadline. Changes take effect January 1. Health Connect America exits Magnolia March 7.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-11T15:19:04.629307+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 11 morning edition. Publish this reviewed package following authenticated preflight."
+  }
+}
