@@ -1,0 +1,159 @@
+{
+  "title": "A mother runs the lights while her son plays a Christmas ghost at Pontotoc Community Theater",
+  "excerpt": "Nicole Gray works the lighting booth, Ruth Gaug runs sound and Jennifer Wright directs this weekend\u2019s four performances of \u201cA Dickens Christmas Carol.\u201d",
+  "locality": "Pontotoc, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:community-theater:2026-12-10:dickens-production-crew-profiles"
+  ],
+  "sources": [
+    {
+      "id": "lights",
+      "title": "Lighting crew profile of Nicole Gray",
+      "url": "https://www.facebook.com/1413015530835728/posts/1729316989205579",
+      "publisher": "Pontotoc Community Theater",
+      "role": "event",
+      "verified_at": "2026-12-11T15:09:22.756708+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7jv1zDFal.rss",
+      "published_at": "2026-12-10T22:22:46+00:00"
+    },
+    {
+      "id": "director",
+      "title": "Director profile of Jennifer Wright",
+      "url": "https://www.facebook.com/1413015530835728/posts/1729399262530685",
+      "publisher": "Pontotoc Community Theater",
+      "role": "event",
+      "verified_at": "2026-12-11T15:09:22.756708+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7jv1zDFal.rss",
+      "published_at": "2026-12-11T00:16:19+00:00"
+    },
+    {
+      "id": "sound",
+      "title": "Sound crew profile of Ruth Gaug",
+      "url": "https://www.facebook.com/1413015530835728/posts/1729396335864311",
+      "publisher": "Pontotoc Community Theater",
+      "role": "event",
+      "verified_at": "2026-12-11T15:09:22.756708+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7jv1zDFal.rss",
+      "published_at": "2026-12-11T00:11:21+00:00"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "When the Ghost of Christmas Present steps onstage in Pontotoc on Friday night, his mother will be in the lighting booth. Gracen plays the spirit in \u201cA Dickens Christmas Carol,\u201d and his mother, Nicole Gray, runs the lights. It was an earlier role of his, Fritz in \u201cThe Nutcracker,\u201d that first brought her into Pontotoc Community Theater.",
+      "source_ids": [
+        "lights"
+      ],
+      "evidence": "The theater\u2019s Thursday profile names the roles in both shows and explains the family connection. Its accompanying image is a portrait.",
+      "statistics": "None asserted.",
+      "date_context": "Dec. 10 crew announcements and Dec. 11\u201313 performances.",
+      "locality": "Pontotoc, Mississippi.",
+      "identities": "Nicole Gray, her son Gracen, Jennifer Wright and Ruth Gaug of Pontotoc Community Theater."
+    },
+    {
+      "id": "f2",
+      "statement": "Gray has since worked backstage and handled sound. She also stepped out of the booth to play the pirate Morgan in \u201cTreasure Island.\u201d Jennifer Wright directed that production and is directing this weekend\u2019s show. Wright has been on the other side of the curtain herself, playing mystery novelist Edwina Corry in \u201cThe Butler Did It!\u201d",
+      "source_ids": [
+        "lights",
+        "director"
+      ],
+      "evidence": "Cross-checked the previous production and roles in the lighting and director profiles. The director image is a portrait.",
+      "statistics": "None asserted.",
+      "date_context": "Dec. 10 crew announcements and Dec. 11\u201313 performances.",
+      "locality": "Pontotoc, Mississippi.",
+      "identities": "Nicole Gray, her son Gracen, Jennifer Wright and Ruth Gaug of Pontotoc Community Theater."
+    },
+    {
+      "id": "f3",
+      "statement": "Ruth Gaug is on sound for her second show with the company. A former theater mom, she got involved after moving to Mississippi two years ago. She counts \u201cMamma Mia!\u201d and \u201cThe Phantom of the Opera\u201d among her favorite musicals.",
+      "source_ids": [
+        "sound"
+      ],
+      "evidence": "The company\u2019s sound profile identifies Gaug\u2019s assignment, experience and favorite shows. The accompanying image is a portrait.",
+      "statistics": "Second show; two years.",
+      "date_context": "Dec. 10 crew announcements and Dec. 11\u201313 performances.",
+      "locality": "Pontotoc, Mississippi.",
+      "identities": "Nicole Gray, her son Gracen, Jennifer Wright and Ruth Gaug of Pontotoc Community Theater."
+    },
+    {
+      "id": "f4",
+      "statement": "The curtain goes up at 7 p.m. Friday, Dec. 11, at 106A North Main Street. There are two chances to see the show Saturday, at 2 and 7 p.m., and a final performance Sunday at 2 p.m. Tickets are $10. The theater takes cash at the door and links to online sales in its crew announcements.",
+      "source_ids": [
+        "lights",
+        "director",
+        "sound"
+      ],
+      "evidence": "All three organizer notices list these four performances, address, price and cash policy.",
+      "statistics": "Dec. 11\u201313; 2 and 7 p.m.; $10.",
+      "date_context": "Dec. 10 crew announcements and Dec. 11\u201313 performances.",
+      "locality": "Pontotoc, Mississippi.",
+      "identities": "Nicole Gray, her son Gracen, Jennifer Wright and Ruth Gaug of Pontotoc Community Theater."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "When the Ghost of Christmas Present steps onstage in Pontotoc on Friday night, his mother will be in the lighting booth. Gracen plays the spirit in \u201cA Dickens Christmas Carol,\u201d and his mother, Nicole Gray, runs the lights. It was an earlier role of his, Fritz in \u201cThe Nutcracker,\u201d that first brought her into Pontotoc Community Theater.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Gray has since worked backstage and handled sound. She also stepped out of the booth to play the pirate Morgan in \u201cTreasure Island.\u201d Jennifer Wright directed that production and is directing this weekend\u2019s show. Wright has been on the other side of the curtain herself, playing mystery novelist Edwina Corry in \u201cThe Butler Did It!\u201d",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Ruth Gaug is on sound for her second show with the company. A former theater mom, she got involved after moving to Mississippi two years ago. She counts \u201cMamma Mia!\u201d and \u201cThe Phantom of the Opera\u201d among her favorite musicals.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The curtain goes up at 7 p.m. Friday, Dec. 11, at 106A North Main Street. There are two chances to see the show Saturday, at 2 and 7 p.m., and a final performance Sunday at 2 p.m. Tickets are $10. The theater takes cash at the door and links to online sales in its crew announcements.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-dickens-carol-lighting-sound-director.png",
+    "sha256": "02c1a8f266bfcfd372a2940e1f8001ff1f5ef0e197bbd791da5aab0d7eeae641",
+    "alt_text": "Nicole Gray runs lights, Ruth Gaug runs sound and Jennifer Wright directs A Dickens Christmas Carol.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-11T15:09:22.756708+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 11 morning edition. Publish this reviewed package following authenticated preflight."
+  }
+}
