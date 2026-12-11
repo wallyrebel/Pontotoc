@@ -1,0 +1,149 @@
+{
+  "title": "Pontotoc faces four nights below freezing next week, starting Monday night",
+  "excerpt": "The first two nights each have a nine-hour stretch at or below freezing in Friday morning\u2019s forecast. Tuesday night has the lowest reading, near 25 degrees.",
+  "locality": "Pontotoc, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:nws:2026-12-11:four-night-freeze-outlook"
+  ],
+  "sources": [
+    {
+      "id": "briefing",
+      "title": "Memphis weather office\u2019s late Thursday cold outlook",
+      "url": "https://www.facebook.com/373092268193391/posts/1594731126029493",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-11T15:12:30.164539+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vdUpJ5VAA1j.rss",
+      "published_at": "2026-12-11T05:55:03+00:00"
+    },
+    {
+      "id": "point",
+      "title": "Seven-day forecast for Pontotoc",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-11T15:12:30.164539+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "published_at": null
+    },
+    {
+      "id": "hours",
+      "title": "Hourly forecast for Pontotoc",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-11T15:12:30.164539+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "published_at": null
+    },
+    {
+      "id": "cold-plants",
+      "title": "Preparing animals, plants and property for cold weather",
+      "url": "https://www.weather.gov/safety/cold-before",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-11T15:12:30.164539+00:00",
+      "verification_url": "https://www.weather.gov/safety/cold-before",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc has four straight nights below freezing in the National Weather Service\u2019s Friday morning forecast. The first is Monday night, with a low near 26 degrees. Tuesday night is forecast to be the coldest at 25. Wednesday night reaches about 30 before temperatures dip back to 26 Thursday night.",
+      "source_ids": [
+        "point",
+        "briefing"
+      ],
+      "evidence": "Verified four local overnight periods against Friday\u2019s point forecast. The weather office\u2019s regional graphic shows colder air arriving behind Sunday\u2019s front.",
+      "statistics": "Monday through Thursday nights: 26, 25, 30 and 26 degrees Fahrenheit.",
+      "date_context": "Friday morning, Dec. 11, outlook for Dec. 14\u201318, 2026.",
+      "locality": "Pontotoc, Mississippi.",
+      "identities": "National Weather Service Memphis and the forecast point in Pontotoc."
+    },
+    {
+      "id": "f2",
+      "statement": "The hourly forecast gives families an idea of when outdoor water bowls and exposed pipes are most likely to freeze. For Tuesday, Dec. 15, the weather service puts Pontotoc at or below 32 degrees for nine hourly readings, midnight through 8 a.m. The next stretch begins at 11 p.m. Tuesday and runs through 7 a.m. Wednesday. These are forecast times and may shift as the front gets closer.",
+      "source_ids": [
+        "hours",
+        "cold-plants"
+      ],
+      "evidence": "Counted consecutive hourly grid-point periods at or below 32, using Central time. Both periods last nine hourly slots.",
+      "statistics": "Nine hourly readings each. Tuesday midnight through 8 a.m.; Tuesday 11 p.m. through Wednesday 7 a.m.",
+      "date_context": "Friday morning, Dec. 11, outlook for Dec. 14\u201318, 2026.",
+      "locality": "Pontotoc, Mississippi.",
+      "identities": "National Weather Service Memphis and the forecast point in Pontotoc."
+    },
+    {
+      "id": "f3",
+      "statement": "Daytime temperatures should climb above freezing between those nights. The forecast calls for sunshine and highs near 47 on Tuesday, 52 Wednesday and 50 Thursday. For households with outdoor animals, the weather service recommends checking that drinking water remains unfrozen. It also advises protecting vulnerable water pipes and checking how much cold outdoor plants can tolerate.",
+      "source_ids": [
+        "point",
+        "cold-plants"
+      ],
+      "evidence": "Daily highs checked against local periods. Preparedness details come from NWS guidance for pets, livestock and other property.",
+      "statistics": "47, 52 and 50 degrees.",
+      "date_context": "Friday morning, Dec. 11, outlook for Dec. 14\u201318, 2026.",
+      "locality": "Pontotoc, Mississippi.",
+      "identities": "National Weather Service Memphis and the forecast point in Pontotoc."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc has four straight nights below freezing in the National Weather Service\u2019s Friday morning forecast. The first is Monday night, with a low near 26 degrees. Tuesday night is forecast to be the coldest at 25. Wednesday night reaches about 30 before temperatures dip back to 26 Thursday night.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The hourly forecast gives families an idea of when outdoor water bowls and exposed pipes are most likely to freeze. For Tuesday, Dec. 15, the weather service puts Pontotoc at or below 32 degrees for nine hourly readings, midnight through 8 a.m. The next stretch begins at 11 p.m. Tuesday and runs through 7 a.m. Wednesday. These are forecast times and may shift as the front gets closer.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Daytime temperatures should climb above freezing between those nights. The forecast calls for sunshine and highs near 47 on Tuesday, 52 Wednesday and 50 Thursday. For households with outdoor animals, the weather service recommends checking that drinking water remains unfrozen. It also advises protecting vulnerable water pipes and checking how much cold outdoor plants can tolerate.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-four-nights-below-freezing-december-forecast.png",
+    "sha256": "e817291dc240d684f6534a7797fb5064d7f2e93e9a02823f49fcef7b7198294c",
+    "alt_text": "Pontotoc overnight forecasts are 26 Monday, 25 Tuesday, 30 Wednesday and 26 Thursday, in degrees Fahrenheit.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-11T15:12:30.164539+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 11 morning edition. Publish this reviewed package following authenticated preflight."
+  }
+}
