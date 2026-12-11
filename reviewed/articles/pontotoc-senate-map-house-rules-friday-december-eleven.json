@@ -1,0 +1,192 @@
+{
+  "title": "Senate approves House map splitting Hoyle. House Rules backs separate Senate map",
+  "excerpt": "Both chambers have voted for a House map that divides the Pontotoc County precinct between districts 15 and 22. The Senate plan keeps Hoyle together in District 3.",
+  "locality": "Pontotoc County, Mississippi, and the state Capitol in Jackson.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:legislature:jr201:2026-12-11:senate-transmission-house-rules",
+    "ms:legislature:jr1:2026-12-11:senate-adoption-house-map"
+  ],
+  "sources": [
+    {
+      "id": "friday-action",
+      "title": "Friday\u2019s legislative action report for both chambers",
+      "url": "https://billstatus.ls.state.ms.us/20263E/pdf/daily_action/12112026.xml",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2026-12-11T15:54:55.707001+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/20263E/pdf/daily_action/12112026.xml",
+      "published_at": null
+    },
+    {
+      "id": "current-leg-1-history",
+      "title": "Joint Resolution 201 and its action history",
+      "url": "https://billstatus.ls.state.ms.us/20263E/pdf/history/JR/JR0201.xml",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-11T15:54:55.707001+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/20263E/pdf/history/JR/JR0201.xml",
+      "published_at": null
+    },
+    {
+      "id": "senate-passed",
+      "title": "Senate-passed precinct list, districts 3 and 8",
+      "url": "https://billstatus.ls.state.ms.us/documents/20263E/html/JR/JR0201PS.htm",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-11T15:54:55.707001+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/documents/20263E/html/JR/JR0201PS.htm",
+      "published_at": null
+    },
+    {
+      "id": "current-leg-0-history",
+      "title": "House district resolution and its action history",
+      "url": "https://billstatus.ls.state.ms.us/20263E/pdf/history/JR/JR0001.xml",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-11T15:54:55.707001+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/20263E/pdf/history/JR/JR0001.xml",
+      "published_at": null
+    },
+    {
+      "id": "house-passed",
+      "title": "House districts 15 and 22 in the version adopted by the Senate",
+      "url": "https://billstatus.ls.state.ms.us/documents/20263E/html/JR/JR0001PS.htm",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-11T15:54:55.707001+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/documents/20263E/html/JR/JR0001PS.htm",
+      "published_at": null
+    },
+    {
+      "id": "adoption-roll",
+      "title": "Thursday\u2019s Senate adoption vote",
+      "url": "https://billstatus.ls.state.ms.us/20263E/pdf/votes/senate/0020008.pdf",
+      "publisher": "Mississippi Senate",
+      "role": "background",
+      "verified_at": "2026-12-11T15:54:55.707001+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/20263E/pdf/votes/senate/0020008.pdf",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The Mississippi Senate voted Friday morning for a House district map that splits Pontotoc County\u2019s Hoyle precinct between House districts 15 and 22. The House had adopted the same resolution Wednesday. Across the Capitol on Friday, the House Rules Committee recommended adoption of the separate Senate map, which keeps Hoyle together in Senate District 3.",
+      "source_ids": [
+        "friday-action",
+        "current-leg-0-history",
+        "current-leg-1-history",
+        "house-passed",
+        "senate-passed"
+      ],
+      "evidence": "JR 1 history lists both adoption dates. The Friday action report separates the Senate floor vote on JR 1 from the House committee report on JR 201. Checked Hoyle in both texts.",
+      "statistics": "House districts 15 and 22; Senate District 3.",
+      "date_context": "Dec. 9\u201311, 2026, third extraordinary session.",
+      "locality": "Pontotoc County, Mississippi, and the state Capitol in Jackson.",
+      "identities": "Mississippi Senate, Mississippi House Rules Committee, and Pontotoc County precincts."
+    },
+    {
+      "id": "f2",
+      "statement": "The House map groups part of Hoyle with Ecru, Algoma and all five of the city of Pontotoc\u2019s numbered precincts in District 15. The rest of Hoyle falls in District 22 with Beckham, Troy, Woodland and Zion. The resolution marks Hoyle with an asterisk in both lists to show that the precinct is split.",
+      "source_ids": [
+        "house-passed"
+      ],
+      "evidence": "Verified both occurrences of Hoyle and the companion precincts under Districts 15 and 22 in the version labeled adopted by the Senate.",
+      "statistics": "Five numbered precincts; House districts 15 and 22.",
+      "date_context": "Dec. 9\u201311, 2026, third extraordinary session.",
+      "locality": "Pontotoc County, Mississippi, and the state Capitol in Jackson.",
+      "identities": "Mississippi Senate, Mississippi House Rules Committee, and Pontotoc County precincts."
+    },
+    {
+      "id": "f3",
+      "statement": "For Senate seats, it is the city\u2019s numbered precincts that fall on different sides of the line. Pontotoc 4 joins Algoma, Randolph, Thaxton and Toccopola in proposed Senate District 8. Pontotoc 1, 2, 3 and 5 join Ecru, Hoyle and Sherman in District 3.",
+      "source_ids": [
+        "senate-passed"
+      ],
+      "evidence": "Read the county\u2019s precinct lists under Senate Districts 3 and 8.",
+      "statistics": "Precinct 4 in District 8; 1, 2, 3 and 5 in District 3.",
+      "date_context": "Dec. 9\u201311, 2026, third extraordinary session.",
+      "locality": "Pontotoc County, Mississippi, and the state Capitol in Jackson.",
+      "identities": "Mississippi Senate, Mississippi House Rules Committee, and Pontotoc County precincts."
+    },
+    {
+      "id": "f4",
+      "statement": "Senators voted 28\u201318 on Thursday for their own chamber\u2019s map. On Friday they set aside the motion to reconsider and sent that resolution to the House. The Legislature\u2019s 9:52 a.m. action report listed the House committee recommendation. At that point, the full House vote on the Senate districts was still ahead.",
+      "source_ids": [
+        "adoption-roll",
+        "friday-action",
+        "current-leg-1-history"
+      ],
+      "evidence": "Verified Thursday\u2019s 28\u201318 roll separately from Friday\u2019s actions. The 9:52 report lists committee action on JR 201 and a Senate floor vote on JR 1.",
+      "statistics": "28\u201318 on Thursday; Friday report at 9:52 a.m.",
+      "date_context": "Dec. 9\u201311, 2026, third extraordinary session.",
+      "locality": "Pontotoc County, Mississippi, and the state Capitol in Jackson.",
+      "identities": "Mississippi Senate, Mississippi House Rules Committee, and Pontotoc County precincts."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The Mississippi Senate voted Friday morning for a House district map that splits Pontotoc County\u2019s Hoyle precinct between House districts 15 and 22. The House had adopted the same resolution Wednesday. Across the Capitol on Friday, the House Rules Committee recommended adoption of the separate Senate map, which keeps Hoyle together in Senate District 3.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The House map groups part of Hoyle with Ecru, Algoma and all five of the city of Pontotoc\u2019s numbered precincts in District 15. The rest of Hoyle falls in District 22 with Beckham, Troy, Woodland and Zion. The resolution marks Hoyle with an asterisk in both lists to show that the precinct is split.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For Senate seats, it is the city\u2019s numbered precincts that fall on different sides of the line. Pontotoc 4 joins Algoma, Randolph, Thaxton and Toccopola in proposed Senate District 8. Pontotoc 1, 2, 3 and 5 join Ecru, Hoyle and Sherman in District 3.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Senators voted 28\u201318 on Thursday for their own chamber\u2019s map. On Friday they set aside the motion to reconsider and sent that resolution to the House. The Legislature\u2019s 9:52 a.m. action report listed the House committee recommendation. At that point, the full House vote on the Senate districts was still ahead.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-senate-map-house-rules-friday-december-eleven.png",
+    "sha256": "935d035511107ab4c73aef431af73fd957dac42eb9734b55d34056bb9bd4d7f8",
+    "alt_text": "Hoyle is split between Districts 15 and 22 in the House map and stays together in District 3 in the Senate map.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-11T15:54:55.707001+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 11 morning edition. Publish this reviewed package following authenticated preflight."
+  }
+}
