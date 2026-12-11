@@ -1,0 +1,156 @@
+{
+  "title": "USDA raises its soybean export forecast and cuts corn exports by 100 million bushels",
+  "excerpt": "Soybeans led Pontotoc County\u2019s crops by acreage in the last farm census. USDA expects more U.S. beans to go abroad and fewer to be crushed at home.",
+  "locality": "Pontotoc County, Mississippi, and the United States.",
+  "schema_version": 1,
+  "event_keys": [
+    "us:usda:wasde-678:2026-12-10:soybean-corn-demand"
+  ],
+  "sources": [
+    {
+      "id": "wasde-dec",
+      "title": "December USDA supply and demand tables for corn and soybeans",
+      "url": "https://www.usda.gov/oce/commodity/wasde/wasde1226.txt",
+      "publisher": "USDA World Agricultural Outlook Board",
+      "role": "event",
+      "verified_at": "2026-12-11T15:12:17.523015+00:00",
+      "verification_url": "https://www.usda.gov/oce/commodity/wasde/wasde1226.txt",
+      "published_at": null
+    },
+    {
+      "id": "wasde",
+      "title": "December report release and monthly publication schedule",
+      "url": "https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report",
+      "publisher": "U.S. Department of Agriculture",
+      "role": "background",
+      "verified_at": "2026-12-11T15:12:17.523015+00:00",
+      "verification_url": "https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report",
+      "published_at": null
+    },
+    {
+      "id": "farm-profile",
+      "title": "Pontotoc County farm census, top crops by acreage on page two",
+      "url": "https://data.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/County_Profiles/Mississippi/cp28115.pdf",
+      "publisher": "USDA National Agricultural Statistics Service",
+      "role": "background",
+      "verified_at": "2026-12-11T15:12:17.523015+00:00",
+      "verification_url": "https://data.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/County_Profiles/Mississippi/cp28115.pdf",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Soybeans occupied 42,516 acres in Pontotoc County in the 2022 farm census, more than any other crop. In its December report Thursday, the U.S. Department of Agriculture raised its forecast for U.S. soybean exports by 20 million bushels. It lowered its corn export forecast by 100 million bushels. County farmers reported 2,689 acres of corn for grain in that census.",
+      "source_ids": [
+        "farm-profile",
+        "wasde-dec",
+        "wasde"
+      ],
+      "evidence": "Checked county acreage against the census and compared November and December U.S. export columns.",
+      "statistics": "42,516 acres of soybeans; 2,689 acres of corn; export changes of +20 million and \u2212100 million bushels.",
+      "date_context": "Dec. 10, 2026, outlook for the 2026\u201327 marketing year; 2022 county census.",
+      "locality": "Pontotoc County, Mississippi, and the United States.",
+      "identities": "USDA World Agricultural Outlook Board and Pontotoc County farms."
+    },
+    {
+      "id": "f2",
+      "statement": "For soybeans, USDA shifted where it expects the crop to go. It put exports at 1.740 billion bushels for the 2026\u201327 marketing year, up from 1.720 billion in November. It lowered the amount processors are expected to crush for products such as meal and oil by the same 20 million bushels, to 2.760 billion. That leaves the projected supply on hand at season\u2019s end at 300 million bushels, the same as last month.",
+      "source_ids": [
+        "wasde-dec"
+      ],
+      "evidence": "U.S. soybeans and products table, domestic measure, November and December columns.",
+      "statistics": "Exports 1.720 to 1.740 billion; crush 2.780 to 2.760 billion; ending stocks 300 million bushels.",
+      "date_context": "Dec. 10, 2026, outlook for the 2026\u201327 marketing year; 2022 county census.",
+      "locality": "Pontotoc County, Mississippi, and the United States.",
+      "identities": "USDA World Agricultural Outlook Board and Pontotoc County farms."
+    },
+    {
+      "id": "f3",
+      "statement": "For corn, the smaller export forecast leaves more grain on hand. USDA now expects exports of 3.175 billion bushels, down from 3.275 billion. It left its estimate of domestic use unchanged and raised projected ending stocks from 1.758 billion bushels to 1.858 billion.",
+      "source_ids": [
+        "wasde-dec"
+      ],
+      "evidence": "U.S. corn balance sheet, in million bushels. Total domestic use holds at 12,980 million in both months.",
+      "statistics": "Exports fall 100 million bushels; ending stocks rise 100 million.",
+      "date_context": "Dec. 10, 2026, outlook for the 2026\u201327 marketing year; 2022 county census.",
+      "locality": "Pontotoc County, Mississippi, and the United States.",
+      "identities": "USDA World Agricultural Outlook Board and Pontotoc County farms."
+    },
+    {
+      "id": "f4",
+      "statement": "USDA kept its projected U.S. average farm prices at $12.10 per bushel for soybeans and $4.60 for corn. Those figures cover the national marketing year. A grower looking for a local cash bid would still need the price offered by a buyer for a particular delivery date.",
+      "source_ids": [
+        "wasde-dec"
+      ],
+      "evidence": "Both commodities\u2019 national average farm price rows are unchanged month over month; the tables give marketing-year averages.",
+      "statistics": "Soybeans $12.10 and corn $4.60 per bushel.",
+      "date_context": "Dec. 10, 2026, outlook for the 2026\u201327 marketing year; 2022 county census.",
+      "locality": "Pontotoc County, Mississippi, and the United States.",
+      "identities": "USDA World Agricultural Outlook Board and Pontotoc County farms."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Soybeans occupied 42,516 acres in Pontotoc County in the 2022 farm census, more than any other crop. In its December report Thursday, the U.S. Department of Agriculture raised its forecast for U.S. soybean exports by 20 million bushels. It lowered its corn export forecast by 100 million bushels. County farmers reported 2,689 acres of corn for grain in that census.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "For soybeans, USDA shifted where it expects the crop to go. It put exports at 1.740 billion bushels for the 2026\u201327 marketing year, up from 1.720 billion in November. It lowered the amount processors are expected to crush for products such as meal and oil by the same 20 million bushels, to 2.760 billion. That leaves the projected supply on hand at season\u2019s end at 300 million bushels, the same as last month.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For corn, the smaller export forecast leaves more grain on hand. USDA now expects exports of 3.175 billion bushels, down from 3.275 billion. It left its estimate of domestic use unchanged and raised projected ending stocks from 1.758 billion bushels to 1.858 billion.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "USDA kept its projected U.S. average farm prices at $12.10 per bushel for soybeans and $4.60 for corn. Those figures cover the national marketing year. A grower looking for a local cash bid would still need the price offered by a buyer for a particular delivery date.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-corn-soybean-usda-december-market-outlook.png",
+    "sha256": "4820c860b3bf82db674ca64694a185e1cff116c62e0620a603673a667cb01b18",
+    "alt_text": "USDA raised projected soybean exports by 20 million bushels and lowered corn exports by 100 million bushels.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-11T15:12:17.523015+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 11 morning edition. Publish this reviewed package following authenticated preflight."
+  }
+}
