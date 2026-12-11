@@ -1,0 +1,191 @@
+{
+  "title": "South Pontotoc\u2019s Isaac Samson pins in eight seconds as Grayson Holley wins in sudden victory",
+  "excerpt": "Samson pinned both of his 150-pound opponents in 48 seconds of combined wrestling. Holley won twice at 190, including a 10\u20137 sudden-victory decision.",
+  "locality": "South Pontotoc High School\u2019s wrestling program in Pontotoc County, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "usaw:21474:2026-12-08:south-pontotoc-varsity-wrestling"
+  ],
+  "sources": [
+    {
+      "id": "sow-results",
+      "title": "December 8 meet, including the 150-pound bouts",
+      "url": "https://www.usawmembership.com/usaw_results/21474/results",
+      "publisher": "USA Wrestling",
+      "role": "event",
+      "verified_at": "2026-12-11T19:55:09.074756+00:00",
+      "verification_url": "https://www.usawmembership.com/usaw_results/21474/results",
+      "published_at": null
+    },
+    {
+      "id": "sow-2",
+      "title": "December 8 upper-weight bouts",
+      "url": "https://www.usawmembership.com/usaw_results/21474/results?page=2",
+      "publisher": "USA Wrestling",
+      "role": "background",
+      "verified_at": "2026-12-11T19:55:09.074756+00:00",
+      "verification_url": "https://www.usawmembership.com/usaw_results/21474/results?page=2",
+      "published_at": null
+    },
+    {
+      "id": "sow-3",
+      "title": "December 8 girls results through 185 pounds",
+      "url": "https://www.usawmembership.com/usaw_results/21474/results?page=3",
+      "publisher": "USA Wrestling",
+      "role": "background",
+      "verified_at": "2026-12-11T19:55:09.074756+00:00",
+      "verification_url": "https://www.usawmembership.com/usaw_results/21474/results?page=3",
+      "published_at": null
+    },
+    {
+      "id": "sow-4",
+      "title": "December 8 girls heavyweight results",
+      "url": "https://www.usawmembership.com/usaw_results/21474/results?page=4",
+      "publisher": "USA Wrestling",
+      "role": "background",
+      "verified_at": "2026-12-11T19:55:09.074756+00:00",
+      "verification_url": "https://www.usawmembership.com/usaw_results/21474/results?page=4",
+      "published_at": null
+    },
+    {
+      "id": "sow-prior-2",
+      "title": "December 3 county meet at 190 pounds",
+      "url": "https://www.usawmembership.com/usaw_results/20962/results?page=2",
+      "publisher": "USA Wrestling",
+      "role": "background",
+      "verified_at": "2026-12-11T19:55:09.074756+00:00",
+      "verification_url": "https://www.usawmembership.com/usaw_results/20962/results?page=2",
+      "published_at": null
+    },
+    {
+      "id": "sow-prior-3",
+      "title": "December 3 county meet at 145 pounds",
+      "url": "https://www.usawmembership.com/usaw_results/20962/results?page=3",
+      "publisher": "USA Wrestling",
+      "role": "background",
+      "verified_at": "2026-12-11T19:55:09.074756+00:00",
+      "verification_url": "https://www.usawmembership.com/usaw_results/20962/results?page=3",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "South Pontotoc\u2019s Isaac Samson pinned Starkville\u2019s Kaden Stewart in eight seconds and finished a second opponent in 40 seconds at Tuesday\u2019s three-school wrestling meet. Grayson Holley also beat opponents from both schools at 190 pounds. His 10\u20137 sudden-victory win over Starkville\u2019s Jacob Forrester was the only one of his two bouts to go beyond regulation.",
+      "source_ids": [
+        "sow-results",
+        "sow-2"
+      ],
+      "evidence": "Matched winners, opponents, weight classes, exact fall times and sudden-victory notation.",
+      "statistics": "Samson recorded falls in 0:08 and 0:40.",
+      "date_context": "December 8, 2026, with results from December 3 for comparison.",
+      "locality": "South Pontotoc High School\u2019s wrestling program in Pontotoc County, Mississippi.",
+      "identities": "South Pontotoc varsity wrestlers against Starkville and the Mississippi School for Mathematics and Science."
+    },
+    {
+      "id": "f2",
+      "statement": "Samson\u2019s other pin came against Connor Germany of the Mississippi School for Mathematics and Science. Germany pinned Stewart in 25 seconds in their 150-pound matchup. All three bouts between the three wrestlers ended in the opening minute. At 190, Holley beat Elijah Cochran of the math and science school by technical fall, 17\u20131 in 3:42. Five days earlier, Holley had pinned North Pontotoc\u2019s Dylan Marroquin in one minute and lost a 13\u20136 decision to Pontotoc\u2019s Ben Baldwin.",
+      "source_ids": [
+        "sow-results",
+        "sow-2",
+        "sow-prior-2"
+      ],
+      "evidence": "Cross-checked each matchup and both dates against the published individual scorecards.",
+      "statistics": "All three 150-pound falls took less than 60 seconds.",
+      "date_context": "December 8, 2026, with results from December 3 for comparison.",
+      "locality": "South Pontotoc High School\u2019s wrestling program in Pontotoc County, Mississippi.",
+      "identities": "South Pontotoc varsity wrestlers against Starkville and the Mississippi School for Mathematics and Science."
+    },
+    {
+      "id": "f3",
+      "statement": "Two more Cougars recorded falls against the math and science school at the upper weights. At 215, Ryden Grant pinned Joseph Pierce in 34 seconds. At 285, Cameran Coxey pinned Branston Harewood in 22 seconds. Coxey also wrestled Starkville\u2019s Jonah Clinton, who pinned him in three minutes.",
+      "source_ids": [
+        "sow-2"
+      ],
+      "evidence": "Verified each winner and opponent against the named bout and kept the two 215-pound South Pontotoc entrants distinct.",
+      "statistics": "34 seconds at 215 and 22 seconds at 285.",
+      "date_context": "December 8, 2026, with results from December 3 for comparison.",
+      "locality": "South Pontotoc High School\u2019s wrestling program in Pontotoc County, Mississippi.",
+      "identities": "South Pontotoc varsity wrestlers against Starkville and the Mississippi School for Mathematics and Science."
+    },
+    {
+      "id": "f4",
+      "statement": "Keeleigh Crowley had the quickest of three South Pontotoc girls\u2019 pins against named opponents, beating Starkville\u2019s Lucinda Stelioes-Wills in 14 seconds at 185. Sanala Wofford pinned Bella Benkovics in 1:07 at 145, following a pair of pins in 20 seconds or less at the Dec. 3 county meet. At 235, Trinity Dawson pinned Starkville\u2019s London Zollicoffer in 3:59.",
+      "source_ids": [
+        "sow-2",
+        "sow-3",
+        "sow-4",
+        "sow-prior-3"
+      ],
+      "evidence": "Checked the girls brackets, fall times and December 3 matchups. Excluded forfeits and omitted team scores.",
+      "statistics": "14 seconds, 1:07 and 3:59.",
+      "date_context": "December 8, 2026, with results from December 3 for comparison.",
+      "locality": "South Pontotoc High School\u2019s wrestling program in Pontotoc County, Mississippi.",
+      "identities": "South Pontotoc varsity wrestlers against Starkville and the Mississippi School for Mathematics and Science."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "South Pontotoc\u2019s Isaac Samson pinned Starkville\u2019s Kaden Stewart in eight seconds and finished a second opponent in 40 seconds at Tuesday\u2019s three-school wrestling meet. Grayson Holley also beat opponents from both schools at 190 pounds. His 10\u20137 sudden-victory win over Starkville\u2019s Jacob Forrester was the only one of his two bouts to go beyond regulation.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Samson\u2019s other pin came against Connor Germany of the Mississippi School for Mathematics and Science. Germany pinned Stewart in 25 seconds in their 150-pound matchup. All three bouts between the three wrestlers ended in the opening minute. At 190, Holley beat Elijah Cochran of the math and science school by technical fall, 17\u20131 in 3:42. Five days earlier, Holley had pinned North Pontotoc\u2019s Dylan Marroquin in one minute and lost a 13\u20136 decision to Pontotoc\u2019s Ben Baldwin.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Two more Cougars recorded falls against the math and science school at the upper weights. At 215, Ryden Grant pinned Joseph Pierce in 34 seconds. At 285, Cameran Coxey pinned Branston Harewood in 22 seconds. Coxey also wrestled Starkville\u2019s Jonah Clinton, who pinned him in three minutes.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Keeleigh Crowley had the quickest of three South Pontotoc girls\u2019 pins against named opponents, beating Starkville\u2019s Lucinda Stelioes-Wills in 14 seconds at 185. Sanala Wofford pinned Bella Benkovics in 1:07 at 145, following a pair of pins in 20 seconds or less at the Dec. 3 county meet. At 235, Trinity Dawson pinned Starkville\u2019s London Zollicoffer in 3:59.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/south-pontotoc-wrestling-samson-holley-starkville-december-eight.png",
+    "sha256": "2390caa8678090c1657154f093256546aa85cf245f5a10d36ea94970a1437bf5",
+    "alt_text": "Isaac Samson pinned Kaden Stewart in eight seconds and Connor Germany in 40 seconds.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-11T19:55:09.074756+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 11 supplemental edition. Publish identical reviewed package after authenticated preflight."
+  }
+}
