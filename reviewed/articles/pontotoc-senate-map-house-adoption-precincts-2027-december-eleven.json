@@ -1,0 +1,172 @@
+{
+  "title": "House adopts Senate map for 2027 after rejecting an amendment with the same Pontotoc County boundaries",
+  "excerpt": "Sixteen Pontotoc County precincts fall in Senate District 3 and 12 in District 8. Friday\u2019s defeated alternative drew the same line inside the county.",
+  "locality": "Pontotoc County, Mississippi, and the state Capitol in Jackson.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:legislature:jr201:2026-12-11:house-floor-adoption-and-johnson-amendment"
+  ],
+  "sources": [
+    {
+      "id": "house-amend",
+      "title": "House amendment No. 1 to Joint Resolution 201",
+      "url": "https://billstatus.ls.state.ms.us/documents/20263E/html/ham/JR0201_H_Amend_01.htm",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2026-12-11T19:42:25.582385+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/documents/20263E/html/ham/JR0201_H_Amend_01.htm",
+      "published_at": null
+    },
+    {
+      "id": "leg-1-history",
+      "title": "Joint Resolution 201 action history",
+      "url": "https://billstatus.ls.state.ms.us/20263E/pdf/history/JR/JR0201.xml",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-11T19:42:25.582385+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/20263E/pdf/history/JR/JR0201.xml",
+      "published_at": null
+    },
+    {
+      "id": "daily",
+      "title": "Friday floor action report",
+      "url": "https://billstatus.ls.state.ms.us/20263E/pdf/daily_action/12112026.xml",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-11T19:42:25.582385+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/20263E/pdf/daily_action/12112026.xml",
+      "published_at": null
+    },
+    {
+      "id": "senate-text",
+      "title": "Adopted state Senate district descriptions",
+      "url": "https://billstatus.ls.state.ms.us/documents/20263E/html/JR/JR0201PS.htm",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-11T19:42:25.582385+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/documents/20263E/html/JR/JR0201PS.htm",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The Mississippi House adopted the state Senate redistricting resolution Friday after rejecting an amendment that drew the same boundary inside Pontotoc County. Both versions list 16 county precincts in District 3 and 12 in District 8. The districts apply to the 2027 primary and general elections for members of the 2028 Legislature.",
+      "source_ids": [
+        "leg-1-history",
+        "house-amend",
+        "senate-text",
+        "daily"
+      ],
+      "evidence": "Matched both complete Pontotoc County precinct lists, counted the entries and verified the effective election cycle and final House action.",
+      "statistics": "16 plus 12 equals 28 precincts.",
+      "date_context": "December 10\u201311, 2026, and the 2027 legislative elections.",
+      "locality": "Pontotoc County, Mississippi, and the state Capitol in Jackson.",
+      "identities": "Pontotoc County voters, the Mississippi House and Senate, and state Senate districts 3 and 8."
+    },
+    {
+      "id": "f2",
+      "statement": "The House amendment, offered by Rep. Johnson, proposed replacing most of Joint Resolution 201. It would still have placed Pontotoc 4 in District 8 while leaving Pontotoc 1, 2, 3 and 5 in District 3. A comparison of the two texts shows the local agreement extends beyond the five numbered precincts. Neither version marks a Pontotoc County precinct as split between the two Senate districts.",
+      "source_ids": [
+        "house-amend",
+        "senate-text"
+      ],
+      "evidence": "Compared legislative line lists and split-precinct notation in districts 3 and 8. The amendment is labeled lost.",
+      "statistics": "Five numbered city precincts.",
+      "date_context": "December 10\u201311, 2026, and the 2027 legislative elections.",
+      "locality": "Pontotoc County, Mississippi, and the state Capitol in Jackson.",
+      "identities": "Pontotoc County voters, the Mississippi House and Senate, and state Senate districts 3 and 8."
+    },
+    {
+      "id": "f3",
+      "statement": "Joining those four city precincts in District 3 are Bankhead, Bethel, Buchanan, Cherry Creek, Ecru, Friendship, Hoyle, Hurricane, Longview, Oak Hill, Sherman and Turnpike. The same Senate district includes all of Benton County and portions of Marshall, Prentiss and Union counties.",
+      "source_ids": [
+        "senate-text",
+        "house-amend"
+      ],
+      "evidence": "Read every local precinct name and checked all five counties in the District 3 description.",
+      "statistics": "16 Pontotoc County precincts in Senate District 3.",
+      "date_context": "December 10\u201311, 2026, and the 2027 legislative elections.",
+      "locality": "Pontotoc County, Mississippi, and the state Capitol in Jackson.",
+      "identities": "Pontotoc County voters, the Mississippi House and Senate, and state Senate districts 3 and 8."
+    },
+    {
+      "id": "f4",
+      "statement": "District 8 groups Pontotoc 4 with Algoma, Beckham, Judah, Randolph, Robbs, Springville, Thaxton, Toccopola, Troy, Woodland and Zion. It also includes all of Calhoun and Chickasaw counties. The county and precinct lists describe state Senate seats. The House adopted this resolution a day after the Senate passed it. On Friday the Senate set aside a motion to reconsider and transmitted it to the House.",
+      "source_ids": [
+        "senate-text",
+        "leg-1-history",
+        "daily"
+      ],
+      "evidence": "Verified District 8, the Senate adoption and reconsideration actions, and the House floor sequence.",
+      "statistics": "12 Pontotoc County precincts in Senate District 8.",
+      "date_context": "December 10\u201311, 2026, and the 2027 legislative elections.",
+      "locality": "Pontotoc County, Mississippi, and the state Capitol in Jackson.",
+      "identities": "Pontotoc County voters, the Mississippi House and Senate, and state Senate districts 3 and 8."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The Mississippi House adopted the state Senate redistricting resolution Friday after rejecting an amendment that drew the same boundary inside Pontotoc County. Both versions list 16 county precincts in District 3 and 12 in District 8. The districts apply to the 2027 primary and general elections for members of the 2028 Legislature.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The House amendment, offered by Rep. Johnson, proposed replacing most of Joint Resolution 201. It would still have placed Pontotoc 4 in District 8 while leaving Pontotoc 1, 2, 3 and 5 in District 3. A comparison of the two texts shows the local agreement extends beyond the five numbered precincts. Neither version marks a Pontotoc County precinct as split between the two Senate districts.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Joining those four city precincts in District 3 are Bankhead, Bethel, Buchanan, Cherry Creek, Ecru, Friendship, Hoyle, Hurricane, Longview, Oak Hill, Sherman and Turnpike. The same Senate district includes all of Benton County and portions of Marshall, Prentiss and Union counties.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "District 8 groups Pontotoc 4 with Algoma, Beckham, Judah, Randolph, Robbs, Springville, Thaxton, Toccopola, Troy, Woodland and Zion. It also includes all of Calhoun and Chickasaw counties. The county and precinct lists describe state Senate seats. The House adopted this resolution a day after the Senate passed it. On Friday the Senate set aside a motion to reconsider and transmitted it to the House.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-senate-map-house-adoption-precincts-2027-december-eleven.png",
+    "sha256": "07803a1920932dfc8500ebb566fb3a1b0c34393f487fbf7515090d0a0f7263d5",
+    "alt_text": "Sixteen Pontotoc County precincts are in state Senate District 3 and 12 in District 8.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-11T19:42:25.582385+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 11 supplemental edition. Publish the identical article after authenticated preflight."
+  }
+}
