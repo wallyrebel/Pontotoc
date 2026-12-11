@@ -1,0 +1,206 @@
+{
+  "title": "Pontotoc boys score eight before halftime at West Point, win 9\u20130",
+  "excerpt": "The Warriors have kept three district opponents scoreless through regulation. Their next district game is at home Tuesday against New Hope.",
+  "locality": "Pontotoc and West Point, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:warriors-boys-soccer:2026-12-10:west-point-district-final"
+  ],
+  "sources": [
+    {
+      "id": "soc-next-b",
+      "title": "Thursday\u2019s West Point match sheet",
+      "url": "https://www.maxpreps.com/ms/soccer/match/pontotoc-vs-west-point/12-10-2026/?c=ff82b41b-6961-491e-9b40-b84112a86f15",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-11T03:59:49.162366+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/soccer/match/pontotoc-vs-west-point/12-10-2026/?c=ff82b41b-6961-491e-9b40-b84112a86f15",
+      "published_at": null
+    },
+    {
+      "id": "soc-psb",
+      "title": "Pontotoc boys schedule",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/soccer/winter/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-11T03:59:49.162366+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/soccer/winter/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "soc-west-point-b",
+      "title": "West Point boys schedule",
+      "url": "https://www.maxpreps.com/ms/west-point/west-point-green-wave/soccer/winter/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-11T03:59:49.162366+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/west-point/west-point-green-wave/soccer/winter/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "col-sheet",
+      "title": "Tuesday\u2019s Columbus final",
+      "url": "https://www.maxpreps.com/ms/soccer/match/columbus-vs-pontotoc/12-8-2026/?c=252348a0-1ed5-439b-abb1-ad167bb6f596",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-11T03:59:49.162366+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/soccer/match/columbus-vs-pontotoc/12-8-2026/?c=252348a0-1ed5-439b-abb1-ad167bb6f596",
+      "published_at": null
+    },
+    {
+      "id": "col-opp",
+      "title": "Columbus schedule",
+      "url": "https://www.maxpreps.com/ms/columbus/columbus-falcons/soccer/winter/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-11T03:59:49.162366+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/columbus/columbus-falcons/soccer/winter/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "laf-sheet",
+      "title": "Lafayette shootout record",
+      "url": "https://www.maxpreps.com/ms/soccer/match/lafayette-oxford-vs-pontotoc/12-4-2026/?c=55c8570a-4ed1-4293-9592-de732ca37880",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-11T03:59:49.162366+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/soccer/match/lafayette-oxford-vs-pontotoc/12-4-2026/?c=55c8570a-4ed1-4293-9592-de732ca37880",
+      "published_at": null
+    },
+    {
+      "id": "laf-opp",
+      "title": "Lafayette boys schedule",
+      "url": "https://www.maxpreps.com/ms/oxford/lafayette-commodores/soccer/winter/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-11T03:59:49.162366+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/oxford/lafayette-commodores/soccer/winter/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "itaw-opp",
+      "title": "Itawamba Agricultural schedule",
+      "url": "https://www.maxpreps.com/ms/fulton/itawamba-agricultural-indians/soccer/winter/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-11T03:59:49.162366+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/fulton/itawamba-agricultural-indians/soccer/winter/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "hope-opp",
+      "title": "New Hope schedule",
+      "url": "https://www.maxpreps.com/ms/columbus/new-hope-trojans/soccer/winter/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-11T03:59:49.162366+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/columbus/new-hope-trojans/soccer/winter/schedule/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc\u2019s boys scored eight goals in the first half at West Point on Thursday and added one after the break for a 9\u20130 district win. The first half alone produced three more goals than the Warriors scored in their entire 5\u20130 win at Columbus two nights earlier.",
+      "source_ids": [
+        "soc-next-b",
+        "soc-psb",
+        "soc-west-point-b",
+        "col-sheet",
+        "col-opp"
+      ],
+      "evidence": "Both teams list each final. Each West Point half sums to the match total for both teams.",
+      "statistics": "Eight plus one for nine, compared with five Tuesday.",
+      "date_context": "December 4\u201315, 2026.",
+      "locality": "Pontotoc and West Point, Mississippi.",
+      "identities": "Pontotoc and West Point boys varsity soccer teams."
+    },
+    {
+      "id": "f2",
+      "statement": "The Warriors have played three district matches, all on the road, without allowing a goal in regulation. At Lafayette on Dec. 4 the teams finished scoreless before Pontotoc won the shootout 5\u20134. The 14 goals against Columbus and West Point counted toward the final scores. The shootout kicks at Lafayette are recorded separately.",
+      "source_ids": [
+        "soc-psb",
+        "laf-sheet",
+        "laf-opp",
+        "col-sheet",
+        "soc-next-b"
+      ],
+      "evidence": "Pontotoc lists three district wins. The Lafayette game sheet separates its 0\u20130 score and 5\u20134 shootout column.",
+      "statistics": "Three district matches; 14 goals in the last two.",
+      "date_context": "December 4\u201315, 2026.",
+      "locality": "Pontotoc and West Point, Mississippi.",
+      "identities": "Pontotoc and West Point boys varsity soccer teams."
+    },
+    {
+      "id": "f3",
+      "statement": "Pontotoc travels to Itawamba Agricultural on Saturday, Dec. 12, for a 2 p.m. boys match. New Hope comes to Pontotoc on Tuesday, Dec. 15, at 7 p.m. for the Warriors\u2019 first home district game. Caledonia is due in Pontotoc two nights later.",
+      "source_ids": [
+        "soc-psb",
+        "itaw-opp",
+        "hope-opp"
+      ],
+      "evidence": "Compared both upcoming fixtures with the opponents\u2019 schedules and checked venue and date for Caledonia.",
+      "statistics": "2 p.m. Saturday, 7 p.m. Tuesday.",
+      "date_context": "December 4\u201315, 2026.",
+      "locality": "Pontotoc and West Point, Mississippi.",
+      "identities": "Pontotoc and West Point boys varsity soccer teams."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc\u2019s boys scored eight goals in the first half at West Point on Thursday and added one after the break for a 9\u20130 district win. The first half alone produced three more goals than the Warriors scored in their entire 5\u20130 win at Columbus two nights earlier.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Warriors have played three district matches, all on the road, without allowing a goal in regulation. At Lafayette on Dec. 4 the teams finished scoreless before Pontotoc won the shootout 5\u20134. The 14 goals against Columbus and West Point counted toward the final scores. The shootout kicks at Lafayette are recorded separately.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Pontotoc travels to Itawamba Agricultural on Saturday, Dec. 12, for a 2 p.m. boys match. New Hope comes to Pontotoc on Tuesday, Dec. 15, at 7 p.m. for the Warriors\u2019 first home district game. Caledonia is due in Pontotoc two nights later.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-boys-soccer-eight-first-half-goals-west-point.png",
+    "sha256": "34c9dbe41da622513bb10ce10dbce991278661889d9de74e1ae13a1f96311570",
+    "alt_text": "Pontotoc led West Point 8\u20130 at halftime and won the boys district soccer game 9\u20130.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-11T03:59:49.162366+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 10 recovery edition. Publish the identical article only after successful authenticated preflight."
+  }
+}
