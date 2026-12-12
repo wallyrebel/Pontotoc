@@ -1,0 +1,154 @@
+{
+  "title": "Ecru Second Baptist has a food distribution scheduled until noon Saturday",
+  "excerpt": "Mid-South Food Bank lists the Dec. 12 pickup at 350 Central Ave. in Ecru. The separate Feed My Sheep distribution at New Albany High School is canceled.",
+  "locality": "Ecru and Pontotoc in Pontotoc County; separate canceled stop in neighboring Union County.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:ecru-second-baptist:mobile-food-pantry:2026-12-12"
+  ],
+  "sources": [
+    {
+      "id": "food-pantry-calendar",
+      "title": "Saturday, December 12 mobile pantry schedule",
+      "url": "https://www.midsouthfoodbank.org/mobile-pantry",
+      "publisher": "Mid-South Food Bank",
+      "role": "event",
+      "verified_at": "2026-12-12T15:15:26.036345+00:00",
+      "verification_url": "https://www.midsouthfoodbank.org/mobile-pantry",
+      "published_at": null
+    },
+    {
+      "id": "pantry-directory",
+      "title": "Pontotoc County food pantry hours and public contacts",
+      "url": "https://hungercoalitionnems.org/food-pantries-list/",
+      "publisher": "Hunger Coalition of Northeast Mississippi",
+      "role": "background",
+      "verified_at": "2026-12-12T15:15:26.036345+00:00",
+      "verification_url": "https://hungercoalitionnems.org/food-pantries-list/",
+      "published_at": null
+    },
+    {
+      "id": "find-food",
+      "title": "Find food assistance by ZIP code",
+      "url": "https://www.midsouthfoodbank.org/find-food",
+      "publisher": "Mid-South Food Bank",
+      "role": "background",
+      "verified_at": "2026-12-12T15:15:26.036345+00:00",
+      "verification_url": "https://www.midsouthfoodbank.org/find-food",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Mid-South Food Bank lists a drive-through food distribution for 9 a.m. to noon Saturday, Dec. 12, at Ecru Second Baptist, 350 Central Ave. Food is available while supplies last. The food bank updates its mobile pantry schedule daily and advises families to check for changes before making the trip.",
+      "source_ids": [
+        "food-pantry-calendar"
+      ],
+      "evidence": "Read the Pontotoc County stop under Saturday, Dec. 12, the distribution hours, the address and the food bank\u2019s schedule notice.",
+      "statistics": "Dec. 12, 9 a.m. to noon; 350 Central Ave.",
+      "date_context": "Saturday, December 12, 2026. Weekday pantry hours are the coalition\u2019s regular listing.",
+      "locality": "Ecru and Pontotoc in Pontotoc County; separate canceled stop in neighboring Union County.",
+      "identities": "Mid-South Food Bank, Ecru Second Baptist and the Hunger Coalition of Northeast Mississippi."
+    },
+    {
+      "id": "f2",
+      "statement": "Families who usually drive to New Albany should check their plans. The same schedule marks Saturday\u2019s Feed My Sheep distribution at New Albany High School as canceled. The Ecru stop is listed separately under Pontotoc County.",
+      "source_ids": [
+        "food-pantry-calendar"
+      ],
+      "evidence": "The Saturday table displays a cancellation for the New Albany stop and lists the Ecru stop with its own hours.",
+      "statistics": "None asserted.",
+      "date_context": "Saturday, December 12, 2026. Weekday pantry hours are the coalition\u2019s regular listing.",
+      "locality": "Ecru and Pontotoc in Pontotoc County; separate canceled stop in neighboring Union County.",
+      "identities": "Mid-South Food Bank, Ecru Second Baptist and the Hunger Coalition of Northeast Mississippi."
+    },
+    {
+      "id": "f3",
+      "statement": "For help later in the week, the Hunger Coalition of Northeast Mississippi lists the Pontotoc Baptist Association Food Pantry at 254 Highway 15 North in Pontotoc. Its regular hours are 9 to 11 a.m. Tuesdays and Thursdays. The pantry\u2019s public number is 662-489-1251.",
+      "source_ids": [
+        "pantry-directory"
+      ],
+      "evidence": "Read the address, regular weekday hours and public telephone in the association\u2019s Pontotoc County row.",
+      "statistics": "254 Highway 15 North; 9\u201311 a.m. Tuesdays and Thursdays; 662-489-1251.",
+      "date_context": "Saturday, December 12, 2026. Weekday pantry hours are the coalition\u2019s regular listing.",
+      "locality": "Ecru and Pontotoc in Pontotoc County; separate canceled stop in neighboring Union County.",
+      "identities": "Mid-South Food Bank, Ecru Second Baptist and the Hunger Coalition of Northeast Mississippi."
+    },
+    {
+      "id": "f4",
+      "statement": "Mid-South Food Bank also has a ZIP-code search for nearby food assistance. The food bank recommends contacting the partner pantry before visiting to confirm its details.",
+      "source_ids": [
+        "find-food"
+      ],
+      "evidence": "Read the instructions immediately above the food bank\u2019s search tool.",
+      "statistics": "None asserted.",
+      "date_context": "Saturday, December 12, 2026. Weekday pantry hours are the coalition\u2019s regular listing.",
+      "locality": "Ecru and Pontotoc in Pontotoc County; separate canceled stop in neighboring Union County.",
+      "identities": "Mid-South Food Bank, Ecru Second Baptist and the Hunger Coalition of Northeast Mississippi."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Mid-South Food Bank lists a drive-through food distribution for 9 a.m. to noon Saturday, Dec. 12, at Ecru Second Baptist, 350 Central Ave. Food is available while supplies last. The food bank updates its mobile pantry schedule daily and advises families to check for changes before making the trip.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Families who usually drive to New Albany should check their plans. The same schedule marks Saturday\u2019s Feed My Sheep distribution at New Albany High School as canceled. The Ecru stop is listed separately under Pontotoc County.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For help later in the week, the Hunger Coalition of Northeast Mississippi lists the Pontotoc Baptist Association Food Pantry at 254 Highway 15 North in Pontotoc. Its regular hours are 9 to 11 a.m. Tuesdays and Thursdays. The pantry\u2019s public number is 662-489-1251.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Mid-South Food Bank also has a ZIP-code search for nearby food assistance. The food bank recommends contacting the partner pantry before visiting to confirm its details.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ecru-second-baptist-saturday-mobile-food-pantry-december-twelve.png",
+    "sha256": "a01fde9570ef9e72b3fdd218c88720ea4f92f5cc7a9b672a601d8ccb853ae8fc",
+    "alt_text": "Ecru Second Baptist is the scheduled December 12 mobile pantry site at 350 Central Avenue, from 9 a.m. to noon.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-12T15:15:26.036345+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 12, 2026 Pontotoc News morning shift. Publish this reviewed package after its authenticated dry run."
+  }
+}
