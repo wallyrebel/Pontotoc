@@ -1,6 +1,6 @@
 {
   "title": "January\u2019s SSI payment comes Dec. 31 with a 3.6% increase",
-  "excerpt": "Pontotoc County had 778 SSI recipients in December 2025, including 273 who also received Social Security. The two programs begin paying the increase on different dates.",
+  "excerpt": "The federal SSI maximum rises to $1,029 for an eligible individual. The Census Bureau estimates 847 Pontotoc County households received SSI in its 2020\u201324 survey.",
   "locality": "Pontotoc County, Mississippi.",
   "schema_version": 1,
   "event_keys": [
@@ -8,120 +8,109 @@
   ],
   "sources": [
     {
-      "id": "cola",
-      "title": "2027 cost-of-living adjustment and federal SSI maximums",
-      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
-      "publisher": "Social Security Administration",
+      "id": "notice",
+      "title": "Federal Register, October 26: SSA\u2019s 2027 benefit determination",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-26/html/2026-21796.htm",
+      "publisher": "Social Security Administration, published by the U.S. Government Publishing Office",
       "role": "event",
-      "verified_at": "2026-12-12T22:01:11.673457+00:00",
-      "verification_url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "verified_at": "2026-12-12T22:13:54.571683+00:00",
+      "verification_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-26/html/2026-21796.htm",
       "published_at": null
     },
     {
-      "id": "notices",
-      "title": "December notices and effective payment dates",
-      "url": "https://www.ssa.gov/faqs/en/questions/KA-01951.html",
-      "publisher": "Social Security Administration",
-      "role": "event",
-      "verified_at": "2026-12-12T22:01:11.673457+00:00",
-      "verification_url": "https://www.ssa.gov/faqs/en/questions/KA-01951.html",
-      "published_at": null
-    },
-    {
-      "id": "ssi-county",
-      "title": "Mississippi county SSI recipient counts, December 2025, Table 3",
-      "url": "https://www.ssa.gov/policy/docs/statcomps/ssi_sc/2025/ms.html",
-      "publisher": "Social Security Administration",
+      "id": "data",
+      "title": "Census Bureau release files: household income tables B19055 and B19056",
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/",
+      "publisher": "U.S. Census Bureau",
       "role": "background",
-      "verified_at": "2026-12-12T22:01:11.673457+00:00",
-      "verification_url": "https://www.ssa.gov/policy/docs/statcomps/ssi_sc/2025/ms.html",
+      "verified_at": "2026-12-12T22:13:54.571683+00:00",
+      "verification_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/",
       "published_at": null
     },
     {
-      "id": "ss-county",
-      "title": "Mississippi Social Security beneficiary counts, December 2025, Table 4",
-      "url": "https://www.ssa.gov/policy/docs/statcomps/oasdi_sc/2025/ms.html",
-      "publisher": "Social Security Administration",
+      "id": "local",
+      "title": "Exact estimates and margins for Pontotoc County, tables B19055 and B19056",
+      "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B19055,B19056&geo_ids=05000US28115",
+      "publisher": "Census Reporter rendering of U.S. Census Bureau estimates",
       "role": "background",
-      "verified_at": "2026-12-12T22:01:11.673457+00:00",
-      "verification_url": "https://www.ssa.gov/policy/docs/statcomps/oasdi_sc/2025/ms.html",
+      "verified_at": "2026-12-12T22:13:54.571683+00:00",
+      "verification_url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B19055,B19056&geo_ids=05000US28115",
       "published_at": null
     }
   ],
   "facts": [
     {
       "id": "f1",
-      "statement": "Pontotoc County residents who receive Supplemental Security Income will see the 2027 cost-of-living increase in the payment due Thursday, Dec. 31. That payment covers January. Social Security retirement, survivor and disability beneficiaries begin receiving the 3.6% increase in their January payments, according to the Social Security Administration.",
+      "statement": "January\u2019s Supplemental Security Income payment is scheduled for Thursday, Dec. 31. The Social Security Administration\u2019s formal notice sets a 3.6% cost-of-living increase for 2027. For SSI recipients, the December deposit is the payment for January. For people receiving Social Security retirement, survivor or disability benefits, the increase starts with the December benefit paid in January.",
       "source_ids": [
-        "cola",
-        "notices"
+        "notice"
       ],
-      "evidence": "The dated agency guidance distinguishes the start dates for the two programs. December 31, 2026 is a Thursday.",
-      "statistics": "3.6%; Dec. 31; January 2027.",
-      "date_context": "December 2026 notices and January 2027 payments; county counts are for December 2025.",
+      "evidence": "Read the paragraph headed Cost-of-Living Increases for Social Security Benefits and SSI Payments in the October 26 notice. December 31 falls on Thursday. The two payment dates concern two different programs.",
+      "statistics": "3.6%; Dec. 31, 2026 and January 2027.",
+      "date_context": "January 2027 payment timing and 2026\u201327 federal benefit amounts. Local household estimates cover the 2020\u201324 ACS.",
       "locality": "Pontotoc County, Mississippi.",
-      "identities": "Social Security Administration; SSI and Social Security beneficiaries in Pontotoc County."
+      "identities": "U.S. Social Security Administration, U.S. Census Bureau and Pontotoc County households."
     },
     {
       "id": "f2",
-      "statement": "The two payment schedules matter to some of the same households. In December 2025, 778 people in Pontotoc County received SSI, including 273 who also collected Social Security benefits. The county\u2019s SSI recipients included 137 children under 18, 498 adults ages 18 to 64 and 143 people 65 or older.",
+      "statement": "The new maximum federal SSI amount is $1,029 a month for an eligible individual, up $35 from $994. For an eligible couple the maximum rises $53, from $1,491 to $1,544. These are the federal payment limits. A couple in which both spouses qualify has its own rate under the program.",
       "source_ids": [
-        "ssi-county"
+        "notice"
       ],
-      "evidence": "Read the Pontotoc row in Mississippi table 3, county code 28115, with the age and concurrent-benefit column headings. The age groups sum to 778.",
-      "statistics": "778 total; 273 concurrent; 137, 498, 143 by age.",
-      "date_context": "December 2026 notices and January 2027 payments; county counts are for December 2025.",
+      "evidence": "Read the Federal SSI Payment Amounts table and the paragraph giving the earlier amounts. Subtracted the individual and couple amounts for each year.",
+      "statistics": "1,029 minus 994 equals 35. 1,544 minus 1,491 equals 53.",
+      "date_context": "January 2027 payment timing and 2026\u201327 federal benefit amounts. Local household estimates cover the 2020\u201324 ACS.",
       "locality": "Pontotoc County, Mississippi.",
-      "identities": "Social Security Administration; SSI and Social Security beneficiaries in Pontotoc County."
+      "identities": "U.S. Social Security Administration, U.S. Census Bureau and Pontotoc County households."
     },
     {
       "id": "f3",
-      "statement": "The maximum federal SSI payment for an eligible individual rises from $994 to $1,029 per month. For an eligible couple the maximum goes from $1,491 to $1,544. Each person\u2019s benefit notice gives their own amount. Separately, the agency counted 7,445 Social Security beneficiaries in Pontotoc County in December 2025, including 5,105 retired workers.",
+      "statement": "In Pontotoc County, the Census Bureau estimated that 847 households reported SSI income in its 2020\u201324 American Community Survey. The estimate has a margin of error of 247 households. Respondents were asked about income in the previous 12 months, and several members of one household can receive payments. The survey counts that home once.",
       "source_ids": [
-        "cola",
-        "notices",
-        "ss-county"
+        "data",
+        "local"
       ],
-      "evidence": "Matched the two payment standards in the fact sheet and used counts in Table 4, not Table 5, which reports dollars.",
-      "statistics": "Maximums $994, $1,029, $1,491, $1,544; 7,445 and 5,105 in 2025.",
-      "date_context": "December 2026 notices and January 2027 payments; county counts are for December 2025.",
+      "evidence": "Read the with-SSI row (002) of B19056 for 0500000US28115 and checked the same estimate and margin in the county extract. Census universe is households, not individual checks.",
+      "statistics": "847 households, margin of error 247, 2020\u201324.",
+      "date_context": "January 2027 payment timing and 2026\u201327 federal benefit amounts. Local household estimates cover the 2020\u201324 ACS.",
       "locality": "Pontotoc County, Mississippi.",
-      "identities": "Social Security Administration; SSI and Social Security beneficiaries in Pontotoc County."
+      "identities": "U.S. Social Security Administration, U.S. Census Bureau and Pontotoc County households."
     },
     {
       "id": "f4",
-      "statement": "The agency mails notices during December to recipients who receive them on paper. Most beneficiaries who created a personal my Social Security account by Nov. 18 and chose paperless notices can find theirs in the account\u2019s Message Center. For people still waiting on a mailed notice, the agency asks them to wait until January before calling about its delivery.",
+      "statement": "Social Security income reached more homes. In the same survey, an estimated 4,033 of the county\u2019s 11,819 households reported receiving it, or about one in three. The margin of error on the 4,033 figure was 280 households. A household can report both kinds of income, so adding the two estimates could count a home twice.",
       "source_ids": [
-        "notices"
+        "data",
+        "local"
       ],
-      "evidence": "Agency FAQ describes the paper and electronic delivery schedules, account date and how to locate the electronic notice.",
-      "statistics": "Nov. 18, 2026; December and January.",
-      "date_context": "December 2026 notices and January 2027 payments; county counts are for December 2025.",
+      "evidence": "Table B19055 reports 4,033 with Social Security income out of 11,819 households. Both published tables ask separate income-source questions. Ratio is approximately 34%.",
+      "statistics": "4,033 of 11,819; margin of error 280.",
+      "date_context": "January 2027 payment timing and 2026\u201327 federal benefit amounts. Local household estimates cover the 2020\u201324 ACS.",
       "locality": "Pontotoc County, Mississippi.",
-      "identities": "Social Security Administration; SSI and Social Security beneficiaries in Pontotoc County."
+      "identities": "U.S. Social Security Administration, U.S. Census Bureau and Pontotoc County households."
     }
   ],
   "paragraphs": [
     {
-      "text": "Pontotoc County residents who receive Supplemental Security Income will see the 2027 cost-of-living increase in the payment due Thursday, Dec. 31. That payment covers January. Social Security retirement, survivor and disability beneficiaries begin receiving the 3.6% increase in their January payments, according to the Social Security Administration.",
+      "text": "January\u2019s Supplemental Security Income payment is scheduled for Thursday, Dec. 31. The Social Security Administration\u2019s formal notice sets a 3.6% cost-of-living increase for 2027. For SSI recipients, the December deposit is the payment for January. For people receiving Social Security retirement, survivor or disability benefits, the increase starts with the December benefit paid in January.",
       "fact_ids": [
         "f1"
       ]
     },
     {
-      "text": "The two payment schedules matter to some of the same households. In December 2025, 778 people in Pontotoc County received SSI, including 273 who also collected Social Security benefits. The county\u2019s SSI recipients included 137 children under 18, 498 adults ages 18 to 64 and 143 people 65 or older.",
+      "text": "The new maximum federal SSI amount is $1,029 a month for an eligible individual, up $35 from $994. For an eligible couple the maximum rises $53, from $1,491 to $1,544. These are the federal payment limits. A couple in which both spouses qualify has its own rate under the program.",
       "fact_ids": [
         "f2"
       ]
     },
     {
-      "text": "The maximum federal SSI payment for an eligible individual rises from $994 to $1,029 per month. For an eligible couple the maximum goes from $1,491 to $1,544. Each person\u2019s benefit notice gives their own amount. Separately, the agency counted 7,445 Social Security beneficiaries in Pontotoc County in December 2025, including 5,105 retired workers.",
+      "text": "In Pontotoc County, the Census Bureau estimated that 847 households reported SSI income in its 2020\u201324 American Community Survey. The estimate has a margin of error of 247 households. Respondents were asked about income in the previous 12 months, and several members of one household can receive payments. The survey counts that home once.",
       "fact_ids": [
         "f3"
       ]
     },
     {
-      "text": "The agency mails notices during December to recipients who receive them on paper. Most beneficiaries who created a personal my Social Security account by Nov. 18 and chose paperless notices can find theirs in the account\u2019s Message Center. For people still waiting on a mailed notice, the agency asks them to wait until January before calling about its delivery.",
+      "text": "Social Security income reached more homes. In the same survey, an estimated 4,033 of the county\u2019s 11,819 households reported receiving it, or about one in three. The margin of error on the 4,033 figure was 280 households. A household can report both kinds of income, so adding the two estimates could count a home twice.",
       "fact_ids": [
         "f4"
       ]
@@ -129,7 +118,7 @@
   ],
   "image": {
     "path": "reviewed/assets/pontotoc-county-social-security-december-notices-january-ssi-payment.png",
-    "sha256": "bd185af12e520fef25616db3389bb3e002601c6b8e3447ec8662e809ff9dceb6",
+    "sha256": "7e8af931d37c84f5b1f87d3fa31acb397b61c3cc52d0d5c5c5b20af32a4caa14",
     "alt_text": "The January SSI payment is due Dec. 31. The federal monthly maximum rises to $1,029 for an eligible individual and $1,544 for an eligible couple.",
     "credit": "Pontotoc News original graphic",
     "rights": "owned",
@@ -137,7 +126,7 @@
   },
   "review": {
     "reviewer": "Pontotoc News afternoon desk",
-    "reviewed_at": "2026-12-12T22:01:11.673457+00:00",
+    "reviewed_at": "2026-12-12T22:13:54.571683+00:00",
     "decision": "publish",
     "checks": {
       "dates": true,
@@ -155,13 +144,13 @@
       "f1"
     ],
     "excerpt_fact_ids": [
-      "f1",
-      "f2"
+      "f2",
+      "f3"
     ]
   },
   "submission": {
     "kind": "assistant_review",
     "publish_intent": true,
-    "reference": "December 12, 2026 Pontotoc editorial shift. Publish the identical reviewed package after authenticated preflight."
+    "reference": "December 12, 2026 revised editorial package with the formal agency determination and independently checked county household data. Publish only after a new authenticated preflight."
   }
 }
