@@ -1,0 +1,179 @@
+{
+  "title": "Pontotoc library opens Saturday morning for families picking out a Christmas DVD",
+  "excerpt": "Dixie Regional\u2019s holiday watchlist includes A Charlie Brown Christmas and Deck the Halls. The Pontotoc branch opens at 9 a.m. Saturday.",
+  "locality": "Pontotoc County Library, 111 North Main Street, Pontotoc, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:dixie-regional-library:2026-12-11:pontotoc-holiday-dvd-watchlist"
+  ],
+  "sources": [
+    {
+      "id": "watchlist",
+      "title": "Dixie Regional Library System Christmas watchlist shared in Pontotoc",
+      "url": "https://www.facebook.com/1162843435852264/posts/1815714683898466",
+      "publisher": "Dixie Regional Library System via the Pontotoc County Chamber",
+      "role": "event",
+      "verified_at": "2026-12-12T01:53:40.188512+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7lo1260by.rss",
+      "published_at": "2026-12-11T20:28:45+00:00"
+    },
+    {
+      "id": "library-branch",
+      "title": "Pontotoc County Library address, phone and hours",
+      "url": "https://www.dixie.lib.ms.us/locations/pontotoc-county-library/",
+      "publisher": "Dixie Regional Library System",
+      "role": "background",
+      "verified_at": "2026-12-12T01:53:40.188512+00:00",
+      "verification_url": "https://www.dixie.lib.ms.us/locations/pontotoc-county-library/",
+      "published_at": null
+    },
+    {
+      "id": "library-card",
+      "title": "Dixie library card registration",
+      "url": "https://www.dixie.lib.ms.us/library-card-registration/",
+      "publisher": "Dixie Regional Library System",
+      "role": "background",
+      "verified_at": "2026-12-12T01:53:40.188512+00:00",
+      "verification_url": "https://www.dixie.lib.ms.us/library-card-registration/",
+      "published_at": null
+    },
+    {
+      "id": "library-policy",
+      "title": "Dixie Regional Library System circulation policy",
+      "url": "https://www.dixie.lib.ms.us/wp-content/uploads/2016/08/Circulation_08.16.16.docx",
+      "publisher": "Dixie Regional Library System",
+      "role": "background",
+      "verified_at": "2026-12-12T01:53:40.188512+00:00",
+      "verification_url": "https://www.dixie.lib.ms.us/wp-content/uploads/2016/08/Circulation_08.16.16.docx",
+      "published_at": null
+    },
+    {
+      "id": "dixie-borrow",
+      "title": "Using the library and the current link to its borrowing policy",
+      "url": "https://www.dixie.lib.ms.us/using-the-library/",
+      "publisher": "Dixie Regional Library System",
+      "role": "background",
+      "verified_at": "2026-12-12T01:53:40.188512+00:00",
+      "verification_url": "https://www.dixie.lib.ms.us/using-the-library/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Families looking for a Christmas movie can visit the Pontotoc County Library from 9 a.m. to 1 p.m. Saturday, Dec. 12. Dixie Regional Library System\u2019s holiday DVD list, shared Friday in Pontotoc, includes A Charlie Brown Christmas, Deck the Halls and Fred Claus. The branch is at 111 North Main St.",
+      "source_ids": [
+        "watchlist",
+        "library-branch"
+      ],
+      "evidence": "Read each film title from the illustrated watchlist and verified the street address and Saturday hours on the branch page.",
+      "statistics": "Saturday 9 a.m.\u20131 p.m., 111 North Main.",
+      "date_context": "Friday, December 11 and Saturday, December 12, 2026.",
+      "locality": "Pontotoc County Library, 111 North Main Street, Pontotoc, Mississippi.",
+      "identities": "Dixie Regional Library System and Pontotoc County Library."
+    },
+    {
+      "id": "f2",
+      "statement": "The movies on the list belong to the regional collection. Readers looking for a particular title can search the system catalog or call the Pontotoc branch at 662-489-3960 before making the trip. Dixie\u2019s circulation policy allows patrons to reserve an item that is out. The library contacts the patron when it comes back and holds it for up to six days.",
+      "source_ids": [
+        "watchlist",
+        "library-branch",
+        "library-policy"
+      ],
+      "evidence": "Checked system-wide availability wording, the branch number, and the reserving-material section. No particular copy is promised at Pontotoc.",
+      "statistics": "662-489-3960 and six-day hold.",
+      "date_context": "Friday, December 11 and Saturday, December 12, 2026.",
+      "locality": "Pontotoc County Library, 111 North Main Street, Pontotoc, Mississippi.",
+      "identities": "Dixie Regional Library System and Pontotoc County Library."
+    },
+    {
+      "id": "f3",
+      "statement": "A DVD checks out for seven days. The household limit is six DVDs and VHS tapes combined, and those loans cannot be renewed. First-time borrowers can check out two items on the day they register. Pontotoc County residents can apply at the branch with identification showing their name and address. Children under 16 need a parent or guardian\u2019s signature.",
+      "source_ids": [
+        "library-policy",
+        "library-card",
+        "dixie-borrow"
+      ],
+      "evidence": "Read the policy linked by the current using-the-library page and compared its registration rules with the library card page.",
+      "statistics": "Seven days, six per household, two items on the first day, under age 16.",
+      "date_context": "Friday, December 11 and Saturday, December 12, 2026.",
+      "locality": "Pontotoc County Library, 111 North Main Street, Pontotoc, Mississippi.",
+      "identities": "Dixie Regional Library System and Pontotoc County Library."
+    },
+    {
+      "id": "f4",
+      "statement": "The Pontotoc branch is closed on Sunday. Its regular hours resume Monday at 9 a.m., with a 6 p.m. closing time Monday through Thursday. On Fridays it closes at 5 p.m.",
+      "source_ids": [
+        "library-branch"
+      ],
+      "evidence": "Checked the separate Friday, Saturday, Sunday and Monday-through-Thursday entries on the branch page.",
+      "statistics": "9 a.m., 6 p.m., 5 p.m.",
+      "date_context": "Friday, December 11 and Saturday, December 12, 2026.",
+      "locality": "Pontotoc County Library, 111 North Main Street, Pontotoc, Mississippi.",
+      "identities": "Dixie Regional Library System and Pontotoc County Library."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Families looking for a Christmas movie can visit the Pontotoc County Library from 9 a.m. to 1 p.m. Saturday, Dec. 12. Dixie Regional Library System\u2019s holiday DVD list, shared Friday in Pontotoc, includes A Charlie Brown Christmas, Deck the Halls and Fred Claus. The branch is at 111 North Main St.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The movies on the list belong to the regional collection. Readers looking for a particular title can search the system catalog or call the Pontotoc branch at 662-489-3960 before making the trip. Dixie\u2019s circulation policy allows patrons to reserve an item that is out. The library contacts the patron when it comes back and holds it for up to six days.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "A DVD checks out for seven days. The household limit is six DVDs and VHS tapes combined, and those loans cannot be renewed. First-time borrowers can check out two items on the day they register. Pontotoc County residents can apply at the branch with identification showing their name and address. Children under 16 need a parent or guardian\u2019s signature.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The Pontotoc branch is closed on Sunday. Its regular hours resume Monday at 9 a.m., with a 6 p.m. closing time Monday through Thursday. On Fridays it closes at 5 p.m.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-county-library-christmas-dvds-saturday-borrowing-hours.png",
+    "sha256": "33de7ad73debe394810e3e5a69da2ff86e504b0128003958bd4f0372be15edac",
+    "alt_text": "Pontotoc County Library opens from 9 a.m. to 1 p.m. Saturday, and DVDs may be borrowed for seven days.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-12T01:53:40.188512+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 11 supplemental edition. Publish the reviewed package after an authenticated dry run."
+  }
+}
