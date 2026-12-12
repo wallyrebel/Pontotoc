@@ -1,0 +1,174 @@
+{
+  "title": "South Pontotoc girls open district play with a 58\u201344 win over New Albany to reach 12\u20130",
+  "excerpt": "The Cougars won their third home game in five days. Germantown visits Saturday afternoon.",
+  "locality": "South Pontotoc High School, Pontotoc County, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:south-pontotoc:2026-12-11:new-albany-varsity-girls-final"
+  ],
+  "sources": [
+    {
+      "id": "new-12-11",
+      "title": "Friday girls district game sheet",
+      "url": "https://www.maxpreps.com/ms/basketball/girls/game/new-albany-vs-south-pontotoc/12-11-2026/?c=e0d94cc1-031c-4709-bd71-76cb3a39e280",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-12T01:41:01.697072+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/girls/game/new-albany-vs-south-pontotoc/12-11-2026/?c=e0d94cc1-031c-4709-bd71-76cb3a39e280",
+      "published_at": null
+    },
+    {
+      "id": "south-basketball-girls",
+      "title": "South Pontotoc season schedule",
+      "url": "https://www.maxpreps.com/ms/pontotoc/south-pontotoc-cougars/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-12T01:41:01.697072+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/south-pontotoc-cougars/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "new-basketball-girls",
+      "title": "New Albany season schedule",
+      "url": "https://www.maxpreps.com/ms/new-albany/new-albany-bulldogs/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-12T01:41:01.697072+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/new-albany/new-albany-bulldogs/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "south-12-7",
+      "title": "East Webster at South Pontotoc",
+      "url": "https://www.maxpreps.com/ms/basketball/girls/game/east-webster-maben-vs-south-pontotoc/12-7-2026/?c=39b0c8b7-6def-46f7-b291-b3f600c3d29b",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-12T01:41:01.697072+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/girls/game/east-webster-maben-vs-south-pontotoc/12-7-2026/?c=39b0c8b7-6def-46f7-b291-b3f600c3d29b",
+      "published_at": null
+    },
+    {
+      "id": "south-12-8",
+      "title": "Baldwyn at South Pontotoc",
+      "url": "https://www.maxpreps.com/ms/basketball/girls/game/baldwyn-vs-south-pontotoc/12-8-2026/?c=5a400306-51ba-4159-81e7-67d12492de89",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-12T01:41:01.697072+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/girls/game/baldwyn-vs-south-pontotoc/12-8-2026/?c=5a400306-51ba-4159-81e7-67d12492de89",
+      "published_at": null
+    },
+    {
+      "id": "south-12-12",
+      "title": "Saturday Germantown matchup",
+      "url": "https://www.maxpreps.com/ms/basketball/girls/game/germantown-madison-vs-south-pontotoc/12-12-2026/?c=fe42facf-4d8a-4d9e-9298-8e3d2c099957",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-12T01:41:01.697072+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/girls/game/germantown-madison-vs-south-pontotoc/12-12-2026/?c=fe42facf-4d8a-4d9e-9298-8e3d2c099957",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "South Pontotoc won its district opener Friday night, beating New Albany 58\u201344 at home to reach 12\u20130. The Cougars had already won twice in their own gym this week. Friday\u2019s 14-point victory was the closest of the three.",
+      "source_ids": [
+        "new-12-11",
+        "south-basketball-girls",
+        "south-12-7",
+        "south-12-8"
+      ],
+      "evidence": "Checked Friday\u2019s dated final and both schools\u2019 schedules, including South Pontotoc\u2019s district designation and 12 wins.",
+      "statistics": "58\u201344, margin 14, overall 12\u20130.",
+      "date_context": "December 7, 8, 11 and 12, 2026.",
+      "locality": "South Pontotoc High School, Pontotoc County, Mississippi.",
+      "identities": "South Pontotoc Cougars and New Albany Bulldogs varsity girls basketball teams."
+    },
+    {
+      "id": "f2",
+      "statement": "The Cougars held East Webster and Baldwyn to 19 points apiece, winning 55\u201319 on Monday and 59\u201319 on Tuesday. New Albany scored six more points Friday than those opponents managed between them. South Pontotoc has one more home game this week, against Germantown at 3 p.m. Saturday, Dec. 12.",
+      "source_ids": [
+        "south-12-7",
+        "south-12-8",
+        "new-12-11",
+        "south-12-12"
+      ],
+      "evidence": "Checked each final against its dated sheet and both schedules. Both Saturday schedules list 3 p.m.",
+      "statistics": "19 + 19 = 38; 44 minus 38 = 6.",
+      "date_context": "December 7, 8, 11 and 12, 2026.",
+      "locality": "South Pontotoc High School, Pontotoc County, Mississippi.",
+      "identities": "South Pontotoc Cougars and New Albany Bulldogs varsity girls basketball teams."
+    },
+    {
+      "id": "f3",
+      "statement": "New Albany came in with a district win over North Pontotoc, 52\u201349 on Tuesday. The Bulldogs leave South Pontotoc at 6\u20134 overall and 1\u20131 in the district. The Cougars\u2019 next district game takes them to North Pontotoc on Tuesday, Dec. 15, after a home game against Hamilton on Monday.",
+      "source_ids": [
+        "new-basketball-girls",
+        "south-basketball-girls",
+        "new-12-11"
+      ],
+      "evidence": "Compared schedules and district flags; verified Tuesday\u2019s earlier score against its dated sheet and both schedules.",
+      "statistics": "52\u201349, 6\u20134 overall, 1\u20131 district.",
+      "date_context": "December 7, 8, 11 and 12, 2026.",
+      "locality": "South Pontotoc High School, Pontotoc County, Mississippi.",
+      "identities": "South Pontotoc Cougars and New Albany Bulldogs varsity girls basketball teams."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "South Pontotoc won its district opener Friday night, beating New Albany 58\u201344 at home to reach 12\u20130. The Cougars had already won twice in their own gym this week. Friday\u2019s 14-point victory was the closest of the three.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Cougars held East Webster and Baldwyn to 19 points apiece, winning 55\u201319 on Monday and 59\u201319 on Tuesday. New Albany scored six more points Friday than those opponents managed between them. South Pontotoc has one more home game this week, against Germantown at 3 p.m. Saturday, Dec. 12.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "New Albany came in with a district win over North Pontotoc, 52\u201349 on Tuesday. The Bulldogs leave South Pontotoc at 6\u20134 overall and 1\u20131 in the district. The Cougars\u2019 next district game takes them to North Pontotoc on Tuesday, Dec. 15, after a home game against Hamilton on Monday.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/south-pontotoc-girls-new-albany-district-basketball-december-eleven.png",
+    "sha256": "d7a0ad08df58294a19b6c91f4c1e01fba39735c8d8dd964114cc21a17b1ed741",
+    "alt_text": "South Pontotoc beat East Webster 55\u201319, Baldwyn 59\u201319 and New Albany 58\u201344.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-12T01:41:01.697072+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 11 supplemental edition. Publish the reviewed package after an authenticated dry run."
+  }
+}
