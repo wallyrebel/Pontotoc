@@ -1,0 +1,193 @@
+{
+  "title": "Four Pontotoc County lawmakers voted yes on Friday\u2019s recorded map votes",
+  "excerpt": "Bailey and Massengill backed the Senate map in the House. Chism and Suber backed the House map in the Senate. Waldo was listed among those absent or not voting.",
+  "locality": "Pontotoc County\u2019s state legislative delegation at the Mississippi Legislature in Jackson.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:legislature:2026-12-11:pontotoc-delegation-cross-chamber-map-roll-calls"
+  ],
+  "sources": [
+    {
+      "id": "senate-map-house",
+      "title": "House roll call on the Senate map",
+      "url": "https://billstatus.ls.state.ms.us/20263E/pdf/votes/house/0030003.pdf",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2026-12-12T01:41:01.697072+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/20263E/pdf/votes/house/0030003.pdf",
+      "published_at": null
+    },
+    {
+      "id": "house-map-senate",
+      "title": "Senate roll call on the House map",
+      "url": "https://billstatus.ls.state.ms.us/20263E/pdf/votes/senate/0030004.pdf",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2026-12-12T01:41:01.697072+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/20263E/pdf/votes/senate/0030004.pdf",
+      "published_at": null
+    },
+    {
+      "id": "house-roster",
+      "title": "House members and counties, pages 1, 6 and 9",
+      "url": "https://billstatus.ls.state.ms.us/members/h_roster.pdf",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-12T01:41:01.697072+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/members/h_roster.pdf",
+      "published_at": null
+    },
+    {
+      "id": "senate-roster",
+      "title": "Senate members and counties, pages 2 and 7",
+      "url": "https://billstatus.ls.state.ms.us/members/s_roster.pdf",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-12T01:41:01.697072+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/members/s_roster.pdf",
+      "published_at": null
+    },
+    {
+      "id": "leg-1-history",
+      "title": "Senate map action history, Joint Resolution 201",
+      "url": "https://billstatus.ls.state.ms.us/20263E/pdf/history/JR/JR0201.xml",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-12T01:41:01.697072+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/20263E/pdf/history/JR/JR0201.xml",
+      "published_at": null
+    },
+    {
+      "id": "leg-0-history",
+      "title": "House map action history, Joint Resolution 1",
+      "url": "https://billstatus.ls.state.ms.us/20263E/pdf/history/JR/JR0001.xml",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2026-12-12T01:41:01.697072+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/20263E/pdf/history/JR/JR0001.xml",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Four of the five state lawmakers who represent parts of Pontotoc County cast yes votes Friday when each chamber took up the other chamber\u2019s district map. Reps. Perry Bailey and Steve Massengill backed the Senate plan. Sens. Kathy L. Chism and Benjamin Suber backed the House plan. The House roll call lists Rep. Beth Luther Waldo among those absent or not voting.",
+      "source_ids": [
+        "senate-map-house",
+        "house-map-senate",
+        "house-roster",
+        "senate-roster"
+      ],
+      "evidence": "Read the voting columns on both sheets and matched all five names and districts to the official rosters. The House groups absences and nonvotes together.",
+      "statistics": "Four recorded yes votes across two chambers out of five county lawmakers.",
+      "date_context": "December 11, 2026, third extraordinary session.",
+      "locality": "Pontotoc County\u2019s state legislative delegation at the Mississippi Legislature in Jackson.",
+      "identities": "Perry Bailey, Steve Massengill, Beth Luther Waldo, Kathy L. Chism and Benjamin Suber."
+    },
+    {
+      "id": "f2",
+      "statement": "The House recorded 55 yeas and 35 nays on Joint Resolution 201, the Senate map. Its roll distinguishes Bailey of District 23, who voted yes, from Bailey of District 49, who voted no. Massengill represents District 13. Waldo represents District 15, which falls entirely in Pontotoc County. The roll does not give a reason for her entry.",
+      "source_ids": [
+        "senate-map-house",
+        "house-roster",
+        "leg-1-history"
+      ],
+      "evidence": "Read the distinct Bailey district numbers, the totals and Waldo\u2019s voting category. Visually verified the three House roster entries.",
+      "statistics": "55\u201335; Districts 23, 49, 13 and 15.",
+      "date_context": "December 11, 2026, third extraordinary session.",
+      "locality": "Pontotoc County\u2019s state legislative delegation at the Mississippi Legislature in Jackson.",
+      "identities": "Perry Bailey, Steve Massengill, Beth Luther Waldo, Kathy L. Chism and Benjamin Suber."
+    },
+    {
+      "id": "f3",
+      "statement": "The Senate adopted the House map, Joint Resolution 1, by 27 votes to 16. Chism, who represents District 3, and Suber, who represents District 8, are both in the yea column. The Senate record also lists a pair of senators who announced how they would have voted. Their announced positions are separate from the 27\u201316 count.",
+      "source_ids": [
+        "house-map-senate",
+        "senate-roster",
+        "leg-0-history"
+      ],
+      "evidence": "Checked the roll tally, the two county senators and the separately recorded DeLano\u2013Hickman pair.",
+      "statistics": "27\u201316, Districts 3 and 8.",
+      "date_context": "December 11, 2026, third extraordinary session.",
+      "locality": "Pontotoc County\u2019s state legislative delegation at the Mississippi Legislature in Jackson.",
+      "identities": "Perry Bailey, Steve Massengill, Beth Luther Waldo, Kathy L. Chism and Benjamin Suber."
+    },
+    {
+      "id": "f4",
+      "statement": "The 55\u201335 tally is attached to the first of two House adoption entries Friday. The House then reconsidered the Senate map, rejected a point of order and adopted the resolution again. The legislative histories for both maps end with entries showing the enrolled resolutions signed in both chambers that day.",
+      "source_ids": [
+        "leg-1-history",
+        "leg-0-history",
+        "senate-map-house"
+      ],
+      "evidence": "Matched the ACT_VOTE link to the first House adoption, then read the reconsideration, ruling, second adoption and enrolled bill signatures on both histories.",
+      "statistics": "Two House adoption entries on Dec. 11.",
+      "date_context": "December 11, 2026, third extraordinary session.",
+      "locality": "Pontotoc County\u2019s state legislative delegation at the Mississippi Legislature in Jackson.",
+      "identities": "Perry Bailey, Steve Massengill, Beth Luther Waldo, Kathy L. Chism and Benjamin Suber."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Four of the five state lawmakers who represent parts of Pontotoc County cast yes votes Friday when each chamber took up the other chamber\u2019s district map. Reps. Perry Bailey and Steve Massengill backed the Senate plan. Sens. Kathy L. Chism and Benjamin Suber backed the House plan. The House roll call lists Rep. Beth Luther Waldo among those absent or not voting.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The House recorded 55 yeas and 35 nays on Joint Resolution 201, the Senate map. Its roll distinguishes Bailey of District 23, who voted yes, from Bailey of District 49, who voted no. Massengill represents District 13. Waldo represents District 15, which falls entirely in Pontotoc County. The roll does not give a reason for her entry.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The Senate adopted the House map, Joint Resolution 1, by 27 votes to 16. Chism, who represents District 3, and Suber, who represents District 8, are both in the yea column. The Senate record also lists a pair of senators who announced how they would have voted. Their announced positions are separate from the 27\u201316 count.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The 55\u201335 tally is attached to the first of two House adoption entries Friday. The House then reconsidered the Senate map, rejected a point of order and adopted the resolution again. The legislative histories for both maps end with entries showing the enrolled resolutions signed in both chambers that day.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-county-lawmakers-december-eleven-house-senate-map-roll-calls.png",
+    "sha256": "272c36264f9346dab2d8cff572a87c8a291049cd579627653d3dfa3a2520f342",
+    "alt_text": "The House roll on the Senate map was 55\u201335. The Senate roll on the House map was 27\u201316.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-12T01:41:01.697072+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 11 supplemental edition. Publish the reviewed package after an authenticated dry run."
+  }
+}
