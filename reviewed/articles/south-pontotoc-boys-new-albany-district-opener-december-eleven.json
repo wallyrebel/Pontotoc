@@ -1,0 +1,169 @@
+{
+  "title": "New Albany holds South Pontotoc boys to seven in the second quarter, wins 67\u201344",
+  "excerpt": "The Cougars trailed 35\u201322 at halftime in their district opener. South Pontotoc hosts Delta Academy on Saturday and visits North Pontotoc on Tuesday.",
+  "locality": "South Pontotoc\u2019s home court in Pontotoc County, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:basketball:south-pontotoc:new-albany:boys:2026-12-11:district-final"
+  ],
+  "sources": [
+    {
+      "id": "south-basketball-final",
+      "title": "Friday\u2019s final and quarter scores",
+      "url": "https://www.maxpreps.com/ms/basketball/game/new-albany-vs-south-pontotoc/12-11-2026/?c=fe5b5b2b-5ff8-4cb9-bcbf-f1804d49da12",
+      "publisher": "Varsity game record on MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-12T15:01:43.887476+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/game/new-albany-vs-south-pontotoc/12-11-2026/?c=fe5b5b2b-5ff8-4cb9-bcbf-f1804d49da12",
+      "published_at": null
+    },
+    {
+      "id": "south-basketball",
+      "title": "South Pontotoc boys schedule and district record",
+      "url": "https://www.maxpreps.com/ms/pontotoc/south-pontotoc-cougars/basketball/schedule/",
+      "publisher": "South Pontotoc varsity records on MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-12T15:01:43.887476+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/south-pontotoc-cougars/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "new-basketball",
+      "title": "New Albany boys schedule and district record",
+      "url": "https://www.maxpreps.com/ms/new-albany/new-albany-bulldogs/basketball/schedule/",
+      "publisher": "New Albany varsity records on MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-12T15:01:43.887476+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/new-albany/new-albany-bulldogs/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "south-basketball-12-12",
+      "title": "Saturday\u2019s Cougar Classic matchup",
+      "url": "https://www.maxpreps.com/ms/basketball/game/delta-academy-marks-vs-south-pontotoc/12-12-2026/?c=d36770b7-57d7-41b8-b252-3ac32ce6fd9d",
+      "publisher": "Varsity event listing on MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-12T15:01:43.887476+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/game/delta-academy-marks-vs-south-pontotoc/12-12-2026/?c=d36770b7-57d7-41b8-b252-3ac32ce6fd9d",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "South Pontotoc scored 15 points in the first quarter Friday against New Albany. The Cougars needed the next two quarters combined to score their next 20 as the visiting Bulldogs won 67\u201344 in South Pontotoc\u2019s boys district opener.",
+      "source_ids": [
+        "south-basketball-final",
+        "south-basketball"
+      ],
+      "evidence": "Read the four completed periods and both teams\u2019 final scores. The South Pontotoc schedule marks the game as a district contest.",
+      "statistics": "South Pontotoc scored 15, 7, 13 and 9.",
+      "date_context": "Dec. 11 final, Dec. 12 non-district game and Dec. 15 district game in 2026.",
+      "locality": "South Pontotoc\u2019s home court in Pontotoc County, Mississippi.",
+      "identities": "South Pontotoc Cougars and New Albany Bulldogs boys varsity basketball teams."
+    },
+    {
+      "id": "f2",
+      "statement": "New Albany led 22\u201315 after one quarter and held South Pontotoc to seven in the second. The halftime score was 35\u201322. The Cougars reached 35 points in the third quarter, but by then the Bulldogs had 53. New Albany won the fourth quarter 14\u20139.",
+      "source_ids": [
+        "south-basketball-final",
+        "new-basketball"
+      ],
+      "evidence": "Summed the quarter entries and matched the separate New Albany schedule to the full final.",
+      "statistics": "Halftime 35\u201322, after three 53\u201335, final 67\u201344.",
+      "date_context": "Dec. 11 final, Dec. 12 non-district game and Dec. 15 district game in 2026.",
+      "locality": "South Pontotoc\u2019s home court in Pontotoc County, Mississippi.",
+      "identities": "South Pontotoc Cougars and New Albany Bulldogs boys varsity basketball teams."
+    },
+    {
+      "id": "f3",
+      "statement": "The Cougars fell to 5\u20137 overall. They went 1\u20132 at home this week, beating East Webster 51\u201329 on Monday before losses to Baldwyn and New Albany. The Baldwyn game ended 47\u201345. New Albany improved to 8\u20131 after winning against both North and South Pontotoc in a four-day stretch.",
+      "source_ids": [
+        "south-basketball",
+        "new-basketball"
+      ],
+      "evidence": "Matched the Dec. 7, 8 and 11 records on the team schedules. New Albany beat North Pontotoc 68\u201364 on Dec. 8.",
+      "statistics": "South Pontotoc 5\u20137, New Albany 8\u20131.",
+      "date_context": "Dec. 11 final, Dec. 12 non-district game and Dec. 15 district game in 2026.",
+      "locality": "South Pontotoc\u2019s home court in Pontotoc County, Mississippi.",
+      "identities": "South Pontotoc Cougars and New Albany Bulldogs boys varsity basketball teams."
+    },
+    {
+      "id": "f4",
+      "statement": "South Pontotoc stays home Saturday for a 1:30 p.m. Cougar Classic game against Delta Academy of Marks. Hamilton visits Monday at 7:30 p.m. The Cougars\u2019 next district game takes them to Ecru on Tuesday to face North Pontotoc, also at 7:30 p.m.",
+      "source_ids": [
+        "south-basketball",
+        "south-basketball-12-12"
+      ],
+      "evidence": "Checked the next three dated schedule rows and the Cougar Classic game listing for the names and local times.",
+      "statistics": "Dec. 12 at 1:30, Dec. 14 at 7:30 and Dec. 15 at 7:30.",
+      "date_context": "Dec. 11 final, Dec. 12 non-district game and Dec. 15 district game in 2026.",
+      "locality": "South Pontotoc\u2019s home court in Pontotoc County, Mississippi.",
+      "identities": "South Pontotoc Cougars and New Albany Bulldogs boys varsity basketball teams."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "South Pontotoc scored 15 points in the first quarter Friday against New Albany. The Cougars needed the next two quarters combined to score their next 20 as the visiting Bulldogs won 67\u201344 in South Pontotoc\u2019s boys district opener.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "New Albany led 22\u201315 after one quarter and held South Pontotoc to seven in the second. The halftime score was 35\u201322. The Cougars reached 35 points in the third quarter, but by then the Bulldogs had 53. New Albany won the fourth quarter 14\u20139.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The Cougars fell to 5\u20137 overall. They went 1\u20132 at home this week, beating East Webster 51\u201329 on Monday before losses to Baldwyn and New Albany. The Baldwyn game ended 47\u201345. New Albany improved to 8\u20131 after winning against both North and South Pontotoc in a four-day stretch.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "South Pontotoc stays home Saturday for a 1:30 p.m. Cougar Classic game against Delta Academy of Marks. Hamilton visits Monday at 7:30 p.m. The Cougars\u2019 next district game takes them to Ecru on Tuesday to face North Pontotoc, also at 7:30 p.m.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/south-pontotoc-boys-new-albany-district-opener-december-eleven.png",
+    "sha256": "b0431147b9d6a86b6267ae73df3629d239d7d606c03620762646a96695a3db3e",
+    "alt_text": "New Albany led South Pontotoc 35\u201322 at halftime and won 67\u201344.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-12T15:01:43.887476+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 12, 2026 Pontotoc News morning shift. Publish this reviewed package after its authenticated dry run."
+  }
+}
