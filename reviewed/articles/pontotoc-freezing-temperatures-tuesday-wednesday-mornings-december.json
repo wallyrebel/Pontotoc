@@ -1,0 +1,159 @@
+{
+  "title": "Pontotoc forecast calls for 30 degrees Tuesday morning and a longer freeze Wednesday",
+  "excerpt": "Saturday\u2019s forecast keeps Pontotoc below freezing from 10 p.m. Tuesday through 8 a.m. Wednesday, with a low near 25.",
+  "locality": "Pontotoc County, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "us:nws:meg:pontotoc:2026-12-15-16:postfrontal-freezing-mornings"
+  ],
+  "sources": [
+    {
+      "id": "discussion",
+      "title": "Saturday\u2019s Memphis forecast discussion on cold air behind the front",
+      "url": "https://api.weather.gov/products/853963d0-0240-4479-a45f-0195db2269ba",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-12T22:03:42.680261+00:00",
+      "verification_url": "https://api.weather.gov/products/853963d0-0240-4479-a45f-0195db2269ba",
+      "published_at": null
+    },
+    {
+      "id": "hourly",
+      "title": "Hourly temperatures at the Pontotoc forecast point",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "publisher": "National Weather Service Memphis",
+      "role": "background",
+      "verified_at": "2026-12-12T22:03:42.680261+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "published_at": null
+    },
+    {
+      "id": "period",
+      "title": "Day and night forecast for Pontotoc",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "publisher": "National Weather Service Memphis",
+      "role": "background",
+      "verified_at": "2026-12-12T22:03:42.680261+00:00",
+      "verification_url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc is forecast to drop to about 30 degrees Tuesday morning and 25 Wednesday morning after Monday\u2019s rain moves out. The second freeze looks longer. The National Weather Service\u2019s Saturday afternoon forecast keeps the city below 32 degrees at every hourly reading from 10 p.m. Tuesday through 8 a.m. Wednesday.",
+      "source_ids": [
+        "hourly",
+        "period",
+        "discussion"
+      ],
+      "evidence": "Checked the dated forecast discussion and the city grid updated at 3:05 p.m. Central. Tuesday 10 p.m. through Wednesday 8 a.m. are all under 32\u00b0F.",
+      "statistics": "30 and 25 degrees; Dec. 15 and 16, 2026.",
+      "date_context": "Forecast available Saturday afternoon, Dec. 12, 2026, for Dec. 14\u201316. Times Central, temperatures Fahrenheit.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "National Weather Service Memphis; city of Pontotoc forecast point."
+    },
+    {
+      "id": "f2",
+      "statement": "Monday starts much warmer. At 6 a.m. the point forecast calls for 54 degrees and showers and thunderstorms. By 6 p.m. it calls for 43 degrees with a northwest wind around 15 mph. Cold air moving in behind the front is expected to keep temperatures falling overnight.",
+      "source_ids": [
+        "hourly",
+        "discussion"
+      ],
+      "evidence": "Checked local wind direction, speed and temperatures at both hours against the regional discussion of cold air behind the front.",
+      "statistics": "54 at 6 a.m., 43 at 6 p.m., 15 mph.",
+      "date_context": "Forecast available Saturday afternoon, Dec. 12, 2026, for Dec. 14\u201316. Times Central, temperatures Fahrenheit.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "National Weather Service Memphis; city of Pontotoc forecast point."
+    },
+    {
+      "id": "f3",
+      "statement": "The first freeze is forecast to arrive early Tuesday, Dec. 15. The hourly forecast reaches 32 at 2 a.m., falls to 30 at 5 a.m. and holds there at 6. For people heading out later in the morning, it puts the city at 31 at 7 a.m. and 33 at 8. Tuesday\u2019s high is near 45 under sunny skies.",
+      "source_ids": [
+        "hourly",
+        "period"
+      ],
+      "evidence": "Read the successive Central time entries for Tuesday morning and checked the daytime high against the day forecast.",
+      "statistics": "32, 30, 31 and 33 degrees; high 45.",
+      "date_context": "Forecast available Saturday afternoon, Dec. 12, 2026, for Dec. 14\u201316. Times Central, temperatures Fahrenheit.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "National Weather Service Memphis; city of Pontotoc forecast point."
+    },
+    {
+      "id": "f4",
+      "statement": "Wednesday has a colder start even though the afternoon should be warmer. The forecast puts Pontotoc at 29 degrees at midnight, 25 at both 5 and 6 a.m., and 31 at 8. By 9 a.m. it is back above freezing at 35. Wednesday\u2019s daytime high is forecast near 50.",
+      "source_ids": [
+        "hourly",
+        "period"
+      ],
+      "evidence": "Compared Wednesday morning hourly values with the official forecast high. All times are Central and all values refer to the city forecast point.",
+      "statistics": "29, 25, 31, 35 and 50 degrees.",
+      "date_context": "Forecast available Saturday afternoon, Dec. 12, 2026, for Dec. 14\u201316. Times Central, temperatures Fahrenheit.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "National Weather Service Memphis; city of Pontotoc forecast point."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc is forecast to drop to about 30 degrees Tuesday morning and 25 Wednesday morning after Monday\u2019s rain moves out. The second freeze looks longer. The National Weather Service\u2019s Saturday afternoon forecast keeps the city below 32 degrees at every hourly reading from 10 p.m. Tuesday through 8 a.m. Wednesday.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Monday starts much warmer. At 6 a.m. the point forecast calls for 54 degrees and showers and thunderstorms. By 6 p.m. it calls for 43 degrees with a northwest wind around 15 mph. Cold air moving in behind the front is expected to keep temperatures falling overnight.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The first freeze is forecast to arrive early Tuesday, Dec. 15. The hourly forecast reaches 32 at 2 a.m., falls to 30 at 5 a.m. and holds there at 6. For people heading out later in the morning, it puts the city at 31 at 7 a.m. and 33 at 8. Tuesday\u2019s high is near 45 under sunny skies.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Wednesday has a colder start even though the afternoon should be warmer. The forecast puts Pontotoc at 29 degrees at midnight, 25 at both 5 and 6 a.m., and 31 at 8. By 9 a.m. it is back above freezing at 35. Wednesday\u2019s daytime high is forecast near 50.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-freezing-temperatures-tuesday-wednesday-mornings-december.png",
+    "sha256": "f5a8afe1fcdf1887422cc845188d7f9de923615d0babc0caa91ccc4f461d7232",
+    "alt_text": "Forecast temperatures at 6 a.m. are 30 degrees Tuesday and 25 degrees Wednesday in Pontotoc.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-12T22:03:42.680261+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 12, 2026 Pontotoc editorial shift. Publish the identical reviewed package after authenticated preflight."
+  }
+}
