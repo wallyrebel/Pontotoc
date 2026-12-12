@@ -1,0 +1,161 @@
+{
+  "title": "Pontotoc\u2019s heaviest weekend rain is forecast for Sunday night, with storms possible after 9 p.m.",
+  "excerpt": "Saturday\u2019s forecast calls for gusts up to 25 mph. The rain chance in Pontotoc reaches 94% at midnight Sunday night and stays high for the Monday morning drive.",
+  "locality": "City of Pontotoc in Pontotoc County, Mississippi; hourly values apply to its NWS forecast point.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:nws:meg:pontotoc:2026-12-12:sunday-night-rainfall-monday-commute"
+  ],
+  "sources": [
+    {
+      "id": "discussion",
+      "title": "Saturday morning forecast discussion, issued at 6:24 a.m. Central",
+      "url": "https://api.weather.gov/products/28056cab-1c14-4907-b75b-085796e851d7",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-12T15:09:28.335041+00:00",
+      "verification_url": "https://api.weather.gov/products/28056cab-1c14-4907-b75b-085796e851d7",
+      "published_at": "2026-12-12T12:24:00+00:00"
+    },
+    {
+      "id": "hourly",
+      "title": "Hourly forecast for Pontotoc",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "publisher": "National Weather Service Memphis",
+      "role": "background",
+      "verified_at": "2026-12-12T15:09:28.335041+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "published_at": null
+    },
+    {
+      "id": "forecast",
+      "title": "Forecast for the city of Pontotoc",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "publisher": "National Weather Service Memphis",
+      "role": "background",
+      "verified_at": "2026-12-12T15:09:28.335041+00:00",
+      "verification_url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Sunday night has the highest rainfall total in the weekend forecast for Pontotoc. The National Weather Service puts the chance of rain at 94% at midnight and again at 3 a.m. Monday. The Sunday night forecast calls for a quarter to half an inch, with thunderstorms possible after 9 p.m.",
+      "source_ids": [
+        "discussion",
+        "hourly",
+        "forecast"
+      ],
+      "evidence": "Checked the Saturday forecast discussion and the city forecast issued at 5:15 a.m. Central. Read the Sunday night rain range and the two Monday hourly probabilities.",
+      "statistics": "Dec. 13\u201314, 94% at midnight and 3 a.m.; 0.25\u20130.50 inch possible.",
+      "date_context": "Forecast published Saturday morning, December 12, for Saturday through Monday, December 14, 2026. All times Central.",
+      "locality": "City of Pontotoc in Pontotoc County, Mississippi; hourly values apply to its NWS forecast point.",
+      "identities": "National Weather Service Memphis"
+    },
+    {
+      "id": "f2",
+      "statement": "For Saturday errands and outdoor events, wind is the more immediate change. The forecast calls for a south-southeast wind of 10 to 15 mph, with gusts up to 25 mph. The city has a 20% chance of showers after 4 p.m. The hourly chance rises to 41% at 6 p.m. and 54% at 9 p.m.",
+      "source_ids": [
+        "hourly",
+        "forecast"
+      ],
+      "evidence": "Compared the Saturday period forecast with hour-specific entries for 6 and 9 p.m. Central.",
+      "statistics": "10\u201315 mph, gusts to 25 mph; 20%, 41% and 54%.",
+      "date_context": "Forecast published Saturday morning, December 12, for Saturday through Monday, December 14, 2026. All times Central.",
+      "locality": "City of Pontotoc in Pontotoc County, Mississippi; hourly values apply to its NWS forecast point.",
+      "identities": "National Weather Service Memphis"
+    },
+    {
+      "id": "f3",
+      "statement": "Showers are likely Saturday night and Sunday, but the weather service expects lighter amounts during those periods. Less than a tenth of an inch is possible Saturday night and again during the day Sunday. Sunday\u2019s forecast high is near 60. At 6 p.m. Sunday, the hourly forecast gives Pontotoc a 56% chance of rain.",
+      "source_ids": [
+        "hourly",
+        "forecast"
+      ],
+      "evidence": "Read the separate rainfall ranges for the two forecast periods, Sunday\u2019s high and the Dec. 13 evening hourly row.",
+      "statistics": "Under 0.10 inch each period; 60 degrees and 56% at 6 p.m.",
+      "date_context": "Forecast published Saturday morning, December 12, for Saturday through Monday, December 14, 2026. All times Central.",
+      "locality": "City of Pontotoc in Pontotoc County, Mississippi; hourly values apply to its NWS forecast point.",
+      "identities": "National Weather Service Memphis"
+    },
+    {
+      "id": "f4",
+      "statement": "Rain could still affect the Monday morning drive. The hourly forecast gives Pontotoc a 70% chance at both 6 and 9 a.m., falling to 40% by noon. The Memphis forecast office expects a cold front to cross the region. In the city forecast, Monday\u2019s high is near 59, with temperatures falling toward 45 in the afternoon as winds turn west-southwest.",
+      "source_ids": [
+        "hourly",
+        "forecast",
+        "discussion"
+      ],
+      "evidence": "Checked the three Monday hourly probabilities against the city period forecast and verified the frontal passage in the regional discussion.",
+      "statistics": "70%, 70%, 40%; Monday high near 59 and afternoon near 45.",
+      "date_context": "Forecast published Saturday morning, December 12, for Saturday through Monday, December 14, 2026. All times Central.",
+      "locality": "City of Pontotoc in Pontotoc County, Mississippi; hourly values apply to its NWS forecast point.",
+      "identities": "National Weather Service Memphis"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Sunday night has the highest rainfall total in the weekend forecast for Pontotoc. The National Weather Service puts the chance of rain at 94% at midnight and again at 3 a.m. Monday. The Sunday night forecast calls for a quarter to half an inch, with thunderstorms possible after 9 p.m.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "For Saturday errands and outdoor events, wind is the more immediate change. The forecast calls for a south-southeast wind of 10 to 15 mph, with gusts up to 25 mph. The city has a 20% chance of showers after 4 p.m. The hourly chance rises to 41% at 6 p.m. and 54% at 9 p.m.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Showers are likely Saturday night and Sunday, but the weather service expects lighter amounts during those periods. Less than a tenth of an inch is possible Saturday night and again during the day Sunday. Sunday\u2019s forecast high is near 60. At 6 p.m. Sunday, the hourly forecast gives Pontotoc a 56% chance of rain.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Rain could still affect the Monday morning drive. The hourly forecast gives Pontotoc a 70% chance at both 6 and 9 a.m., falling to 40% by noon. The Memphis forecast office expects a cold front to cross the region. In the city forecast, Monday\u2019s high is near 59, with temperatures falling toward 45 in the afternoon as winds turn west-southwest.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-sunday-night-rain-thunderstorms-hourly-forecast-december-thirteen.png",
+    "sha256": "e7b5c995492f503721d37da7ed974ee5db473933ac364883a2ae3979ce712435",
+    "alt_text": "Pontotoc rain chances rise from 56% at 6 p.m. Sunday to 94% at midnight, with 70% at 6 a.m. Monday.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-12T15:09:28.335041+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 12, 2026 Pontotoc News morning shift. Publish this reviewed package after its authenticated dry run."
+  }
+}
