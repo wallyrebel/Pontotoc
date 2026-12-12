@@ -1,6 +1,6 @@
 {
   "title": "Ecru Second Baptist has a food distribution scheduled until noon Saturday",
-  "excerpt": "Mid-South Food Bank lists the Dec. 12 pickup at 350 Central Ave. in Ecru. The separate Feed My Sheep distribution at New Albany High School is canceled.",
+  "excerpt": "Bring valid ID and proof of residency to 350 Central Ave. on Dec. 12. The Ecru flyer sets a limit of three households per vehicle.",
   "locality": "Ecru and Pontotoc in Pontotoc County; separate canceled stop in neighboring Union County.",
   "schema_version": 1,
   "event_keys": [
@@ -13,7 +13,7 @@
       "url": "https://www.midsouthfoodbank.org/mobile-pantry",
       "publisher": "Mid-South Food Bank",
       "role": "event",
-      "verified_at": "2026-12-12T15:15:26.036345+00:00",
+      "verified_at": "2026-12-12T15:21:03.548728+00:00",
       "verification_url": "https://www.midsouthfoodbank.org/mobile-pantry",
       "published_at": null
     },
@@ -23,7 +23,7 @@
       "url": "https://hungercoalitionnems.org/food-pantries-list/",
       "publisher": "Hunger Coalition of Northeast Mississippi",
       "role": "background",
-      "verified_at": "2026-12-12T15:15:26.036345+00:00",
+      "verified_at": "2026-12-12T15:21:03.548728+00:00",
       "verification_url": "https://hungercoalitionnems.org/food-pantries-list/",
       "published_at": null
     },
@@ -33,9 +33,19 @@
       "url": "https://www.midsouthfoodbank.org/find-food",
       "publisher": "Mid-South Food Bank",
       "role": "background",
-      "verified_at": "2026-12-12T15:15:26.036345+00:00",
+      "verified_at": "2026-12-12T15:21:03.548728+00:00",
       "verification_url": "https://www.midsouthfoodbank.org/find-food",
       "published_at": null
+    },
+    {
+      "id": "flyer",
+      "title": "Town of Ecru\u2019s December 12 mobile pantry flyer",
+      "url": "https://www.facebook.com/1204361708550928/posts/1492637619723334",
+      "publisher": "Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-12-12T15:21:03.548728+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-12-11T14:15:43+00:00"
     }
   ],
   "facts": [
@@ -53,18 +63,31 @@
     },
     {
       "id": "f2",
-      "statement": "Families who usually drive to New Albany should check their plans. The same schedule marks Saturday\u2019s Feed My Sheep distribution at New Albany High School as canceled. The Ecru stop is listed separately under Pontotoc County.",
+      "statement": "The flyer shared by the Town of Ecru asks visitors to bring valid ID and proof of residency. It limits each vehicle to three households and says applications are available at the pantry. The church is north of Ecru Park. Distribution is first come, first served. The number for questions is 662-321-6062.",
       "source_ids": [
-        "food-pantry-calendar"
+        "flyer"
       ],
-      "evidence": "The Saturday table displays a cancellation for the New Albany stop and lists the Ecru stop with its own hours.",
-      "statistics": "None asserted.",
+      "evidence": "Read the address, landmark, all five instruction boxes and the public information number from the original event flyer.",
+      "statistics": "Three households per vehicle; 662-321-6062.",
       "date_context": "Saturday, December 12, 2026. Weekday pantry hours are the coalition\u2019s regular listing.",
       "locality": "Ecru and Pontotoc in Pontotoc County; separate canceled stop in neighboring Union County.",
       "identities": "Mid-South Food Bank, Ecru Second Baptist and the Hunger Coalition of Northeast Mississippi."
     },
     {
       "id": "f3",
+      "statement": "Families who usually drive to New Albany should check their plans. The food bank marks Saturday\u2019s Feed My Sheep distribution at New Albany High School as canceled. The flyer lists both Union and Pontotoc among the counties served at the Ecru stop.",
+      "source_ids": [
+        "food-pantry-calendar",
+        "flyer"
+      ],
+      "evidence": "The organizer marked New Albany canceled in the December 12 schedule; checked both county names in the Ecru flyer footer.",
+      "statistics": "None asserted.",
+      "date_context": "Saturday, December 12, 2026. Weekday pantry hours are the coalition\u2019s regular listing.",
+      "locality": "Ecru and Pontotoc in Pontotoc County; separate canceled stop in neighboring Union County.",
+      "identities": "Mid-South Food Bank, Ecru Second Baptist and the Hunger Coalition of Northeast Mississippi."
+    },
+    {
+      "id": "f4",
       "statement": "For help later in the week, the Hunger Coalition of Northeast Mississippi lists the Pontotoc Baptist Association Food Pantry at 254 Highway 15 North in Pontotoc. Its regular hours are 9 to 11 a.m. Tuesdays and Thursdays. The pantry\u2019s public number is 662-489-1251.",
       "source_ids": [
         "pantry-directory"
@@ -76,7 +99,7 @@
       "identities": "Mid-South Food Bank, Ecru Second Baptist and the Hunger Coalition of Northeast Mississippi."
     },
     {
-      "id": "f4",
+      "id": "f5",
       "statement": "Mid-South Food Bank also has a ZIP-code search for nearby food assistance. The food bank recommends contacting the partner pantry before visiting to confirm its details.",
       "source_ids": [
         "find-food"
@@ -96,35 +119,41 @@
       ]
     },
     {
-      "text": "Families who usually drive to New Albany should check their plans. The same schedule marks Saturday\u2019s Feed My Sheep distribution at New Albany High School as canceled. The Ecru stop is listed separately under Pontotoc County.",
+      "text": "The flyer shared by the Town of Ecru asks visitors to bring valid ID and proof of residency. It limits each vehicle to three households and says applications are available at the pantry. The church is north of Ecru Park. Distribution is first come, first served. The number for questions is 662-321-6062.",
       "fact_ids": [
         "f2"
       ]
     },
     {
-      "text": "For help later in the week, the Hunger Coalition of Northeast Mississippi lists the Pontotoc Baptist Association Food Pantry at 254 Highway 15 North in Pontotoc. Its regular hours are 9 to 11 a.m. Tuesdays and Thursdays. The pantry\u2019s public number is 662-489-1251.",
+      "text": "Families who usually drive to New Albany should check their plans. The food bank marks Saturday\u2019s Feed My Sheep distribution at New Albany High School as canceled. The flyer lists both Union and Pontotoc among the counties served at the Ecru stop.",
       "fact_ids": [
         "f3"
       ]
     },
     {
-      "text": "Mid-South Food Bank also has a ZIP-code search for nearby food assistance. The food bank recommends contacting the partner pantry before visiting to confirm its details.",
+      "text": "For help later in the week, the Hunger Coalition of Northeast Mississippi lists the Pontotoc Baptist Association Food Pantry at 254 Highway 15 North in Pontotoc. Its regular hours are 9 to 11 a.m. Tuesdays and Thursdays. The pantry\u2019s public number is 662-489-1251.",
       "fact_ids": [
         "f4"
+      ]
+    },
+    {
+      "text": "Mid-South Food Bank also has a ZIP-code search for nearby food assistance. The food bank recommends contacting the partner pantry before visiting to confirm its details.",
+      "fact_ids": [
+        "f5"
       ]
     }
   ],
   "image": {
     "path": "reviewed/assets/ecru-second-baptist-saturday-mobile-food-pantry-december-twelve.png",
-    "sha256": "a01fde9570ef9e72b3fdd218c88720ea4f92f5cc7a9b672a601d8ccb853ae8fc",
-    "alt_text": "Ecru Second Baptist is the scheduled December 12 mobile pantry site at 350 Central Avenue, from 9 a.m. to noon.",
+    "sha256": "83818163e7d1e2f7f55f5b9413c1e5e46bba19ae2d1ba6efc9a3503a1d48ef70",
+    "alt_text": "December 12 food pickup at 350 Central Avenue, 9 a.m. to noon. Bring valid ID and proof of residency.",
     "credit": "Pontotoc News original graphic",
     "rights": "owned",
     "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
   },
   "review": {
     "reviewer": "Pontotoc News morning desk",
-    "reviewed_at": "2026-12-12T15:15:26.036345+00:00",
+    "reviewed_at": "2026-12-12T15:21:03.548728+00:00",
     "decision": "publish",
     "checks": {
       "dates": true,
