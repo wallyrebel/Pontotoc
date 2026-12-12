@@ -1,0 +1,169 @@
+{
+  "title": "Mississippi opens food bank tax credit applications for businesses Jan. 4",
+  "excerpt": "Mid-South Food Bank serves Pontotoc County. The state approved $55,000 in credits for gifts to the regional food bank in its October 2026 report.",
+  "locality": "Statewide Mississippi business tax credit, with the named regional food bank serving Pontotoc County.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:dor:2027-charitable-credit-application-opening:2026-12-08"
+  ],
+  "sources": [
+    {
+      "id": "credit-opening",
+      "title": "December 8 announcement and online application",
+      "url": "https://www.dor.ms.gov/news/2027-charitable-credit-application",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "event",
+      "verified_at": "2026-12-12T15:15:26.046744+00:00",
+      "verification_url": "https://www.dor.ms.gov/news/2027-charitable-credit-application",
+      "published_at": null
+    },
+    {
+      "id": "food-credit",
+      "title": "Food bank credit rules and current list of qualified organizations",
+      "url": "https://www.dor.ms.gov/forms-resources/incentives-credits/charitable-credits/fbco",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "background",
+      "verified_at": "2026-12-12T15:15:26.046744+00:00",
+      "verification_url": "https://www.dor.ms.gov/forms-resources/incentives-credits/charitable-credits/fbco",
+      "published_at": null
+    },
+    {
+      "id": "food-allocations",
+      "title": "October 5 summary of 2026 food bank credit allocations",
+      "url": "https://www.dor.ms.gov/sites/default/files/resources/Incentives%20and%20Credits/Listing%20of%20Allocated%20Funds/2026/Updated-October2026/2026%20FBCO%20Allocations.pdf",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "background",
+      "verified_at": "2026-12-12T15:15:26.046744+00:00",
+      "verification_url": "https://www.dor.ms.gov/sites/default/files/resources/Incentives%20and%20Credits/Listing%20of%20Allocated%20Funds/2026/Updated-October2026/2026%20FBCO%20Allocations.pdf",
+      "published_at": null
+    },
+    {
+      "id": "food-pantry-calendar",
+      "title": "Mid-South Food Bank\u2019s mobile pantry listings, including Pontotoc County",
+      "url": "https://www.midsouthfoodbank.org/mobile-pantry",
+      "publisher": "Mid-South Food Bank",
+      "role": "background",
+      "verified_at": "2026-12-12T15:15:26.046744+00:00",
+      "verification_url": "https://www.midsouthfoodbank.org/mobile-pantry",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County businesses planning a cash gift to a food bank can apply for a Mississippi tax credit starting at 8 a.m. Central on Monday, Jan. 4. Mid-South Food Bank, which serves the county, was one of four organizations for which the state approved credits in 2026. The Department of Revenue announced the 2027 opening date on Dec. 8.",
+      "source_ids": [
+        "credit-opening",
+        "food-credit",
+        "food-allocations",
+        "food-pantry-calendar"
+      ],
+      "evidence": "Matched the dated state notice with the business credit rules, the four entries in the 2026 report and the local listing in the food bank\u2019s own distribution calendar.",
+      "statistics": "Jan. 4, 2027 at 8 a.m. Central; four organizations in 2026.",
+      "date_context": "Dec. 8, 2026 notice for Jan. 4, 2027. Historical credit totals are from Oct. 5, 2026.",
+      "locality": "Statewide Mississippi business tax credit, with the named regional food bank serving Pontotoc County.",
+      "identities": "Mississippi Department of Revenue and Mid-South Food Bank."
+    },
+    {
+      "id": "f2",
+      "statement": "By Oct. 5, approved and pending applications together accounted for the entire $1 million available statewide for 2026. The state table lists $55,000 in approved credits for contributions to Mid-South Food Bank. That figure covers gifts to the regional food bank across its service area. The table gives no county-by-county breakdown.",
+      "source_ids": [
+        "food-allocations",
+        "food-pantry-calendar"
+      ],
+      "evidence": "Read the table header, allocation summary, date and named row; the table reports approved tax credits by organization.",
+      "statistics": "$1 million statewide; $55,000 in approved credits associated with Mid-South Food Bank.",
+      "date_context": "Dec. 8, 2026 notice for Jan. 4, 2027. Historical credit totals are from Oct. 5, 2026.",
+      "locality": "Statewide Mississippi business tax credit, with the named regional food bank serving Pontotoc County.",
+      "identities": "Mississippi Department of Revenue and Mid-South Food Bank."
+    },
+    {
+      "id": "f3",
+      "statement": "Sole proprietors, partnerships, limited liability companies and corporations can apply. The food bank itself must qualify with the state. Businesses can follow the link to the current list of eligible food banks on the department\u2019s food bank credit page before choosing an organization.",
+      "source_ids": [
+        "food-credit"
+      ],
+      "evidence": "Read the applicant categories and the state\u2019s link to its listing of currently qualified food banks.",
+      "statistics": "None asserted.",
+      "date_context": "Dec. 8, 2026 notice for Jan. 4, 2027. Historical credit totals are from Oct. 5, 2026.",
+      "locality": "Statewide Mississippi business tax credit, with the named regional food bank serving Pontotoc County.",
+      "identities": "Mississippi Department of Revenue and Mid-South Food Bank."
+    },
+    {
+      "id": "f4",
+      "statement": "The state takes applications online. Its Dec. 8 notice links directly to the form. After a business submits its application, the department says it will respond by letter within 30 days of receipt. An approval letter explains how to claim the credit.",
+      "source_ids": [
+        "credit-opening",
+        "food-credit"
+      ],
+      "evidence": "Checked the application link on the notice and the response procedure in the state instructions for food bank contributions.",
+      "statistics": "30 days after receipt.",
+      "date_context": "Dec. 8, 2026 notice for Jan. 4, 2027. Historical credit totals are from Oct. 5, 2026.",
+      "locality": "Statewide Mississippi business tax credit, with the named regional food bank serving Pontotoc County.",
+      "identities": "Mississippi Department of Revenue and Mid-South Food Bank."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County businesses planning a cash gift to a food bank can apply for a Mississippi tax credit starting at 8 a.m. Central on Monday, Jan. 4. Mid-South Food Bank, which serves the county, was one of four organizations for which the state approved credits in 2026. The Department of Revenue announced the 2027 opening date on Dec. 8.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "By Oct. 5, approved and pending applications together accounted for the entire $1 million available statewide for 2026. The state table lists $55,000 in approved credits for contributions to Mid-South Food Bank. That figure covers gifts to the regional food bank across its service area. The table gives no county-by-county breakdown.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Sole proprietors, partnerships, limited liability companies and corporations can apply. The food bank itself must qualify with the state. Businesses can follow the link to the current list of eligible food banks on the department\u2019s food bank credit page before choosing an organization.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The state takes applications online. Its Dec. 8 notice links directly to the form. After a business submits its application, the department says it will respond by letter within 30 days of receipt. An approval letter explains how to claim the credit.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-food-bank-donation-tax-credit-january-opening-pontotoc.png",
+    "sha256": "bf4380ffa573a0bddd1d387ccda938531d637bb6e6763a2d644cc835c4983c66",
+    "alt_text": "Mississippi opens online business applications on January 4, 2027, at 8 a.m. Central for food bank donation credits.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-12T15:15:26.046744+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 12, 2026 Pontotoc News morning shift. Publish this reviewed package after its authenticated dry run."
+  }
+}
