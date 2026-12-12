@@ -1,0 +1,146 @@
+{
+  "title": "Pontotoc\u2019s annual sales tax share falls $112,179 as Ecru gains $12,300",
+  "excerpt": "Pontotoc received $3.92 million in fiscal 2026, its second annual decline. Ecru received $289,644, its second consecutive increase.",
+  "locality": "Pontotoc and neighboring municipalities listed in the state annual report.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:dor:municipal-sales-tax-distributions:pontotoc-area:fy2026:annual-report"
+  ],
+  "sources": [
+    {
+      "id": "annual",
+      "title": "Fiscal 2026 annual report, municipal and special-tax tables",
+      "url": "https://www.dor.ms.gov/sites/default/files/statistics/annual-reports/Annual%20Report%20FY2026%20full%20copy%2012082026.pdf",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "event",
+      "verified_at": "2026-12-12T15:03:31.258380+00:00",
+      "verification_url": "https://www.dor.ms.gov/sites/default/files/statistics/annual-reports/Annual%20Report%20FY2026%20full%20copy%2012082026.pdf",
+      "published_at": null
+    },
+    {
+      "id": "annual-prev",
+      "title": "Fiscal 2025 annual report, municipal distributions",
+      "url": "https://www.dor.ms.gov/sites/default/files/statistics/annual-reports/Annual%20Report%20FY2025%20final%2012052025.pdf",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "background",
+      "verified_at": "2026-12-12T15:03:31.258380+00:00",
+      "verification_url": "https://www.dor.ms.gov/sites/default/files/statistics/annual-reports/Annual%20Report%20FY2025%20final%2012052025.pdf",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The city of Pontotoc received $3,916,767 as its share of state sales tax in the fiscal year that ended June 30. That was $112,179 less than in the previous year. Ecru moved in the other direction, receiving $289,644, up $12,300, according to the Mississippi Department of Revenue\u2019s annual report.",
+      "source_ids": [
+        "annual",
+        "annual-prev"
+      ],
+      "evidence": "Compared both municipalities in the FY2026 and FY2025 columns and checked the previous annual report.",
+      "statistics": "Pontotoc $4,028,946 to $3,916,767; Ecru $277,344 to $289,644.",
+      "date_context": "Fiscal 2026 ended June 30, 2026. Comparisons use fiscal 2025 and 2024.",
+      "locality": "Pontotoc and neighboring municipalities listed in the state annual report.",
+      "identities": "Mississippi Department of Revenue and the named municipal governments."
+    },
+    {
+      "id": "f2",
+      "statement": "For Pontotoc, it was the second straight annual decline. The city had received $4,128,348 in fiscal 2024. Its distribution fell 2.41% in fiscal 2025 and another 2.78% in fiscal 2026. Ecru posted two straight increases, from $268,274 in fiscal 2024 to $277,344 in 2025, then up 4.43% in 2026.",
+      "source_ids": [
+        "annual-prev",
+        "annual"
+      ],
+      "evidence": "Verified the two years of change in separate annual tables. The comparison uses whole-dollar municipal distributions as printed.",
+      "statistics": "FY2024\u20132026, changes of 2.41%, 2.78% and 4.43%.",
+      "date_context": "Fiscal 2026 ended June 30, 2026. Comparisons use fiscal 2025 and 2024.",
+      "locality": "Pontotoc and neighboring municipalities listed in the state annual report.",
+      "identities": "Mississippi Department of Revenue and the named municipal governments."
+    },
+    {
+      "id": "f3",
+      "statement": "Sherman received $824,421, down from $843,906. Smaller towns recorded declines as well. Algoma\u2019s payment went from $60,641 to $60,283, and Thaxton\u2019s went from $48,818 to $47,885. Toccopola received $5,573, down $2,120 from $7,693 the year before.",
+      "source_ids": [
+        "annual"
+      ],
+      "evidence": "Read the named municipalities in the municipal distributions table, with an independent visual check of the two column headers.",
+      "statistics": "Sherman down $19,485, Algoma $358, Thaxton $933 and Toccopola $2,120.",
+      "date_context": "Fiscal 2026 ended June 30, 2026. Comparisons use fiscal 2025 and 2024.",
+      "locality": "Pontotoc and neighboring municipalities listed in the state annual report.",
+      "identities": "Mississippi Department of Revenue and the named municipal governments."
+    },
+    {
+      "id": "f4",
+      "statement": "The department counts this money in the month a municipality receives the transfer. Statewide, the municipal table shows payments up 0.83% for the year. Pontotoc also has a separate line in the state\u2019s special-tax table. That payment rose $48,721, from $650,794 to $699,515. It is reported separately from the city\u2019s $3.92 million sales tax share.",
+      "source_ids": [
+        "annual"
+      ],
+      "evidence": "Read the municipal table\u2019s transfer-timing note and statewide total percentage, then the separate Pontotoc Special Tax row.",
+      "statistics": "Statewide municipal distributions up 0.83%. Special tax up 7.49%, or $48,721.",
+      "date_context": "Fiscal 2026 ended June 30, 2026. Comparisons use fiscal 2025 and 2024.",
+      "locality": "Pontotoc and neighboring municipalities listed in the state annual report.",
+      "identities": "Mississippi Department of Revenue and the named municipal governments."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The city of Pontotoc received $3,916,767 as its share of state sales tax in the fiscal year that ended June 30. That was $112,179 less than in the previous year. Ecru moved in the other direction, receiving $289,644, up $12,300, according to the Mississippi Department of Revenue\u2019s annual report.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "For Pontotoc, it was the second straight annual decline. The city had received $4,128,348 in fiscal 2024. Its distribution fell 2.41% in fiscal 2025 and another 2.78% in fiscal 2026. Ecru posted two straight increases, from $268,274 in fiscal 2024 to $277,344 in 2025, then up 4.43% in 2026.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Sherman received $824,421, down from $843,906. Smaller towns recorded declines as well. Algoma\u2019s payment went from $60,641 to $60,283, and Thaxton\u2019s went from $48,818 to $47,885. Toccopola received $5,573, down $2,120 from $7,693 the year before.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The department counts this money in the month a municipality receives the transfer. Statewide, the municipal table shows payments up 0.83% for the year. Pontotoc also has a separate line in the state\u2019s special-tax table. That payment rose $48,721, from $650,794 to $699,515. It is reported separately from the city\u2019s $3.92 million sales tax share.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-ecru-municipal-sales-tax-shares-fiscal-year-2026.png",
+    "sha256": "640dd1a25a4ef303d822d64ddfcdf9c2d3bfa3a7543b9de7826b455ca3f931f2",
+    "alt_text": "Pontotoc\u2019s annual sales tax payment fell $112,179. Ecru\u2019s rose $12,300.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-12T15:03:31.258380+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 12, 2026 Pontotoc News morning shift. Publish this reviewed package after its authenticated dry run."
+  }
+}
