@@ -1,0 +1,127 @@
+{
+  "title": "Five Toys for Tots drop-off sites in Pontotoc and Ecru accept gifts through Tuesday",
+  "excerpt": "Four Pontotoc locations and one Ecru church are collecting new, unwrapped toys through Dec. 15. The campaign serves children in Pontotoc and Union counties.",
+  "locality": "Pontotoc and Ecru in Pontotoc County, New Albany in Union County, and the Tupelo distribution site.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:toys-for-tots:pontotoc-union:2026-12-15:collection-deadline"
+  ],
+  "sources": [
+    {
+      "id": "toys-drop",
+      "title": "Local collection boxes and street addresses",
+      "url": "https://pontotoc-ms.toysfortots.org/local-coordinator-sites/lco-sites/donate-toys.aspx?nPreviewInd=0&redirectInd=11",
+      "publisher": "Marine Toys for Tots Foundation",
+      "role": "event",
+      "verified_at": "2026-12-12T01:41:01.697072+00:00",
+      "verification_url": "https://pontotoc-ms.toysfortots.org/local-coordinator-sites/lco-sites/donate-toys.aspx?nPreviewInd=0&redirectInd=11",
+      "published_at": null
+    },
+    {
+      "id": "toys",
+      "title": "County campaign dates and pickup instructions",
+      "url": "https://pontotoc-ms.toysfortots.org/local-coordinator-sites/lco-sites/default.aspx?nPageID=0&nPreviewInd=0&nRedirectInd=3",
+      "publisher": "Marine Toys for Tots Foundation",
+      "role": "background",
+      "verified_at": "2026-12-12T01:41:01.697072+00:00",
+      "verification_url": "https://pontotoc-ms.toysfortots.org/local-coordinator-sites/lco-sites/default.aspx?nPageID=0&nPreviewInd=0&nRedirectInd=3",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Toys for Tots is collecting new, unwrapped gifts through Tuesday, Dec. 15, at four sites in Pontotoc and one in Ecru. The local campaign serves children in Pontotoc and Union counties. In Ecru, donors can bring a toy to Ecru Second Baptist Church at 350 Central Ave.",
+      "source_ids": [
+        "toys-drop",
+        "toys"
+      ],
+      "evidence": "Read the dated collection notice and counted the street addresses in each town. Checked the counties on the campaign home page.",
+      "statistics": "Four Pontotoc boxes and one Ecru box. Deadline Dec. 15.",
+      "date_context": "December 15 collection deadline and December 20 distribution, 2026.",
+      "locality": "Pontotoc and Ecru in Pontotoc County, New Albany in Union County, and the Tupelo distribution site.",
+      "identities": "The local Marine Toys for Tots campaign and its publicly listed collection partners."
+    },
+    {
+      "id": "f2",
+      "statement": "Two of the Pontotoc boxes are on Highway 15 North. First Choice Bank is at 236 Highway 15 North and Guaranty Bank is at 1882 Highway 15 North. The other two are at Amazing Touch Hair Design, 329 Clark St., and Montgomery\u2019s On Main, 17 S. Main St. In New Albany, the campaign lists McAlister\u2019s Deli at 217 Mississippi 30.",
+      "source_ids": [
+        "toys-drop"
+      ],
+      "evidence": "Matched each business to its town and street number in the organizer\u2019s box directory.",
+      "statistics": "236 and 1882 Highway 15 North, 329 Clark, 17 South Main, 217 Mississippi 30.",
+      "date_context": "December 15 collection deadline and December 20 distribution, 2026.",
+      "locality": "Pontotoc and Ecru in Pontotoc County, New Albany in Union County, and the Tupelo distribution site.",
+      "identities": "The local Marine Toys for Tots campaign and its publicly listed collection partners."
+    },
+    {
+      "id": "f3",
+      "statement": "Families who registered for toys have a separate date and destination. Pickup is Sunday, Dec. 20, from 2 to 5 p.m. at the Tupelo Police Athletic League, 204 Douglas St. The campaign says it cannot offer another pickup time. The deadline to request toys was Nov. 15.",
+      "source_ids": [
+        "toys"
+      ],
+      "evidence": "Read the campaign\u2019s distribution date, hours, facility, address, request deadline and statement about missed pickup.",
+      "statistics": "Dec. 20, 2\u20135 p.m., 204 Douglas St.; requests closed Nov. 15.",
+      "date_context": "December 15 collection deadline and December 20 distribution, 2026.",
+      "locality": "Pontotoc and Ecru in Pontotoc County, New Albany in Union County, and the Tupelo distribution site.",
+      "identities": "The local Marine Toys for Tots campaign and its publicly listed collection partners."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Toys for Tots is collecting new, unwrapped gifts through Tuesday, Dec. 15, at four sites in Pontotoc and one in Ecru. The local campaign serves children in Pontotoc and Union counties. In Ecru, donors can bring a toy to Ecru Second Baptist Church at 350 Central Ave.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Two of the Pontotoc boxes are on Highway 15 North. First Choice Bank is at 236 Highway 15 North and Guaranty Bank is at 1882 Highway 15 North. The other two are at Amazing Touch Hair Design, 329 Clark St., and Montgomery\u2019s On Main, 17 S. Main St. In New Albany, the campaign lists McAlister\u2019s Deli at 217 Mississippi 30.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Families who registered for toys have a separate date and destination. Pickup is Sunday, Dec. 20, from 2 to 5 p.m. at the Tupelo Police Athletic League, 204 Douglas St. The campaign says it cannot offer another pickup time. The deadline to request toys was Nov. 15.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-ecru-toys-for-tots-drop-off-december-fifteen.png",
+    "sha256": "e503067b518bf6b25bec89f5a3355c621e6b86200711b91320ceb1ae85343b71",
+    "alt_text": "Toy collection ends Dec. 15. Registered families pick up toys on Dec. 20 from 2 to 5 p.m.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-12T01:41:01.697072+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 11 supplemental edition. Publish the reviewed package after an authenticated dry run."
+  }
+}
