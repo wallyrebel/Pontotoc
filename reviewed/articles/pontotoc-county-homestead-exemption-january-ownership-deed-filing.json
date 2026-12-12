@@ -1,0 +1,146 @@
+{
+  "title": "Buying a home in Pontotoc County? Two January dates matter for the homestead exemption",
+  "excerpt": "Mississippi sets separate dates for owning and occupying a home, recording the deed and applying with the Pontotoc County tax assessor.",
+  "locality": "Pontotoc County, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:homestead:2027:ownership-recording-and-filing"
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "title": "Mississippi homestead eligibility, filing checklist and reapplication rules",
+      "url": "https://www.dor.ms.gov/county-services/homestead-exemption",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "event",
+      "verified_at": "2026-12-12T22:01:11.673457+00:00",
+      "verification_url": "https://www.dor.ms.gov/county-services/homestead-exemption",
+      "published_at": null
+    },
+    {
+      "id": "county",
+      "title": "Pontotoc County offices, printed page 103",
+      "url": "https://www.sos.ms.gov/sites/default/files/publications/County%20Offices%20and%20Directory_2026.pdf",
+      "publisher": "Mississippi Secretary of State",
+      "role": "background",
+      "verified_at": "2026-12-12T22:01:11.673457+00:00",
+      "verification_url": "https://www.sos.ms.gov/sites/default/files/publications/County%20Offices%20and%20Directory_2026.pdf",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County residents buying a home before the end of December face two early dates if they want Mississippi\u2019s homestead property tax exemption for 2027. Under the state\u2019s general rule, buyers must establish ownership before Jan. 1 and use the home as their primary residence on Jan. 1. The document establishing ownership must be filed with the chancery clerk before Jan. 7.",
+      "source_ids": [
+        "home"
+      ],
+      "evidence": "Compared the three tests under Eligibility Requirements. The rule says prior to January 7 for recording.",
+      "statistics": "Jan. 1 and before Jan. 7.",
+      "date_context": "Rules for the 2027 exemption as published December 12, 2026.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "Pontotoc County Tax Assessor and Chancery Clerk; Mississippi Department of Revenue."
+    },
+    {
+      "id": "f2",
+      "statement": "Recording the deed and applying for the exemption are separate steps. The Mississippi Department of Revenue says the application goes to the county tax assessor during regular business hours in the Jan. 1\u2013April 1 filing period. The Secretary of State lists the Pontotoc County assessor at 11 E. Washington St. in Pontotoc, 662-489-3904. For questions about recording a deed, the chancery clerk\u2019s number is 662-489-3900.",
+      "source_ids": [
+        "home",
+        "county"
+      ],
+      "evidence": "Checked address and both offices against the Pontotoc County entry in the 2026 state directory. The filing window is distinct from the ownership and recording dates.",
+      "statistics": "Jan. 1\u2013April 1; office contact numbers.",
+      "date_context": "Rules for the 2027 exemption as published December 12, 2026.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "Pontotoc County Tax Assessor and Chancery Clerk; Mississippi Department of Revenue."
+    },
+    {
+      "id": "f3",
+      "statement": "Applicants can gather their closing papers before making the trip. The state checklist calls for the property\u2019s street address, purchase price and down payment, along with the closing statement or other transaction documents. It also asks for applicants\u2019 dates of birth and the tag numbers of vehicles they own or have in their possession, including company vehicles.",
+      "source_ids": [
+        "home"
+      ],
+      "evidence": "Selected items under Application Process. The complete official checklist is linked. No claim that these items are an exhaustive list.",
+      "statistics": "None asserted.",
+      "date_context": "Rules for the 2027 exemption as published December 12, 2026.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "Pontotoc County Tax Assessor and Chancery Clerk; Mississippi Department of Revenue."
+    },
+    {
+      "id": "f4",
+      "statement": "Homeowners with an approved exemption generally keep it from year to year. A change in ownership, occupancy or use can require a new application. The state also tells homeowners who turn 65 to reapply during the next filing period to receive the higher exemption if they qualify. The assessor can check whether a particular household needs to file again.",
+      "source_ids": [
+        "home",
+        "county"
+      ],
+      "evidence": "State guidance on continuing an allowed application, changes to a property or household and age qualification.",
+      "statistics": "65 years old.",
+      "date_context": "Rules for the 2027 exemption as published December 12, 2026.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "Pontotoc County Tax Assessor and Chancery Clerk; Mississippi Department of Revenue."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County residents buying a home before the end of December face two early dates if they want Mississippi\u2019s homestead property tax exemption for 2027. Under the state\u2019s general rule, buyers must establish ownership before Jan. 1 and use the home as their primary residence on Jan. 1. The document establishing ownership must be filed with the chancery clerk before Jan. 7.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Recording the deed and applying for the exemption are separate steps. The Mississippi Department of Revenue says the application goes to the county tax assessor during regular business hours in the Jan. 1\u2013April 1 filing period. The Secretary of State lists the Pontotoc County assessor at 11 E. Washington St. in Pontotoc, 662-489-3904. For questions about recording a deed, the chancery clerk\u2019s number is 662-489-3900.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Applicants can gather their closing papers before making the trip. The state checklist calls for the property\u2019s street address, purchase price and down payment, along with the closing statement or other transaction documents. It also asks for applicants\u2019 dates of birth and the tag numbers of vehicles they own or have in their possession, including company vehicles.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Homeowners with an approved exemption generally keep it from year to year. A change in ownership, occupancy or use can require a new application. The state also tells homeowners who turn 65 to reapply during the next filing period to receive the higher exemption if they qualify. The assessor can check whether a particular household needs to file again.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-county-homestead-exemption-january-ownership-deed-filing.png",
+    "sha256": "16777abb108f5ea73be0c8c786d6a32b616c226c800d33a60d26bdc5b7c1aea2",
+    "alt_text": "The general 2027 homestead rules require ownership before Jan. 1, occupancy on Jan. 1 and recording before Jan. 7. Apply during office hours Jan. 1 through April 1.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-12T22:01:11.673457+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 12, 2026 Pontotoc editorial shift. Publish the identical reviewed package after authenticated preflight."
+  }
+}
