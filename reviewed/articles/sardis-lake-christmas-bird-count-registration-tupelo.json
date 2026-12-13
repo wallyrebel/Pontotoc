@@ -1,0 +1,170 @@
+{
+  "title": "Sardis Lake opens Saturday bird count to volunteers as Tupelo awaits a date",
+  "excerpt": "The Dec. 19 count welcomes beginners on both shores of Sardis Reservoir. Audubon\u2019s Tupelo circle still lists registration as pending.",
+  "locality": "Regional volunteer opportunity for Pontotoc County readers in north Mississippi, at Sardis Lake. Separate listing in Tupelo.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:sardis-lake:audubon:2026-12-19:christmas-bird-count",
+    "ms:tupelo:audubon:2026-12-13:circle-registration-update"
+  ],
+  "sources": [
+    {
+      "id": "sardis",
+      "title": "Sardis Lake count details, map and volunteer registration",
+      "url": "https://cbc.audubon.org/en/join/circles/MSSL",
+      "publisher": "National Audubon Society",
+      "role": "event",
+      "verified_at": "2026-12-13T22:11:32.049882+00:00",
+      "verification_url": "https://cbc.audubon.org/en/join/circles/MSSL",
+      "published_at": null
+    },
+    {
+      "id": "tupelo",
+      "title": "Check the Tupelo circle for its date and registration status",
+      "url": "https://cbc.audubon.org/en/join/circles/MSTU",
+      "publisher": "National Audubon Society",
+      "role": "event",
+      "verified_at": "2026-12-13T22:11:32.049882+00:00",
+      "verification_url": "https://cbc.audubon.org/en/join/circles/MSTU",
+      "published_at": null
+    },
+    {
+      "id": "audubon",
+      "title": "Dates and field protocol for the 127th Christmas Bird Count",
+      "url": "https://www.audubon.org/news/join-audubons-127th-christmas-bird-count-protect-birds-and-find-community",
+      "publisher": "National Audubon Society",
+      "role": "background",
+      "verified_at": "2026-12-13T22:11:32.049882+00:00",
+      "verification_url": "https://www.audubon.org/news/join-audubons-127th-christmas-bird-count-protect-birds-and-find-community",
+      "published_at": null
+    },
+    {
+      "id": "cbc-method",
+      "title": "How to participate as a first-time counter or feeder watcher",
+      "url": "https://www.audubon.org/community-science/christmas-bird-count",
+      "publisher": "National Audubon Society",
+      "role": "background",
+      "verified_at": "2026-12-13T22:11:32.049882+00:00",
+      "verification_url": "https://www.audubon.org/community-science/christmas-bird-count",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County birders can join a Christmas Bird Count at Sardis Lake on Saturday, Dec. 19. Organizers welcome beginners and plan to count around the west end of the reservoir, including its north and south shores. Audubon\u2019s separate Tupelo circle still had no date posted Sunday afternoon.",
+      "source_ids": [
+        "sardis",
+        "tupelo"
+      ],
+      "evidence": "Read both organizers\u2019 circle detail pages. The Sardis listing says all experience levels are welcome and identifies both shores and the west end. The Tupelo listing explicitly says its date has not been set.",
+      "statistics": "Saturday, Dec. 19.",
+      "date_context": "Status checked Sunday afternoon, December 13, 2026. Sardis count Saturday, December 19. National season December 14 through January 5.",
+      "locality": "Regional volunteer opportunity for Pontotoc County readers in north Mississippi, at Sardis Lake. Separate listing in Tupelo.",
+      "identities": "National Audubon Society, Sardis Lake circle leader Jason Hoeksema and the Tupelo count circle."
+    },
+    {
+      "id": "f2",
+      "statement": "To sign up for Sardis Lake, open Audubon\u2019s Sardis Lake listing and select \u201cRegister for Circle.\u201d The page identifies the count as MSSL, near Abbeville, and lists Jason Hoeksema as the contact. On Sunday afternoon, the registration clock showed a little over three days left, so volunteers planning to go should sign up before Saturday.",
+      "source_ids": [
+        "sardis"
+      ],
+      "evidence": "The public circle page showed registration open, a register button, code MSSL, Abbeville, contact name, and three days plus seven hours remaining.",
+      "statistics": "More than three days remained as of Sunday afternoon.",
+      "date_context": "Status checked Sunday afternoon, December 13, 2026. Sardis count Saturday, December 19. National season December 14 through January 5.",
+      "locality": "Regional volunteer opportunity for Pontotoc County readers in north Mississippi, at Sardis Lake. Separate listing in Tupelo.",
+      "identities": "National Audubon Society, Sardis Lake circle leader Jason Hoeksema and the Tupelo count circle."
+    },
+    {
+      "id": "f3",
+      "statement": "Each Christmas Bird Count covers a circle 15 miles across on one day. Field groups cover assigned parts of that circle, and the local compiler submits the observations to Audubon. Beginners can ask to join an experienced counter. People interested in watching a feeder should coordinate with the circle leader so their observations count toward the same survey.",
+      "source_ids": [
+        "audubon",
+        "cbc-method"
+      ],
+      "evidence": "Organizer describes the 15-mile-wide area, leader coordination and submission through a compiler. Participation guide describes field groups, feeder counts and first-timer pairing.",
+      "statistics": "15-mile diameter and one count day per circle.",
+      "date_context": "Status checked Sunday afternoon, December 13, 2026. Sardis count Saturday, December 19. National season December 14 through January 5.",
+      "locality": "Regional volunteer opportunity for Pontotoc County readers in north Mississippi, at Sardis Lake. Separate listing in Tupelo.",
+      "identities": "National Audubon Society, Sardis Lake circle leader Jason Hoeksema and the Tupelo count circle."
+    },
+    {
+      "id": "f4",
+      "statement": "For volunteers who prefer Tupelo, look for circle MSTU in Audubon\u2019s finder. Its registration was marked pending Sunday. The national counting season opens Monday, Dec. 14, and runs through Jan. 5, but each circle chooses its own day within that window.",
+      "source_ids": [
+        "tupelo",
+        "audubon"
+      ],
+      "evidence": "Tupelo MSTU lists pending and no selected date. Audubon\u2019s 127th annual announcement gives December 14 through January 5.",
+      "statistics": "Dec. 14, 2026, through Jan. 5, 2027.",
+      "date_context": "Status checked Sunday afternoon, December 13, 2026. Sardis count Saturday, December 19. National season December 14 through January 5.",
+      "locality": "Regional volunteer opportunity for Pontotoc County readers in north Mississippi, at Sardis Lake. Separate listing in Tupelo.",
+      "identities": "National Audubon Society, Sardis Lake circle leader Jason Hoeksema and the Tupelo count circle."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County birders can join a Christmas Bird Count at Sardis Lake on Saturday, Dec. 19. Organizers welcome beginners and plan to count around the west end of the reservoir, including its north and south shores. Audubon\u2019s separate Tupelo circle still had no date posted Sunday afternoon.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "To sign up for Sardis Lake, open Audubon\u2019s Sardis Lake listing and select \u201cRegister for Circle.\u201d The page identifies the count as MSSL, near Abbeville, and lists Jason Hoeksema as the contact. On Sunday afternoon, the registration clock showed a little over three days left, so volunteers planning to go should sign up before Saturday.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Each Christmas Bird Count covers a circle 15 miles across on one day. Field groups cover assigned parts of that circle, and the local compiler submits the observations to Audubon. Beginners can ask to join an experienced counter. People interested in watching a feeder should coordinate with the circle leader so their observations count toward the same survey.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "For volunteers who prefer Tupelo, look for circle MSTU in Audubon\u2019s finder. Its registration was marked pending Sunday. The national counting season opens Monday, Dec. 14, and runs through Jan. 5, but each circle chooses its own day within that window.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/sardis-lake-christmas-bird-count-registration-tupelo.png",
+    "sha256": "5afbbd777645db7e3c27eafaea74c6ad6474a1cd8ed7865bc2ce59a12f748349",
+    "alt_text": "Audubon lists registration open for the Dec. 19 Sardis Lake count. The Tupelo count date is pending.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-13T22:11:32.049882+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2",
+      "f4"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 13, 2026 Pontotoc News afternoon edition. Publish after the authenticated dry run."
+  }
+}
