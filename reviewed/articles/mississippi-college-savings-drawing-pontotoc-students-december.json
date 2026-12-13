@@ -1,0 +1,147 @@
+{
+  "title": "Pontotoc families have until Dec. 22 to enter Mississippi\u2019s $500 college savings drawing",
+  "excerpt": "The Treasury accepts one entry per eligible student, from pre-K through 12th grade. The award goes into a college savings account.",
+  "locality": "Pontotoc County, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:treasury:2026:december-macs-college-savings-drawing"
+  ],
+  "sources": [
+    {
+      "id": "savingsrules",
+      "title": "Official 2026 giveaway rules, eligibility and deadlines",
+      "url": "https://treasury.ms.gov/wp-content/uploads/2026/12/12DaysOfChristmasRules2026.pdf",
+      "publisher": "Mississippi State Treasury",
+      "role": "event",
+      "verified_at": "2026-12-13T15:13:51.719424+00:00",
+      "verification_url": "https://treasury.ms.gov/wp-content/uploads/2026/12/12DaysOfChristmasRules2026.pdf",
+      "published_at": null
+    },
+    {
+      "id": "treasury-entry",
+      "title": "Treasury\u2019s 2026 entry page",
+      "url": "https://treasury.ms.gov/holiday/",
+      "publisher": "Mississippi State Treasury",
+      "role": "event",
+      "verified_at": "2026-12-13T15:13:51.719424+00:00",
+      "verification_url": "https://treasury.ms.gov/holiday/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc families can enter eligible students in a Mississippi Treasury drawing for one of 12 college savings contributions worth $500 each. Entries close at 11:59 p.m. Central on Tuesday, Dec. 22. A family with more than one eligible child can enter each child once.",
+      "source_ids": [
+        "savingsrules",
+        "treasury-entry"
+      ],
+      "evidence": "Rules specify a single entry per student, 12 random awards of $500 and the precise closing time.",
+      "statistics": "12 awards, $500 each, Dec. 22 at 11:59 p.m.",
+      "date_context": "Entry deadline December 22, 2026, at 11:59 p.m. Central. Winner selections December 12\u201323.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "Mississippi State Treasury and Mississippi students from pre-kindergarten through grade 12, including eligible Pontotoc families."
+    },
+    {
+      "id": "f2",
+      "statement": "The drawing is open to students in pre-kindergarten through 12th grade who attend a Mississippi public, private, religious or home school. Students must be Mississippi residents and U.S. citizens. The rules exclude immediate family members of Treasury employees.",
+      "source_ids": [
+        "savingsrules"
+      ],
+      "evidence": "Read the student eligibility section and employee-family exclusion.",
+      "statistics": "Pre-K through grade 12.",
+      "date_context": "Entry deadline December 22, 2026, at 11:59 p.m. Central. Winner selections December 12\u201323.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "Mississippi State Treasury and Mississippi students from pre-kindergarten through grade 12, including eligible Pontotoc families."
+    },
+    {
+      "id": "f3",
+      "statement": "A parent, guardian, teacher or another authorized person can submit the state form with permission. There is no purchase requirement. If two people enter the same student, the Treasury counts only the first entry it processes. The rules list Dec. 12 through Dec. 23 as the selection period, one day beyond the entry deadline.",
+      "source_ids": [
+        "savingsrules",
+        "treasury-entry"
+      ],
+      "evidence": "Checked who may enter for a student, the duplicate-entry rule and the selection dates separately from the entry deadline.",
+      "statistics": "One valid entry per student; Dec. 12\u201323 selections.",
+      "date_context": "Entry deadline December 22, 2026, at 11:59 p.m. Central. Winner selections December 12\u201323.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "Mississippi State Treasury and Mississippi students from pre-kindergarten through grade 12, including eligible Pontotoc families."
+    },
+    {
+      "id": "f4",
+      "statement": "Winners will be contacted using the phone number or email on the entry form. The award is a contribution to a Mississippi Affordable College Savings account. The winning student\u2019s parent or legal guardian must return the completed account application within 30 days of the giveaway\u2019s end to keep the award.",
+      "source_ids": [
+        "savingsrules"
+      ],
+      "evidence": "Read the notification, prize and account application requirements.",
+      "statistics": "30 days after giveaway completion.",
+      "date_context": "Entry deadline December 22, 2026, at 11:59 p.m. Central. Winner selections December 12\u201323.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "Mississippi State Treasury and Mississippi students from pre-kindergarten through grade 12, including eligible Pontotoc families."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc families can enter eligible students in a Mississippi Treasury drawing for one of 12 college savings contributions worth $500 each. Entries close at 11:59 p.m. Central on Tuesday, Dec. 22. A family with more than one eligible child can enter each child once.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The drawing is open to students in pre-kindergarten through 12th grade who attend a Mississippi public, private, religious or home school. Students must be Mississippi residents and U.S. citizens. The rules exclude immediate family members of Treasury employees.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "A parent, guardian, teacher or another authorized person can submit the state form with permission. There is no purchase requirement. If two people enter the same student, the Treasury counts only the first entry it processes. The rules list Dec. 12 through Dec. 23 as the selection period, one day beyond the entry deadline.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Winners will be contacted using the phone number or email on the entry form. The award is a contribution to a Mississippi Affordable College Savings account. The winning student\u2019s parent or legal guardian must return the completed account application within 30 days of the giveaway\u2019s end to keep the award.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-college-savings-drawing-pontotoc-students-december.png",
+    "sha256": "b34b1024c24c8d864a8356d17c16d9281b9fea35de899f36fd4632acad1c0c19",
+    "alt_text": "Mississippi\u2019s college savings drawing allows one entry per eligible student through Dec. 22 at 11:59 p.m. Central.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-13T15:13:51.719424+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 13, 2026 Pontotoc News morning shift. Publish this reviewed article after its authenticated dry run."
+  }
+}
