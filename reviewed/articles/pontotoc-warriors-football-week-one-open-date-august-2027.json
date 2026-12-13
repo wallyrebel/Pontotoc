@@ -1,0 +1,150 @@
+{
+  "title": "Pontotoc seeks a football opponent for Friday, Aug. 27, to open its 2027 season",
+  "excerpt": "Baylor Dampeer is taking inquiries for the Warriors\u2019 Week 1 game. The state\u2019s tentative calendar puts the first scrimmage date one week earlier.",
+  "locality": "Pontotoc, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc-high:football:2027-08-27:week-one-open-date"
+  ],
+  "sources": [
+    {
+      "id": "football-open",
+      "title": "Pontotoc\u2019s Week 1 open date, posted December 11",
+      "url": "https://www.misshsaa.com/2026/12/11/pontotoc-high-school-football-2/",
+      "publisher": "Mississippi High School Activities Association",
+      "role": "event",
+      "verified_at": "2026-12-13T20:01:33.551042+00:00",
+      "verification_url": "https://www.misshsaa.com/2026/12/11/pontotoc-high-school-football-2/",
+      "published_at": null
+    },
+    {
+      "id": "next-football-calendar",
+      "title": "Tentative 2027\u201328 state sports calendar",
+      "url": "https://www.misshsaa.com/wp-content/uploads/2026/11/2027-28-MHSAA-Sports-Calendar-Tentative.pdf",
+      "publisher": "Mississippi High School Activities Association",
+      "role": "background",
+      "verified_at": "2026-12-13T20:01:33.551042+00:00",
+      "verification_url": "https://www.misshsaa.com/wp-content/uploads/2026/11/2027-28-MHSAA-Sports-Calendar-Tentative.pdf",
+      "published_at": null
+    },
+    {
+      "id": "region-table",
+      "title": "2027\u201329 football regions by school and class",
+      "url": "https://championship-manager-seven.vercel.app/api/embed/daaccd9eaf9ef78ce9ac85b3af2767e1",
+      "publisher": "Mississippi High School Activities Association",
+      "role": "background",
+      "verified_at": "2026-12-13T20:01:33.551042+00:00",
+      "verification_url": "https://championship-manager-seven.vercel.app/api/embed/daaccd9eaf9ef78ce9ac85b3af2767e1",
+      "published_at": null
+    },
+    {
+      "id": "open-2026-sheet",
+      "title": "Pontotoc at Amory, August 28, 2026",
+      "url": "https://www.maxpreps.com/ms/football/game/amory-vs-pontotoc/8-28-2026/?c=944ee0c1-a217-4375-8b59-bbb41a5652a4",
+      "publisher": "MaxPreps varsity football game sheet",
+      "role": "background",
+      "verified_at": "2026-12-13T20:01:33.551042+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/football/game/amory-vs-pontotoc/8-28-2026/?c=944ee0c1-a217-4375-8b59-bbb41a5652a4",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc High School is looking for a varsity football opponent for Friday, Aug. 27, 2027. In a Week 1 opening posted Dec. 11 by the Mississippi High School Activities Association, the Warriors directed interested schools to Baylor Dampeer at bdampeer@pontotoc.k12.ms.us. The notice leaves the playing site open.",
+      "source_ids": [
+        "football-open",
+        "next-football-calendar"
+      ],
+      "evidence": "The official notice gives August 27, Week 1 and Dampeer\u2019s school email. The 2027\u201328 calendar puts the opening of regular-season football on August 26. The listing does not designate a home or road site.",
+      "statistics": "Dec. 11 posting and Aug. 27, 2027 opening.",
+      "date_context": "December 11, 2026 notice for the 2027 football season.",
+      "locality": "Pontotoc, Mississippi.",
+      "identities": "Pontotoc High School Warriors, Baylor Dampeer and the Mississippi High School Activities Association."
+    },
+    {
+      "id": "f2",
+      "statement": "The date falls one day after the first regular-season games allowed on the association\u2019s tentative 2027\u201328 calendar. For Class 5A schools such as Pontotoc, practice can start Aug. 2 and the first scrimmage date is Aug. 20. That puts exactly one week between the scrimmage date and the Friday the Warriors are trying to fill.",
+      "source_ids": [
+        "next-football-calendar",
+        "region-table",
+        "football-open"
+      ],
+      "evidence": "Read the practice, scrimmage and first-game columns in the Football 5A\u20136A\u20137A row of the calendar updated November 10. The state assigns Pontotoc to 5A.",
+      "statistics": "Aug. 2, 20, 26 and 27.",
+      "date_context": "December 11, 2026 notice for the 2027 football season.",
+      "locality": "Pontotoc, Mississippi.",
+      "identities": "Pontotoc High School Warriors, Baylor Dampeer and the Mississippi High School Activities Association."
+    },
+    {
+      "id": "f3",
+      "statement": "The Warriors opened the 2026 season at Amory, where they led 34\u20137 at halftime and won 48\u201314. The two schools\u2019 schedules agree on the final. Amory is outside Pontotoc\u2019s 2027 region. The five schools assigned to the Warriors\u2019 Class 5A Region 1 are Caledonia, Columbus, Lafayette, New Hope and West Point.",
+      "source_ids": [
+        "open-2026-sheet",
+        "region-table"
+      ],
+      "evidence": "The dated sheet shows first-half points of 14 and 20 for Pontotoc and 0 and 7 for Amory. Checked the final against both programs\u2019 schedules, and each region member against the state\u2019s 5A table.",
+      "statistics": "34\u20137 halftime, 48\u201314 final.",
+      "date_context": "December 11, 2026 notice for the 2027 football season.",
+      "locality": "Pontotoc, Mississippi.",
+      "identities": "Pontotoc High School Warriors, Baylor Dampeer and the Mississippi High School Activities Association."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc High School is looking for a varsity football opponent for Friday, Aug. 27, 2027. In a Week 1 opening posted Dec. 11 by the Mississippi High School Activities Association, the Warriors directed interested schools to Baylor Dampeer at bdampeer@pontotoc.k12.ms.us. The notice leaves the playing site open.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The date falls one day after the first regular-season games allowed on the association\u2019s tentative 2027\u201328 calendar. For Class 5A schools such as Pontotoc, practice can start Aug. 2 and the first scrimmage date is Aug. 20. That puts exactly one week between the scrimmage date and the Friday the Warriors are trying to fill.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The Warriors opened the 2026 season at Amory, where they led 34\u20137 at halftime and won 48\u201314. The two schools\u2019 schedules agree on the final. Amory is outside Pontotoc\u2019s 2027 region. The five schools assigned to the Warriors\u2019 Class 5A Region 1 are Caledonia, Columbus, Lafayette, New Hope and West Point.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-warriors-football-week-one-open-date-august-2027.png",
+    "sha256": "23d70c9dfdcc62555dac9ffa1063e29325725a53bc77bfa4f7a4b778f23924a7",
+    "alt_text": "Pontotoc seeks a Week 1 opponent for August 27, one week after the state\u2019s first football scrimmage date.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-13T20:01:33.551042+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 13, 2026 supplemental editorial shift. Publish following authenticated preflight."
+  }
+}
