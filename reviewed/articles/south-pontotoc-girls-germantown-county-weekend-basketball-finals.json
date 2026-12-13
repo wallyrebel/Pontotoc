@@ -1,0 +1,181 @@
+{
+  "title": "South Pontotoc girls edge Germantown 45\u201342 for their closest win of a 13\u20130 start",
+  "excerpt": "South\u2019s previous narrowest win was by nine. North Pontotoc won twice on the road, and Muscle Shoals stopped Pontotoc\u2019s six-game winning streak.",
+  "locality": "Pontotoc County and Senatobia, Mississippi, and Muscle Shoals, Alabama.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:basketball:2026-12-12:south-girls-germantown-final",
+    "ms:pontotoc:basketball:2026-12-12:north-girls-senatobia-final",
+    "ms:pontotoc:basketball:2026-12-11:varsity-girls-at-muscle-shoals-final"
+  ],
+  "sources": [
+    {
+      "id": "ms-girls-12",
+      "title": "Saturday girls finals across Mississippi",
+      "url": "https://www.maxpreps.com/ms/basketball/girls/scores/?date=12%2F12%2F2026",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-13T22:08:20.293314+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/girls/scores/?date=12%2F12%2F2026",
+      "published_at": null
+    },
+    {
+      "id": "finals-g",
+      "title": "Friday girls final at Muscle Shoals",
+      "url": "https://www.maxpreps.com/al/alabama/basketball/girls/scores/?date=12%2F11%2F2026",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-13T22:08:20.293314+00:00",
+      "verification_url": "https://www.maxpreps.com/al/alabama/basketball/girls/scores/?date=12%2F11%2F2026",
+      "published_at": null
+    },
+    {
+      "id": "south-g",
+      "title": "South Pontotoc results and upcoming games",
+      "url": "https://www.maxpreps.com/ms/pontotoc/south-pontotoc-cougars/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-13T22:08:20.293314+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/south-pontotoc-cougars/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "north-g",
+      "title": "North Pontotoc results and upcoming games",
+      "url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-13T22:08:20.293314+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "ours-g",
+      "title": "Pontotoc results and season record",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-13T22:08:20.293314+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/girls/schedule/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "South Pontotoc\u2019s girls beat Germantown 45\u201342 at home Saturday to reach 13\u20130. It was their closest game yet. In their first 12 wins, only Mooreville had finished within single digits of the Cougars, losing 60\u201351 on Nov. 24.",
+      "source_ids": [
+        "ms-girls-12",
+        "south-g"
+      ],
+      "evidence": "Saturday final and 13 successive wins on the team schedule. Compared all margins through Saturday and matched both team game sheets.",
+      "statistics": "45\u201342, 13\u20130; previous smallest margin nine, 60\u201351.",
+      "date_context": "Local varsity girls basketball results through Saturday, December 12, 2026. Times are Central.",
+      "locality": "Pontotoc County and Senatobia, Mississippi, and Muscle Shoals, Alabama.",
+      "identities": "South Pontotoc, North Pontotoc, Pontotoc, Germantown, Mooreville, Senatobia, New Albany, Corinth, Decatur, Oxford and Muscle Shoals."
+    },
+    {
+      "id": "f2",
+      "statement": "Germantown also held South under 50 points for the first time this season. The Cougars had scored at least 54 in every previous game, including a 58\u201344 win over New Albany on Friday. They host Hamilton at 6 p.m. Monday before heading to Ecru on Tuesday for a 6 p.m. district game against North Pontotoc.",
+      "source_ids": [
+        "south-g",
+        "north-g"
+      ],
+      "evidence": "Minimum of the first twelve winning scores was 54, against Bruce. Both schools list the Tuesday game and South lists Hamilton on Monday.",
+      "statistics": "54 prior low; Dec. 11, 14 and 15; 6 p.m. both nights.",
+      "date_context": "Local varsity girls basketball results through Saturday, December 12, 2026. Times are Central.",
+      "locality": "Pontotoc County and Senatobia, Mississippi, and Muscle Shoals, Alabama.",
+      "identities": "South Pontotoc, North Pontotoc, Pontotoc, Germantown, Mooreville, Senatobia, New Albany, Corinth, Decatur, Oxford and Muscle Shoals."
+    },
+    {
+      "id": "f3",
+      "statement": "North Pontotoc will come home with two road wins. After losing 52\u201349 at New Albany on Tuesday, the Vikings beat Corinth 47\u201342 on Friday and Senatobia 51\u201333 on Saturday. They finished the weekend 10\u20134, holding Senatobia to nine fewer points than Corinth had scored the night before.",
+      "source_ids": [
+        "ms-girls-12",
+        "north-g"
+      ],
+      "evidence": "Saturday scoreboard and dated game sheet match both teams\u2019 schedules. Counted ten North wins and four losses through Dec. 12.",
+      "statistics": "52\u201349, 47\u201342 and 51\u201333; 10\u20134.",
+      "date_context": "Local varsity girls basketball results through Saturday, December 12, 2026. Times are Central.",
+      "locality": "Pontotoc County and Senatobia, Mississippi, and Muscle Shoals, Alabama.",
+      "identities": "South Pontotoc, North Pontotoc, Pontotoc, Germantown, Mooreville, Senatobia, New Albany, Corinth, Decatur, Oxford and Muscle Shoals."
+    },
+    {
+      "id": "f4",
+      "statement": "Pontotoc High\u2019s six-game winning streak ended across the Alabama line Friday. Muscle Shoals won 57\u201343, handing the Warriors their second loss in 10 games. Both losses came against Alabama schools. Decatur beat Pontotoc 55\u201351 on Nov. 14, before a run of wins that stretched from Louisville through Tuesday\u2019s 64\u201349 victory over Oxford.",
+      "source_ids": [
+        "finals-g",
+        "ours-g"
+      ],
+      "evidence": "Dated result and both team schedules confirm Friday final. Pontotoc season schedule identifies Decatur of Alabama, location verified from linked opponent profile, and gives the six intervening results.",
+      "statistics": "57\u201343, 8\u20132, six straight wins; 55\u201351 and 64\u201349.",
+      "date_context": "Local varsity girls basketball results through Saturday, December 12, 2026. Times are Central.",
+      "locality": "Pontotoc County and Senatobia, Mississippi, and Muscle Shoals, Alabama.",
+      "identities": "South Pontotoc, North Pontotoc, Pontotoc, Germantown, Mooreville, Senatobia, New Albany, Corinth, Decatur, Oxford and Muscle Shoals."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "South Pontotoc\u2019s girls beat Germantown 45\u201342 at home Saturday to reach 13\u20130. It was their closest game yet. In their first 12 wins, only Mooreville had finished within single digits of the Cougars, losing 60\u201351 on Nov. 24.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Germantown also held South under 50 points for the first time this season. The Cougars had scored at least 54 in every previous game, including a 58\u201344 win over New Albany on Friday. They host Hamilton at 6 p.m. Monday before heading to Ecru on Tuesday for a 6 p.m. district game against North Pontotoc.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "North Pontotoc will come home with two road wins. After losing 52\u201349 at New Albany on Tuesday, the Vikings beat Corinth 47\u201342 on Friday and Senatobia 51\u201333 on Saturday. They finished the weekend 10\u20134, holding Senatobia to nine fewer points than Corinth had scored the night before.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Pontotoc High\u2019s six-game winning streak ended across the Alabama line Friday. Muscle Shoals won 57\u201343, handing the Warriors their second loss in 10 games. Both losses came against Alabama schools. Decatur beat Pontotoc 55\u201351 on Nov. 14, before a run of wins that stretched from Louisville through Tuesday\u2019s 64\u201349 victory over Oxford.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/south-pontotoc-girls-germantown-county-weekend-basketball-finals.png",
+    "sha256": "461ca9f7f8ce91d4c91199d8df2e570d61837e680eb31eeb332727c477e27bfc",
+    "alt_text": "South Pontotoc beat New Albany 58\u201344 Friday and Germantown 45\u201342 Saturday to reach 13\u20130.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-13T22:08:20.293314+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 13, 2026 Pontotoc News afternoon edition. Publish after the authenticated dry run."
+  }
+}
