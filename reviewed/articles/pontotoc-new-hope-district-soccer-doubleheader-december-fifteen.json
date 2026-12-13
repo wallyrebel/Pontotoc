@@ -1,0 +1,191 @@
+{
+  "title": "Pontotoc and New Hope bring matching district records to Tuesday\u2019s soccer doubleheader",
+  "excerpt": "Both girls teams are 2\u20131 in the district going into the 5 p.m. game. Both boys teams are 3\u20130 and meet at 7 p.m. in Pontotoc.",
+  "locality": "Pontotoc County, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:soccer:pontotoc-new-hope:2026-12-15:girls",
+    "ms:soccer:pontotoc-new-hope:2026-12-15:boys"
+  ],
+  "sources": [
+    {
+      "id": "newhope-boys",
+      "title": "Boys district match listing and records",
+      "url": "https://www.maxpreps.com/ms/soccer/match/new-hope-columbus-vs-pontotoc/12-15-2026/?c=3b1655e3-ae4a-4e2b-b7d5-3f748c2be049",
+      "publisher": "Varsity soccer records on MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-13T15:11:41.222127+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/soccer/match/new-hope-columbus-vs-pontotoc/12-15-2026/?c=3b1655e3-ae4a-4e2b-b7d5-3f748c2be049",
+      "published_at": null
+    },
+    {
+      "id": "newhope-girls",
+      "title": "Girls district match listing and records",
+      "url": "https://www.maxpreps.com/ms/soccer/girls/match/new-hope-columbus-vs-pontotoc/12-15-2026/?c=2cd33c41-67c0-40b5-88c9-6faa622caca0",
+      "publisher": "Varsity soccer records on MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-13T15:11:41.222127+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/soccer/girls/match/new-hope-columbus-vs-pontotoc/12-15-2026/?c=2cd33c41-67c0-40b5-88c9-6faa622caca0",
+      "published_at": null
+    },
+    {
+      "id": "soccer-boys",
+      "title": "Pontotoc boys results and schedule",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/soccer/winter/schedule/",
+      "publisher": "Pontotoc varsity records on MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-13T15:11:41.222127+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/soccer/winter/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "soccer-girls",
+      "title": "Pontotoc girls results and schedule",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/soccer/girls/winter/schedule/",
+      "publisher": "Pontotoc varsity records on MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-13T15:11:41.222127+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/soccer/girls/winter/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "newhope-boys-sched",
+      "title": "New Hope boys results and schedule",
+      "url": "https://www.maxpreps.com/ms/columbus/new-hope-trojans/soccer/winter/schedule/",
+      "publisher": "New Hope varsity records on MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-13T15:11:41.222127+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/columbus/new-hope-trojans/soccer/winter/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "newhope-girls-sched",
+      "title": "New Hope girls results and schedule",
+      "url": "https://www.maxpreps.com/ms/columbus/new-hope-trojans/soccer/girls/winter/schedule/",
+      "publisher": "New Hope varsity records on MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-13T15:11:41.222127+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/columbus/new-hope-trojans/soccer/girls/winter/schedule/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc and New Hope have each won their first three district boys soccer games. They meet Tuesday at 7 p.m. in Pontotoc, after a 5 p.m. girls game that also matches teams with identical district records. Both girls teams are 2\u20131.",
+      "source_ids": [
+        "newhope-boys",
+        "newhope-girls"
+      ],
+      "evidence": "The boys matchup shows district records of 3\u20130 each and a 7 p.m. start. The girls matchup shows 2\u20131 each and a 5 p.m. start.",
+      "statistics": "3\u20130 boys, 2\u20131 girls, 5 and 7 p.m.",
+      "date_context": "Sunday, Dec. 13 look ahead to Tuesday, Dec. 15, 2026. Times are Central.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "Pontotoc Warriors and New Hope Trojans girls and boys varsity soccer teams."
+    },
+    {
+      "id": "f2",
+      "statement": "The boys have beaten two of the same district opponents. New Hope won 3\u20130 against Lafayette and 7\u20130 at Columbus. Pontotoc\u2019s schedule lists a win at Lafayette and a 5\u20130 win at Columbus. The Warriors followed the Columbus game with a 9\u20130 win at West Point on Thursday. New Hope has allowed only three goals in its nine reported games.",
+      "source_ids": [
+        "newhope-boys",
+        "newhope-boys-sched",
+        "soccer-boys"
+      ],
+      "evidence": "Compared the three reported district games on each schedule. The matchup totals give New Hope nine wins and three goals against. The Lafayette result is stated only as a recorded win.",
+      "statistics": "3\u20130, 7\u20130, 5\u20130, 9\u20130; three goals allowed in nine games.",
+      "date_context": "Sunday, Dec. 13 look ahead to Tuesday, Dec. 15, 2026. Times are Central.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "Pontotoc Warriors and New Hope Trojans girls and boys varsity soccer teams."
+    },
+    {
+      "id": "f3",
+      "statement": "On the girls side, Lafayette accounts for each team\u2019s district loss. Pontotoc fell 2\u20131 there, and New Hope lost 4\u20130 at home. Both then shut out Columbus. The Warriors scored 13 there on Dec. 8. The Trojans scored 10 on Dec. 10, the same night Pontotoc won 10\u20130 at West Point.",
+      "source_ids": [
+        "soccer-girls",
+        "newhope-girls-sched"
+      ],
+      "evidence": "Compared the dates, locations and margins for Lafayette, Columbus and West Point on the varsity girls schedules.",
+      "statistics": "2\u20131, 4\u20130, 13\u20130 and two separate 10\u20130 results.",
+      "date_context": "Sunday, Dec. 13 look ahead to Tuesday, Dec. 15, 2026. Times are Central.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "Pontotoc Warriors and New Hope Trojans girls and boys varsity soccer teams."
+    },
+    {
+      "id": "f4",
+      "statement": "The Warriors stay home Thursday, Dec. 17, for another district doubleheader against Caledonia. The girls are listed for 5 p.m. and the boys for 7. New Hope is scheduled to host West Point that evening.",
+      "source_ids": [
+        "soccer-girls",
+        "soccer-boys",
+        "newhope-boys-sched",
+        "newhope-girls-sched"
+      ],
+      "evidence": "Read the Dec. 17 home games and start times on the four team schedules.",
+      "statistics": "Dec. 17 at 5 and 7 p.m.",
+      "date_context": "Sunday, Dec. 13 look ahead to Tuesday, Dec. 15, 2026. Times are Central.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "Pontotoc Warriors and New Hope Trojans girls and boys varsity soccer teams."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc and New Hope have each won their first three district boys soccer games. They meet Tuesday at 7 p.m. in Pontotoc, after a 5 p.m. girls game that also matches teams with identical district records. Both girls teams are 2\u20131.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The boys have beaten two of the same district opponents. New Hope won 3\u20130 against Lafayette and 7\u20130 at Columbus. Pontotoc\u2019s schedule lists a win at Lafayette and a 5\u20130 win at Columbus. The Warriors followed the Columbus game with a 9\u20130 win at West Point on Thursday. New Hope has allowed only three goals in its nine reported games.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "On the girls side, Lafayette accounts for each team\u2019s district loss. Pontotoc fell 2\u20131 there, and New Hope lost 4\u20130 at home. Both then shut out Columbus. The Warriors scored 13 there on Dec. 8. The Trojans scored 10 on Dec. 10, the same night Pontotoc won 10\u20130 at West Point.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The Warriors stay home Thursday, Dec. 17, for another district doubleheader against Caledonia. The girls are listed for 5 p.m. and the boys for 7. New Hope is scheduled to host West Point that evening.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-new-hope-district-soccer-doubleheader-december-fifteen.png",
+    "sha256": "343e1ea295e2444ab8d53e687e56f9b2a9c296427fbb1d9f58a64287a718934b",
+    "alt_text": "New Hope visits Pontotoc Tuesday. Both girls teams are 2\u20131 in district play and both boys teams are 3\u20130.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-13T15:11:41.222127+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 13, 2026 Pontotoc News morning shift. Publish this reviewed article after its authenticated dry run."
+  }
+}
