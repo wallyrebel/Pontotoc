@@ -1,0 +1,139 @@
+{
+  "title": "Ecru sets Saturday cutoff for past-due utility bills. Friday is the last regular counter day.",
+  "excerpt": "Ecru says to pay before 5 p.m. Dec. 19 to avoid disconnection. Residents can use the Town Hall drop box or the town\u2019s online payment service.",
+  "locality": "Pontotoc County, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ecru:utilities:2026-12-19:disconnection-cutoff"
+  ],
+  "sources": [
+    {
+      "id": "notice",
+      "title": "Ecru sets a payment cutoff to avoid disconnection",
+      "url": "https://www.facebook.com/1204361708550928/posts/1493757536278009",
+      "publisher": "Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-12-13T01:38:42.945809+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-12-12T14:11:36+00:00"
+    },
+    {
+      "id": "directory",
+      "title": "Town of Ecru office directory",
+      "url": "https://www.mmlonline.com/members/municipalities/Ecru/",
+      "publisher": "Mississippi Municipal League",
+      "role": "background",
+      "verified_at": "2026-12-13T01:38:42.945809+00:00",
+      "verification_url": "https://www.mmlonline.com/members/municipalities/Ecru/",
+      "published_at": null
+    },
+    {
+      "id": "portal",
+      "title": "Mississippi EZPay utility provider list",
+      "url": "https://msezpay.com/",
+      "publisher": "Mississippi EZPay",
+      "role": "background",
+      "verified_at": "2026-12-13T01:38:42.945809+00:00",
+      "verification_url": "https://msezpay.com/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Ecru utility customers who missed the Dec. 10 due date must pay before 5 p.m. Saturday, Dec. 19, to avoid disconnection and a reconnect fee, the town said in a reminder Saturday. For residents who pay over the counter, the last regular business day before that cutoff is Friday, Dec. 18.",
+      "source_ids": [
+        "notice",
+        "directory"
+      ],
+      "evidence": "The notice distinguishes the monthly due date on the 10th from the cutoff before 5 p.m. on the 19th. The municipal directory gives weekday business hours; checked December 2026 calendar.",
+      "statistics": "Dec. 10, Dec. 18 and before 5 p.m. Dec. 19.",
+      "date_context": "December 12 reminder for December 18 and 19, 2026, Central time.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "Town of Ecru utility customers, Town Hall and Mississippi EZPay."
+    },
+    {
+      "id": "f2",
+      "statement": "Town Hall is at 176 Main Street. Its listed hours are 8 a.m. to 5 p.m. Monday through Friday. The town also accepts payments in the Town Hall drop box or online through Mississippi EZPay.",
+      "source_ids": [
+        "directory",
+        "notice"
+      ],
+      "evidence": "Municipal League address and regular hours agree with the three payment methods in the town notice.",
+      "statistics": "176 Main Street, 8 a.m. to 5 p.m. weekdays.",
+      "date_context": "December 12 reminder for December 18 and 19, 2026, Central time.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "Town of Ecru utility customers, Town Hall and Mississippi EZPay."
+    },
+    {
+      "id": "f3",
+      "statement": "On the payment site, choose \u201cPay utility bill\u201d and select \u201cTown of Ecru\u201d from the provider list. Anyone with a question about an account or when a payment will be credited can call Town Hall at 662-489-3881 during regular hours.",
+      "source_ids": [
+        "portal",
+        "directory"
+      ],
+      "evidence": "Verified utility link label and provider in the public payment site, and verified the office phone in the municipal directory.",
+      "statistics": "662-489-3881.",
+      "date_context": "December 12 reminder for December 18 and 19, 2026, Central time.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "Town of Ecru utility customers, Town Hall and Mississippi EZPay."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Ecru utility customers who missed the Dec. 10 due date must pay before 5 p.m. Saturday, Dec. 19, to avoid disconnection and a reconnect fee, the town said in a reminder Saturday. For residents who pay over the counter, the last regular business day before that cutoff is Friday, Dec. 18.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Town Hall is at 176 Main Street. Its listed hours are 8 a.m. to 5 p.m. Monday through Friday. The town also accepts payments in the Town Hall drop box or online through Mississippi EZPay.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "On the payment site, choose \u201cPay utility bill\u201d and select \u201cTown of Ecru\u201d from the provider list. Anyone with a question about an account or when a payment will be credited can call Town Hall at 662-489-3881 during regular hours.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ecru-utility-disconnection-cutoff-saturday-december-nineteen.png",
+    "sha256": "0d401289f27bb73a2a75a7bf48f2d6ea3d25e0a610c510b6aacb48568ac51e1b",
+    "alt_text": "Pay before 5 p.m. Saturday, Dec. 19. Friday, Dec. 18 is the last regular counter day.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-13T01:38:42.945809+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 12, 2026 supplemental editorial shift. Publish the identical reviewed package after authenticated preflight."
+  }
+}
