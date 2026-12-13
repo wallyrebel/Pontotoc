@@ -1,0 +1,169 @@
+{
+  "title": "Pontotoc High seniors invite an audience to their English final Monday morning",
+  "excerpt": "Seniors will present three weeks of research at Pontotoc High School. The teachers\u2019 invitation gives visitors two times to hear them, 8:20 and 10:30 a.m.",
+  "locality": "Pontotoc, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc-high:2026-12-14:senior-english-research-presentations"
+  ],
+  "sources": [
+    {
+      "id": "city-presentation-one",
+      "title": "First senior English research session",
+      "url": "https://www.pontotoc.school/apps/events/2026/12/14/64401157/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-12-13T19:56:48.460475+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/14/64401157/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "city-presentation-two",
+      "title": "Second senior English research session",
+      "url": "https://www.pontotoc.school/apps/events/2026/12/14/64401158/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-12-13T19:56:48.460475+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/14/64401158/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "city-exams",
+      "title": "Junior high and high school exam week",
+      "url": "https://www.pontotoc.school/apps/events/2026/12/14/51058406/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "background",
+      "verified_at": "2026-12-13T19:56:48.460475+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/14/51058406/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "city-benchmark",
+      "title": "Second benchmark window for grades 3\u201312",
+      "url": "https://www.pontotoc.school/apps/events/2026/12/14/51058407/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "background",
+      "verified_at": "2026-12-13T19:56:48.460475+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/14/51058407/?id=0",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc High School seniors will take their English final in front of an audience Monday, Dec. 14. Their teachers are inviting adults to the high school cafeteria at 8:20 or 10:30 a.m. to hear the students present research on subjects they chose themselves. Visitors can attend either session or both.",
+      "source_ids": [
+        "city-presentation-one",
+        "city-presentation-two"
+      ],
+      "evidence": "Both invitations specify that the presentations are the final exam and give the cafeteria, the visitor times and the choice to attend either or both.",
+      "statistics": "Dec. 14, 8:20 and 10:30 a.m.",
+      "date_context": "Monday, December 14, 2026. District exams and benchmarks run through Friday, December 18. All times are Central.",
+      "locality": "Pontotoc, Mississippi.",
+      "identities": "Pontotoc High School, Pontotoc Junior High School and Pontotoc City School District."
+    },
+    {
+      "id": "f2",
+      "statement": "The seniors spent three weeks finding scholarly articles by experts on their topics, writing a formal paper and preparing a display board. On Monday, the students in the SREB and English IV courses will explain that work themselves. The teachers extended the invitation after hearing back from only two parents about a proposed family night for more than 60 students.",
+      "source_ids": [
+        "city-presentation-one",
+        "city-presentation-two"
+      ],
+      "evidence": "The teachers identify the courses, research process, three-week preparation period and family-night responses in the two notices.",
+      "statistics": "Three weeks, two parent responses, more than 60 students.",
+      "date_context": "Monday, December 14, 2026. District exams and benchmarks run through Friday, December 18. All times are Central.",
+      "locality": "Pontotoc, Mississippi.",
+      "identities": "Pontotoc High School, Pontotoc Junior High School and Pontotoc City School District."
+    },
+    {
+      "id": "f3",
+      "statement": "Families checking the district calendar will see two longer blocks in the PHS Commons, 8:15\u20139:15 a.m. and 10:15\u201311:15 a.m. The teachers give the more specific cafeteria times of 8:20 and 10:30 in the invitation attached to each listing.",
+      "source_ids": [
+        "city-presentation-one",
+        "city-presentation-two"
+      ],
+      "evidence": "Compared each structured calendar time and location against the visitor invitation in the same official event.",
+      "statistics": "First block 8:15\u20139:15. Second block 10:15\u201311:15.",
+      "date_context": "Monday, December 14, 2026. District exams and benchmarks run through Friday, December 18. All times are Central.",
+      "locality": "Pontotoc, Mississippi.",
+      "identities": "Pontotoc High School, Pontotoc Junior High School and Pontotoc City School District."
+    },
+    {
+      "id": "f4",
+      "statement": "Monday also opens exam week for Pontotoc Junior High and Pontotoc High. The district sets aside Dec. 14\u201318 for those exams. Students in grades three through 12 have the same five-day window for the district\u2019s second round of benchmark assessments.",
+      "source_ids": [
+        "city-exams",
+        "city-benchmark"
+      ],
+      "evidence": "The district lists distinct exam and benchmark events with identical date spans. The benchmark entry specifies grades 3 through 12.",
+      "statistics": "Dec. 14\u201318. Grades 3\u201312.",
+      "date_context": "Monday, December 14, 2026. District exams and benchmarks run through Friday, December 18. All times are Central.",
+      "locality": "Pontotoc, Mississippi.",
+      "identities": "Pontotoc High School, Pontotoc Junior High School and Pontotoc City School District."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc High School seniors will take their English final in front of an audience Monday, Dec. 14. Their teachers are inviting adults to the high school cafeteria at 8:20 or 10:30 a.m. to hear the students present research on subjects they chose themselves. Visitors can attend either session or both.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The seniors spent three weeks finding scholarly articles by experts on their topics, writing a formal paper and preparing a display board. On Monday, the students in the SREB and English IV courses will explain that work themselves. The teachers extended the invitation after hearing back from only two parents about a proposed family night for more than 60 students.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Families checking the district calendar will see two longer blocks in the PHS Commons, 8:15\u20139:15 a.m. and 10:15\u201311:15 a.m. The teachers give the more specific cafeteria times of 8:20 and 10:30 in the invitation attached to each listing.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Monday also opens exam week for Pontotoc Junior High and Pontotoc High. The district sets aside Dec. 14\u201318 for those exams. Students in grades three through 12 have the same five-day window for the district\u2019s second round of benchmark assessments.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-high-senior-english-research-presentations-december-fourteen.png",
+    "sha256": "3b4cb3cdc23286b54322492e21bb68daf8320f07ed49536c8cf755e7f000c1c5",
+    "alt_text": "Visitor times for senior English presentations in the Pontotoc High cafeteria on December 14 are 8:20 and 10:30 a.m.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-13T19:56:48.460475+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 13, 2026 supplemental editorial shift. Publish the reviewed article after authenticated preflight."
+  }
+}
