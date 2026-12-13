@@ -1,0 +1,160 @@
+{
+  "title": "Pontotoc County growers report more than twice last December\u2019s sweet potato acreage",
+  "excerpt": "Growers reported 2,945.68 planted acres to USDA. Beauregard sweet potatoes grown for the fresh market accounted for 2,704.08 acres.",
+  "locality": "Pontotoc County, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc-county:fsa:2026-12-10:sweet-potato-planted-acreage-release"
+  ],
+  "sources": [
+    {
+      "id": "acre26",
+      "title": "Download the December 2026 county acreage workbook",
+      "url": "https://www.fsa.usda.gov/documents/r3dk1ngd0m8715kc123",
+      "publisher": "USDA Farm Service Agency",
+      "role": "event",
+      "verified_at": "2026-12-13T22:06:42.152341+00:00",
+      "verification_url": "https://www.fsa.usda.gov/documents/r3dk1ngd0m8715kc123",
+      "published_at": null
+    },
+    {
+      "id": "acre25",
+      "title": "Download the December 2025 county acreage workbook",
+      "url": "https://www.fsa.usda.gov/documents/uhya3k5akxvm",
+      "publisher": "USDA Farm Service Agency",
+      "role": "background",
+      "verified_at": "2026-12-13T22:06:42.152341+00:00",
+      "verification_url": "https://www.fsa.usda.gov/documents/uhya3k5akxvm",
+      "published_at": null
+    },
+    {
+      "id": "fsa-data",
+      "title": "Release dates and how the agency collects acreage reports",
+      "url": "https://www.fsa.usda.gov/tools/informational/freedom-information-act-foia/electronic-reading-room/frequently-requested/crop-acreage-data",
+      "publisher": "USDA Farm Service Agency",
+      "role": "background",
+      "verified_at": "2026-12-13T22:06:42.152341+00:00",
+      "verification_url": "https://www.fsa.usda.gov/tools/informational/freedom-information-act-foia/electronic-reading-room/frequently-requested/crop-acreage-data",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County growers reported planting 2,945.68 acres of sweet potatoes this year, up from 1,291.93 acres in last December\u2019s federal farm records. The increase of 1,653.75 acres comes from comparing the county\u2019s entries in the two December releases from the U.S. Department of Agriculture\u2019s Farm Service Agency.",
+      "source_ids": [
+        "acre26",
+        "acre25",
+        "fsa-data"
+      ],
+      "evidence": "Filtered county_data to Mississippi, Pontotoc (28115), crop POTATOES SWEET. Summed Planted Acres for each release.",
+      "statistics": "2,945.68 minus 1,291.93 equals 1,653.75 acres.",
+      "date_context": "Compared crop-year reports released December 10, 2026, and December 9, 2025. Workbooks are dated December 9, 2026, and December 1, 2025.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "Pontotoc County producers and the USDA Farm Service Agency."
+    },
+    {
+      "id": "f2",
+      "statement": "One variety accounts for most of the difference. Growers reported 2,704.08 acres of Beauregard sweet potatoes for the fresh market this year, up from 1,254.50 acres a year earlier. That single category rose by 1,449.58 acres.",
+      "source_ids": [
+        "acre26",
+        "acre25"
+      ],
+      "evidence": "Compared the BEAUREGARD rows with Fresh as their intended use, excluding the separate Sets entry.",
+      "statistics": "2,704.08 minus 1,254.50 equals 1,449.58 acres.",
+      "date_context": "Compared crop-year reports released December 10, 2026, and December 9, 2025. Workbooks are dated December 9, 2026, and December 1, 2025.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "Pontotoc County producers and the USDA Farm Service Agency."
+    },
+    {
+      "id": "f3",
+      "statement": "The 2026 file also lists 204.77 acres of Japanese sweet potatoes for the fresh market and 36.83 acres of Beauregard for planting stock. In last December\u2019s county rows, the only entry besides fresh-market Beauregard was 37.43 acres of Beauregard planting stock.",
+      "source_ids": [
+        "acre26",
+        "acre25"
+      ],
+      "evidence": "Read all three 2026 rows and both 2025 rows, including crop type and intended use (Fresh or Sets).",
+      "statistics": "204.77, 36.83 and 37.43 acres.",
+      "date_context": "Compared crop-year reports released December 10, 2026, and December 9, 2025. Workbooks are dated December 9, 2026, and December 1, 2025.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "Pontotoc County producers and the USDA Farm Service Agency."
+    },
+    {
+      "id": "f4",
+      "statement": "The figures measure what growers reported planting. The agency records failed and prevented planting separately, and the acreage figures do not measure how many pounds were harvested or shipped. The newer workbook is dated Dec. 9, 2026, and was released Dec. 10. The comparison workbook is dated Dec. 1, 2025, and was released Dec. 9 that year.",
+      "source_ids": [
+        "acre26",
+        "acre25",
+        "fsa-data"
+      ],
+      "evidence": "Both workbooks list their snapshot dates and acreage fields. The agency release index explains self-reporting and gives both December release dates.",
+      "statistics": "Dec. 9 and 10, 2026; Dec. 1 and 9, 2025.",
+      "date_context": "Compared crop-year reports released December 10, 2026, and December 9, 2025. Workbooks are dated December 9, 2026, and December 1, 2025.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "Pontotoc County producers and the USDA Farm Service Agency."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County growers reported planting 2,945.68 acres of sweet potatoes this year, up from 1,291.93 acres in last December\u2019s federal farm records. The increase of 1,653.75 acres comes from comparing the county\u2019s entries in the two December releases from the U.S. Department of Agriculture\u2019s Farm Service Agency.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "One variety accounts for most of the difference. Growers reported 2,704.08 acres of Beauregard sweet potatoes for the fresh market this year, up from 1,254.50 acres a year earlier. That single category rose by 1,449.58 acres.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The 2026 file also lists 204.77 acres of Japanese sweet potatoes for the fresh market and 36.83 acres of Beauregard for planting stock. In last December\u2019s county rows, the only entry besides fresh-market Beauregard was 37.43 acres of Beauregard planting stock.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The figures measure what growers reported planting. The agency records failed and prevented planting separately, and the acreage figures do not measure how many pounds were harvested or shipped. The newer workbook is dated Dec. 9, 2026, and was released Dec. 10. The comparison workbook is dated Dec. 1, 2025, and was released Dec. 9 that year.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-county-sweet-potato-plantings-december-usda-acreage.png",
+    "sha256": "d2620e606fa446d4e24bc262bd2c465ed4ef7d63642a4a7bb8bb33ef41da2270",
+    "alt_text": "Pontotoc County sweet potato acreage reported to USDA rose from 1,291.93 acres in the December 2025 file to 2,945.68 in December 2026.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-13T22:06:42.152341+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 13, 2026 Pontotoc News afternoon edition. Publish after the authenticated dry run."
+  }
+}
