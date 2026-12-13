@@ -1,0 +1,178 @@
+{
+  "title": "Muscle Shoals scores 74 to end Pontotoc boys\u2019 nine-game winning streak",
+  "excerpt": "Muscle Shoals became the first team to score 70 against the Warriors this season. Pontotoc returns home Thursday for a district game with West Point.",
+  "locality": "Pontotoc, Mississippi, and Muscle Shoals, Alabama.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:basketball:2026-12-11:varsity-boys-at-muscle-shoals-final"
+  ],
+  "sources": [
+    {
+      "id": "finals-b",
+      "title": "Friday boys finals in Alabama, including Pontotoc at Muscle Shoals",
+      "url": "https://www.maxpreps.com/al/association/alabama-high-school-athletic-association/basketball/scores/?date=12%2F11%2F2026",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-13T22:14:59.143870+00:00",
+      "verification_url": "https://www.maxpreps.com/al/association/alabama-high-school-athletic-association/basketball/scores/?date=12%2F11%2F2026",
+      "published_at": null
+    },
+    {
+      "id": "ours-b",
+      "title": "Pontotoc season results and district schedule",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-13T22:14:59.143870+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "theirs-b",
+      "title": "Muscle Shoals season results",
+      "url": "https://www.maxpreps.com/al/muscle-shoals/muscle-shoals-trojans/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-13T22:14:59.143870+00:00",
+      "verification_url": "https://www.maxpreps.com/al/muscle-shoals/muscle-shoals-trojans/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "warriors",
+      "title": "Pontotoc High School\u2019s boys home schedule",
+      "url": "https://www.pontotocathletics.com/sport/basketball/boys",
+      "publisher": "Pontotoc High School Athletics",
+      "role": "background",
+      "verified_at": "2026-12-13T22:14:59.143870+00:00",
+      "verification_url": "https://www.pontotocathletics.com/sport/basketball/boys",
+      "published_at": null
+    },
+    {
+      "id": "wp-b",
+      "title": "West Point varsity schedule",
+      "url": "https://www.maxpreps.com/ms/west-point/west-point-green-wave/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-13T22:14:59.143870+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/west-point/west-point-green-wave/basketball/schedule/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Muscle Shoals became the first team this season to score 70 points against the Pontotoc boys, beating the Warriors 74\u201357 Friday in Alabama. The loss ended a nine-game winning streak and left Pontotoc 10\u20132. Ridgeland had come closest to 70, scoring 66 in a 73\u201366 loss to the Warriors on Dec. 5.",
+      "source_ids": [
+        "finals-b",
+        "ours-b"
+      ],
+      "evidence": "Dated Alabama scoreboard gives the final. Checked both team sheets. Computed opposing scores for all 11 prior games, including Ridgeland\u2019s 73\u201366 loss.",
+      "statistics": "74\u201357; nine wins; 10\u20132; previous opposing high 66.",
+      "date_context": "Friday, December 11, 2026 result, with the December 17 home fixture checked Sunday afternoon. Game times are Central.",
+      "locality": "Pontotoc, Mississippi, and Muscle Shoals, Alabama.",
+      "identities": "Pontotoc Warriors, Muscle Shoals Trojans, Ridgeland, Loretto, Oxford, Louisville and West Point."
+    },
+    {
+      "id": "f2",
+      "statement": "For the Trojans, 74 was a season high by 14 points. Their previous best was 60 against Loretto on Nov. 27. Muscle Shoals had lost three straight since then, scoring 41 against Hartselle, 46 against Madison Central and 53 against Bob Jones before finding enough offense Friday to even its record at 4\u20134.",
+      "source_ids": [
+        "finals-b",
+        "theirs-b"
+      ],
+      "evidence": "Compared all seven prior Muscle Shoals results. December losses ran 69\u201341, 81\u201346 and 73\u201353 in chronological order.",
+      "statistics": "Previous high 60; Friday 74; 41, 46, 53; record 4\u20134.",
+      "date_context": "Friday, December 11, 2026 result, with the December 17 home fixture checked Sunday afternoon. Game times are Central.",
+      "locality": "Pontotoc, Mississippi, and Muscle Shoals, Alabama.",
+      "identities": "Pontotoc Warriors, Muscle Shoals Trojans, Ridgeland, Loretto, Oxford, Louisville and West Point."
+    },
+    {
+      "id": "f3",
+      "statement": "Pontotoc\u2019s streak began with a 68\u201334 home win over Louisville on Nov. 17. Those 34 points were the widest margin of the streak. Its narrowest came in the ninth win, when Pontotoc held off Oxford 58\u201354 at home Tuesday.",
+      "source_ids": [
+        "ours-b"
+      ],
+      "evidence": "Checked every margin in the nine consecutive wins, from Louisville through Oxford. Louisville margin was 34 and Oxford margin was four.",
+      "statistics": "68\u201334, 73\u201341, 58\u201354.",
+      "date_context": "Friday, December 11, 2026 result, with the December 17 home fixture checked Sunday afternoon. Game times are Central.",
+      "locality": "Pontotoc, Mississippi, and Muscle Shoals, Alabama.",
+      "identities": "Pontotoc Warriors, Muscle Shoals Trojans, Ridgeland, Loretto, Oxford, Louisville and West Point."
+    },
+    {
+      "id": "f4",
+      "statement": "West Point visits Pontotoc High School on Thursday, Dec. 17. The Warriors\u2019 athletics department lists the boys game at 7:15 p.m., and both varsity schedules mark it as a district game.",
+      "source_ids": [
+        "warriors",
+        "ours-b",
+        "wp-b"
+      ],
+      "evidence": "School calendar lists West Point at Pontotoc High School, 7:15 p.m. Both varsity schedules list the same date and time with the district marker.",
+      "statistics": "Dec. 17, 7:15 p.m.",
+      "date_context": "Friday, December 11, 2026 result, with the December 17 home fixture checked Sunday afternoon. Game times are Central.",
+      "locality": "Pontotoc, Mississippi, and Muscle Shoals, Alabama.",
+      "identities": "Pontotoc Warriors, Muscle Shoals Trojans, Ridgeland, Loretto, Oxford, Louisville and West Point."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Muscle Shoals became the first team this season to score 70 points against the Pontotoc boys, beating the Warriors 74\u201357 Friday in Alabama. The loss ended a nine-game winning streak and left Pontotoc 10\u20132. Ridgeland had come closest to 70, scoring 66 in a 73\u201366 loss to the Warriors on Dec. 5.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "For the Trojans, 74 was a season high by 14 points. Their previous best was 60 against Loretto on Nov. 27. Muscle Shoals had lost three straight since then, scoring 41 against Hartselle, 46 against Madison Central and 53 against Bob Jones before finding enough offense Friday to even its record at 4\u20134.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Pontotoc\u2019s streak began with a 68\u201334 home win over Louisville on Nov. 17. Those 34 points were the widest margin of the streak. Its narrowest came in the ninth win, when Pontotoc held off Oxford 58\u201354 at home Tuesday.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "West Point visits Pontotoc High School on Thursday, Dec. 17. The Warriors\u2019 athletics department lists the boys game at 7:15 p.m., and both varsity schedules mark it as a district game.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/muscle-shoals-pontotoc-boys-nine-game-streak-friday-final.png",
+    "sha256": "2291e7a346c8ebfc2bea569f3f8095aaffa4a104b8c91569daec5be938be4698",
+    "alt_text": "Muscle Shoals beat Pontotoc 74\u201357. Pontotoc is 10\u20132 after its nine-game winning streak. Muscle Shoals is 4\u20134.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-13T22:14:59.143870+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 13, 2026 Pontotoc News afternoon edition. Publish after the authenticated dry run."
+  }
+}
