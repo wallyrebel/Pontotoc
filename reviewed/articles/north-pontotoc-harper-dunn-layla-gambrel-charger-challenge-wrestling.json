@@ -1,0 +1,181 @@
+{
+  "title": "North Pontotoc\u2019s Harper Dunn and Layla Gambrel win Charger Challenge finals in 29 seconds each",
+  "excerpt": "Dunn faced teammate Marisella Vasquez for the 114-pound title. Gambrel won at 165 pounds with three pins in under a minute apiece.",
+  "locality": "Pontotoc County, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:wrestling:charger-challenge:2026-12-12:varsity-girls:north-pontotoc"
+  ],
+  "sources": [
+    {
+      "id": "early",
+      "title": "Girls 100- and 114-pound bouts",
+      "url": "https://www.usawmembership.com/usaw_results/21952/results",
+      "publisher": "USA Wrestling tournament results",
+      "role": "event",
+      "verified_at": "2026-12-13T15:16:03.752619+00:00",
+      "verification_url": "https://www.usawmembership.com/usaw_results/21952/results",
+      "published_at": null
+    },
+    {
+      "id": "dunn",
+      "title": "Girls 114-pound final and quarterfinals",
+      "url": "https://www.usawmembership.com/usaw_results/21952/results?page=2",
+      "publisher": "USA Wrestling tournament results",
+      "role": "event",
+      "verified_at": "2026-12-13T15:16:03.752619+00:00",
+      "verification_url": "https://www.usawmembership.com/usaw_results/21952/results?page=2",
+      "published_at": null
+    },
+    {
+      "id": "gambrel",
+      "title": "Girls 152- and 165-pound championship bouts",
+      "url": "https://www.usawmembership.com/usaw_results/21952/results?page=6",
+      "publisher": "USA Wrestling tournament results",
+      "role": "event",
+      "verified_at": "2026-12-13T15:16:03.752619+00:00",
+      "verification_url": "https://www.usawmembership.com/usaw_results/21952/results?page=6",
+      "published_at": null
+    },
+    {
+      "id": "light",
+      "title": "Girls lower-weight placements",
+      "url": "https://www.usawmembership.com/usaw_results/21952/placements",
+      "publisher": "USA Wrestling tournament results",
+      "role": "event",
+      "verified_at": "2026-12-13T15:16:03.752619+00:00",
+      "verification_url": "https://www.usawmembership.com/usaw_results/21952/placements",
+      "published_at": null
+    },
+    {
+      "id": "upper",
+      "title": "Girls upper-weight placements",
+      "url": "https://www.usawmembership.com/usaw_results/21952/placements?page=2",
+      "publisher": "USA Wrestling tournament results",
+      "role": "event",
+      "verified_at": "2026-12-13T15:16:03.752619+00:00",
+      "verification_url": "https://www.usawmembership.com/usaw_results/21952/placements?page=2",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Two North Pontotoc wrestlers needed exactly 29 seconds apiece to win their title bouts at Saturday\u2019s Charger Challenge. Harper Dunn pinned teammate Marisella Vasquez in the 114-pound final. Layla Gambrel pinned Oxford\u2019s Sasha Farias at 165. Four other North Pontotoc girls finished second, including Vasquez.",
+      "source_ids": [
+        "dunn",
+        "gambrel",
+        "light",
+        "upper"
+      ],
+      "evidence": "Both first-place bouts are marked F 0:29. The placement sheets list two local champions and four runners-up.",
+      "statistics": "29 seconds in each final; titles at 114 and 165 pounds.",
+      "date_context": "Final results from Saturday, December 12, 2026.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "North Pontotoc varsity girls at the Charger Challenge."
+    },
+    {
+      "id": "f2",
+      "statement": "The two North Pontotoc finalists at 114 came through opposite sides of the bracket. Dunn pinned Lewisburg\u2019s Jordyn Beckley in 1:17 and Saltillo\u2019s Holly Beall in 1:54. Vasquez pinned Lewisburg\u2019s Natalee Holloway in 3:16, then reached the final by pinning Sandra Santos of D\u2019Iberville in 1:27.",
+      "source_ids": [
+        "early",
+        "dunn"
+      ],
+      "evidence": "Matched both quarterfinals and semifinals by name, school, weight and time.",
+      "statistics": "1:17 and 1:54 for Dunn; 3:16 and 1:27 for Vasquez.",
+      "date_context": "Final results from Saturday, December 12, 2026.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "North Pontotoc varsity girls at the Charger Challenge."
+    },
+    {
+      "id": "f3",
+      "statement": "Gambrel spent a combined 1 minute, 46 seconds on the mat in her three recorded bouts. She pinned South Panola\u2019s Jurnie Walker in 20 seconds in the quarterfinals, then Lewisburg\u2019s Laken Hood in 57 seconds in the semifinal. The win over Farias was her second pin of the day in under half a minute.",
+      "source_ids": [
+        "gambrel"
+      ],
+      "evidence": "The three winning times are 0:20, 0:57 and 0:29. Their sum is 106 seconds.",
+      "statistics": "20, 57 and 29 seconds; 1:46 combined.",
+      "date_context": "Final results from Saturday, December 12, 2026.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "North Pontotoc varsity girls at the Charger Challenge."
+    },
+    {
+      "id": "f4",
+      "statement": "Khloe Holcomb finished second at 100 pounds after pinning Tupelo\u2019s LaZya Dozier in the semifinal. North Pontotoc also had runners-up at 152 and 185 pounds. Ashley Montufar took second at 152, and Tori Matthews placed second at 185.",
+      "source_ids": [
+        "early",
+        "light",
+        "upper"
+      ],
+      "evidence": "Holcomb\u2019s semifinal and all three named second-place finishes match the girls results and placements.",
+      "statistics": "Second at 100, 152 and 185 pounds.",
+      "date_context": "Final results from Saturday, December 12, 2026.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "North Pontotoc varsity girls at the Charger Challenge."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Two North Pontotoc wrestlers needed exactly 29 seconds apiece to win their title bouts at Saturday\u2019s Charger Challenge. Harper Dunn pinned teammate Marisella Vasquez in the 114-pound final. Layla Gambrel pinned Oxford\u2019s Sasha Farias at 165. Four other North Pontotoc girls finished second, including Vasquez.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The two North Pontotoc finalists at 114 came through opposite sides of the bracket. Dunn pinned Lewisburg\u2019s Jordyn Beckley in 1:17 and Saltillo\u2019s Holly Beall in 1:54. Vasquez pinned Lewisburg\u2019s Natalee Holloway in 3:16, then reached the final by pinning Sandra Santos of D\u2019Iberville in 1:27.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Gambrel spent a combined 1 minute, 46 seconds on the mat in her three recorded bouts. She pinned South Panola\u2019s Jurnie Walker in 20 seconds in the quarterfinals, then Lewisburg\u2019s Laken Hood in 57 seconds in the semifinal. The win over Farias was her second pin of the day in under half a minute.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Khloe Holcomb finished second at 100 pounds after pinning Tupelo\u2019s LaZya Dozier in the semifinal. North Pontotoc also had runners-up at 152 and 185 pounds. Ashley Montufar took second at 152, and Tori Matthews placed second at 185.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/north-pontotoc-harper-dunn-layla-gambrel-charger-challenge-wrestling.png",
+    "sha256": "09cc0981a3ad35e5fb790a987b90373e025752fa4cbca83dc2e6170e54877a2d",
+    "alt_text": "North Pontotoc\u2019s Harper Dunn at 114 pounds and Layla Gambrel at 165 each won a title by fall in 29 seconds.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-13T15:16:03.752619+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 13, 2026 Pontotoc News morning shift. Publish this reviewed article after its authenticated dry run."
+  }
+}
