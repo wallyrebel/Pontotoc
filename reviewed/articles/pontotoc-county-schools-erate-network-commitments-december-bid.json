@@ -1,0 +1,157 @@
+{
+  "title": "Pontotoc County school network records show a Feb. 1 switch in funded service",
+  "excerpt": "Four funded requests cover the county district\u2019s network. Its next bid opening is Tuesday at 2:30 p.m. on Center Ridge Drive.",
+  "locality": "Pontotoc County, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc-county-schools:fy2026:four-funded-erate-network-requests"
+  ],
+  "sources": [
+    {
+      "id": "fy26",
+      "title": "Four current Pontotoc County funding requests and their status",
+      "url": "https://opendata.usac.org/resource/qdmp-ygft.json?ben=128588&funding_year=2026&form_version=Current&%24select=funding_request_number%2Cform_471_frn_status_name%2Ctotal_pre_discount_costs%2Cfunding_commitment_request%2Cspin_name%2Cform_471_service_type_name%2Cdis_pct%2Cfcdl_letter_date%2Cfcdl_comment_frn%2Corganization_name",
+      "publisher": "Universal Service Administrative Company",
+      "role": "event",
+      "verified_at": "2026-12-13T15:11:39.359755+00:00",
+      "verification_url": "https://opendata.usac.org/resource/qdmp-ygft.json?ben=128588&funding_year=2026&form_version=Current&%24select=funding_request_number%2Cform_471_frn_status_name%2Ctotal_pre_discount_costs%2Cfunding_commitment_request%2Cspin_name%2Cform_471_service_type_name%2Cdis_pct%2Cfcdl_letter_date%2Cfcdl_comment_frn%2Corganization_name",
+      "published_at": null
+    },
+    {
+      "id": "bid-state",
+      "title": "State listing for the county district\u2019s technology bid",
+      "url": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47238?AppId=1",
+      "publisher": "State of Mississippi",
+      "role": "event",
+      "verified_at": "2026-12-13T15:11:39.359755+00:00",
+      "verification_url": "https://www.ms.gov/dfa/contract_bid_search/Bid/Details/47238?AppId=1",
+      "published_at": null
+    },
+    {
+      "id": "county-bid",
+      "title": "District invitation for bids, full notice 2003672",
+      "url": "https://www.noticeregistry.com/mississippi/notice/bid-notice-pontotoc-795074",
+      "publisher": "Pontotoc County School District, notice reproduced by NoticeRegistry",
+      "role": "background",
+      "verified_at": "2026-12-13T15:11:39.359755+00:00",
+      "verification_url": "https://www.noticeregistry.com/mississippi/notice/bid-notice-pontotoc-795074",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Federal funding records put a Feb. 1 changeover on the calendar for Pontotoc County schools\u2019 wide-area network. It is the largest part of the district\u2019s E-Rate support. Four commitments cover $102,241.64 of network services and equipment for funding year 2026, as the county district prepares to open a new round of technology bids Tuesday.",
+      "source_ids": [
+        "fy26",
+        "bid-state"
+      ],
+      "evidence": "Four distinct requests, each marked funded, total $102,241.64. The two network-service narratives identify wide-area networks. State posting lists Dec. 15.",
+      "statistics": "Four awards, $102,241.64.",
+      "date_context": "E-Rate funding year 2026, with the district\u2019s next bid opening scheduled for December 15, 2026. Times are Central.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "Pontotoc County School District, USAC, Telepak Networks, BellSouth Telecommunications and Synergetics Diversified Computer Services."
+    },
+    {
+      "id": "f2",
+      "statement": "The two largest commitments split the funding year between providers. In its Oct. 22 decision, the program administrator moved the end of BellSouth Telecommunications\u2019 funded service to Jan. 31, 2027, and the start of Telepak Networks\u2019 service to Feb. 1. The records list $21,084 toward $26,355 for BellSouth and $60,200 toward $75,250 for Telepak. Together that is $81,284 in wide-area network support.",
+      "source_ids": [
+        "fy26"
+      ],
+      "evidence": "The two funding decision comments give the adjacent end and start dates. Both current funded rows list the adjusted eligible costs and discount amounts.",
+      "statistics": "Oct. 22 decision, Jan. 31 end and Feb. 1 start; $81,284 combined.",
+      "date_context": "E-Rate funding year 2026, with the district\u2019s next bid opening scheduled for December 15, 2026. Times are Central.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "Pontotoc County School District, USAC, Telepak Networks, BellSouth Telecommunications and Synergetics Diversified Computer Services."
+    },
+    {
+      "id": "f3",
+      "statement": "Two smaller requests name Synergetics Diversified Computer Services. One provides $15,362.88 for managed internal broadband service, and the other provides $5,594.76 for internal connections. Across all four requests, the recorded cost before discounts is $127,802.05. E-Rate covers 80 percent on each line.",
+      "source_ids": [
+        "fy26"
+      ],
+      "evidence": "Summed all four pre-discount costs and checked the discount and funded amounts on both internal-service rows.",
+      "statistics": "80 percent; total pre-discount cost $127,802.05.",
+      "date_context": "E-Rate funding year 2026, with the district\u2019s next bid opening scheduled for December 15, 2026. Times are Central.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "Pontotoc County School District, USAC, Telepak Networks, BellSouth Telecommunications and Synergetics Diversified Computer Services."
+    },
+    {
+      "id": "f4",
+      "statement": "The new solicitation is separate. The county district scheduled bids to open at 2:30 p.m. Tuesday, Dec. 15, at 354 Center Ridge Drive. Its notice requires bidders to have attended the Dec. 2 pre-bid meeting and allows electronic bids for Category Two through Central Bidding. The state listing still showed the competition open Sunday morning.",
+      "source_ids": [
+        "bid-state",
+        "county-bid"
+      ],
+      "evidence": "Read the state submission date and open status alongside the district-issued notice\u2019s meeting, opening location and electronic submission instructions.",
+      "statistics": "Dec. 2 meeting; Dec. 15 opening at 2:30 p.m.",
+      "date_context": "E-Rate funding year 2026, with the district\u2019s next bid opening scheduled for December 15, 2026. Times are Central.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "Pontotoc County School District, USAC, Telepak Networks, BellSouth Telecommunications and Synergetics Diversified Computer Services."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Federal funding records put a Feb. 1 changeover on the calendar for Pontotoc County schools\u2019 wide-area network. It is the largest part of the district\u2019s E-Rate support. Four commitments cover $102,241.64 of network services and equipment for funding year 2026, as the county district prepares to open a new round of technology bids Tuesday.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The two largest commitments split the funding year between providers. In its Oct. 22 decision, the program administrator moved the end of BellSouth Telecommunications\u2019 funded service to Jan. 31, 2027, and the start of Telepak Networks\u2019 service to Feb. 1. The records list $21,084 toward $26,355 for BellSouth and $60,200 toward $75,250 for Telepak. Together that is $81,284 in wide-area network support.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Two smaller requests name Synergetics Diversified Computer Services. One provides $15,362.88 for managed internal broadband service, and the other provides $5,594.76 for internal connections. Across all four requests, the recorded cost before discounts is $127,802.05. E-Rate covers 80 percent on each line.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The new solicitation is separate. The county district scheduled bids to open at 2:30 p.m. Tuesday, Dec. 15, at 354 Center Ridge Drive. Its notice requires bidders to have attended the Dec. 2 pre-bid meeting and allows electronic bids for Category Two through Central Bidding. The state listing still showed the competition open Sunday morning.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-county-schools-erate-network-commitments-december-bid.png",
+    "sha256": "f0d5a987e93231f0c3f204fedf63462b37d430bbfd5354a0cfe0989ed678397d",
+    "alt_text": "The county district\u2019s 2026 E-Rate support includes $81,284 for wide-area networks and $20,957.64 for internal services.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-13T15:11:39.359755+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 13, 2026 Pontotoc News morning shift. Publish this reviewed article after its authenticated dry run."
+  }
+}
