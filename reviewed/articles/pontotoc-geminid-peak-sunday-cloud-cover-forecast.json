@@ -1,0 +1,160 @@
+{
+  "title": "Clouds could hide the Geminids over Pontotoc even after the moon sets",
+  "excerpt": "Sunday\u2019s forecast puts cloud cover at 93 percent at 9 p.m. and 78 percent at 3 a.m., when NASA says viewing would otherwise be best.",
+  "locality": "Pontotoc County, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:geminids:2026-12-13:peak-night-cloud-forecast"
+  ],
+  "sources": [
+    {
+      "id": "afd",
+      "title": "Sunday morning forecast discussion",
+      "url": "https://api.weather.gov/products/879000c2-c9c7-423a-b1bc-ea3a30721280",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-13T15:11:40.040485+00:00",
+      "verification_url": "https://api.weather.gov/products/879000c2-c9c7-423a-b1bc-ea3a30721280",
+      "published_at": "2026-12-13T12:04:00+00:00"
+    },
+    {
+      "id": "grid",
+      "title": "Forecast cloud cover for Pontotoc",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28",
+      "publisher": "National Weather Service Memphis",
+      "role": "background",
+      "verified_at": "2026-12-13T15:11:40.040485+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28",
+      "published_at": null
+    },
+    {
+      "id": "hour",
+      "title": "Hourly forecast for Pontotoc",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "publisher": "National Weather Service Memphis",
+      "role": "background",
+      "verified_at": "2026-12-13T15:11:40.040485+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "published_at": null
+    },
+    {
+      "id": "nasa-gem",
+      "title": "NASA\u2019s December 8 Geminid observing bulletin",
+      "url": "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/",
+      "publisher": "NASA",
+      "role": "event",
+      "verified_at": "2026-12-13T15:11:40.040485+00:00",
+      "verification_url": "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/",
+      "published_at": null
+    },
+    {
+      "id": "moon",
+      "title": "Sun and Moon times for Pontotoc on December 13",
+      "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2026-12-13&coords=34.247%2C-88.999&tz=-6",
+      "publisher": "U.S. Naval Observatory",
+      "role": "background",
+      "verified_at": "2026-12-13T15:11:40.040485+00:00",
+      "verification_url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2026-12-13&coords=34.247%2C-88.999&tz=-6",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The moon sets at 8:58 p.m. Sunday in Pontotoc, but clouds could spoil the darkest hours of the Geminid meteor shower. The National Weather Service\u2019s Sunday morning forecast calls for 93 percent cloud cover at 9 p.m. At 3 a.m. Monday, the hour NASA recommends for watching, the forecast still has 78 percent of the sky covered.",
+      "source_ids": [
+        "afd",
+        "grid",
+        "moon",
+        "nasa-gem"
+      ],
+      "evidence": "UTC 03:00 Dec. 14 is 9 p.m. Sunday Central; UTC 09:00 is 3 a.m. Monday. The latter is in the three-hour 78% period. Naval Observatory moonset is 20:58.",
+      "statistics": "8:58 p.m.; 93 percent at 9 p.m.; 78 percent at 3 a.m.",
+      "date_context": "Sunday morning forecast for December 13\u201314, 2026, local Central time.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "National Weather Service Memphis, NASA and the U.S. Naval Observatory."
+    },
+    {
+      "id": "f2",
+      "statement": "The forecast gives Pontotoc a 73 percent chance of precipitation at 3 a.m., with showers and thunderstorms likely. The 78 percent cloud figure estimates how much of the sky will be covered at that hour. Even a break in the rain could leave a skywatcher looking at clouds.",
+      "source_ids": [
+        "grid",
+        "hour",
+        "afd"
+      ],
+      "evidence": "Read the 03:00 CST hourly entry and the grid sky-cover field independently.",
+      "statistics": "73 percent chance of precipitation.",
+      "date_context": "Sunday morning forecast for December 13\u201314, 2026, local Central time.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "National Weather Service Memphis, NASA and the U.S. Naval Observatory."
+    },
+    {
+      "id": "f3",
+      "statement": "NASA puts the peak on the night of Dec. 13 into Dec. 14. Its estimate of about 50 meteors an hour assumes clear, dark skies. For anyone who misses Sunday night, the agency says the shower remains active through Dec. 17. The night after the peak can still produce meteors, though at a lower rate.",
+      "source_ids": [
+        "nasa-gem"
+      ],
+      "evidence": "NASA specifies the peak dates, ideal conditions underlying its rate, weaker adjacent nights and Dec. 17 end of activity.",
+      "statistics": "About 50 an hour under clear, dark skies; activity through Dec. 17.",
+      "date_context": "Sunday morning forecast for December 13\u201314, 2026, local Central time.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "National Weather Service Memphis, NASA and the U.S. Naval Observatory."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The moon sets at 8:58 p.m. Sunday in Pontotoc, but clouds could spoil the darkest hours of the Geminid meteor shower. The National Weather Service\u2019s Sunday morning forecast calls for 93 percent cloud cover at 9 p.m. At 3 a.m. Monday, the hour NASA recommends for watching, the forecast still has 78 percent of the sky covered.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The forecast gives Pontotoc a 73 percent chance of precipitation at 3 a.m., with showers and thunderstorms likely. The 78 percent cloud figure estimates how much of the sky will be covered at that hour. Even a break in the rain could leave a skywatcher looking at clouds.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "NASA puts the peak on the night of Dec. 13 into Dec. 14. Its estimate of about 50 meteors an hour assumes clear, dark skies. For anyone who misses Sunday night, the agency says the shower remains active through Dec. 17. The night after the peak can still produce meteors, though at a lower rate.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-geminid-peak-sunday-cloud-cover-forecast.png",
+    "sha256": "1f15b0b9aaaed7919242d752e27423bf636640cc83e07dca5f61d2c670a3eb98",
+    "alt_text": "Pontotoc forecast cloud cover is 93 percent at 9 p.m. Sunday and 78 percent at 3 a.m. Monday.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-13T15:11:40.040485+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 13, 2026 Pontotoc News morning shift. Publish this reviewed article after its authenticated dry run."
+  }
+}
