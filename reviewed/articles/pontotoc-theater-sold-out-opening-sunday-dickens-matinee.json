@@ -1,0 +1,138 @@
+{
+  "title": "After a sold-out opening, Pontotoc\u2019s \u201cA Dickens Christmas Carol\u201d closes Sunday at 2",
+  "excerpt": "The final performance is Sunday afternoon on North Main Street. Tickets are $10, with cash sales at the door if seats remain.",
+  "locality": "Pontotoc County, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:community-theater:dickens-opening-night-sellout:2026-12-11"
+  ],
+  "sources": [
+    {
+      "id": "opening",
+      "title": "Theater reports an opening-night sellout and lists the remaining performances",
+      "url": "https://www.facebook.com/1413015530835728/posts/1730870282383583",
+      "publisher": "Pontotoc Community Theater",
+      "role": "event",
+      "verified_at": "2026-12-13T01:34:31.742348+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7jv1zDFal.rss",
+      "published_at": "2026-12-12T05:00:57+00:00"
+    },
+    {
+      "id": "office",
+      "title": "Theater box office and online ticket link",
+      "url": "https://pontotoccommunitytheater.org/tickets/",
+      "publisher": "Pontotoc Community Theater",
+      "role": "background",
+      "verified_at": "2026-12-13T01:34:31.742348+00:00",
+      "verification_url": "https://pontotoccommunitytheater.org/tickets/",
+      "published_at": null
+    },
+    {
+      "id": "contact",
+      "title": "Theater address and phone number",
+      "url": "https://pontotoccommunitytheater.org/contact/",
+      "publisher": "Pontotoc Community Theater",
+      "role": "background",
+      "verified_at": "2026-12-13T01:34:31.742348+00:00",
+      "verification_url": "https://pontotoccommunitytheater.org/contact/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc Community Theater sold out Friday\u2019s opening performance of \u201cA Dickens Christmas Carol,\u201d the theater said after the show. The production closes Sunday, Dec. 13, with a 2 p.m. matinee at 106A North Main Street in Pontotoc.",
+      "source_ids": [
+        "opening"
+      ],
+      "evidence": "The theater\u2019s post calls opening night sold out, then lists two Saturday performances and the Sunday matinee as its three remaining performances. It gives the street address including suite A.",
+      "statistics": "Dec. 13 at 2 p.m., 106A North Main Street.",
+      "date_context": "Friday, Dec. 11 through Sunday, Dec. 13, 2026, Central time.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "Pontotoc Community Theater and its production of A Dickens Christmas Carol."
+    },
+    {
+      "id": "f2",
+      "statement": "Tickets are $10. The theater says patrons can order ahead online or pay cash at the door if seats remain. Its ticket page links directly to the order form for this production.",
+      "source_ids": [
+        "opening",
+        "office"
+      ],
+      "evidence": "Organizer specifies price and cash-at-door condition. The current box office links to the same Zeffy production named in its post.",
+      "statistics": "General admission $10.",
+      "date_context": "Friday, Dec. 11 through Sunday, Dec. 13, 2026, Central time.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "Pontotoc Community Theater and its production of A Dickens Christmas Carol."
+    },
+    {
+      "id": "f3",
+      "statement": "Sunday is the only matinee left after Saturday\u2019s 2 p.m. and 7 p.m. performances. Anyone checking availability before making the trip can reach the theater at 662-760-9125.",
+      "source_ids": [
+        "opening",
+        "contact"
+      ],
+      "evidence": "The theater lists both Saturday times and Sunday as the final date. Phone number verified on its own contact page.",
+      "statistics": "2 p.m. and 7 p.m. Saturday. Theater phone 662-760-9125.",
+      "date_context": "Friday, Dec. 11 through Sunday, Dec. 13, 2026, Central time.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "Pontotoc Community Theater and its production of A Dickens Christmas Carol."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc Community Theater sold out Friday\u2019s opening performance of \u201cA Dickens Christmas Carol,\u201d the theater said after the show. The production closes Sunday, Dec. 13, with a 2 p.m. matinee at 106A North Main Street in Pontotoc.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Tickets are $10. The theater says patrons can order ahead online or pay cash at the door if seats remain. Its ticket page links directly to the order form for this production.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Sunday is the only matinee left after Saturday\u2019s 2 p.m. and 7 p.m. performances. Anyone checking availability before making the trip can reach the theater at 662-760-9125.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-theater-sold-out-opening-sunday-dickens-matinee.png",
+    "sha256": "af6639d3701322494a549be7f1d37614971f14aa3e67b840565df54987a71e26",
+    "alt_text": "Closing performance of A Dickens Christmas Carol, Sunday, Dec. 13 at 2 p.m. Tickets are $10.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-13T01:34:31.742348+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 12, 2026 supplemental editorial shift. Publish the identical reviewed package after authenticated preflight."
+  }
+}
