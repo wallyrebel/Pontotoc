@@ -8,23 +8,63 @@
   ],
   "sources": [
     {
-      "id": "annual",
-      "title": "Fiscal 2026 annual report, municipal and special-tax tables",
-      "url": "https://www.dor.ms.gov/sites/default/files/statistics/annual-reports/Annual%20Report%20FY2026%20full%20copy%2012082026.pdf",
+      "id": "index",
+      "title": "Annual reports for fiscal 2026 and 2025, under Annual Reports",
+      "url": "https://www.dor.ms.gov/forms-resources/statistics",
       "publisher": "Mississippi Department of Revenue",
-      "role": "event",
-      "verified_at": "2026-12-12T15:03:31.258380+00:00",
-      "verification_url": "https://www.dor.ms.gov/sites/default/files/statistics/annual-reports/Annual%20Report%20FY2026%20full%20copy%2012082026.pdf",
+      "role": "background",
+      "verified_at": "2026-12-13T15:38:30.043523+00:00",
+      "verification_url": "https://www.dor.ms.gov/forms-resources/statistics",
       "published_at": null
     },
     {
-      "id": "annual-prev",
-      "title": "Fiscal 2025 annual report, municipal distributions",
-      "url": "https://www.dor.ms.gov/sites/default/files/statistics/annual-reports/Annual%20Report%20FY2025%20final%2012052025.pdf",
+      "id": "city26",
+      "title": "June 2026 city sales tax collections and year-to-date totals (PDF)",
+      "url": "https://www.dor.ms.gov/sites/default/files/statistics/stats_div0626%20revised%20082026.pdf",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "event",
+      "verified_at": "2026-12-13T15:38:30.043523+00:00",
+      "verification_url": "https://www.dor.ms.gov/sites/default/files/statistics/stats_div0626%20revised%20082026.pdf",
+      "published_at": null
+    },
+    {
+      "id": "city25",
+      "title": "June 2025 city sales tax collections and year-to-date totals (PDF)",
+      "url": "https://www.dor.ms.gov/sites/default/files/statistics/stats_div0625.pdf",
       "publisher": "Mississippi Department of Revenue",
       "role": "background",
-      "verified_at": "2026-12-12T15:03:31.258380+00:00",
-      "verification_url": "https://www.dor.ms.gov/sites/default/files/statistics/annual-reports/Annual%20Report%20FY2025%20final%2012052025.pdf",
+      "verified_at": "2026-12-13T15:38:30.043523+00:00",
+      "verification_url": "https://www.dor.ms.gov/sites/default/files/statistics/stats_div0625.pdf",
+      "published_at": null
+    },
+    {
+      "id": "city24",
+      "title": "June 2024 city sales tax collections and year-to-date totals (PDF)",
+      "url": "https://www.dor.ms.gov/sites/default/files/statistics/diversions-to-cities-from-sales-tax-collections/stats_div0624.pdf",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "background",
+      "verified_at": "2026-12-13T15:38:30.043523+00:00",
+      "verification_url": "https://www.dor.ms.gov/sites/default/files/statistics/diversions-to-cities-from-sales-tax-collections/stats_div0624.pdf",
+      "published_at": null
+    },
+    {
+      "id": "special26",
+      "title": "June 2026 special levies by city and county (Excel)",
+      "url": "https://www.dor.ms.gov/sites/default/files/statistics/stats_special%20levy0626.xlsx",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "event",
+      "verified_at": "2026-12-13T15:38:30.043523+00:00",
+      "verification_url": "https://www.dor.ms.gov/sites/default/files/statistics/stats_special%20levy0626.xlsx",
+      "published_at": null
+    },
+    {
+      "id": "special25",
+      "title": "June 2025 special levies by city and county (Excel)",
+      "url": "https://www.dor.ms.gov/sites/default/files/statistics/stats_special%20levy0625.xlsx",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "background",
+      "verified_at": "2026-12-13T15:38:30.043523+00:00",
+      "verification_url": "https://www.dor.ms.gov/sites/default/files/statistics/stats_special%20levy0625.xlsx",
       "published_at": null
     }
   ],
@@ -33,10 +73,11 @@
       "id": "f1",
       "statement": "The city of Pontotoc received $3,916,767 as its share of state sales tax in the fiscal year that ended June 30. That was $112,179 less than in the previous year. Ecru moved in the other direction, receiving $289,644, up $12,300, according to the Mississippi Department of Revenue\u2019s annual report.",
       "source_ids": [
-        "annual",
-        "annual-prev"
+        "index",
+        "city26",
+        "city25"
       ],
-      "evidence": "Compared both municipalities in the FY2026 and FY2025 columns and checked the previous annual report.",
+      "evidence": "Compared both municipalities in the FY2026 and FY2025 columns and checked the previous annual report. Independently reconstructed the local transfer-year totals from the state\u2019s June collections reports: subtract the last June from the July-to-June running total and add the previous June. Rounded only the reconstructed totals.",
       "statistics": "Pontotoc $4,028,946 to $3,916,767; Ecru $277,344 to $289,644.",
       "date_context": "Fiscal 2026 ended June 30, 2026. Comparisons use fiscal 2025 and 2024.",
       "locality": "Pontotoc and neighboring municipalities listed in the state annual report.",
@@ -46,10 +87,12 @@
       "id": "f2",
       "statement": "For Pontotoc, it was the second straight annual decline. The city had received $4,128,348 in fiscal 2024. Its distribution fell 2.41% in fiscal 2025 and another 2.78% in fiscal 2026. Ecru posted two straight increases, from $268,274 in fiscal 2024 to $277,344 in 2025, then up 4.43% in 2026.",
       "source_ids": [
-        "annual-prev",
-        "annual"
+        "index",
+        "city26",
+        "city25",
+        "city24"
       ],
-      "evidence": "Verified the two years of change in separate annual tables. The comparison uses whole-dollar municipal distributions as printed.",
+      "evidence": "Verified the two years of change in separate annual tables. The comparison uses whole-dollar municipal distributions as printed. Independently reconstructed the local transfer-year totals from the state\u2019s June collections reports: subtract the last June from the July-to-June running total and add the previous June. Rounded only the reconstructed totals.",
       "statistics": "FY2024\u20132026, changes of 2.41%, 2.78% and 4.43%.",
       "date_context": "Fiscal 2026 ended June 30, 2026. Comparisons use fiscal 2025 and 2024.",
       "locality": "Pontotoc and neighboring municipalities listed in the state annual report.",
@@ -59,9 +102,11 @@
       "id": "f3",
       "statement": "Sherman received $824,421, down from $843,906. Smaller towns recorded declines as well. Algoma\u2019s payment went from $60,641 to $60,283, and Thaxton\u2019s went from $48,818 to $47,885. Toccopola received $5,573, down $2,120 from $7,693 the year before.",
       "source_ids": [
-        "annual"
+        "index",
+        "city26",
+        "city25"
       ],
-      "evidence": "Read the named municipalities in the municipal distributions table, with an independent visual check of the two column headers.",
+      "evidence": "Read the named municipalities in the municipal distributions table, with an independent visual check of the two column headers. Independently reconstructed the local transfer-year totals from the state\u2019s June collections reports: subtract the last June from the July-to-June running total and add the previous June. Rounded only the reconstructed totals.",
       "statistics": "Sherman down $19,485, Algoma $358, Thaxton $933 and Toccopola $2,120.",
       "date_context": "Fiscal 2026 ended June 30, 2026. Comparisons use fiscal 2025 and 2024.",
       "locality": "Pontotoc and neighboring municipalities listed in the state annual report.",
@@ -71,10 +116,27 @@
       "id": "f4",
       "statement": "The department counts this money in the month a municipality receives the transfer. Statewide, the municipal table shows payments up 0.83% for the year. Pontotoc also has a separate line in the state\u2019s special-tax table. That payment rose $48,721, from $650,794 to $699,515. It is reported separately from the city\u2019s $3.92 million sales tax share.",
       "source_ids": [
-        "annual"
+        "index",
+        "city26",
+        "city25",
+        "special26",
+        "special25"
       ],
-      "evidence": "Read the municipal table\u2019s transfer-timing note and statewide total percentage, then the separate Pontotoc Special Tax row.",
+      "evidence": "Read the municipal table\u2019s transfer-timing note and statewide total percentage, then the separate Pontotoc Special Tax row. Independently reconstructed the local transfer-year totals from the state\u2019s June collections reports: subtract the last June from the July-to-June running total and add the previous June. Rounded only the reconstructed totals.",
       "statistics": "Statewide municipal distributions up 0.83%. Special tax up 7.49%, or $48,721.",
+      "date_context": "Fiscal 2026 ended June 30, 2026. Comparisons use fiscal 2025 and 2024.",
+      "locality": "Pontotoc and neighboring municipalities listed in the state annual report.",
+      "identities": "Mississippi Department of Revenue and the named municipal governments."
+    },
+    {
+      "id": "f5",
+      "statement": "The two state tables use different clocks. The monthly collection sheet lists $3,884,591.40 for Pontotoc from July 2025 through June 2026. Because collections move to cities the following month, the fiscal 2026 transfers include June 2025 collections of $371,799.64 and exclude June 2026 collections of $339,624.12. That gives $3,916,766.92, which the annual report rounds to $3,916,767.",
+      "source_ids": [
+        "index",
+        "city26"
+      ],
+      "evidence": "Read the annual transfer-timing note and the Pontotoc row of the revised June 2026 municipal report. The June 2025 amount is also printed for comparison on that sheet.",
+      "statistics": "$3,884,591.40 + $371,799.64 - $339,624.12 = $3,916,766.92.",
       "date_context": "Fiscal 2026 ended June 30, 2026. Comparisons use fiscal 2025 and 2024.",
       "locality": "Pontotoc and neighboring municipalities listed in the state annual report.",
       "identities": "Mississippi Department of Revenue and the named municipal governments."
@@ -104,6 +166,12 @@
       "fact_ids": [
         "f4"
       ]
+    },
+    {
+      "text": "The two state tables use different clocks. The monthly collection sheet lists $3,884,591.40 for Pontotoc from July 2025 through June 2026. Because collections move to cities the following month, the fiscal 2026 transfers include June 2025 collections of $371,799.64 and exclude June 2026 collections of $339,624.12. That gives $3,916,766.92, which the annual report rounds to $3,916,767.",
+      "fact_ids": [
+        "f5"
+      ]
     }
   ],
   "image": {
@@ -116,7 +184,7 @@
   },
   "review": {
     "reviewer": "Pontotoc News morning desk",
-    "reviewed_at": "2026-12-12T15:03:31.258380+00:00",
+    "reviewed_at": "2026-12-13T15:38:30.043523+00:00",
     "decision": "publish",
     "checks": {
       "dates": true,
@@ -141,6 +209,6 @@
   "submission": {
     "kind": "assistant_review",
     "publish_intent": true,
-    "reference": "December 12, 2026 Pontotoc News morning shift. Publish this reviewed package after its authenticated dry run."
+    "reference": "December 13 morning desk review of the original fiscal 2026 event with independent Department of Revenue municipal and special-tax accounts. Publish after a new authenticated preflight."
   }
 }
