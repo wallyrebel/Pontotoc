@@ -1,0 +1,139 @@
+{
+  "title": "The Rack sets $20 open play for Pontotoc\u2019s Jan. 5 mahjong night",
+  "excerpt": "The game runs from 5:30 to 7:30 p.m. at 27 South Main Street. Players can reserve one of 16 seats by calling The Rack.",
+  "locality": "Downtown Pontotoc, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:2027-01-05:mahjong-open-play-the-rack"
+  ],
+  "sources": [
+    {
+      "id": "fly",
+      "title": "January open-play announcement and flyer",
+      "url": "https://www.facebook.com/1162843435852264/posts/1815705343899400",
+      "publisher": "Pontotoc County Chamber of Commerce and Main Street Association",
+      "role": "event",
+      "verified_at": "2026-12-14T19:40:24.673299+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7lo1260by.rss",
+      "published_at": "2026-12-14T16:15:12+00:00"
+    },
+    {
+      "id": "host",
+      "title": "The Rack contact information",
+      "url": "https://shoptherackpontotoc.com/pages/contact-us",
+      "publisher": "The Rack Boutique",
+      "role": "background",
+      "verified_at": "2026-12-14T19:40:24.673299+00:00",
+      "verification_url": "https://shoptherackpontotoc.com/pages/contact-us",
+      "published_at": null
+    },
+    {
+      "id": "cal",
+      "title": "Chamber event calendar",
+      "url": "https://pontotocchamber.com/event-page-in-progress/",
+      "publisher": "Pontotoc County Chamber of Commerce and Main Street Association",
+      "role": "background",
+      "verified_at": "2026-12-14T19:40:24.673299+00:00",
+      "verification_url": "https://pontotocchamber.com/event-page-in-progress/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The Rack will host a two-hour open-play mahjong night in downtown Pontotoc on Tuesday, Jan. 5. Play runs from 5:30 to 7:30 p.m. and costs $20 per person, according to the registration flyer the Pontotoc Chamber shared Monday.",
+      "source_ids": [
+        "fly",
+        "cal"
+      ],
+      "evidence": "Read the event artwork for open play, price and clock times. The dated December announcement and calendar confirm the upcoming Tuesday.",
+      "statistics": "Jan. 5, 2027. Two hours. $20 per person.",
+      "date_context": "Announcement Dec. 14, 2026. January, February and March dates are in 2027.",
+      "locality": "Downtown Pontotoc, Mississippi.",
+      "identities": "The Rack and the Pontotoc Chamber."
+    },
+    {
+      "id": "f2",
+      "statement": "Players can call The Rack at 662-297-4839 to reserve a seat. The boutique is at 27 South Main Street. The flyer lists a capacity of 16 and directs players to call the host. The Chamber said Monday that some places remained but gave no count of unsold seats.",
+      "source_ids": [
+        "fly",
+        "host"
+      ],
+      "evidence": "Host lists its business number and street address. Flyer gives 16 places. Announcement distinguishes limited remaining availability from the full capacity.",
+      "statistics": "16 places. Business phone and street address checked.",
+      "date_context": "Announcement Dec. 14, 2026. January, February and March dates are in 2027.",
+      "locality": "Downtown Pontotoc, Mississippi.",
+      "identities": "The Rack and the Pontotoc Chamber."
+    },
+    {
+      "id": "f3",
+      "statement": "The game changes locations each month. The Chamber calendar lists The Carousel as the host for Tuesday, Feb. 2, followed by Anna Jade Boutique on Tuesday, March 2. The January reservation number goes to The Rack.",
+      "source_ids": [
+        "cal",
+        "host"
+      ],
+      "evidence": "Calendar lists the next two dates and different host shops. The Rack confirms its own phone.",
+      "statistics": "Feb. 2 and March 2, 2027.",
+      "date_context": "Announcement Dec. 14, 2026. January, February and March dates are in 2027.",
+      "locality": "Downtown Pontotoc, Mississippi.",
+      "identities": "The Rack and the Pontotoc Chamber."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The Rack will host a two-hour open-play mahjong night in downtown Pontotoc on Tuesday, Jan. 5. Play runs from 5:30 to 7:30 p.m. and costs $20 per person, according to the registration flyer the Pontotoc Chamber shared Monday.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Players can call The Rack at 662-297-4839 to reserve a seat. The boutique is at 27 South Main Street. The flyer lists a capacity of 16 and directs players to call the host. The Chamber said Monday that some places remained but gave no count of unsold seats.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The game changes locations each month. The Chamber calendar lists The Carousel as the host for Tuesday, Feb. 2, followed by Anna Jade Boutique on Tuesday, March 2. The January reservation number goes to The Rack.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-mahjong-january-rack-fee-hours-main-street.png",
+    "sha256": "5f31bc23be045f460b902f63a5a592ef7464c96678e3a43dfbacc89a90a418f2",
+    "alt_text": "January 5 open play at The Rack. The event runs 5:30\u20137:30 p.m. and costs $20 per person.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-14T19:40:24.673299+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 14, 2026 supplemental local news shift. Publish after successful authenticated review."
+  }
+}
