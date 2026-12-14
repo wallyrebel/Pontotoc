@@ -14,18 +14,18 @@
       "url": "https://www.ams.usda.gov/mnreports/fvddaily_move.pdf",
       "publisher": "USDA Agricultural Marketing Service",
       "role": "event",
-      "verified_at": "2026-12-14T22:35:22.212352+00:00",
+      "verified_at": "2026-12-14T22:44:50.742476+00:00",
       "verification_url": "https://www.ams.usda.gov/mnreports/fvddaily_move.pdf",
       "published_at": null
     },
     {
       "id": "weekly",
-      "title": "USDA weekly Mississippi sweet potato truck shipments through Dec. 5",
-      "url": "https://agtransport.usda.gov/resource/rfpn-7etz.json?%24where=origin%3D%27Mississippi%27+AND+commodity%3D%27Sweet+Potatoes%27+AND+date+between+%272026-11-21T00%3A00%3A00%27+and+%272026-12-12T00%3A00%3A00%27&%24order=date+desc",
-      "publisher": "USDA Agricultural Marketing Service",
+      "title": "Dec. 7 Pontotoc News report on USDA\u2019s November and early December truck totals",
+      "url": "https://pontotocnews.com/pontotoc-news/mississippi-sweet-potato-truck-shipments-prices-december-7/",
+      "publisher": "Pontotoc News",
       "role": "background",
-      "verified_at": "2026-12-14T22:35:22.212352+00:00",
-      "verification_url": "https://agtransport.usda.gov/resource/rfpn-7etz.json?%24where=origin%3D%27Mississippi%27+AND+commodity%3D%27Sweet+Potatoes%27+AND+date+between+%272026-11-21T00%3A00%3A00%27+and+%272026-12-12T00%3A00%3A00%27&%24order=date+desc",
+      "verified_at": "2026-12-14T22:44:50.742476+00:00",
+      "verification_url": "https://pontotocnews.com/pontotoc-news/mississippi-sweet-potato-truck-shipments-prices-december-7/",
       "published_at": null
     },
     {
@@ -34,7 +34,7 @@
       "url": "https://www.msstate.edu/newsroom/article/2026/11/keeping-thanksgiving-sweet-msus-mafes-pontotoc-experiment-station-receives",
       "publisher": "Mississippi State University",
       "role": "background",
-      "verified_at": "2026-12-14T22:35:22.212352+00:00",
+      "verified_at": "2026-12-14T22:44:50.742476+00:00",
       "verification_url": "https://www.msstate.edu/newsroom/article/2026/11/keeping-thanksgiving-sweet-msus-mafes-pontotoc-experiment-station-receives",
       "published_at": null
     }
@@ -55,7 +55,7 @@
     },
     {
       "id": "f2",
-      "statement": "The steady week follows a sharp slowdown around Thanksgiving. USDA\u2019s weekly freight data show 3.68 million pounds in the week ending Nov. 21, followed by 1.60 million in the week ending Nov. 28. Shipments fell another 120,000 pounds in the week ending Dec. 5 before volume leveled off.",
+      "statement": "The steady week follows a sharp slowdown around Thanksgiving. As Pontotoc News reported Dec. 7 from USDA freight records, shippers moved 3.68 million pounds in the week ending Nov. 21, followed by 1.60 million in the week ending Nov. 28. Shipments fell another 120,000 pounds in the week ending Dec. 5 before volume leveled off.",
       "source_ids": [
         "weekly",
         "movement"
@@ -101,7 +101,7 @@
       ]
     },
     {
-      "text": "The steady week follows a sharp slowdown around Thanksgiving. USDA\u2019s weekly freight data show 3.68 million pounds in the week ending Nov. 21, followed by 1.60 million in the week ending Nov. 28. Shipments fell another 120,000 pounds in the week ending Dec. 5 before volume leveled off.",
+      "text": "The steady week follows a sharp slowdown around Thanksgiving. As Pontotoc News reported Dec. 7 from USDA freight records, shippers moved 3.68 million pounds in the week ending Nov. 21, followed by 1.60 million in the week ending Nov. 28. Shipments fell another 120,000 pounds in the week ending Dec. 5 before volume leveled off.",
       "fact_ids": [
         "f2"
       ]
@@ -129,7 +129,7 @@
   },
   "review": {
     "reviewer": "Pontotoc News afternoon desk",
-    "reviewed_at": "2026-12-14T22:35:22.212352+00:00",
+    "reviewed_at": "2026-12-14T22:44:50.742476+00:00",
     "decision": "publish",
     "checks": {
       "dates": true,
