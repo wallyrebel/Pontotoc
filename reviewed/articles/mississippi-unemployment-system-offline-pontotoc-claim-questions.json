@@ -1,0 +1,170 @@
+{
+  "title": "Mississippi unemployment system is offline. Here\u2019s where Pontotoc workers can ask about claims",
+  "excerpt": "The state has given no reopening date. Its claimant contact center and the WIN Job Center that serves Pontotoc County handle different questions.",
+  "locality": "Pontotoc County, Mississippi, served by the Tupelo WIN Job Center",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:mdes:2026-12:unemployment-insurance-system-outage"
+  ],
+  "sources": [
+    {
+      "id": "outage",
+      "title": "State update on the unemployment insurance outage",
+      "url": "https://mdes.ms.gov/information-center/important-mdes-system-update/",
+      "publisher": "Mississippi Department of Employment Security",
+      "role": "event",
+      "verified_at": "2026-12-14T22:10:26.589150+00:00",
+      "verification_url": "https://mdes.ms.gov/information-center/important-mdes-system-update/",
+      "published_at": null
+    },
+    {
+      "id": "contact",
+      "title": "Claimant contact center and hours",
+      "url": "https://mdes.ms.gov/information-center/about-mdes/contact-us/",
+      "publisher": "Mississippi Department of Employment Security",
+      "role": "background",
+      "verified_at": "2026-12-14T22:10:26.589150+00:00",
+      "verification_url": "https://mdes.ms.gov/information-center/about-mdes/contact-us/",
+      "published_at": null
+    },
+    {
+      "id": "office",
+      "title": "WIN Job Center serving Pontotoc County",
+      "url": "https://mdes.ms.gov/win-job-centers/pontotoc-win-job-center/",
+      "publisher": "Mississippi Department of Employment Security",
+      "role": "background",
+      "verified_at": "2026-12-14T22:10:26.589150+00:00",
+      "verification_url": "https://mdes.ms.gov/win-job-centers/pontotoc-win-job-center/",
+      "published_at": null
+    },
+    {
+      "id": "win",
+      "title": "Tupelo job-search services, hours and phone numbers",
+      "url": "https://mdes.ms.gov/win-job-centers/tupelo-win-job-center/",
+      "publisher": "Mississippi Department of Employment Security",
+      "role": "background",
+      "verified_at": "2026-12-14T22:10:26.589150+00:00",
+      "verification_url": "https://mdes.ms.gov/win-job-centers/tupelo-win-job-center/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Mississippi\u2019s unemployment insurance system remained offline Monday afternoon, Dec. 14, leaving Pontotoc County workers who normally file online without that route. The Mississippi Department of Employment Security said it took the system offline after detecting a cyberattack. The agency has given no date for restoring service.",
+      "source_ids": [
+        "outage",
+        "office",
+        "contact"
+      ],
+      "evidence": "State notice says the agency took the unemployment system offline and it will remain unavailable until further notice. Contact page identifies online filing.",
+      "statistics": "Dec. 14, 2026.",
+      "date_context": "State notice and contact information checked Monday afternoon, Dec. 14, 2026.",
+      "locality": "Pontotoc County, Mississippi, served by the Tupelo WIN Job Center",
+      "identities": "Mississippi Department of Employment Security; Tupelo WIN Job Center"
+    },
+    {
+      "id": "f2",
+      "statement": "For questions about an existing claim or how to file a weekly certification, the state lists its claimant contact center at 601-493-9427, weekdays from 8 a.m. to 5 p.m. The outage notice gives no instructions for a substitute filing method or an extension of the weekly deadline.",
+      "source_ids": [
+        "outage",
+        "contact"
+      ],
+      "evidence": "Contact directory assigns claims and weekly certification questions to the claimant line; checked the full outage notice for special instructions.",
+      "statistics": "601-493-9427; weekdays 8 a.m.\u20135 p.m.",
+      "date_context": "State notice and contact information checked Monday afternoon, Dec. 14, 2026.",
+      "locality": "Pontotoc County, Mississippi, served by the Tupelo WIN Job Center",
+      "identities": "Mississippi Department of Employment Security; Tupelo WIN Job Center"
+    },
+    {
+      "id": "f3",
+      "statement": "For help looking for work, the state directs Pontotoc County residents to the Tupelo WIN Job Center. It offers job placement, r\u00e9sum\u00e9 preparation and job-search training. Its listed number is 662-842-4371. The center opens at 8 a.m. on weekdays and closes at 5 p.m. except on Wednesdays, when it closes at 4 p.m.",
+      "source_ids": [
+        "office",
+        "win"
+      ],
+      "evidence": "Pontotoc county directory redirects visitors to Tupelo; the center lists resources, weekday hours and two contact numbers.",
+      "statistics": "662-842-4371; 8 a.m.; 5 p.m.; Wednesday 4 p.m.",
+      "date_context": "State notice and contact information checked Monday afternoon, Dec. 14, 2026.",
+      "locality": "Pontotoc County, Mississippi, served by the Tupelo WIN Job Center",
+      "identities": "Mississippi Department of Employment Security; Tupelo WIN Job Center"
+    },
+    {
+      "id": "f4",
+      "statement": "The agency said it was investigating whether anyone had accessed data without authorization. As of Monday afternoon it had not identified a data breach. It said it would post further updates as the investigation proceeds.",
+      "source_ids": [
+        "outage"
+      ],
+      "evidence": "The agency says it is not aware of a breach and is reviewing whether unauthorized access occurred. Further information will be issued when available.",
+      "statistics": "None asserted.",
+      "date_context": "State notice and contact information checked Monday afternoon, Dec. 14, 2026.",
+      "locality": "Pontotoc County, Mississippi, served by the Tupelo WIN Job Center",
+      "identities": "Mississippi Department of Employment Security; Tupelo WIN Job Center"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Mississippi\u2019s unemployment insurance system remained offline Monday afternoon, Dec. 14, leaving Pontotoc County workers who normally file online without that route. The Mississippi Department of Employment Security said it took the system offline after detecting a cyberattack. The agency has given no date for restoring service.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "For questions about an existing claim or how to file a weekly certification, the state lists its claimant contact center at 601-493-9427, weekdays from 8 a.m. to 5 p.m. The outage notice gives no instructions for a substitute filing method or an extension of the weekly deadline.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For help looking for work, the state directs Pontotoc County residents to the Tupelo WIN Job Center. It offers job placement, r\u00e9sum\u00e9 preparation and job-search training. Its listed number is 662-842-4371. The center opens at 8 a.m. on weekdays and closes at 5 p.m. except on Wednesdays, when it closes at 4 p.m.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The agency said it was investigating whether anyone had accessed data without authorization. As of Monday afternoon it had not identified a data breach. It said it would post further updates as the investigation proceeds.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-unemployment-system-offline-pontotoc-claim-questions.png",
+    "sha256": "793da61b713bbe93959fe336af553adf9fbb18b61ec7dcff911cb3a183581e46",
+    "alt_text": "Mississippi claimant contact center: 601-493-9427 on weekdays, 8 a.m. to 5 p.m. Tupelo WIN job-search help: 662-842-4371.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-14T22:10:26.589150+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 14, 2026 Pontotoc News afternoon edition. Publish the reviewed article after authenticated preflight."
+  }
+}
