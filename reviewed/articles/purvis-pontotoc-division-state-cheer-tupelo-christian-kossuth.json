@@ -1,0 +1,129 @@
+{
+  "title": "Purvis wins Pontotoc\u2019s state cheer division as Tupelo Christian and Kossuth take titles",
+  "excerpt": "The state association named its seven varsity Game Day champions Monday. Its winners list leaves Pontotoc\u2019s finish in the 12-school Class 5A field open.",
+  "locality": "Pontotoc and Jackson, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:mhsaa:2026-12-12:state-cheer-game-day-titles"
+  ],
+  "sources": [
+    {
+      "id": "cheer-results",
+      "title": "State cheer champions by division",
+      "url": "https://www.misshsaa.com/2026/12/14/2026-mhsaa-cheer-championship-results/",
+      "publisher": "Mississippi High School Activities Association",
+      "role": "event",
+      "verified_at": "2026-12-14T15:06:32.028885+00:00",
+      "verification_url": "https://www.misshsaa.com/2026/12/14/2026-mhsaa-cheer-championship-results/",
+      "published_at": null
+    },
+    {
+      "id": "cheer-plan",
+      "title": "Revised state cheer performance order",
+      "url": "https://www.misshsaa.com/2026/12/10/2026-mhsaa-cheer-championship-schedule/",
+      "publisher": "Mississippi High School Activities Association",
+      "role": "background",
+      "verified_at": "2026-12-14T15:06:32.028885+00:00",
+      "verification_url": "https://www.misshsaa.com/2026/12/10/2026-mhsaa-cheer-championship-schedule/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Purvis won the Class 5A varsity Game Day cheer championship in the division that included Pontotoc. The Mississippi High School Activities Association posted its winners Monday after Saturday\u2019s competition in Jackson. The list names the champion in each division and gives no score or final place for the Warriors.",
+      "source_ids": [
+        "cheer-results",
+        "cheer-plan"
+      ],
+      "evidence": "Results list Purvis as the 5A champion and only first-place teams. Matched Pontotoc\u2019s entry in the revised performance order.",
+      "statistics": "Class 5A. Dec. 12 competition and Dec. 14 results.",
+      "date_context": "Saturday, December 12, 2026 competition. The association posted results on Monday, December 14.",
+      "locality": "Pontotoc and Jackson, Mississippi.",
+      "identities": "Pontotoc High School, Purvis, Tupelo Christian Preparatory, Kossuth and the MHSAA."
+    },
+    {
+      "id": "f2",
+      "statement": "The final performance order listed 12 schools in Class 5A. Pontotoc had the eighth slot at 8:26 p.m., just before Purvis at 8:34. Northeast Jones was the Class 5A team immediately ahead of the Warriors. Those times identify the performance order, which the association published separately from the results.",
+      "source_ids": [
+        "cheer-plan"
+      ],
+      "evidence": "Counted the 12 numbered team entries and matched the positions to the final field-size row.",
+      "statistics": "Eighth of 12, 8:26 p.m. and 8:34 p.m.",
+      "date_context": "Saturday, December 12, 2026 competition. The association posted results on Monday, December 14.",
+      "locality": "Pontotoc and Jackson, Mississippi.",
+      "identities": "Pontotoc High School, Purvis, Tupelo Christian Preparatory, Kossuth and the MHSAA."
+    },
+    {
+      "id": "f3",
+      "statement": "Two northeast Mississippi schools won their Game Day divisions. Tupelo Christian Preparatory took Class 1A and Kossuth took Class 3A. The other varsity Game Day champions were Eupora in 2A, Columbia in 4A, South Panola in 6A and Hernando in 7A.",
+      "source_ids": [
+        "cheer-results"
+      ],
+      "evidence": "Read each of the seven final varsity Game Day rows, excluding junior varsity and other formats.",
+      "statistics": "Classes 1A through 7A.",
+      "date_context": "Saturday, December 12, 2026 competition. The association posted results on Monday, December 14.",
+      "locality": "Pontotoc and Jackson, Mississippi.",
+      "identities": "Pontotoc High School, Purvis, Tupelo Christian Preparatory, Kossuth and the MHSAA."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Purvis won the Class 5A varsity Game Day cheer championship in the division that included Pontotoc. The Mississippi High School Activities Association posted its winners Monday after Saturday\u2019s competition in Jackson. The list names the champion in each division and gives no score or final place for the Warriors.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The final performance order listed 12 schools in Class 5A. Pontotoc had the eighth slot at 8:26 p.m., just before Purvis at 8:34. Northeast Jones was the Class 5A team immediately ahead of the Warriors. Those times identify the performance order, which the association published separately from the results.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Two northeast Mississippi schools won their Game Day divisions. Tupelo Christian Preparatory took Class 1A and Kossuth took Class 3A. The other varsity Game Day champions were Eupora in 2A, Columbia in 4A, South Panola in 6A and Hernando in 7A.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/purvis-pontotoc-division-state-cheer-tupelo-christian-kossuth.png",
+    "sha256": "0dce109fabd743196dca0ec2aa553c25f42e988f27f48b8d1116f56ee75ed633",
+    "alt_text": "State Game Day cheer champions include Tupelo Christian in Class 1A, Kossuth in 3A and Purvis in Pontotoc\u2019s Class 5A division.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-14T15:06:32.028885+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 14, 2026 Pontotoc News morning editorial shift. Publish following successful authenticated review."
+  }
+}
