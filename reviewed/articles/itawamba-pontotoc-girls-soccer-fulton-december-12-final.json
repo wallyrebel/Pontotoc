@@ -1,0 +1,164 @@
+{
+  "title": "Itawamba beats Pontotoc girls 2\u20131 to close Warriors\u2019 five-match road stretch",
+  "excerpt": "After district shutouts at Columbus and West Point, Pontotoc lost 2\u20131 in Fulton. The Warriors return home Tuesday against New Hope.",
+  "locality": "Pontotoc and Fulton, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc-girls-soccer:2026-12-12:at-itawamba-agricultural-final"
+  ],
+  "sources": [
+    {
+      "id": "match",
+      "title": "Saturday\u2019s match sheet in Fulton",
+      "url": "https://www.maxpreps.com/ms/soccer/girls/match/itawamba-agricultural-fulton-vs-pontotoc/12-12-2026/?c=f59a0667-62e3-4679-9264-16ed55a235b3",
+      "publisher": "MaxPreps varsity match records",
+      "role": "event",
+      "verified_at": "2026-12-14T19:46:54.534446+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/soccer/girls/match/itawamba-agricultural-fulton-vs-pontotoc/12-12-2026/?c=f59a0667-62e3-4679-9264-16ed55a235b3",
+      "published_at": null
+    },
+    {
+      "id": "war",
+      "title": "Pontotoc varsity girls schedule",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/soccer/girls/winter/schedule/?date=2026-12-14",
+      "publisher": "MaxPreps varsity match records",
+      "role": "background",
+      "verified_at": "2026-12-14T19:46:54.534446+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/soccer/girls/winter/schedule/?date=2026-12-14",
+      "published_at": null
+    },
+    {
+      "id": "ind",
+      "title": "Itawamba Agricultural varsity girls schedule",
+      "url": "https://www.maxpreps.com/ms/fulton/itawamba-agricultural-indians/soccer/girls/winter/schedule/?date=2026-12-14",
+      "publisher": "MaxPreps varsity match records",
+      "role": "background",
+      "verified_at": "2026-12-14T19:46:54.534446+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/fulton/itawamba-agricultural-indians/soccer/girls/winter/schedule/?date=2026-12-14",
+      "published_at": null
+    },
+    {
+      "id": "hope",
+      "title": "Tuesday district match against New Hope",
+      "url": "https://www.maxpreps.com/ms/soccer/girls/match/new-hope-columbus-vs-pontotoc/12-15-2026/?c=2cd33c41-67c0-40b5-88c9-6faa622caca0",
+      "publisher": "MaxPreps varsity match records",
+      "role": "background",
+      "verified_at": "2026-12-14T19:46:54.534446+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/soccer/girls/match/new-hope-columbus-vs-pontotoc/12-15-2026/?c=2cd33c41-67c0-40b5-88c9-6faa622caca0",
+      "published_at": null
+    },
+    {
+      "id": "cal",
+      "title": "Thursday district match against Caledonia",
+      "url": "https://www.maxpreps.com/ms/soccer/girls/match/caledonia-vs-pontotoc/12-17-2026/?c=4834e5e7-4770-403f-a08c-61540cf73de7",
+      "publisher": "MaxPreps varsity match records",
+      "role": "background",
+      "verified_at": "2026-12-14T19:46:54.534446+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/soccer/girls/match/caledonia-vs-pontotoc/12-17-2026/?c=4834e5e7-4770-403f-a08c-61540cf73de7",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Itawamba Agricultural beat Pontotoc 2\u20131 in girls soccer Saturday in Fulton, ending a week in which the Warriors had scored 23 goals without conceding any in their two district games. The loss left Pontotoc 7\u20134 overall. Its district record stayed at 2\u20131 because the Dec. 12 match was outside district play.",
+      "source_ids": [
+        "match",
+        "war",
+        "ind"
+      ],
+      "evidence": "The Dec. 12 match sheet and both schools list the same winner and final. Pontotoc lists district wins at Columbus and West Point and a 7\u20134 record.",
+      "statistics": "2\u20131 final. 13 + 10 = 23 goals across the two earlier matches. District 2\u20131.",
+      "date_context": "December 12, 2026 final and December 15\u201317 district schedule.",
+      "locality": "Pontotoc and Fulton, Mississippi.",
+      "identities": "Pontotoc and Itawamba Agricultural girls varsity soccer."
+    },
+    {
+      "id": "f2",
+      "statement": "The win was Itawamba\u2019s 10th of the season. Pontotoc had beaten Columbus 13\u20130 on Tuesday and West Point 10\u20130 on Thursday. All three games were on the road, part of a five-match stretch away from home that began at Lafayette on Dec. 4.",
+      "source_ids": [
+        "match",
+        "war",
+        "ind"
+      ],
+      "evidence": "The Indians list 10 wins and two losses. The Warriors\u2019 five consecutive away fixtures went from Lafayette to Corinth, Columbus, West Point and Fulton. Checked both opponent schedules and match sheets for the shutouts.",
+      "statistics": "10th win. Scores 13\u20130 and 10\u20130. Five straight road matches.",
+      "date_context": "December 12, 2026 final and December 15\u201317 district schedule.",
+      "locality": "Pontotoc and Fulton, Mississippi.",
+      "identities": "Pontotoc and Itawamba Agricultural girls varsity soccer."
+    },
+    {
+      "id": "f3",
+      "statement": "The Warriors return home Tuesday, Dec. 15, to play New Hope at 5 p.m. It will be their first home match since a 7\u20130 win over Strayhorn on Nov. 19. Caledonia visits Thursday, Dec. 17, also at 5 p.m. Both games count in the district standings.",
+      "source_ids": [
+        "war",
+        "hope",
+        "cal"
+      ],
+      "evidence": "Dated New Hope and Caledonia matchup sheets and both visiting school schedules match Pontotoc. The Nov. 19 Strayhorn sheet and schedule confirm the 7\u20130 final.",
+      "statistics": "Two district home dates at 5 p.m.; Nov. 19 final 7\u20130.",
+      "date_context": "December 12, 2026 final and December 15\u201317 district schedule.",
+      "locality": "Pontotoc and Fulton, Mississippi.",
+      "identities": "Pontotoc and Itawamba Agricultural girls varsity soccer."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Itawamba Agricultural beat Pontotoc 2\u20131 in girls soccer Saturday in Fulton, ending a week in which the Warriors had scored 23 goals without conceding any in their two district games. The loss left Pontotoc 7\u20134 overall. Its district record stayed at 2\u20131 because the Dec. 12 match was outside district play.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The win was Itawamba\u2019s 10th of the season. Pontotoc had beaten Columbus 13\u20130 on Tuesday and West Point 10\u20130 on Thursday. All three games were on the road, part of a five-match stretch away from home that began at Lafayette on Dec. 4.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The Warriors return home Tuesday, Dec. 15, to play New Hope at 5 p.m. It will be their first home match since a 7\u20130 win over Strayhorn on Nov. 19. Caledonia visits Thursday, Dec. 17, also at 5 p.m. Both games count in the district standings.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/itawamba-pontotoc-girls-soccer-fulton-december-12-final.png",
+    "sha256": "50ff983106525a3bcc184c63375b3c940d180d4f3942225a6236136c54220dcb",
+    "alt_text": "Itawamba Agricultural 2, Pontotoc 1 on December 12 in Fulton.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-14T19:46:54.534446+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 14, 2026 supplemental reporting shift. Publish the reviewed final after authenticated preflight."
+  }
+}
