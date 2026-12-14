@@ -1,0 +1,169 @@
+{
+  "title": "Pack the Pantry raises $96,777.86 for regional food aid. Here\u2019s where to find help in Pontotoc this week",
+  "excerpt": "The coalition lists weekday pantry hours on Highway 15 and a Saturday pickup at the Food Depot on South Liberty Street.",
+  "locality": "Pontotoc, Mississippi, in the Hunger Coalition\u2019s nine-county service area",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:northeast:wtva:2026-12-11:pack-the-pantry-final-tally"
+  ],
+  "sources": [
+    {
+      "id": "tally",
+      "title": "WTVA\u2019s final tally for its fundraiser",
+      "url": "https://www.wtva.com/2026/12/12/total-funds-raised-pack-pantry-campaign-tallied-up/",
+      "publisher": "WTVA",
+      "role": "event",
+      "verified_at": "2026-12-14T22:19:16.003380+00:00",
+      "verification_url": "https://www.wtva.com/2026/12/12/total-funds-raised-pack-pantry-campaign-tallied-up/",
+      "published_at": "2026-12-12T03:21:00+00:00"
+    },
+    {
+      "id": "drive",
+      "title": "Pontotoc Farmers Market\u2019s Julia McDowell on the drive",
+      "url": "https://www.wtva.com/2026/12/10/pack-pantry-pontotoc-farmers-market-helps-families-this-season/",
+      "publisher": "WTVA",
+      "role": "background",
+      "verified_at": "2026-12-14T22:19:16.003380+00:00",
+      "verification_url": "https://www.wtva.com/2026/12/10/pack-pantry-pontotoc-farmers-market-helps-families-this-season/",
+      "published_at": "2026-12-10T01:38:00+00:00"
+    },
+    {
+      "id": "campaign",
+      "title": "WTVA campaign dates and the coalition\u2019s service area",
+      "url": "https://www.wtva.com/2026/11/17/help-wtva-pack-pantry-hunger-coalition/",
+      "publisher": "WTVA",
+      "role": "background",
+      "verified_at": "2026-12-14T22:19:16.003380+00:00",
+      "verification_url": "https://www.wtva.com/2026/11/17/help-wtva-pack-pantry-hunger-coalition/",
+      "published_at": null
+    },
+    {
+      "id": "pantries",
+      "title": "Hunger Coalition\u2019s Pontotoc pantry directory and contacts",
+      "url": "https://hungercoalitionnems.org/food-pantries-list/",
+      "publisher": "Hunger Coalition of Northeast Mississippi",
+      "role": "background",
+      "verified_at": "2026-12-14T22:19:16.003380+00:00",
+      "verification_url": "https://hungercoalitionnems.org/food-pantries-list/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "WTVA\u2019s Pack the Pantry drive raised $96,777.86 for the Hunger Coalition of Northeast Mississippi, which serves Pontotoc and eight other counties. For Pontotoc families looking for food this week, the coalition lists two places with pickup hours, one on Highway 15 and one on South Liberty Street.",
+      "source_ids": [
+        "tally",
+        "pantries"
+      ],
+      "evidence": "Organizer provides the regional total and identifies nine counties including Pontotoc. The beneficiary lists two pantries in the county.",
+      "statistics": "$96,777.86; nine counties; two local listings.",
+      "date_context": "Campaign ended Dec. 11, 2026. Regular local distribution days for the week of Dec. 14\u201319, 2026.",
+      "locality": "Pontotoc, Mississippi, in the Hunger Coalition\u2019s nine-county service area",
+      "identities": "WTVA; Hunger Coalition of Northeast Mississippi; Julia McDowell; Pontotoc Farmers Market; Pontotoc Baptist Association Food Pantry; Churches United Food Depot of Pontotoc County"
+    },
+    {
+      "id": "f2",
+      "statement": "The drive ended Friday, Dec. 11. Julia McDowell of the Pontotoc Farmers Market appeared on WTVA during its final week to discuss the market\u2019s part in the effort. The station said a Huntington Bank grant is included in the regional total. Its announcement did not give a separate amount for Pontotoc County.",
+      "source_ids": [
+        "tally",
+        "drive",
+        "campaign"
+      ],
+      "evidence": "Dec. 9 interview identifies McDowell and the market. WTVA posted the Dec. 11 end date and named the bank grant in its final regional tally.",
+      "statistics": "Dec. 9 and 11.",
+      "date_context": "Campaign ended Dec. 11, 2026. Regular local distribution days for the week of Dec. 14\u201319, 2026.",
+      "locality": "Pontotoc, Mississippi, in the Hunger Coalition\u2019s nine-county service area",
+      "identities": "WTVA; Hunger Coalition of Northeast Mississippi; Julia McDowell; Pontotoc Farmers Market; Pontotoc Baptist Association Food Pantry; Churches United Food Depot of Pontotoc County"
+    },
+    {
+      "id": "f3",
+      "statement": "The Pontotoc Baptist Association Food Pantry at 254 Highway 15 North lists regular hours of 9 to 11 a.m. on Tuesdays and Thursdays. This week those dates are Dec. 15 and 17. The pantry can be reached at 662-489-1251.",
+      "source_ids": [
+        "pantries"
+      ],
+      "evidence": "Verified the Baptist Association row in the coalition directory and matched its regular weekdays to the December 2026 calendar.",
+      "statistics": "254 Highway 15 North; 9\u201311 a.m.; Dec. 15 and 17; 662-489-1251.",
+      "date_context": "Campaign ended Dec. 11, 2026. Regular local distribution days for the week of Dec. 14\u201319, 2026.",
+      "locality": "Pontotoc, Mississippi, in the Hunger Coalition\u2019s nine-county service area",
+      "identities": "WTVA; Hunger Coalition of Northeast Mississippi; Julia McDowell; Pontotoc Farmers Market; Pontotoc Baptist Association Food Pantry; Churches United Food Depot of Pontotoc County"
+    },
+    {
+      "id": "f4",
+      "statement": "Saturday, Dec. 19, is the regular monthly pickup day for the Churches United Food Depot of Pontotoc County. The coalition lists distribution from 8 to 10 a.m. on the third Saturday at 24 S. Liberty St. New applicants have a separate sign-up morning on the first Saturday of the month. Call 662-419-3673 to confirm pickup arrangements before traveling.",
+      "source_ids": [
+        "pantries"
+      ],
+      "evidence": "Food Depot row gives third Saturday pickup, first Saturday applications, phone and street address. Dec. 19 is the third Saturday of December.",
+      "statistics": "Dec. 19; 8\u201310 a.m.; 24 S. Liberty St.; 662-419-3673.",
+      "date_context": "Campaign ended Dec. 11, 2026. Regular local distribution days for the week of Dec. 14\u201319, 2026.",
+      "locality": "Pontotoc, Mississippi, in the Hunger Coalition\u2019s nine-county service area",
+      "identities": "WTVA; Hunger Coalition of Northeast Mississippi; Julia McDowell; Pontotoc Farmers Market; Pontotoc Baptist Association Food Pantry; Churches United Food Depot of Pontotoc County"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "WTVA\u2019s Pack the Pantry drive raised $96,777.86 for the Hunger Coalition of Northeast Mississippi, which serves Pontotoc and eight other counties. For Pontotoc families looking for food this week, the coalition lists two places with pickup hours, one on Highway 15 and one on South Liberty Street.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The drive ended Friday, Dec. 11. Julia McDowell of the Pontotoc Farmers Market appeared on WTVA during its final week to discuss the market\u2019s part in the effort. The station said a Huntington Bank grant is included in the regional total. Its announcement did not give a separate amount for Pontotoc County.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The Pontotoc Baptist Association Food Pantry at 254 Highway 15 North lists regular hours of 9 to 11 a.m. on Tuesdays and Thursdays. This week those dates are Dec. 15 and 17. The pantry can be reached at 662-489-1251.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Saturday, Dec. 19, is the regular monthly pickup day for the Churches United Food Depot of Pontotoc County. The coalition lists distribution from 8 to 10 a.m. on the third Saturday at 24 S. Liberty St. New applicants have a separate sign-up morning on the first Saturday of the month. Call 662-419-3673 to confirm pickup arrangements before traveling.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pack-the-pantry-total-pontotoc-food-depot-december-pickup.png",
+    "sha256": "cf26714caaad8b5f7ab6c6989bc27b6e15d8423c831ccef5b1b18dd51081ba87",
+    "alt_text": "Week of December 14: Tuesday and Thursday pickup on Highway 15 North, and third-Saturday pickup at the Food Depot on South Liberty Street.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-14T22:19:16.003380+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3",
+      "f4"
+    ],
+    "excerpt_fact_ids": [
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 14, 2026 Pontotoc News afternoon edition. Publish the reviewed article after authenticated preflight."
+  }
+}
