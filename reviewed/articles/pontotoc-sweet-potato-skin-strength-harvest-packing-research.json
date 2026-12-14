@@ -1,39 +1,49 @@
 {
-  "title": "Pontotoc sweet potato study gets $68,348 to help growers time harvest and packing",
-  "excerpt": "Mississippi State researchers will compare three ways to measure skin strength. A separate $80,000 project in Starkville will test a robotic harvester.",
-  "locality": "Pontotoc and Starkville, Mississippi.",
+  "title": "New sweet potato skin study takes up a harvest question familiar to Pontotoc growers",
+  "excerpt": "Mississippi State will test how to measure skin strength. An earlier study involving Pontotoc researchers found the timing and the variety mattered.",
+  "locality": "Pontotoc County and Mississippi.",
   "schema_version": 1,
   "event_keys": [
     "ms:pontotoc:msu:2026:specialty-crop-sweet-potato-skin-strength-award"
   ],
   "sources": [
     {
-      "id": "crop-2026",
-      "title": "USDA project locations, methods and budgets, pages 60\u201361 (PDF)",
-      "url": "https://www.ams.usda.gov/sites/default/files/media/SCBGP_Description_of_Funds_2026.pdf",
-      "publisher": "USDA Agricultural Marketing Service",
-      "role": "event",
-      "verified_at": "2026-12-14T15:04:44.826545+00:00",
-      "verification_url": "https://www.ams.usda.gov/sites/default/files/media/SCBGP_Description_of_Funds_2026.pdf",
-      "published_at": null
-    },
-    {
       "id": "crop-award",
-      "title": "Mississippi\u2019s December 1 award announcement (PDF)",
+      "title": "Mississippi\u2019s December 1 specialty crop project announcement (PDF)",
       "url": "https://agnet.mdac.ms.gov/agManage/uploads/4489.pdf",
       "publisher": "Mississippi Department of Agriculture and Commerce",
       "role": "event",
-      "verified_at": "2026-12-14T15:04:44.826545+00:00",
+      "verified_at": "2026-12-14T15:17:26.299764+00:00",
       "verification_url": "https://agnet.mdac.ms.gov/agManage/uploads/4489.pdf",
       "published_at": null
     },
     {
+      "id": "grower-trial",
+      "title": "Original field study, page 52 of the 2013 research abstracts (PDF)",
+      "url": "https://cdn.ymaws.com/ashs.org/resource/resmgr/conference/2013_ashs_abstract_supplemen.pdf",
+      "publisher": "American Society for Horticultural Science",
+      "role": "background",
+      "verified_at": "2026-12-14T15:17:26.299764+00:00",
+      "verification_url": "https://cdn.ymaws.com/ashs.org/resource/resmgr/conference/2013_ashs_abstract_supplemen.pdf",
+      "published_at": null
+    },
+    {
+      "id": "msu-undercutter",
+      "title": "How the earlier root-cutting experiment worked",
+      "url": "https://www.mafes.msstate.edu/discovers/article.php?id=25",
+      "publisher": "Mississippi Agricultural and Forestry Experiment Station",
+      "role": "background",
+      "verified_at": "2026-12-14T15:17:26.299764+00:00",
+      "verification_url": "https://www.mafes.msstate.edu/discovers/article.php?id=25",
+      "published_at": null
+    },
+    {
       "id": "harvest-research",
-      "title": "The Pontotoc station\u2019s work with growers",
+      "title": "The Pontotoc research station\u2019s work with growers",
       "url": "https://www.mafes.msstate.edu/news_item.php?id=628",
       "publisher": "Mississippi State University",
       "role": "background",
-      "verified_at": "2026-12-14T15:04:44.826545+00:00",
+      "verified_at": "2026-12-14T15:17:26.299764+00:00",
       "verification_url": "https://www.mafes.msstate.edu/news_item.php?id=628",
       "published_at": null
     }
@@ -41,77 +51,77 @@
   "facts": [
     {
       "id": "f1",
-      "statement": "A $68,348 Mississippi State University study in Pontotoc will test how growers can tell when a sweet potato\u2019s skin is strong enough for harvest and packing. Researchers want to give growers a way to choose the timing that reduces scraped skin and helps the roots keep longer after harvest.",
+      "statement": "A new Mississippi State University study will look for better ways to measure the strength of sweet potato skins. For Pontotoc growers, the question matters well past digging day. Cuts and scraped patches can leave roots vulnerable to moisture loss and rot in storage, according to the university\u2019s agricultural experiment station.",
       "source_ids": [
-        "crop-2026",
-        "crop-award"
+        "crop-award",
+        "msu-undercutter",
+        "harvest-research"
       ],
-      "evidence": "Page 61 lists Pontotoc, the project budget, the proposed grower tool, skinning damage and shelf life.",
-      "statistics": "Pontotoc project budget $68,348.",
-      "date_context": "Fiscal year 2026 funded projects. The state announced the awards on December 1, 2026.",
-      "locality": "Pontotoc and Starkville, Mississippi.",
-      "identities": "Mississippi State University, Mississippi Department of Agriculture and Commerce and USDA Agricultural Marketing Service."
+      "evidence": "State award list describes testing skin strength. University archive describes damage and storage losses. Its current station account establishes the local growing and research connection.",
+      "statistics": "No new county loss estimate.",
+      "date_context": "The state announced the new projects December 1, 2026. The earlier research was reported at a 2013 scientific meeting.",
+      "locality": "Pontotoc County and Mississippi.",
+      "identities": "Mississippi State University, Pontotoc Ridge-Flatwoods Branch Experiment Station and Mississippi Department of Agriculture and Commerce."
     },
     {
       "id": "f2",
-      "statement": "The team plans to compare three measurements. Researchers will use spectroscopy to examine the skin with light, test its strength physically and stain cross sections to measure the thickness of a substance called lignin. They will use those results to develop and test a tool growers could use before handling a crop.",
+      "statement": "Researchers at the Pontotoc Ridge-Flatwoods station helped investigate that problem more than a decade ago. The team tried cutting the deep roots before harvest with a blade that passed underneath the crop. They measured skin strength three and six days later to see whether reducing the plant\u2019s access to water and nutrients would let the skin toughen before digging.",
       "source_ids": [
-        "crop-2026"
+        "grower-trial",
+        "msu-undercutter"
       ],
-      "evidence": "Page 61 describes spectroscopy, physical strength evaluation and cross-sectional staining. The tool is an intended outcome.",
-      "statistics": "Three measurement methods.",
-      "date_context": "Fiscal year 2026 funded projects. The state announced the awards on December 1, 2026.",
-      "locality": "Pontotoc and Starkville, Mississippi.",
-      "identities": "Mississippi State University, Mississippi Department of Agriculture and Commerce and USDA Agricultural Marketing Service."
+      "evidence": "Researchers\u2019 affiliations and experimental design appear on PDF page 52. The experiment station explains the V-shaped device and the nutrient and water effect.",
+      "statistics": "Three and six days. The study was presented in 2013.",
+      "date_context": "The state announced the new projects December 1, 2026. The earlier research was reported at a 2013 scientific meeting.",
+      "locality": "Pontotoc County and Mississippi.",
+      "identities": "Mississippi State University, Pontotoc Ridge-Flatwoods Branch Experiment Station and Mississippi Department of Agriculture and Commerce."
     },
     {
       "id": "f3",
-      "statement": "The work is one of 10 Mississippi specialty crop projects announced Dec. 1. A separate $80,000 project in Starkville focuses on machinery. There, Mississippi State researchers and farmers will work on a device that separates sweet potato roots from vines, fit it to an existing robotic harvester and test it in the lab and in the field.",
+      "statement": "The response depended on the variety. The researchers reported that one tested variety responded to undercutting. At three days they saw no significant effect on skin strength. At six days the new blade made a measurable difference where vines had been left on. Heavy rain fell on the fifth day, which kept the team from directly comparing the two harvest dates.",
       "source_ids": [
-        "crop-2026",
-        "crop-award"
+        "grower-trial"
       ],
-      "evidence": "Federal table page 60 locates the harvester in Starkville and specifies both testing settings. The state release lists ten projects.",
-      "statistics": "10 projects. Starkville project budget $80,000.",
-      "date_context": "Fiscal year 2026 funded projects. The state announced the awards on December 1, 2026.",
-      "locality": "Pontotoc and Starkville, Mississippi.",
-      "identities": "Mississippi State University, Mississippi Department of Agriculture and Commerce and USDA Agricultural Marketing Service."
+      "evidence": "The original abstract gives all three qualifications, the vine-on result and the rain between measurements.",
+      "statistics": "One variety responded. Day 3, day 5 rain and day 6 measurements.",
+      "date_context": "The state announced the new projects December 1, 2026. The earlier research was reported at a 2013 scientific meeting.",
+      "locality": "Pontotoc County and Mississippi.",
+      "identities": "Mississippi State University, Pontotoc Ridge-Flatwoods Branch Experiment Station and Mississippi Department of Agriculture and Commerce."
     },
     {
       "id": "f4",
-      "statement": "Pontotoc growers already have a local connection to the university\u2019s sweet potato research. Its Ridge-Flatwoods station in Pontotoc County produces virus-free plant material for growers across the Southeast. The new grant targets a different point in the growing season, when a grower must decide whether the crop can withstand digging and packing.",
+      "statement": "The new skin study is one of 10 projects the Mississippi Department of Agriculture and Commerce announced Dec. 1 under a $500,554.70 federal specialty crop grant. A separate project will pair Mississippi State with farmers to develop a device that separates sweet potato roots from vines for use on an existing robotic harvester.",
       "source_ids": [
-        "harvest-research",
-        "crop-2026"
+        "crop-award"
       ],
-      "evidence": "University describes Ridge-Flatwoods and its clean plant material. USDA locates the skin study in Pontotoc and gives the use at harvest and packing.",
-      "statistics": "No additional figures.",
-      "date_context": "Fiscal year 2026 funded projects. The state announced the awards on December 1, 2026.",
-      "locality": "Pontotoc and Starkville, Mississippi.",
-      "identities": "Mississippi State University, Mississippi Department of Agriculture and Commerce and USDA Agricultural Marketing Service."
+      "evidence": "The state lists 10 projects, the full statewide grant and separate sweet potato skin and harvesting projects.",
+      "statistics": "10 projects statewide, $500,554.70 total.",
+      "date_context": "The state announced the new projects December 1, 2026. The earlier research was reported at a 2013 scientific meeting.",
+      "locality": "Pontotoc County and Mississippi.",
+      "identities": "Mississippi State University, Pontotoc Ridge-Flatwoods Branch Experiment Station and Mississippi Department of Agriculture and Commerce."
     }
   ],
   "paragraphs": [
     {
-      "text": "A $68,348 Mississippi State University study in Pontotoc will test how growers can tell when a sweet potato\u2019s skin is strong enough for harvest and packing. Researchers want to give growers a way to choose the timing that reduces scraped skin and helps the roots keep longer after harvest.",
+      "text": "A new Mississippi State University study will look for better ways to measure the strength of sweet potato skins. For Pontotoc growers, the question matters well past digging day. Cuts and scraped patches can leave roots vulnerable to moisture loss and rot in storage, according to the university\u2019s agricultural experiment station.",
       "fact_ids": [
         "f1"
       ]
     },
     {
-      "text": "The team plans to compare three measurements. Researchers will use spectroscopy to examine the skin with light, test its strength physically and stain cross sections to measure the thickness of a substance called lignin. They will use those results to develop and test a tool growers could use before handling a crop.",
+      "text": "Researchers at the Pontotoc Ridge-Flatwoods station helped investigate that problem more than a decade ago. The team tried cutting the deep roots before harvest with a blade that passed underneath the crop. They measured skin strength three and six days later to see whether reducing the plant\u2019s access to water and nutrients would let the skin toughen before digging.",
       "fact_ids": [
         "f2"
       ]
     },
     {
-      "text": "The work is one of 10 Mississippi specialty crop projects announced Dec. 1. A separate $80,000 project in Starkville focuses on machinery. There, Mississippi State researchers and farmers will work on a device that separates sweet potato roots from vines, fit it to an existing robotic harvester and test it in the lab and in the field.",
+      "text": "The response depended on the variety. The researchers reported that one tested variety responded to undercutting. At three days they saw no significant effect on skin strength. At six days the new blade made a measurable difference where vines had been left on. Heavy rain fell on the fifth day, which kept the team from directly comparing the two harvest dates.",
       "fact_ids": [
         "f3"
       ]
     },
     {
-      "text": "Pontotoc growers already have a local connection to the university\u2019s sweet potato research. Its Ridge-Flatwoods station in Pontotoc County produces virus-free plant material for growers across the Southeast. The new grant targets a different point in the growing season, when a grower must decide whether the crop can withstand digging and packing.",
+      "text": "The new skin study is one of 10 projects the Mississippi Department of Agriculture and Commerce announced Dec. 1 under a $500,554.70 federal specialty crop grant. A separate project will pair Mississippi State with farmers to develop a device that separates sweet potato roots from vines for use on an existing robotic harvester.",
       "fact_ids": [
         "f4"
       ]
@@ -119,15 +129,15 @@
   ],
   "image": {
     "path": "reviewed/assets/pontotoc-sweet-potato-skin-strength-harvest-packing-research.png",
-    "sha256": "6edc0dd03023a04b8b6f0098f888ab3dadebf6a90488d9bf1cf758f67495f499",
-    "alt_text": "Two sweet potato research projects. Pontotoc receives $68,348 to study skin strength. Starkville has an $80,000 harvester project.",
+    "sha256": "b63925257ea7300ac74e6c98f2900777111fc0b5dc3e5796a4b6f03bab53c4f3",
+    "alt_text": "Earlier undercutting trial. Skin strength did not change significantly at three days. At six days the new blade improved strength for one variety where vines stayed on.",
     "credit": "Pontotoc News original graphic",
     "rights": "owned",
     "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
   },
   "review": {
     "reviewer": "Pontotoc News morning desk",
-    "reviewed_at": "2026-12-14T15:04:44.826545+00:00",
+    "reviewed_at": "2026-12-14T15:17:26.299764+00:00",
     "decision": "publish",
     "checks": {
       "dates": true,
@@ -142,9 +152,11 @@
       "image_rights": true
     },
     "headline_fact_ids": [
-      "f1"
+      "f1",
+      "f2"
     ],
     "excerpt_fact_ids": [
+      "f1",
       "f2",
       "f3"
     ]
