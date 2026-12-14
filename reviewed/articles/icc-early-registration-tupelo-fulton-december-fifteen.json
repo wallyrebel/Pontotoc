@@ -1,0 +1,167 @@
+{
+  "title": "Tuesday is the last day for early spring registration at ICC\u2019s Tupelo and Fulton offices",
+  "excerpt": "New, transfer and readmitted students can visit either advising center until 4:30 p.m. Dec. 15. Open registration begins Jan. 4.",
+  "locality": "Pontotoc County in ICC\u2019s supporting district; Tupelo and Fulton, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:icc:2026-12-15:spring-early-registration-new-transfer-readmitted"
+  ],
+  "sources": [
+    {
+      "id": "reg",
+      "title": "Spring registration hours, payment dates and contacts",
+      "url": "https://www.iccms.edu/registrationinformation",
+      "publisher": "Itawamba Community College",
+      "role": "event",
+      "verified_at": "2026-12-14T22:10:26.589150+00:00",
+      "verification_url": "https://www.iccms.edu/registrationinformation",
+      "published_at": null
+    },
+    {
+      "id": "advising",
+      "title": "College advising centers and campus addresses",
+      "url": "https://www.iccms.edu/Advising",
+      "publisher": "Itawamba Community College",
+      "role": "background",
+      "verified_at": "2026-12-14T22:10:26.589150+00:00",
+      "verification_url": "https://www.iccms.edu/Advising",
+      "published_at": null
+    },
+    {
+      "id": "spring",
+      "title": "Spring 2027 academic calendar (PDF)",
+      "url": "https://www.iccms.edu/Portals/0/Docs/Information/spring_2027_sac.pdf",
+      "publisher": "Itawamba Community College",
+      "role": "background",
+      "verified_at": "2026-12-14T22:10:26.589150+00:00",
+      "verification_url": "https://www.iccms.edu/Portals/0/Docs/Information/spring_2027_sac.pdf",
+      "published_at": null
+    },
+    {
+      "id": "district",
+      "title": "ICC\u2019s five-county district, page 4 (PDF)",
+      "url": "https://www.iccms.edu/Portals/0/Docs/Information/HR/EmployeeHandbook.pdf",
+      "publisher": "Itawamba Community College",
+      "role": "background",
+      "verified_at": "2026-12-14T22:10:26.589150+00:00",
+      "verification_url": "https://www.iccms.edu/Portals/0/Docs/Information/HR/EmployeeHandbook.pdf",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County students starting at Itawamba Community College, transferring in or returning after time away have until 4:30 p.m. Tuesday, Dec. 15, to register early for spring classes. The Tupelo and Fulton advising centers open at 8 a.m. Tuesday. This window is for students who were not enrolled at ICC this fall.",
+      "source_ids": [
+        "reg",
+        "district"
+      ],
+      "evidence": "The registration notice groups readmitted, transfer and new students who were not enrolled in fall 2026. It lists Nov. 18\u2013Dec. 15, 8 a.m.\u20134:30 p.m. The handbook includes Pontotoc County.",
+      "statistics": "8 a.m.\u20134:30 p.m. Dec. 15.",
+      "date_context": "Monday, December 14, 2026, ahead of December 15 early registration deadline and January 2027 spring term.",
+      "locality": "Pontotoc County in ICC\u2019s supporting district; Tupelo and Fulton, Mississippi",
+      "identities": "Itawamba Community College"
+    },
+    {
+      "id": "f2",
+      "statement": "In Tupelo, the advising center is in the Academic and Student Center at 2176 South Eason Blvd. In Fulton, students should go to the David C. Cole Student Services Building on the campus at 602 W. Hill St. The college lists 662-620-5000 for registration questions.",
+      "source_ids": [
+        "reg",
+        "advising"
+      ],
+      "evidence": "Checked the buildings on the registration page, campus street addresses and the registration information number.",
+      "statistics": "2176 South Eason Blvd.; 602 W. Hill St.; 662-620-5000.",
+      "date_context": "Monday, December 14, 2026, ahead of December 15 early registration deadline and January 2027 spring term.",
+      "locality": "Pontotoc County in ICC\u2019s supporting district; Tupelo and Fulton, Mississippi",
+      "identities": "Itawamba Community College"
+    },
+    {
+      "id": "f3",
+      "statement": "Students who miss Tuesday\u2019s window can use open registration beginning Monday, Jan. 4. Both centers list hours of 8:30 a.m. to 4:30 p.m. for open registration. Traditional classes start Jan. 11, while full-term online classes and the first eight-week online classes start Jan. 19.",
+      "source_ids": [
+        "reg",
+        "spring"
+      ],
+      "evidence": "The registration page lists Jan. 4 as the opening date and posts both offices\u2019 hours. The academic calendar gives the two class start dates.",
+      "statistics": "Jan. 4, 11 and 19; 8:30 a.m.\u20134:30 p.m.",
+      "date_context": "Monday, December 14, 2026, ahead of December 15 early registration deadline and January 2027 spring term.",
+      "locality": "Pontotoc County in ICC\u2019s supporting district; Tupelo and Fulton, Mississippi",
+      "identities": "Itawamba Community College"
+    },
+    {
+      "id": "f4",
+      "statement": "For students who register early, spring tuition and fees are due by Friday, Jan. 8. Students can pay through myTribe. ICC says an unpaid balance without a payment plan will put a hold on schedule changes and transcripts.",
+      "source_ids": [
+        "reg"
+      ],
+      "evidence": "Registration page lists the Jan. 8 payment deadline, myTribe, payment plan and consequences of a hold.",
+      "statistics": "Jan. 8.",
+      "date_context": "Monday, December 14, 2026, ahead of December 15 early registration deadline and January 2027 spring term.",
+      "locality": "Pontotoc County in ICC\u2019s supporting district; Tupelo and Fulton, Mississippi",
+      "identities": "Itawamba Community College"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County students starting at Itawamba Community College, transferring in or returning after time away have until 4:30 p.m. Tuesday, Dec. 15, to register early for spring classes. The Tupelo and Fulton advising centers open at 8 a.m. Tuesday. This window is for students who were not enrolled at ICC this fall.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "In Tupelo, the advising center is in the Academic and Student Center at 2176 South Eason Blvd. In Fulton, students should go to the David C. Cole Student Services Building on the campus at 602 W. Hill St. The college lists 662-620-5000 for registration questions.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Students who miss Tuesday\u2019s window can use open registration beginning Monday, Jan. 4. Both centers list hours of 8:30 a.m. to 4:30 p.m. for open registration. Traditional classes start Jan. 11, while full-term online classes and the first eight-week online classes start Jan. 19.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "For students who register early, spring tuition and fees are due by Friday, Jan. 8. Students can pay through myTribe. ICC says an unpaid balance without a payment plan will put a hold on schedule changes and transcripts.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/icc-early-registration-tupelo-fulton-december-fifteen.png",
+    "sha256": "20a030cec88e5dde2f776e9bc3d060d3c09631db25d3d6dd65893256454fa43c",
+    "alt_text": "ICC registration for spring 2027: early window ends December 15, open registration begins January 4, and traditional classes start January 11.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-14T22:10:26.589150+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 14, 2026 Pontotoc News afternoon edition. Publish the reviewed article after authenticated preflight."
+  }
+}
