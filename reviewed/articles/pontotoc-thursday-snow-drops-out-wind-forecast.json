@@ -1,0 +1,180 @@
+{
+  "title": "Snow drops out of Pontotoc\u2019s Thursday forecast as forecasters turn to wind",
+  "excerpt": "The new forecast puts early Thursday temperatures in the upper 30s. Memphis forecasters say wind could be the next system\u2019s main effect across the Mid-South.",
+  "locality": "Pontotoc, Mississippi, and the Memphis forecast area",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:nws:2026-12-14:afternoon-thursday-rain-wind-revision"
+  ],
+  "sources": [
+    {
+      "id": "discussion",
+      "title": "Memphis forecast discussion issued at 12:05 p.m. Monday",
+      "url": "https://api.weather.gov/products/f799001d-7878-4627-b657-6926bd372557",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-14T22:06:06.534451+00:00",
+      "verification_url": "https://api.weather.gov/products/f799001d-7878-4627-b657-6926bd372557",
+      "published_at": "2026-12-14T18:05:00+00:00"
+    },
+    {
+      "id": "point",
+      "title": "Updated day-by-day Pontotoc forecast",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-14T22:06:06.534451+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "published_at": null
+    },
+    {
+      "id": "hour",
+      "title": "Hourly forecast for Pontotoc",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-14T22:06:06.534451+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "published_at": null
+    },
+    {
+      "id": "old",
+      "title": "Monday morning\u2019s Pontotoc forecast",
+      "url": "https://pontotocnews.com/pontotoc-news/pontotoc-thursday-overnight-rain-snow-shower-forecast/",
+      "publisher": "Pontotoc News",
+      "role": "background",
+      "verified_at": "2026-12-14T22:06:06.534451+00:00",
+      "verification_url": "https://pontotocnews.com/pontotoc-news/pontotoc-thursday-overnight-rain-snow-shower-forecast/",
+      "published_at": null
+    },
+    {
+      "id": "alerts",
+      "title": "Current weather alerts for Pontotoc",
+      "url": "https://api.weather.gov/alerts/active?point=34.247,-88.999",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-14T22:06:06.534451+00:00",
+      "verification_url": "https://api.weather.gov/alerts/active?point=34.247,-88.999",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Snow has dropped out of the forecast for Pontotoc early Thursday, Dec. 17. The National Weather Service\u2019s 3:05 p.m. Monday update gives the city a 20% chance of rain showers after midnight Wednesday and again Thursday morning. The morning forecast had called for a possible mix of rain and snow before 3 a.m.",
+      "source_ids": [
+        "point",
+        "hour",
+        "old"
+      ],
+      "evidence": "Day-by-day forecast update at 21:05 UTC. Compare the Monday morning report and both overnight periods.",
+      "statistics": "20%; 3:05 p.m.; before 3 a.m.",
+      "date_context": "Afternoon update Monday, Dec. 14, for Dec. 15\u201317, 2026. Times Central.",
+      "locality": "Pontotoc, Mississippi, and the Memphis forecast area",
+      "identities": "National Weather Service Memphis; Pontotoc"
+    },
+    {
+      "id": "f2",
+      "statement": "For the Thursday morning drive, the hourly forecast puts Pontotoc at 39 degrees at midnight, 37 at 6 a.m. and 39 at 8 a.m. It lists a slight chance of rain through 11 a.m., then sunshine at noon. The afternoon high is forecast near 48.",
+      "source_ids": [
+        "point",
+        "hour"
+      ],
+      "evidence": "Compared midnight, 6, 8 and 11 a.m. and noon on the Dec. 17 hourly grid with the Thursday daily high.",
+      "statistics": "39, 37, 39 and 48 degrees.",
+      "date_context": "Afternoon update Monday, Dec. 14, for Dec. 15\u201317, 2026. Times Central.",
+      "locality": "Pontotoc, Mississippi, and the Memphis forecast area",
+      "identities": "National Weather Service Memphis; Pontotoc"
+    },
+    {
+      "id": "f3",
+      "statement": "Wind is the part of Thursday\u2019s system that Memphis forecasters are watching most closely. In their midday discussion, they said dry air should limit rainfall across the Mid-South, but two forecast models showed a pressure difference strong enough that a wind advisory might be needed. Pontotoc had no active advisory as of 4 p.m. Monday.",
+      "source_ids": [
+        "discussion",
+        "alerts"
+      ],
+      "evidence": "Noon discussion cites dry air, both models showing a tight pressure gradient and a possible advisory if the trend holds. Local alerts returned zero at the afternoon check.",
+      "statistics": "4 p.m. Monday.",
+      "date_context": "Afternoon update Monday, Dec. 14, for Dec. 15\u201317, 2026. Times Central.",
+      "locality": "Pontotoc, Mississippi, and the Memphis forecast area",
+      "identities": "National Weather Service Memphis; Pontotoc"
+    },
+    {
+      "id": "f4",
+      "statement": "The coldest morning comes before that system arrives. Pontotoc is forecast to fall to about 24 degrees Tuesday night into Wednesday, then reach 52 Wednesday afternoon. The forecast low Wednesday night is 36.",
+      "source_ids": [
+        "point",
+        "discussion"
+      ],
+      "evidence": "Tuesday night, Wednesday and Wednesday night forecast periods match the region\u2019s expected coldest morning.",
+      "statistics": "24, 52 and 36 degrees.",
+      "date_context": "Afternoon update Monday, Dec. 14, for Dec. 15\u201317, 2026. Times Central.",
+      "locality": "Pontotoc, Mississippi, and the Memphis forecast area",
+      "identities": "National Weather Service Memphis; Pontotoc"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Snow has dropped out of the forecast for Pontotoc early Thursday, Dec. 17. The National Weather Service\u2019s 3:05 p.m. Monday update gives the city a 20% chance of rain showers after midnight Wednesday and again Thursday morning. The morning forecast had called for a possible mix of rain and snow before 3 a.m.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "For the Thursday morning drive, the hourly forecast puts Pontotoc at 39 degrees at midnight, 37 at 6 a.m. and 39 at 8 a.m. It lists a slight chance of rain through 11 a.m., then sunshine at noon. The afternoon high is forecast near 48.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Wind is the part of Thursday\u2019s system that Memphis forecasters are watching most closely. In their midday discussion, they said dry air should limit rainfall across the Mid-South, but two forecast models showed a pressure difference strong enough that a wind advisory might be needed. Pontotoc had no active advisory as of 4 p.m. Monday.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The coldest morning comes before that system arrives. Pontotoc is forecast to fall to about 24 degrees Tuesday night into Wednesday, then reach 52 Wednesday afternoon. The forecast low Wednesday night is 36.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-thursday-snow-drops-out-wind-forecast.png",
+    "sha256": "2cc39ef5cc2819632260caf37b721b9aa68a226d7fe830d43ddf8b66a5fd4819",
+    "alt_text": "Thursday in Pontotoc: slight rain chances at midnight and 6 a.m., with sunny skies forecast at noon.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-14T22:06:06.534451+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 14, 2026 Pontotoc News afternoon edition. Publish the reviewed article after authenticated preflight."
+  }
+}
