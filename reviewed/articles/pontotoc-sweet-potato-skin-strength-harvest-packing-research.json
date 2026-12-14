@@ -1,0 +1,157 @@
+{
+  "title": "Pontotoc sweet potato study gets $68,348 to help growers time harvest and packing",
+  "excerpt": "Mississippi State researchers will compare three ways to measure skin strength. A separate $80,000 project in Starkville will test a robotic harvester.",
+  "locality": "Pontotoc and Starkville, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:msu:2026:specialty-crop-sweet-potato-skin-strength-award"
+  ],
+  "sources": [
+    {
+      "id": "crop-2026",
+      "title": "USDA project locations, methods and budgets, pages 60\u201361 (PDF)",
+      "url": "https://www.ams.usda.gov/sites/default/files/media/SCBGP_Description_of_Funds_2026.pdf",
+      "publisher": "USDA Agricultural Marketing Service",
+      "role": "event",
+      "verified_at": "2026-12-14T15:04:44.826545+00:00",
+      "verification_url": "https://www.ams.usda.gov/sites/default/files/media/SCBGP_Description_of_Funds_2026.pdf",
+      "published_at": null
+    },
+    {
+      "id": "crop-award",
+      "title": "Mississippi\u2019s December 1 award announcement (PDF)",
+      "url": "https://agnet.mdac.ms.gov/agManage/uploads/4489.pdf",
+      "publisher": "Mississippi Department of Agriculture and Commerce",
+      "role": "event",
+      "verified_at": "2026-12-14T15:04:44.826545+00:00",
+      "verification_url": "https://agnet.mdac.ms.gov/agManage/uploads/4489.pdf",
+      "published_at": null
+    },
+    {
+      "id": "harvest-research",
+      "title": "The Pontotoc station\u2019s work with growers",
+      "url": "https://www.mafes.msstate.edu/news_item.php?id=628",
+      "publisher": "Mississippi State University",
+      "role": "background",
+      "verified_at": "2026-12-14T15:04:44.826545+00:00",
+      "verification_url": "https://www.mafes.msstate.edu/news_item.php?id=628",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "A $68,348 Mississippi State University study in Pontotoc will test how growers can tell when a sweet potato\u2019s skin is strong enough for harvest and packing. Researchers want to give growers a way to choose the timing that reduces scraped skin and helps the roots keep longer after harvest.",
+      "source_ids": [
+        "crop-2026",
+        "crop-award"
+      ],
+      "evidence": "Page 61 lists Pontotoc, the project budget, the proposed grower tool, skinning damage and shelf life.",
+      "statistics": "Pontotoc project budget $68,348.",
+      "date_context": "Fiscal year 2026 funded projects. The state announced the awards on December 1, 2026.",
+      "locality": "Pontotoc and Starkville, Mississippi.",
+      "identities": "Mississippi State University, Mississippi Department of Agriculture and Commerce and USDA Agricultural Marketing Service."
+    },
+    {
+      "id": "f2",
+      "statement": "The team plans to compare three measurements. Researchers will use spectroscopy to examine the skin with light, test its strength physically and stain cross sections to measure the thickness of a substance called lignin. They will use those results to develop and test a tool growers could use before handling a crop.",
+      "source_ids": [
+        "crop-2026"
+      ],
+      "evidence": "Page 61 describes spectroscopy, physical strength evaluation and cross-sectional staining. The tool is an intended outcome.",
+      "statistics": "Three measurement methods.",
+      "date_context": "Fiscal year 2026 funded projects. The state announced the awards on December 1, 2026.",
+      "locality": "Pontotoc and Starkville, Mississippi.",
+      "identities": "Mississippi State University, Mississippi Department of Agriculture and Commerce and USDA Agricultural Marketing Service."
+    },
+    {
+      "id": "f3",
+      "statement": "The work is one of 10 Mississippi specialty crop projects announced Dec. 1. A separate $80,000 project in Starkville focuses on machinery. There, Mississippi State researchers and farmers will work on a device that separates sweet potato roots from vines, fit it to an existing robotic harvester and test it in the lab and in the field.",
+      "source_ids": [
+        "crop-2026",
+        "crop-award"
+      ],
+      "evidence": "Federal table page 60 locates the harvester in Starkville and specifies both testing settings. The state release lists ten projects.",
+      "statistics": "10 projects. Starkville project budget $80,000.",
+      "date_context": "Fiscal year 2026 funded projects. The state announced the awards on December 1, 2026.",
+      "locality": "Pontotoc and Starkville, Mississippi.",
+      "identities": "Mississippi State University, Mississippi Department of Agriculture and Commerce and USDA Agricultural Marketing Service."
+    },
+    {
+      "id": "f4",
+      "statement": "Pontotoc growers already have a local connection to the university\u2019s sweet potato research. Its Ridge-Flatwoods station in Pontotoc County produces virus-free plant material for growers across the Southeast. The new grant targets a different point in the growing season, when a grower must decide whether the crop can withstand digging and packing.",
+      "source_ids": [
+        "harvest-research",
+        "crop-2026"
+      ],
+      "evidence": "University describes Ridge-Flatwoods and its clean plant material. USDA locates the skin study in Pontotoc and gives the use at harvest and packing.",
+      "statistics": "No additional figures.",
+      "date_context": "Fiscal year 2026 funded projects. The state announced the awards on December 1, 2026.",
+      "locality": "Pontotoc and Starkville, Mississippi.",
+      "identities": "Mississippi State University, Mississippi Department of Agriculture and Commerce and USDA Agricultural Marketing Service."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "A $68,348 Mississippi State University study in Pontotoc will test how growers can tell when a sweet potato\u2019s skin is strong enough for harvest and packing. Researchers want to give growers a way to choose the timing that reduces scraped skin and helps the roots keep longer after harvest.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The team plans to compare three measurements. Researchers will use spectroscopy to examine the skin with light, test its strength physically and stain cross sections to measure the thickness of a substance called lignin. They will use those results to develop and test a tool growers could use before handling a crop.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The work is one of 10 Mississippi specialty crop projects announced Dec. 1. A separate $80,000 project in Starkville focuses on machinery. There, Mississippi State researchers and farmers will work on a device that separates sweet potato roots from vines, fit it to an existing robotic harvester and test it in the lab and in the field.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Pontotoc growers already have a local connection to the university\u2019s sweet potato research. Its Ridge-Flatwoods station in Pontotoc County produces virus-free plant material for growers across the Southeast. The new grant targets a different point in the growing season, when a grower must decide whether the crop can withstand digging and packing.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-sweet-potato-skin-strength-harvest-packing-research.png",
+    "sha256": "6edc0dd03023a04b8b6f0098f888ab3dadebf6a90488d9bf1cf758f67495f499",
+    "alt_text": "Two sweet potato research projects. Pontotoc receives $68,348 to study skin strength. Starkville has an $80,000 harvester project.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-14T15:04:44.826545+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 14, 2026 Pontotoc News morning editorial shift. Publish following successful authenticated review."
+  }
+}
