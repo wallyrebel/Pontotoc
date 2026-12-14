@@ -1,0 +1,157 @@
+{
+  "title": "Pontotoc forecast gives rain a chance to mix with snow early Thursday",
+  "excerpt": "The forecast puts the mixed-shower window between midnight and 3 a.m. Thursday, with temperatures of 37 to 38 degrees. Rain alone is possible after 3.",
+  "locality": "Pontotoc, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:nws:2026-12-14:december-seventeen-overnight-precipitation-outlook"
+  ],
+  "sources": [
+    {
+      "id": "discussion",
+      "title": "Monday morning Memphis forecast discussion",
+      "url": "https://api.weather.gov/products/57d40744-8e66-40b3-a37d-7bb1e80c9b7c",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-14T15:06:32.028885+00:00",
+      "verification_url": "https://api.weather.gov/products/57d40744-8e66-40b3-a37d-7bb1e80c9b7c",
+      "published_at": null
+    },
+    {
+      "id": "local-nws",
+      "title": "Pontotoc point forecast",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "publisher": "National Weather Service Memphis",
+      "role": "background",
+      "verified_at": "2026-12-14T15:06:32.028885+00:00",
+      "verification_url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "published_at": null
+    },
+    {
+      "id": "hourly",
+      "title": "Hourly temperatures and precipitation types for Pontotoc",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "publisher": "National Weather Service Memphis",
+      "role": "background",
+      "verified_at": "2026-12-14T15:06:32.028885+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Rain could briefly mix with snow in Pontotoc between midnight and 3 a.m. Thursday, Dec. 17, according to the National Weather Service\u2019s Monday morning forecast. The chance of precipitation Wednesday night is 30 percent. The hourly forecast keeps temperatures above freezing throughout the three-hour window.",
+      "source_ids": [
+        "local-nws",
+        "hourly"
+      ],
+      "evidence": "Local point forecast gives mixed showers between midnight and 3 a.m. and a 30 percent nighttime precipitation chance. Hourly values exceed 32.",
+      "statistics": "Dec. 17, midnight to 3 a.m., 30 percent.",
+      "date_context": "Forecast issued Monday, December 14, 2026, for early Thursday, December 17. All times Central.",
+      "locality": "Pontotoc, Mississippi.",
+      "identities": "National Weather Service Memphis"
+    },
+    {
+      "id": "f2",
+      "statement": "For anyone heading out early, the forecast puts Pontotoc at 38 degrees at midnight and 1 a.m. and 37 at 2 a.m. At 3 a.m., the hourly forecast switches to a chance of rain alone. Temperatures could still slip to 35 by 5 a.m.",
+      "source_ids": [
+        "hourly"
+      ],
+      "evidence": "Read the local grid in Central time. Rain-and-snow changes to rain at 03:00.",
+      "statistics": "38, 38, 37 and 37 at midnight through 3 a.m. 35 at 5 a.m.",
+      "date_context": "Forecast issued Monday, December 14, 2026, for early Thursday, December 17. All times Central.",
+      "locality": "Pontotoc, Mississippi.",
+      "identities": "National Weather Service Memphis"
+    },
+    {
+      "id": "f3",
+      "statement": "How much moisture reaches Pontotoc remains uncertain. The Memphis forecast office said models differed on the Thursday system, with the drier outcome looking more likely. The city forecast gives rain a 40 percent chance Thursday before noon, with afternoon skies turning mostly sunny and a high near 48.",
+      "source_ids": [
+        "discussion",
+        "local-nws"
+      ],
+      "evidence": "The regional discussion favors light precipitation. The Pontotoc point gives the before-noon chance, high and sunshine.",
+      "statistics": "40 percent Thursday daytime chance. High near 48.",
+      "date_context": "Forecast issued Monday, December 14, 2026, for early Thursday, December 17. All times Central.",
+      "locality": "Pontotoc, Mississippi.",
+      "identities": "National Weather Service Memphis"
+    },
+    {
+      "id": "f4",
+      "statement": "The coldest local forecast comes a day earlier. Tuesday night\u2019s low is around 23 in Pontotoc, followed by sunshine and a high near 51 Wednesday. By the time the next chance of showers arrives after midnight, the overnight low is forecast to be around 35.",
+      "source_ids": [
+        "local-nws",
+        "discussion"
+      ],
+      "evidence": "Checked day and night rows against regional discussion placing coldest temperatures Wednesday morning.",
+      "statistics": "23, 51 and 35 degrees Fahrenheit.",
+      "date_context": "Forecast issued Monday, December 14, 2026, for early Thursday, December 17. All times Central.",
+      "locality": "Pontotoc, Mississippi.",
+      "identities": "National Weather Service Memphis"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Rain could briefly mix with snow in Pontotoc between midnight and 3 a.m. Thursday, Dec. 17, according to the National Weather Service\u2019s Monday morning forecast. The chance of precipitation Wednesday night is 30 percent. The hourly forecast keeps temperatures above freezing throughout the three-hour window.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "For anyone heading out early, the forecast puts Pontotoc at 38 degrees at midnight and 1 a.m. and 37 at 2 a.m. At 3 a.m., the hourly forecast switches to a chance of rain alone. Temperatures could still slip to 35 by 5 a.m.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "How much moisture reaches Pontotoc remains uncertain. The Memphis forecast office said models differed on the Thursday system, with the drier outcome looking more likely. The city forecast gives rain a 40 percent chance Thursday before noon, with afternoon skies turning mostly sunny and a high near 48.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The coldest local forecast comes a day earlier. Tuesday night\u2019s low is around 23 in Pontotoc, followed by sunshine and a high near 51 Wednesday. By the time the next chance of showers arrives after midnight, the overnight low is forecast to be around 35.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-thursday-overnight-rain-snow-shower-forecast.png",
+    "sha256": "962a86f6c161a96c5dc4325f5671da09dbd315dd79fdbe7ae1705ed244cf2c39",
+    "alt_text": "The forecast calls for possible mixed showers at midnight and 2 a.m. Thursday, then rain alone at 3 a.m. Temperatures stay above freezing.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-14T15:06:32.028885+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 14, 2026 Pontotoc News morning editorial shift. Publish following successful authenticated review."
+  }
+}
