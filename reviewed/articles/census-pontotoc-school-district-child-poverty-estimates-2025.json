@@ -1,0 +1,158 @@
+{
+  "title": "Census estimates 1,083 school-age children lived in poverty across Pontotoc\u2019s two districts",
+  "excerpt": "The Census Bureau estimates that 419 children in the city district and 664 in the county district lived in families in poverty in 2025. The figures will help determine federal school funding.",
+  "locality": "Pontotoc County, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "us:census:saipe:2025:ms:pontotoc:district-poverty"
+  ],
+  "sources": [
+    {
+      "id": "saipe-district-ms",
+      "title": "2025 Mississippi school district estimates",
+      "url": "https://www2.census.gov/programs-surveys/saipe/datasets/2025/2025-school-districts/sd25-ms.txt",
+      "publisher": "U.S. Census Bureau",
+      "role": "event",
+      "verified_at": "2026-12-14T01:38:59.632653+00:00",
+      "verification_url": "https://www2.census.gov/programs-surveys/saipe/datasets/2025/2025-school-districts/sd25-ms.txt",
+      "published_at": null
+    },
+    {
+      "id": "saipe-release",
+      "title": "December 10 release on the estimates and Title I funding",
+      "url": "https://www.census.gov/newsroom/press-releases/2026/2025-saipe-states-counties-school-districts.html",
+      "publisher": "U.S. Census Bureau",
+      "role": "event",
+      "verified_at": "2026-12-14T01:38:59.632653+00:00",
+      "verification_url": "https://www.census.gov/newsroom/press-releases/2026/2025-saipe-states-counties-school-districts.html",
+      "published_at": null
+    },
+    {
+      "id": "saipe-county-ms",
+      "title": "2025 Mississippi county estimates",
+      "url": "https://www2.census.gov/programs-surveys/saipe/datasets/2025/2025-state-and-county/est25-ms.txt",
+      "publisher": "U.S. Census Bureau",
+      "role": "background",
+      "verified_at": "2026-12-14T01:38:59.632653+00:00",
+      "verification_url": "https://www2.census.gov/programs-surveys/saipe/datasets/2025/2025-state-and-county/est25-ms.txt",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "An estimated 1,083 children ages 5 through 17 lived in families in poverty across the Pontotoc City and Pontotoc County school districts in 2025. The U.S. Census Bureau released the figures Dec. 10. The U.S. Department of Education plans to use them to help determine how much Title I funding districts receive for the 2027\u201328 school year.",
+      "source_ids": [
+        "saipe-district-ms",
+        "saipe-release"
+      ],
+      "evidence": "The two Mississippi district rows report 419 and 664 children. The release identifies the school year and planned use.",
+      "statistics": "419 + 664 = 1,083. Ages 5\u201317.",
+      "date_context": "December 10, 2026 release of 2025 estimates for fiscal 2028 funding.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "Pontotoc City Schools and Pontotoc County Schools."
+    },
+    {
+      "id": "f2",
+      "statement": "The bureau estimated that 419 of the 2,266 school-age children living in the city district were in families in poverty, or about 18.5%. In the county district, the estimate was 664 of 3,651, or about 18.2%. Those totals count children by where they live. A district\u2019s enrollment records answer a different question: how many students attend its schools.",
+      "source_ids": [
+        "saipe-district-ms",
+        "saipe-release"
+      ],
+      "evidence": "Divided each poverty estimate by the full resident age group in its district. The release defines the district measures.",
+      "statistics": "419/2,266 = 18.5%; 664/3,651 = 18.2% after rounding.",
+      "date_context": "December 10, 2026 release of 2025 estimates for fiscal 2028 funding.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "Pontotoc City Schools and Pontotoc County Schools."
+    },
+    {
+      "id": "f3",
+      "statement": "For Pontotoc County residents of all ages, the bureau estimated that 4,433 people lived in poverty, or 14.0%. For children younger than 18, the estimate was 1,501, or 19.2%. That countywide figure includes children younger than five, who fall outside the age range in the school district table.",
+      "source_ids": [
+        "saipe-county-ms",
+        "saipe-release"
+      ],
+      "evidence": "Read the separate all-ages and under-18 columns for Mississippi county 115 and checked the age definitions in the release.",
+      "statistics": "4,433; 14.0%; 1,501; 19.2%.",
+      "date_context": "December 10, 2026 release of 2025 estimates for fiscal 2028 funding.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "Pontotoc City Schools and Pontotoc County Schools."
+    },
+    {
+      "id": "f4",
+      "statement": "The bureau combines survey responses, census records and administrative data to produce these local estimates. It gives a 90% confidence interval of 3,411 to 5,455 people for the county\u2019s all-ages poverty count. The district estimates supply one input for federal school funding. The December release gives population figures; districts will receive their fiscal 2028 allocations separately.",
+      "source_ids": [
+        "saipe-county-ms",
+        "saipe-release"
+      ],
+      "evidence": "The county row supplies the lower and upper bounds. The release describes the statistical model and the planned fiscal 2028 allocation.",
+      "statistics": "90% interval 3,411\u20135,455.",
+      "date_context": "December 10, 2026 release of 2025 estimates for fiscal 2028 funding.",
+      "locality": "Pontotoc County, Mississippi.",
+      "identities": "Pontotoc City Schools and Pontotoc County Schools."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "An estimated 1,083 children ages 5 through 17 lived in families in poverty across the Pontotoc City and Pontotoc County school districts in 2025. The U.S. Census Bureau released the figures Dec. 10. The U.S. Department of Education plans to use them to help determine how much Title I funding districts receive for the 2027\u201328 school year.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The bureau estimated that 419 of the 2,266 school-age children living in the city district were in families in poverty, or about 18.5%. In the county district, the estimate was 664 of 3,651, or about 18.2%. Those totals count children by where they live. A district\u2019s enrollment records answer a different question: how many students attend its schools.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For Pontotoc County residents of all ages, the bureau estimated that 4,433 people lived in poverty, or 14.0%. For children younger than 18, the estimate was 1,501, or 19.2%. That countywide figure includes children younger than five, who fall outside the age range in the school district table.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The bureau combines survey responses, census records and administrative data to produce these local estimates. It gives a 90% confidence interval of 3,411 to 5,455 people for the county\u2019s all-ages poverty count. The district estimates supply one input for federal school funding. The December release gives population figures; districts will receive their fiscal 2028 allocations separately.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/census-pontotoc-school-district-child-poverty-estimates-2025.png",
+    "sha256": "501f3011629a76dbe8161555735ebf1e6ec342adfbcc2a1d2ac5214ee0f6816c",
+    "alt_text": "Estimated children ages five to seventeen in families in poverty: 419 of 2,266 in Pontotoc City Schools and 664 of 3,651 in Pontotoc County Schools.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-14T01:38:59.632653+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "December 13, 2026 evening editorial shift. Publish after authenticated review."
+  }
+}
