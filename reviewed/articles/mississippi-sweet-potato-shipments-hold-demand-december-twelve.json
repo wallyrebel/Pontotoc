@@ -1,0 +1,211 @@
+{
+  "title": "Mississippi sweet potato shipments hold at 37,000 cartons as USDA reports stronger demand",
+  "excerpt": "Weekly truck volume held at 1.48 million pounds. For the season so far, USDA puts Mississippi 6.44 million pounds ahead of the same point last year.",
+  "locality": "Mississippi statewide shipping points; Pontotoc County\u2019s sweet potato industry",
+  "schema_version": 1,
+  "event_keys": [
+    "us:usda:ams:2026-12-12:mississippi-sweet-potato-truck-shipments",
+    "us:usda:ams:th-fv120:2026-12-14:mississippi-sweet-potato-shipping"
+  ],
+  "sources": [
+    {
+      "id": "wa_fv175",
+      "title": "Dec. 14 USDA movement report, Mississippi row on page 47 (PDF)",
+      "url": "https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3284/2026-12-11/1371899/ams_3284_01698.pdf",
+      "publisher": "USDA Agricultural Marketing Service",
+      "role": "event",
+      "verified_at": "2026-12-14T22:23:51.490928+00:00",
+      "verification_url": "https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3284/2026-12-11/1371899/ams_3284_01698.pdf",
+      "published_at": null
+    },
+    {
+      "id": "th_fv120",
+      "title": "Dec. 14 Mississippi shipping-point prices (PDF)",
+      "url": "https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/2411/2026-12-14/1371829/ams_2411_00591.pdf",
+      "publisher": "USDA Agricultural Marketing Service",
+      "role": "event",
+      "verified_at": "2026-12-14T22:23:51.490928+00:00",
+      "verification_url": "https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/2411/2026-12-14/1371829/ams_2411_00591.pdf",
+      "published_at": null
+    },
+    {
+      "id": "previous-price",
+      "title": "Dec. 7 Mississippi shipping-point prices (PDF)",
+      "url": "https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/2411/2026-12-07/1370269/ams_2411_00590.pdf",
+      "publisher": "USDA Agricultural Marketing Service",
+      "role": "background",
+      "verified_at": "2026-12-14T22:23:51.490928+00:00",
+      "verification_url": "https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/2411/2026-12-07/1370269/ams_2411_00590.pdf",
+      "published_at": null
+    },
+    {
+      "id": "season",
+      "title": "USDA daily movement tables, Dec. 14 edition, Mississippi sweet potatoes on page 615 (latest edition)",
+      "url": "https://www.ams.usda.gov/mnreports/fvddaily_move.pdf",
+      "publisher": "USDA Agricultural Marketing Service",
+      "role": "event",
+      "verified_at": "2026-12-14T22:23:51.490928+00:00",
+      "verification_url": "https://www.ams.usda.gov/mnreports/fvddaily_move.pdf",
+      "published_at": null
+    },
+    {
+      "id": "volume",
+      "title": "USDA weekly Mississippi truck volumes through Dec. 5",
+      "url": "https://agtransport.usda.gov/resource/rfpn-7etz.json?%24where=origin%3D%27Mississippi%27+AND+commodity%3D%27Sweet+Potatoes%27+AND+date+between+%272026-11-21T00%3A00%3A00%27+and+%272026-12-12T00%3A00%3A00%27&%24order=date+desc",
+      "publisher": "USDA Agricultural Marketing Service",
+      "role": "background",
+      "verified_at": "2026-12-14T22:23:51.490928+00:00",
+      "verification_url": "https://agtransport.usda.gov/resource/rfpn-7etz.json?%24where=origin%3D%27Mississippi%27+AND+commodity%3D%27Sweet+Potatoes%27+AND+date+between+%272026-11-21T00%3A00%3A00%27+and+%272026-12-12T00%3A00%3A00%27&%24order=date+desc",
+      "published_at": null
+    },
+    {
+      "id": "prior",
+      "title": "Last week\u2019s shipment figures and the Pontotoc research station\u2019s role",
+      "url": "https://pontotocnews.com/pontotoc-news/mississippi-sweet-potato-truck-shipments-prices-december-7/",
+      "publisher": "Pontotoc News",
+      "role": "background",
+      "verified_at": "2026-12-14T22:23:51.490928+00:00",
+      "verification_url": "https://pontotocnews.com/pontotoc-news/mississippi-sweet-potato-truck-shipments-prices-december-7/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Mississippi shippers moved 37,000 forty-pound cartons of sweet potatoes by truck in the week ending Saturday, Dec. 12, matching the previous week after two weeks of declines. The U.S. Department of Agriculture reported stronger demand Monday, though the most common price for a carton of No. 1 orange sweet potatoes held at $22 to $23.",
+      "source_ids": [
+        "wa_fv175",
+        "volume",
+        "th_fv120",
+        "previous-price"
+      ],
+      "evidence": "Movement table shows MS, truck, 40-lb cartons, 37,000, 1,480,000 for Dec. 12. December 7 and 14 price sheets both list $22\u201323 most often; the demand assessment changed from moderate to fairly good.",
+      "statistics": "37,000 cartons; 40 pounds; $22\u2013$23.",
+      "date_context": "Shipment weeks ending Nov. 21, Nov. 28, Dec. 5 and Dec. 12, 2026. Prices Dec. 7 and Dec. 14.",
+      "locality": "Mississippi statewide shipping points; Pontotoc County\u2019s sweet potato industry",
+      "identities": "USDA Agricultural Marketing Service; Mississippi sweet potato shippers"
+    },
+    {
+      "id": "f2",
+      "statement": "The latest load count amounts to 1.48 million pounds. USDA recorded 3.68 million pounds the week before Thanksgiving and 1.60 million the week of the holiday. Shipments fell another 120,000 pounds in the week ending Dec. 5 before leveling off last week.",
+      "source_ids": [
+        "wa_fv175",
+        "volume"
+      ],
+      "evidence": "Weekly freight records show 368, 160 and 148 units of 10,000 pounds; the new movement report gives 1,480,000.",
+      "statistics": "3.68 million, 1.60 million and 1.48 million pounds; difference 120,000.",
+      "date_context": "Shipment weeks ending Nov. 21, Nov. 28, Dec. 5 and Dec. 12, 2026. Prices Dec. 7 and Dec. 14.",
+      "locality": "Mississippi statewide shipping points; Pontotoc County\u2019s sweet potato industry",
+      "identities": "USDA Agricultural Marketing Service; Mississippi sweet potato shippers"
+    },
+    {
+      "id": "f3",
+      "statement": "Prices varied by grade. Most 40-pound cartons of No. 2 orange sweet potatoes brought $14 to $15, and most ungraded jumbo cartons brought $13.50 to $15.50. Both ranges were unchanged from Dec. 7. These are prices paid to first handlers and exclude freight.",
+      "source_ids": [
+        "th_fv120",
+        "previous-price"
+      ],
+      "evidence": "Checked the Mississippi tables for both releases, including pack, grade and usual ranges. Read the methodology above the tables.",
+      "statistics": "40 pounds; $14\u2013$15; $13.50\u2013$15.50.",
+      "date_context": "Shipment weeks ending Nov. 21, Nov. 28, Dec. 5 and Dec. 12, 2026. Prices Dec. 7 and Dec. 14.",
+      "locality": "Mississippi statewide shipping points; Pontotoc County\u2019s sweet potato industry",
+      "identities": "USDA Agricultural Marketing Service; Mississippi sweet potato shippers"
+    },
+    {
+      "id": "f4",
+      "statement": "For growers around Pontotoc, where Mississippi State\u2019s research station supplies sweet potato planting material, the report is a measure of the statewide market. USDA groups the loads by state of origin, so the Mississippi figure does not show how many cartons came from Pontotoc County.",
+      "source_ids": [
+        "wa_fv175",
+        "prior"
+      ],
+      "evidence": "USDA lists a state origin for the Mississippi row. The previous report documents the local research station\u2019s role.",
+      "statistics": "None asserted.",
+      "date_context": "Shipment weeks ending Nov. 21, Nov. 28, Dec. 5 and Dec. 12, 2026. Prices Dec. 7 and Dec. 14.",
+      "locality": "Mississippi statewide shipping points; Pontotoc County\u2019s sweet potato industry",
+      "identities": "USDA Agricultural Marketing Service; Mississippi sweet potato shippers"
+    },
+    {
+      "id": "f5",
+      "statement": "Even with December\u2019s slower pace, Mississippi is well ahead of last season. USDA\u2019s Dec. 14 movement tables put the state at about 19.72 million pounds shipped by truck so far, compared with 13.28 million at the same point last season. That is a lead of 6.44 million pounds, or about 48%.",
+      "source_ids": [
+        "season",
+        "volume"
+      ],
+      "evidence": "Verified the sweet potato heading, Mississippi truck row, current and previous season-to-date columns on page 615. Multiply 493 and 332 by the 40,000-pound reporting unit printed on page 1. Weekly records document the earlier slowdown.",
+      "statistics": "19.72 million versus 13.28 million pounds; 6.44 million difference; 48.49%.",
+      "date_context": "Shipment weeks ending Nov. 21, Nov. 28, Dec. 5 and Dec. 12, 2026. Prices Dec. 7 and Dec. 14.",
+      "locality": "Mississippi statewide shipping points; Pontotoc County\u2019s sweet potato industry",
+      "identities": "USDA Agricultural Marketing Service; Mississippi sweet potato shippers"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Mississippi shippers moved 37,000 forty-pound cartons of sweet potatoes by truck in the week ending Saturday, Dec. 12, matching the previous week after two weeks of declines. The U.S. Department of Agriculture reported stronger demand Monday, though the most common price for a carton of No. 1 orange sweet potatoes held at $22 to $23.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The latest load count amounts to 1.48 million pounds. USDA recorded 3.68 million pounds the week before Thanksgiving and 1.60 million the week of the holiday. Shipments fell another 120,000 pounds in the week ending Dec. 5 before leveling off last week.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Prices varied by grade. Most 40-pound cartons of No. 2 orange sweet potatoes brought $14 to $15, and most ungraded jumbo cartons brought $13.50 to $15.50. Both ranges were unchanged from Dec. 7. These are prices paid to first handlers and exclude freight.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "For growers around Pontotoc, where Mississippi State\u2019s research station supplies sweet potato planting material, the report is a measure of the statewide market. USDA groups the loads by state of origin, so the Mississippi figure does not show how many cartons came from Pontotoc County.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Even with December\u2019s slower pace, Mississippi is well ahead of last season. USDA\u2019s Dec. 14 movement tables put the state at about 19.72 million pounds shipped by truck so far, compared with 13.28 million at the same point last season. That is a lead of 6.44 million pounds, or about 48%.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-sweet-potato-shipments-hold-demand-december-twelve.png",
+    "sha256": "7c356ddbb4dd64659c37348088d8b8436ecff7ec60351b27ecfdecffcfcf8f0c",
+    "alt_text": "Mississippi truck shipments fell to 1.48 million pounds December 5 and held at that level December 12.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-14T22:23:51.490928+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f5"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 14, 2026 Pontotoc News afternoon edition. Publish the reviewed article after authenticated preflight."
+  }
+}
