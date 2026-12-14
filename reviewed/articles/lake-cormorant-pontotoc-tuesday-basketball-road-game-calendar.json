@@ -1,0 +1,184 @@
+{
+  "title": "Lake Cormorant lists Pontotoc at home Tuesday despite a different entry on the Warriors\u2019 calendar",
+  "excerpt": "The host school lists Pontotoc on Dec. 15. Varsity game sheets put the girls at 6 p.m. and the boys at 7:30. Pontotoc\u2019s district calendar still names Louisville.",
+  "locality": "Pontotoc and Lake Cormorant, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:basketball:2026-12-15:lake-cormorant-varsity-return-doubleheader"
+  ],
+  "sources": [
+    {
+      "id": "road-g",
+      "title": "December 15 varsity girls game sheet",
+      "url": "https://www.maxpreps.com/ms/basketball/girls/game/lake-cormorant-vs-pontotoc/12-15-2026/?c=4f300a10-8307-4a5e-9199-c29a5fef2911",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-14T15:09:52.465818+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/girls/game/lake-cormorant-vs-pontotoc/12-15-2026/?c=4f300a10-8307-4a5e-9199-c29a5fef2911",
+      "published_at": null
+    },
+    {
+      "id": "road-b",
+      "title": "December 15 varsity boys game sheet",
+      "url": "https://www.maxpreps.com/ms/basketball/game/lake-cormorant-vs-pontotoc/12-15-2026/?c=03dd75d6-b274-4f06-866b-0cacb541b322",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-14T15:09:52.465818+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/game/lake-cormorant-vs-pontotoc/12-15-2026/?c=03dd75d6-b274-4f06-866b-0cacb541b322",
+      "published_at": null
+    },
+    {
+      "id": "host-ical",
+      "title": "Download the host school\u2019s calendar",
+      "url": "https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/23689/cms/events/generate_ical?filter_ids&section_ids",
+      "publisher": "Lake Cormorant High School",
+      "role": "background",
+      "verified_at": "2026-12-14T15:09:52.465818+00:00",
+      "verification_url": "https://thrillshare-cmsv2.services.thrillshare.com/api/v4/o/23689/cms/events/generate_ical?filter_ids&section_ids",
+      "published_at": null
+    },
+    {
+      "id": "school-events",
+      "title": "Pontotoc City School District\u2019s December calendar",
+      "url": "https://www.pontotoc.school/apps/events/",
+      "publisher": "Pontotoc City School District",
+      "role": "background",
+      "verified_at": "2026-12-14T15:09:52.465818+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/",
+      "published_at": null
+    },
+    {
+      "id": "host-events",
+      "title": "Host school calendar, address and main office",
+      "url": "https://lchs.desotocountyschools.org/o/lchs/events?start_date=2026-12-14&end_date=2026-12-16",
+      "publisher": "Lake Cormorant High School",
+      "role": "background",
+      "verified_at": "2026-12-14T15:09:52.465818+00:00",
+      "verification_url": "https://lchs.desotocountyschools.org/o/lchs/events?start_date=2026-12-14&end_date=2026-12-16",
+      "published_at": null
+    },
+    {
+      "id": "lc-g",
+      "title": "Lake Cormorant girls schedule and the November result",
+      "url": "https://www.maxpreps.com/ms/lake-cormorant/lake-cormorant/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-14T15:09:52.465818+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/lake-cormorant/lake-cormorant/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "lc-b",
+      "title": "Lake Cormorant boys schedule and the November result",
+      "url": "https://www.maxpreps.com/ms/lake-cormorant/lake-cormorant/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-14T15:09:52.465818+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/lake-cormorant/lake-cormorant/basketball/schedule/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Families following Pontotoc basketball on Tuesday, Dec. 15, will find different destinations on two school calendars. Lake Cormorant High School lists a home game against Pontotoc. Both varsity game sheets agree on Lake Cormorant and give a 6 p.m. tip for the girls and 7:30 p.m. for the boys. The Pontotoc City School District calendar still lists an away game at Louisville at 6 p.m.",
+      "source_ids": [
+        "host-ical",
+        "road-g",
+        "road-b",
+        "school-events"
+      ],
+      "evidence": "Lake Cormorant\u2019s official downloadable calendar lists the home game. The dated varsity sheets identify Lake Cormorant as host. Pontotoc\u2019s December 15 public calendar lists BB @ Louisville.",
+      "statistics": "Dec. 15. Girls 6 p.m. and boys 7:30 p.m. District entry 6 p.m.",
+      "date_context": "Records checked Monday, December 14, 2026, for Tuesday, December 15. First meetings November 7. Central times.",
+      "locality": "Pontotoc and Lake Cormorant, Mississippi.",
+      "identities": "Pontotoc Warriors and Lake Cormorant varsity girls and boys."
+    },
+    {
+      "id": "f2",
+      "statement": "Lake Cormorant\u2019s calendar sets aside 5 to 9 p.m. for basketball that evening. The two varsity start times fall inside that window. For travelers checking before leaving, the host school lists its address as 10201 Star Landing Road in Lake Cormorant and its main office at 662-996-3060.",
+      "source_ids": [
+        "host-ical",
+        "host-events",
+        "road-g",
+        "road-b"
+      ],
+      "evidence": "The host calendar file provides a 17:00 start and 21:00 end for the event. Verified address and office on school site.",
+      "statistics": "5 to 9 p.m. School address and public main office number.",
+      "date_context": "Records checked Monday, December 14, 2026, for Tuesday, December 15. First meetings November 7. Central times.",
+      "locality": "Pontotoc and Lake Cormorant, Mississippi.",
+      "identities": "Pontotoc Warriors and Lake Cormorant varsity girls and boys."
+    },
+    {
+      "id": "f3",
+      "statement": "Both games would be rematches of Nov. 7 in Pontotoc. The Warriors won the girls game 60\u201337 and the boys game 55\u201344. The girls enter the return date with an 8\u20132 record against Lake Cormorant\u2019s 10\u20132. On the boys side, the dated game sheet lists Pontotoc at 10\u20132 and Lake Cormorant at 6\u20135.",
+      "source_ids": [
+        "lc-g",
+        "lc-b",
+        "road-g",
+        "road-b"
+      ],
+      "evidence": "Both home-team season schedules give the November 7 away scores. Both dated December game sheets show team records as of the morning check.",
+      "statistics": "Girls 60\u201337, boys 55\u201344. Records 8\u20132, 10\u20132, 10\u20132 and 6\u20135.",
+      "date_context": "Records checked Monday, December 14, 2026, for Tuesday, December 15. First meetings November 7. Central times.",
+      "locality": "Pontotoc and Lake Cormorant, Mississippi.",
+      "identities": "Pontotoc Warriors and Lake Cormorant varsity girls and boys."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Families following Pontotoc basketball on Tuesday, Dec. 15, will find different destinations on two school calendars. Lake Cormorant High School lists a home game against Pontotoc. Both varsity game sheets agree on Lake Cormorant and give a 6 p.m. tip for the girls and 7:30 p.m. for the boys. The Pontotoc City School District calendar still lists an away game at Louisville at 6 p.m.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Lake Cormorant\u2019s calendar sets aside 5 to 9 p.m. for basketball that evening. The two varsity start times fall inside that window. For travelers checking before leaving, the host school lists its address as 10201 Star Landing Road in Lake Cormorant and its main office at 662-996-3060.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Both games would be rematches of Nov. 7 in Pontotoc. The Warriors won the girls game 60\u201337 and the boys game 55\u201344. The girls enter the return date with an 8\u20132 record against Lake Cormorant\u2019s 10\u20132. On the boys side, the dated game sheet lists Pontotoc at 10\u20132 and Lake Cormorant at 6\u20135.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/lake-cormorant-pontotoc-tuesday-basketball-road-game-calendar.png",
+    "sha256": "9c3e883069d88ebfc423d792ac03c5e993d435b115a43f8fb89bf5df2922eaeb",
+    "alt_text": "Lake Cormorant lists Pontotoc at home December 15. The girls varsity game sheet lists 6 p.m. and the boys sheet lists 7:30 p.m.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-14T15:09:52.465818+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 14, 2026 Pontotoc News morning editorial shift. Publish following successful authenticated review."
+  }
+}
