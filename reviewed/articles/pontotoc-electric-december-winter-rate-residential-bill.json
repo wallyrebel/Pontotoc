@@ -1,0 +1,167 @@
+{
+  "title": "Pontotoc Electric\u2019s December rate trims 25 cents from the cost of 1,000 kWh",
+  "excerpt": "A household using 1,000 kilowatt-hours would pay $143.14 before tax, down from $143.39 in November and up from $140.28 last December.",
+  "locality": "Pontotoc Electric Power Association service area, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:pepa:2026-12:residential-winter-rate-sheet"
+  ],
+  "sources": [
+    {
+      "id": "rate-dec",
+      "title": "December 2026 rate sheet (PDF)",
+      "url": "https://pepa.com/wp-content/uploads/2026/12/RATES-FOR-WEB-DEC-2026.pdf",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "event",
+      "verified_at": "2026-12-14T15:04:44.826545+00:00",
+      "verification_url": "https://pepa.com/wp-content/uploads/2026/12/RATES-FOR-WEB-DEC-2026.pdf",
+      "published_at": null
+    },
+    {
+      "id": "rate-nov",
+      "title": "November 2026 rate sheet (PDF)",
+      "url": "https://pepa.com/wp-content/uploads/2026/11/RATES-FOR-WEB-NOV-2026.pdf",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "background",
+      "verified_at": "2026-12-14T15:04:44.826545+00:00",
+      "verification_url": "https://pepa.com/wp-content/uploads/2026/11/RATES-FOR-WEB-NOV-2026.pdf",
+      "published_at": null
+    },
+    {
+      "id": "rate-year",
+      "title": "December 2025 rate sheet (PDF)",
+      "url": "https://pepa.com/wp-content/uploads/2025/12/RATES-FOR-WEB-DEC-2025.pdf",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "background",
+      "verified_at": "2026-12-14T15:04:44.826545+00:00",
+      "verification_url": "https://pepa.com/wp-content/uploads/2025/12/RATES-FOR-WEB-DEC-2025.pdf",
+      "published_at": null
+    },
+    {
+      "id": "pepa",
+      "title": "Monthly rate archive and seasonal calendar",
+      "url": "https://pepa.com/rates/",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "background",
+      "verified_at": "2026-12-14T15:04:44.826545+00:00",
+      "verification_url": "https://pepa.com/rates/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "A Pontotoc Electric household using 1,000 kilowatt-hours in December would owe $143.14 in customer and energy charges before any applicable tax. That is 25 cents less than the same usage cost in November, but $2.86 more than it cost last December.",
+      "source_ids": [
+        "rate-dec",
+        "rate-nov",
+        "rate-year"
+      ],
+      "evidence": "Computed each total using the fixed residential charge plus 1,000 units at the first-tier price.",
+      "statistics": "December 2026 $143.14, November $143.39, December 2025 $140.28.",
+      "date_context": "Published rate schedules effective December 2026, November 2026 and December 2025.",
+      "locality": "Pontotoc Electric Power Association service area, Mississippi.",
+      "identities": "Pontotoc Electric Power Association"
+    },
+    {
+      "id": "f2",
+      "statement": "The monthly customer charge stays at $25.41. For the first 2,000 kilowatt-hours, the December price is 11.773 cents per kilowatt-hour, down from 11.798 cents in November. At 1,000 kilowatt-hours, the electricity itself accounts for $117.73 of the December total.",
+      "source_ids": [
+        "rate-dec",
+        "rate-nov"
+      ],
+      "evidence": "Residential Schedule RS separates the fixed charge from the first energy tier.",
+      "statistics": "Fixed $25.41. First tier $0.11773 versus $0.11798 per kWh.",
+      "date_context": "Published rate schedules effective December 2026, November 2026 and December 2025.",
+      "locality": "Pontotoc Electric Power Association service area, Mississippi.",
+      "identities": "Pontotoc Electric Power Association"
+    },
+    {
+      "id": "f3",
+      "statement": "Households using more than 2,000 kilowatt-hours can apply the lower rate of 10.802 cents to each additional unit. For example, a home using 2,500 kilowatt-hours would pay $235.46 for the first 2,000 and $54.01 for the next 500. With the customer charge, that comes to $314.88 before tax.",
+      "source_ids": [
+        "rate-dec"
+      ],
+      "evidence": "Used the December residential tiers and excluded tax as directed by the schedule.",
+      "statistics": "2,000 \u00d7 $0.11773 + 500 \u00d7 $0.10802 + $25.41 = $314.88.",
+      "date_context": "Published rate schedules effective December 2026, November 2026 and December 2025.",
+      "locality": "Pontotoc Electric Power Association service area, Mississippi.",
+      "identities": "Pontotoc Electric Power Association"
+    },
+    {
+      "id": "f4",
+      "statement": "December is the first month of the cooperative\u2019s winter rate period, which runs through March. The co-op posts a separate sheet for each month. Customers comparing their own bills can use the kilowatt-hours on their statement and the residential schedule for the corresponding month.",
+      "source_ids": [
+        "pepa",
+        "rate-dec"
+      ],
+      "evidence": "Seasonal calendar and monthly archive link each rate sheet. Residential schedule lists both thresholds.",
+      "statistics": "December through March.",
+      "date_context": "Published rate schedules effective December 2026, November 2026 and December 2025.",
+      "locality": "Pontotoc Electric Power Association service area, Mississippi.",
+      "identities": "Pontotoc Electric Power Association"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "A Pontotoc Electric household using 1,000 kilowatt-hours in December would owe $143.14 in customer and energy charges before any applicable tax. That is 25 cents less than the same usage cost in November, but $2.86 more than it cost last December.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The monthly customer charge stays at $25.41. For the first 2,000 kilowatt-hours, the December price is 11.773 cents per kilowatt-hour, down from 11.798 cents in November. At 1,000 kilowatt-hours, the electricity itself accounts for $117.73 of the December total.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Households using more than 2,000 kilowatt-hours can apply the lower rate of 10.802 cents to each additional unit. For example, a home using 2,500 kilowatt-hours would pay $235.46 for the first 2,000 and $54.01 for the next 500. With the customer charge, that comes to $314.88 before tax.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "December is the first month of the cooperative\u2019s winter rate period, which runs through March. The co-op posts a separate sheet for each month. Customers comparing their own bills can use the kilowatt-hours on their statement and the residential schedule for the corresponding month.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-electric-december-winter-rate-residential-bill.png",
+    "sha256": "fa87faa374761f3f8ba16baca458d949c2beaecad3885cc08808f27eb50b7658",
+    "alt_text": "At 1,000 kilowatt-hours, the residential total before tax was $140.28 last December, $143.39 in November and $143.14 this December.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-14T15:04:44.826545+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 14, 2026 Pontotoc News morning editorial shift. Publish following successful authenticated review."
+  }
+}
