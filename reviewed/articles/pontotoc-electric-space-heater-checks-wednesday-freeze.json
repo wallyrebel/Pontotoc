@@ -1,0 +1,208 @@
+{
+  "title": "Pontotoc Electric urges space heater checks ahead of a 23-degree night",
+  "excerpt": "Pontotoc\u2019s forecast falls below freezing by 10 p.m. Tuesday. The cooperative advises checking for recalls, cord damage and working safety features.",
+  "locality": "Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:pepa:2026-12-14:portable-heater-recall-check",
+    "ms:pontotoc:nws:2026-12-15:wednesday-cold-preparations"
+  ],
+  "sources": [
+    {
+      "id": "power",
+      "title": "Pontotoc Electric\u2019s space heater checklist",
+      "url": "https://www.facebook.com/1527354935929168/posts/1871624368168888",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "event",
+      "verified_at": "2026-12-15T15:07:29.831266+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7nECOb1qN.rss",
+      "published_at": "2026-12-14T20:17:09+00:00"
+    },
+    {
+      "id": "cold",
+      "title": "Tuesday morning cold weather notice",
+      "url": "https://www.facebook.com/373092268193391/posts/1599676902201582",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-15T15:07:29.831266+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vdUpJ5VAA1j.rss",
+      "published_at": "2026-12-15T10:12:23+00:00"
+    },
+    {
+      "id": "area",
+      "title": "Memphis forecast discussion for Tuesday morning",
+      "url": "https://api.weather.gov/products/ffb719c8-2f2b-48bf-8781-fb33fe68e48a",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-15T15:07:29.831266+00:00",
+      "verification_url": "https://api.weather.gov/products/ffb719c8-2f2b-48bf-8781-fb33fe68e48a",
+      "published_at": "2026-12-15T11:21:00+00:00"
+    },
+    {
+      "id": "point",
+      "title": "Pontotoc forecast",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-15T15:07:29.831266+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "published_at": null
+    },
+    {
+      "id": "hour",
+      "title": "Pontotoc hourly temperatures",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-15T15:07:29.831266+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "published_at": null
+    },
+    {
+      "id": "usfa",
+      "title": "Home heating fire prevention",
+      "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating/",
+      "publisher": "U.S. Fire Administration",
+      "role": "background",
+      "verified_at": "2026-12-15T15:07:29.831266+00:00",
+      "verification_url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "With a low near 23 degrees forecast for Pontotoc on Tuesday night, Pontotoc Electric Power Association is asking members to check their space heaters for recalls and damage before plugging them in.",
+      "source_ids": [
+        "power",
+        "point"
+      ],
+      "evidence": "The cooperative\u2019s Monday notice lists a recall search and cord inspection. The graphic calls for a heater checkup. The Pontotoc grid gives the overnight forecast.",
+      "statistics": "Low near 23 degrees.",
+      "date_context": "PEPA notice Monday, Dec. 14. Tuesday, Dec. 15, 2026, morning outlook for Tuesday night and Wednesday, Dec. 16. Times Central.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc Electric Power Association, National Weather Service Memphis and U.S. Fire Administration"
+    },
+    {
+      "id": "f2",
+      "statement": "The cooperative directs owners to the U.S. Consumer Product Safety Commission\u2019s recall list at cpsc.gov/recalls to check their model. Look for frayed cords, a testing lab label, tip-over protection and an automatic shutoff for overheating. Stop using a unit that rattles or produces less heat than usual, the cooperative says.",
+      "source_ids": [
+        "power"
+      ],
+      "evidence": "The advisory identifies the federal recall directory, testing marks and multiple warning signs. No assertion about any particular product being recalled.",
+      "statistics": "None asserted",
+      "date_context": "PEPA notice Monday, Dec. 14. Tuesday, Dec. 15, 2026, morning outlook for Tuesday night and Wednesday, Dec. 16. Times Central.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc Electric Power Association, National Weather Service Memphis and U.S. Fire Administration"
+    },
+    {
+      "id": "f3",
+      "statement": "The U.S. Fire Administration recommends keeping anything that can burn at least 3 feet from the heater. Turn it off before leaving the room or going to bed. Pontotoc Electric also recommends testing smoke alarms.",
+      "source_ids": [
+        "usfa",
+        "power"
+      ],
+      "evidence": "Federal heating page gives clearance and shutoff instructions. Cooperative advises a smoke alarm test.",
+      "statistics": "At least 3 feet.",
+      "date_context": "PEPA notice Monday, Dec. 14. Tuesday, Dec. 15, 2026, morning outlook for Tuesday night and Wednesday, Dec. 16. Times Central.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc Electric Power Association, National Weather Service Memphis and U.S. Fire Administration"
+    },
+    {
+      "id": "f4",
+      "statement": "The National Weather Service\u2019s Tuesday morning forecast puts Pontotoc at 33 degrees at 9 p.m. and 31 at 10 p.m. Every hourly reading from then through 8 a.m. Wednesday is below freezing. The forecast climbs to 36 degrees by 9 a.m. and calls for a high near 53 Wednesday afternoon.",
+      "source_ids": [
+        "hour",
+        "point"
+      ],
+      "evidence": "Pontotoc grid MEG 82,28 updated at 5:15 a.m. Central. Checked all 11 hourly values below 32 between 10 p.m. and 8 a.m. The daily high is 53.",
+      "statistics": "33, 31, 36 and 53 degrees. Times Central.",
+      "date_context": "PEPA notice Monday, Dec. 14. Tuesday, Dec. 15, 2026, morning outlook for Tuesday night and Wednesday, Dec. 16. Times Central.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc Electric Power Association, National Weather Service Memphis and U.S. Fire Administration"
+    },
+    {
+      "id": "f5",
+      "statement": "Memphis forecasters expect Wednesday to be the coldest morning of the week across the Mid-South. They advise bringing pets inside, covering outdoor faucets and protecting exposed pipes before temperatures drop.",
+      "source_ids": [
+        "cold",
+        "area"
+      ],
+      "evidence": "The 5:21 a.m. discussion identifies the coldest morning. The regional graphic and post include precautions. The graphic does not list Pontotoc, so local temperatures come from the point forecast.",
+      "statistics": "None asserted",
+      "date_context": "PEPA notice Monday, Dec. 14. Tuesday, Dec. 15, 2026, morning outlook for Tuesday night and Wednesday, Dec. 16. Times Central.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc Electric Power Association, National Weather Service Memphis and U.S. Fire Administration"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "With a low near 23 degrees forecast for Pontotoc on Tuesday night, Pontotoc Electric Power Association is asking members to check their space heaters for recalls and damage before plugging them in.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The cooperative directs owners to the U.S. Consumer Product Safety Commission\u2019s recall list at cpsc.gov/recalls to check their model. Look for frayed cords, a testing lab label, tip-over protection and an automatic shutoff for overheating. Stop using a unit that rattles or produces less heat than usual, the cooperative says.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The U.S. Fire Administration recommends keeping anything that can burn at least 3 feet from the heater. Turn it off before leaving the room or going to bed. Pontotoc Electric also recommends testing smoke alarms.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The National Weather Service\u2019s Tuesday morning forecast puts Pontotoc at 33 degrees at 9 p.m. and 31 at 10 p.m. Every hourly reading from then through 8 a.m. Wednesday is below freezing. The forecast climbs to 36 degrees by 9 a.m. and calls for a high near 53 Wednesday afternoon.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Memphis forecasters expect Wednesday to be the coldest morning of the week across the Mid-South. They advise bringing pets inside, covering outdoor faucets and protecting exposed pipes before temperatures drop.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-electric-space-heater-checks-wednesday-freeze.png",
+    "sha256": "76f8a349edf958af9a40e7d6708da8974b98939b9bdedeacb8922d7ab1923be3",
+    "alt_text": "Check for recalls, keep a three-foot clearance from items that can burn and switch the heater off before leaving the room or going to bed.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-15T15:07:29.831266+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 15, 2026 Pontotoc News morning editorial shift. Publish the reviewed article after authenticated preflight."
+  }
+}
