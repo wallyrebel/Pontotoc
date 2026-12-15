@@ -1,0 +1,195 @@
+{
+  "title": "South Pontotoc girls reach 14\u20130 with 65\u201317 win over Hamilton as boys drop fourth straight",
+  "excerpt": "The Cougars held a fourth opponent below 20 points. Hamilton won the boys game 61\u201338 before South\u2019s Tuesday trip to North Pontotoc.",
+  "locality": "South Pontotoc High School, Pontotoc County, Mississippi, and Ecru, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:girls-varsity-basketball:south-pontotoc:hamilton:2026-12-14:final",
+    "ms:boys-varsity-basketball:south-pontotoc:hamilton:2026-12-14:final"
+  ],
+  "sources": [
+    {
+      "id": "state-g",
+      "title": "Dec. 14 Mississippi girls basketball finals",
+      "url": "https://www.maxpreps.com/ms/basketball/girls/scores/?date=12/14/2026",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-15T15:10:02.772403+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/girls/scores/?date=12/14/2026",
+      "published_at": null
+    },
+    {
+      "id": "state-b",
+      "title": "Dec. 14 Mississippi boys basketball finals",
+      "url": "https://www.maxpreps.com/ms/basketball/scores/?date=12/14/2026",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-15T15:10:02.772403+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/scores/?date=12/14/2026",
+      "published_at": null
+    },
+    {
+      "id": "south-g",
+      "title": "South Pontotoc girls season results",
+      "url": "https://www.maxpreps.com/ms/pontotoc/south-pontotoc-cougars/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-15T15:10:02.772403+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/south-pontotoc-cougars/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "south-b",
+      "title": "South Pontotoc boys season results",
+      "url": "https://www.maxpreps.com/ms/pontotoc/south-pontotoc-cougars/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-15T15:10:02.772403+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/south-pontotoc-cougars/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "north-g",
+      "title": "North Pontotoc girls home schedule",
+      "url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-15T15:10:02.772403+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "north-b",
+      "title": "North Pontotoc boys home schedule",
+      "url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-15T15:10:02.772403+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/basketball/schedule/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "South Pontotoc\u2019s girls beat Hamilton 65\u201317 at home Monday to take a 14\u20130 record into Tuesday\u2019s trip to North Pontotoc. The Hamilton boys won the second game 61\u201338, sending South to its fourth straight loss.",
+      "source_ids": [
+        "state-g",
+        "state-b",
+        "south-g",
+        "south-b",
+        "north-g"
+      ],
+      "evidence": "Both Dec. 14 Mississippi scoreboards mark the results final. Independently matched the scores to both teams\u2019 schedules and quarter totals. Counted 14 girls wins and the four latest boys losses.",
+      "statistics": "65\u201317, 14\u20130, 61\u201338, four straight.",
+      "date_context": "Varsity scores Monday, Dec. 14, 2026. Records through Monday. Upcoming district games Tuesday, Dec. 15, 2026, Central time.",
+      "locality": "South Pontotoc High School, Pontotoc County, Mississippi, and Ecru, Mississippi",
+      "identities": "South Pontotoc Cougars, Hamilton Lions, North Pontotoc Vikings, Ashland, East Webster, Baldwyn, New Albany and Delta Academy."
+    },
+    {
+      "id": "f2",
+      "statement": "Hamilton is the fourth team South\u2019s girls have held below 20 points this season and the third in eight days. The Cougars gave up 19 apiece to East Webster on Dec. 7 and Baldwyn on Dec. 8. Only Ashland scored fewer than Hamilton, with 16 on Nov. 7.",
+      "source_ids": [
+        "state-g",
+        "south-g"
+      ],
+      "evidence": "Compared opponent scores in all 14 games through Monday. The Dec. 7\u201314 span covers eight calendar dates.",
+      "statistics": "Opponents below 20 scored 16, 19, 19 and 17.",
+      "date_context": "Varsity scores Monday, Dec. 14, 2026. Records through Monday. Upcoming district games Tuesday, Dec. 15, 2026, Central time.",
+      "locality": "South Pontotoc High School, Pontotoc County, Mississippi, and Ecru, Mississippi",
+      "identities": "South Pontotoc Cougars, Hamilton Lions, North Pontotoc Vikings, Ashland, East Webster, Baldwyn, New Albany and Delta Academy."
+    },
+    {
+      "id": "f3",
+      "statement": "The South boys are 5\u20139. Their skid began with a 47\u201345 loss to Baldwyn on Dec. 8. New Albany and Hamilton each beat the Cougars by 23 points, with a 60\u201355 loss to Delta Academy in between.",
+      "source_ids": [
+        "state-b",
+        "south-b"
+      ],
+      "evidence": "Boys schedule shows losses Dec. 8, 11, 12 and 14. New Albany won 67\u201344. Both 67 minus 44 and 61 minus 38 equal 23.",
+      "statistics": "5\u20139, 47\u201345, 67\u201344, 60\u201355 and 61\u201338.",
+      "date_context": "Varsity scores Monday, Dec. 14, 2026. Records through Monday. Upcoming district games Tuesday, Dec. 15, 2026, Central time.",
+      "locality": "South Pontotoc High School, Pontotoc County, Mississippi, and Ecru, Mississippi",
+      "identities": "South Pontotoc Cougars, Hamilton Lions, North Pontotoc Vikings, Ashland, East Webster, Baldwyn, New Albany and Delta Academy."
+    },
+    {
+      "id": "f4",
+      "statement": "North Pontotoc hosts the district doubleheader in Ecru on Tuesday, Dec. 15. The girls play at 6 p.m. and the boys follow at 7:30. South\u2019s girls are 1\u20130 in district play and the boys are 0\u20131.",
+      "source_ids": [
+        "north-g",
+        "north-b",
+        "south-g",
+        "south-b"
+      ],
+      "evidence": "Host and visitor schedules agree on venue, times and district designation. Checked district records on both South schedules.",
+      "statistics": "Dec. 15 at 6 and 7:30 p.m. District records 1\u20130 and 0\u20131.",
+      "date_context": "Varsity scores Monday, Dec. 14, 2026. Records through Monday. Upcoming district games Tuesday, Dec. 15, 2026, Central time.",
+      "locality": "South Pontotoc High School, Pontotoc County, Mississippi, and Ecru, Mississippi",
+      "identities": "South Pontotoc Cougars, Hamilton Lions, North Pontotoc Vikings, Ashland, East Webster, Baldwyn, New Albany and Delta Academy."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "South Pontotoc\u2019s girls beat Hamilton 65\u201317 at home Monday to take a 14\u20130 record into Tuesday\u2019s trip to North Pontotoc. The Hamilton boys won the second game 61\u201338, sending South to its fourth straight loss.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Hamilton is the fourth team South\u2019s girls have held below 20 points this season and the third in eight days. The Cougars gave up 19 apiece to East Webster on Dec. 7 and Baldwyn on Dec. 8. Only Ashland scored fewer than Hamilton, with 16 on Nov. 7.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The South boys are 5\u20139. Their skid began with a 47\u201345 loss to Baldwyn on Dec. 8. New Albany and Hamilton each beat the Cougars by 23 points, with a 60\u201355 loss to Delta Academy in between.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "North Pontotoc hosts the district doubleheader in Ecru on Tuesday, Dec. 15. The girls play at 6 p.m. and the boys follow at 7:30. South\u2019s girls are 1\u20130 in district play and the boys are 0\u20131.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/south-pontotoc-girls-hamilton-win-fourteen-boys-final.png",
+    "sha256": "41608cd9909a8735dbe54cd600a98a11b1811e2edf8211303b14f66873e745b3",
+    "alt_text": "South Pontotoc\u2019s girls beat Hamilton 65\u201317. Hamilton won the boys game 61\u201338. Both South teams visit North Pontotoc on Tuesday.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-15T15:10:02.772403+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 15, 2026 Pontotoc News morning editorial shift. Publish the reviewed article after authenticated preflight."
+  }
+}
