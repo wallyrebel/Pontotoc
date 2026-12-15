@@ -1,0 +1,150 @@
+{
+  "title": "Pontotoc City Schools receives $34,670.41 for teacher-designed classroom projects",
+  "excerpt": "Pontotoc Middle School teachers were invited to propose projects costing up to $5,000 each. The district has now announced its share of Toyota Mississippi\u2019s classroom program.",
+  "locality": "Pontotoc Middle School, Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc-city:toyota:2026-12-14:teacher-choice-classroom-grant-award"
+  ],
+  "sources": [
+    {
+      "id": "award",
+      "title": "District announcement of the $34,670.41 classroom grant",
+      "url": "https://www.facebook.com/100049817270845/posts/pfbid0SbWPzBTZpmV7qoBDpLTTvj2BXKBzWqN6T87rKbMMQinVrcgU5e8QrcRVFr8RCqKcl/",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-12-15T01:41:51.332075+00:00",
+      "verification_url": "https://www.facebook.com/100049817270845/posts/pfbid0SbWPzBTZpmV7qoBDpLTTvj2BXKBzWqN6T87rKbMMQinVrcgU5e8QrcRVFr8RCqKcl/",
+      "published_at": null
+    },
+    {
+      "id": "invitation",
+      "title": "Toyota\u2019s original invitation to Pontotoc Middle School teachers",
+      "url": "https://pressroom.toyota.com/driving-education-forward-toyota-mississippi-gives-back-to-teachers/",
+      "publisher": "Toyota Mississippi",
+      "role": "background",
+      "verified_at": "2026-12-15T01:41:51.332075+00:00",
+      "verification_url": "https://pressroom.toyota.com/driving-education-forward-toyota-mississippi-gives-back-to-teachers/",
+      "published_at": null
+    },
+    {
+      "id": "donor",
+      "title": "Toyota\u2019s 2026 Pontotoc City and County classroom grant program",
+      "url": "https://pressroom.toyota.com/driving-opportunity-toyotas-community-impact-across-the-u-s/",
+      "publisher": "Toyota Mississippi",
+      "role": "background",
+      "verified_at": "2026-12-15T01:41:51.332075+00:00",
+      "verification_url": "https://pressroom.toyota.com/driving-opportunity-toyotas-community-impact-across-the-u-s/",
+      "published_at": null
+    },
+    {
+      "id": "report",
+      "title": "Dec. 14 report on the Pontotoc Middle School awards",
+      "url": "https://tippahnews.com/mississippi-news/pontotoc-middle-school-teachers-receive-34670-in-toyota-classroom-grants/",
+      "publisher": "Tippah News",
+      "role": "background",
+      "verified_at": "2026-12-15T01:41:51.332075+00:00",
+      "verification_url": "https://tippahnews.com/mississippi-news/pontotoc-middle-school-teachers-receive-34670-in-toyota-classroom-grants/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc City School District has received $34,670.41 from Toyota Mississippi for classroom projects proposed by teachers. The district announced the amount Monday, Dec. 14. At Pontotoc Middle School, teachers could ask for up to $5,000 apiece to try an idea with their students.",
+      "source_ids": [
+        "award",
+        "invitation",
+        "report"
+      ],
+      "evidence": "The district\u2019s public announcement gives the amount and grant name. Toyota\u2019s own announcement identifies the school, eligibility and maximum proposal size.",
+      "statistics": "$34,670.41 total; up to $5,000 per proposal.",
+      "date_context": "District announcement on Monday, December 14, 2026, following the 2026 Teacher Appreciation Week grant invitation.",
+      "locality": "Pontotoc Middle School, Pontotoc, Mississippi",
+      "identities": "Pontotoc City School District; Toyota Mississippi; Pontotoc Middle School"
+    },
+    {
+      "id": "f2",
+      "statement": "Toyota opened applications during Teacher Appreciation Week and invited every Pontotoc Middle School teacher to apply. Teachers could propose an educational program, new classroom resources or another way to help students learn. The company originally said it would announce the recipients in the fall.",
+      "source_ids": [
+        "invitation"
+      ],
+      "evidence": "Toyota\u2019s program announcement ties the application to Teacher Appreciation Week and describes the invitation, project scope and expected timing.",
+      "statistics": "None asserted.",
+      "date_context": "District announcement on Monday, December 14, 2026, following the 2026 Teacher Appreciation Week grant invitation.",
+      "locality": "Pontotoc Middle School, Pontotoc, Mississippi",
+      "identities": "Pontotoc City School District; Toyota Mississippi; Pontotoc Middle School"
+    },
+    {
+      "id": "f3",
+      "statement": "Toyota set aside $60,000 for Teacher Choice grants across Pontotoc City and Pontotoc County schools in 2026. The city district\u2019s award amounts to about 58% of that total. Toyota cites hands-on instruction and reading projects as examples of what teachers could propose. The district\u2019s announcement gives a total for the award without a project-by-project breakdown.",
+      "source_ids": [
+        "award",
+        "donor",
+        "report"
+      ],
+      "evidence": "Toyota describes $60,000 for city and county classrooms and examples of eligible activities. The district announced $34,670.41; the shared report supplies no individual awards. 34,670.41 divided by 60,000 is 57.78%.",
+      "statistics": "$60,000 program; approximately 58%.",
+      "date_context": "District announcement on Monday, December 14, 2026, following the 2026 Teacher Appreciation Week grant invitation.",
+      "locality": "Pontotoc Middle School, Pontotoc, Mississippi",
+      "identities": "Pontotoc City School District; Toyota Mississippi; Pontotoc Middle School"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc City School District has received $34,670.41 from Toyota Mississippi for classroom projects proposed by teachers. The district announced the amount Monday, Dec. 14. At Pontotoc Middle School, teachers could ask for up to $5,000 apiece to try an idea with their students.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Toyota opened applications during Teacher Appreciation Week and invited every Pontotoc Middle School teacher to apply. Teachers could propose an educational program, new classroom resources or another way to help students learn. The company originally said it would announce the recipients in the fall.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Toyota set aside $60,000 for Teacher Choice grants across Pontotoc City and Pontotoc County schools in 2026. The city district\u2019s award amounts to about 58% of that total. Toyota cites hands-on instruction and reading projects as examples of what teachers could propose. The district\u2019s announcement gives a total for the award without a project-by-project breakdown.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-middle-school-toyota-teacher-choice-classroom-grants.png",
+    "sha256": "942c38d5e17326da15990686d6faf72b072bc15e04c3f2dc5f95c3effca26ad0",
+    "alt_text": "Toyota Teacher Choice grants: $34,670.41 to Pontotoc City Schools, up to $5,000 per proposal, and $60,000 for the city and county program.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-15T01:41:51.332075+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 14, 2026 supplemental editorial shift. Publish the reviewed article after authenticated preflight."
+  }
+}
