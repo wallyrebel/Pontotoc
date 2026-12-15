@@ -1,0 +1,196 @@
+{
+  "title": "Mississippi sophomores face two Jan. 31 deadlines for a state school board seat",
+  "excerpt": "The packet needs a postmark by Sunday, Jan. 31. Students also have to email a link to a video of four minutes or less by 5 p.m. that day.",
+  "locality": "Pontotoc County and other Mississippi school districts",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:education:state-board:2027-2029:junior-student-representative-applications"
+  ],
+  "sources": [
+    {
+      "id": "studentrep",
+      "title": "Mississippi\u2019s call for sophomore applicants",
+      "url": "https://msachieves.mdek12.org/applications-open-for-state-board-of-education-junior-representative-position-deadline-is-jan-31/",
+      "publisher": "Mississippi Department of Education",
+      "role": "event",
+      "verified_at": "2026-12-15T22:02:12.810677+00:00",
+      "verification_url": "https://msachieves.mdek12.org/applications-open-for-state-board-of-education-junior-representative-position-deadline-is-jan-31/",
+      "published_at": "2026-12-14T19:23:54+00:00"
+    },
+    {
+      "id": "packet",
+      "title": "Application and checklist (Word document)",
+      "url": "https://msachieves.mdek12.org/wp-content/uploads/2026/12/STUDENT-REPRESENTATIVE-APPLICATION-FINAL.docx",
+      "publisher": "Mississippi Department of Education",
+      "role": "event",
+      "verified_at": "2026-12-15T22:02:12.810677+00:00",
+      "verification_url": "https://msachieves.mdek12.org/wp-content/uploads/2026/12/STUDENT-REPRESENTATIVE-APPLICATION-FINAL.docx",
+      "published_at": null
+    },
+    {
+      "id": "timeline",
+      "title": "Interview and appointment schedule (PDF)",
+      "url": "https://msachieves.mdek12.org/wp-content/uploads/2026/12/Timeline.pdf",
+      "publisher": "Mississippi Department of Education",
+      "role": "event",
+      "verified_at": "2026-12-15T22:02:12.810677+00:00",
+      "verification_url": "https://msachieves.mdek12.org/wp-content/uploads/2026/12/Timeline.pdf",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County sophomores who want a seat on the Mississippi State Board of Education have two deadlines on Sunday, Jan. 31, 2027. Their application packet must be postmarked by that date. A link to a video they make must reach the state by email by 5 p.m. the same day.",
+      "source_ids": [
+        "studentrep",
+        "packet",
+        "timeline"
+      ],
+      "evidence": "The Dec. 14 state notice invites current sophomores. The packet separates a postmark requirement from an electronic video deadline. Checked Sunday against the calendar.",
+      "statistics": "Jan. 31, 2027, 5 p.m.",
+      "date_context": "MDE notice on Dec. 14, 2026. Sunday, Jan. 31, 2027, deadline in Mississippi. Proposed selection and start dates in June and July 2027.",
+      "locality": "Pontotoc County and other Mississippi school districts",
+      "identities": "Mississippi State Board of Education, Mississippi Department of Education and Stephanie Campbell"
+    },
+    {
+      "id": "f2",
+      "statement": "The board will select one rising junior to represent students without a vote. The appointee attends board meetings, brings classroom concerns to policy discussions and continues as the senior representative the following year.",
+      "source_ids": [
+        "packet",
+        "studentrep"
+      ],
+      "evidence": "The student acknowledgment describes one junior appointment each year, nonvoting participation and a second year as senior representative.",
+      "statistics": "One junior seat, two years.",
+      "date_context": "MDE notice on Dec. 14, 2026. Sunday, Jan. 31, 2027, deadline in Mississippi. Proposed selection and start dates in June and July 2027.",
+      "locality": "Pontotoc County and other Mississippi school districts",
+      "identities": "Mississippi State Board of Education, Mississippi Department of Education and Stephanie Campbell"
+    },
+    {
+      "id": "f3",
+      "statement": "Applicants must live in Mississippi, attend a Mississippi public high school or charter school and be on track to enter 11th grade in good standing. The minimum overall grade point average is 3.0.",
+      "source_ids": [
+        "packet"
+      ],
+      "evidence": "Checked the eligibility section and the counselor certification.",
+      "statistics": "Grade 11 and a minimum 3.0 GPA.",
+      "date_context": "MDE notice on Dec. 14, 2026. Sunday, Jan. 31, 2027, deadline in Mississippi. Proposed selection and start dates in June and July 2027.",
+      "locality": "Pontotoc County and other Mississippi school districts",
+      "identities": "Mississippi State Board of Education, Mississippi Department of Education and Stephanie Campbell"
+    },
+    {
+      "id": "f4",
+      "statement": "Several parts require help from the school. The superintendent, principal and counselor must sign the verification form. Students also need recommendations from a teacher who taught them, an administrator and a third adult who knows them and is outside the family.",
+      "source_ids": [
+        "packet"
+      ],
+      "evidence": "School personnel verification and the three distinct letters are separate checklist items.",
+      "statistics": "Three school signatures and three letters.",
+      "date_context": "MDE notice on Dec. 14, 2026. Sunday, Jan. 31, 2027, deadline in Mississippi. Proposed selection and start dates in June and July 2027.",
+      "locality": "Pontotoc County and other Mississippi school districts",
+      "identities": "Mississippi State Board of Education, Mississippi Department of Education and Stephanie Campbell"
+    },
+    {
+      "id": "f5",
+      "statement": "The packet calls for three essays of up to 250 words each. In a video lasting no more than four minutes, applicants explain how they would speak for students across Mississippi. The department recommends using YouTube\u2019s unlisted setting. Send the link to sbestudentrep@mdek12.org with the student\u2019s name in the subject line.",
+      "source_ids": [
+        "packet"
+      ],
+      "evidence": "The essay checklist sets a limit per answer. The video instructions specify the subject line, destination and recommended visibility setting.",
+      "statistics": "Three responses, 250 words each, four minutes maximum.",
+      "date_context": "MDE notice on Dec. 14, 2026. Sunday, Jan. 31, 2027, deadline in Mississippi. Proposed selection and start dates in June and July 2027.",
+      "locality": "Pontotoc County and other Mississippi school districts",
+      "identities": "Mississippi State Board of Education, Mississippi Department of Education and Stephanie Campbell"
+    },
+    {
+      "id": "f6",
+      "statement": "The board\u2019s tentative schedule calls for finalist interviews and a selection June 16. The term starts July 1. Students can get the full packet from their principal or counselor and direct questions to Stephanie Campbell at the state education department at 601-359-9714.",
+      "source_ids": [
+        "studentrep",
+        "timeline",
+        "packet"
+      ],
+      "evidence": "The schedule allows revisions. The packet specifies both school sources and the same office contact as the news release.",
+      "statistics": "June 16 and July 1, 2027. Office 601-359-9714.",
+      "date_context": "MDE notice on Dec. 14, 2026. Sunday, Jan. 31, 2027, deadline in Mississippi. Proposed selection and start dates in June and July 2027.",
+      "locality": "Pontotoc County and other Mississippi school districts",
+      "identities": "Mississippi State Board of Education, Mississippi Department of Education and Stephanie Campbell"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County sophomores who want a seat on the Mississippi State Board of Education have two deadlines on Sunday, Jan. 31, 2027. Their application packet must be postmarked by that date. A link to a video they make must reach the state by email by 5 p.m. the same day.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The board will select one rising junior to represent students without a vote. The appointee attends board meetings, brings classroom concerns to policy discussions and continues as the senior representative the following year.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Applicants must live in Mississippi, attend a Mississippi public high school or charter school and be on track to enter 11th grade in good standing. The minimum overall grade point average is 3.0.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Several parts require help from the school. The superintendent, principal and counselor must sign the verification form. Students also need recommendations from a teacher who taught them, an administrator and a third adult who knows them and is outside the family.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The packet calls for three essays of up to 250 words each. In a video lasting no more than four minutes, applicants explain how they would speak for students across Mississippi. The department recommends using YouTube\u2019s unlisted setting. Send the link to sbestudentrep@mdek12.org with the student\u2019s name in the subject line.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "The board\u2019s tentative schedule calls for finalist interviews and a selection June 16. The term starts July 1. Students can get the full packet from their principal or counselor and direct questions to Stephanie Campbell at the state education department at 601-359-9714.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-school-board-sophomores-january-video-deadline.png",
+    "sha256": "f68c4cb32709c73832306feda7cf7381ce8a4625c855056e48ec4b8da3bb5aad",
+    "alt_text": "Postmark the state board packet by Jan. 31, 2027. Email the link to a video of up to four minutes by 5 p.m. the same day.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-15T22:02:12.810677+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f5"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon shift on December 15, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
