@@ -1,0 +1,223 @@
+{
+  "title": "What Mississippi\u2019s new seafood seal tells diners about shrimp, crawfish and fish",
+  "excerpt": "Restaurants, seafood markets and grocers statewide can apply. A 70% domestic share is only the first test for the free program.",
+  "locality": "Pontotoc County and other Mississippi communities",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:marine-resources:2026-12-15:gulf-seafood-partner-program-launch"
+  ],
+  "sources": [
+    {
+      "id": "gov",
+      "title": "Statewide program announcement",
+      "url": "https://governorreeves.ms.gov/governor-tate-reeves-launches-mississippi-gulf-seafood-marketing-program/",
+      "publisher": "Office of Gov. Tate Reeves",
+      "role": "event",
+      "verified_at": "2026-12-15T22:04:10.899170+00:00",
+      "verification_url": "https://governorreeves.ms.gov/governor-tate-reeves-launches-mississippi-gulf-seafood-marketing-program/",
+      "published_at": "2026-12-15T16:13:36+00:00"
+    },
+    {
+      "id": "fishapp",
+      "title": "Partner application and item calculator",
+      "url": "https://www.coastalmississippi.com/ms-gulf-seafood/become-a-partner/application/",
+      "publisher": "Mississippi Gulf Seafood and Coastal Mississippi",
+      "role": "event",
+      "verified_at": "2026-12-15T22:04:10.899170+00:00",
+      "verification_url": "https://www.coastalmississippi.com/ms-gulf-seafood/become-a-partner/application/",
+      "published_at": null
+    },
+    {
+      "id": "partner",
+      "title": "Eligibility and review process",
+      "url": "https://www.coastalmississippi.com/ms-gulf-seafood/become-a-partner/",
+      "publisher": "Mississippi Gulf Seafood and Coastal Mississippi",
+      "role": "event",
+      "verified_at": "2026-12-15T22:04:10.899170+00:00",
+      "verification_url": "https://www.coastalmississippi.com/ms-gulf-seafood/become-a-partner/",
+      "published_at": null
+    },
+    {
+      "id": "eat",
+      "title": "Restaurant directory",
+      "url": "https://www.coastalmississippi.com/ms-gulf-seafood/where-to-eat/",
+      "publisher": "Mississippi Gulf Seafood and Coastal Mississippi",
+      "role": "background",
+      "verified_at": "2026-12-15T22:04:10.899170+00:00",
+      "verification_url": "https://www.coastalmississippi.com/ms-gulf-seafood/where-to-eat/",
+      "published_at": null
+    },
+    {
+      "id": "buy",
+      "title": "Seafood market directory",
+      "url": "https://www.coastalmississippi.com/ms-gulf-seafood/where-to-buy/",
+      "publisher": "Mississippi Gulf Seafood and Coastal Mississippi",
+      "role": "background",
+      "verified_at": "2026-12-15T22:04:10.899170+00:00",
+      "verification_url": "https://www.coastalmississippi.com/ms-gulf-seafood/where-to-buy/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "A Pontotoc restaurant with 10 seafood items on its menu could qualify for Mississippi\u2019s new seafood seal with seven domestic choices. But even one imported shrimp or crawfish item would rule it out.",
+      "source_ids": [
+        "fishapp",
+        "gov",
+        "partner"
+      ],
+      "evidence": "Illustration only. Seven divided by ten is 70%. The application applies an additional all-domestic test separately to shrimp and crawfish.",
+      "statistics": "Hypothetical 7 of 10, or 70%.",
+      "date_context": "Program announced Tuesday, Dec. 15, 2026, in Biloxi. Enrollment information and partner standards checked that afternoon.",
+      "locality": "Pontotoc County and other Mississippi communities",
+      "identities": "Mississippi Department of Marine Resources, Gov. Tate Reeves, Coastal Mississippi and Mississippi Gulf Seafood"
+    },
+    {
+      "id": "f2",
+      "statement": "Gov. Tate Reeves announced the Mississippi Gulf Seafood Marketing Program on Tuesday in Biloxi. Restaurants, seafood markets and grocers anywhere in the state can apply for a free listing through the Mississippi Department of Marine Resources.",
+      "source_ids": [
+        "gov",
+        "partner",
+        "fishapp"
+      ],
+      "evidence": "The Dec. 15 announcement identifies the place and statewide reach. The program page specifies no placement fee and identifies the reviewing agency.",
+      "statistics": "Dec. 15, 2026.",
+      "date_context": "Program announced Tuesday, Dec. 15, 2026, in Biloxi. Enrollment information and partner standards checked that afternoon.",
+      "locality": "Pontotoc County and other Mississippi communities",
+      "identities": "Mississippi Department of Marine Resources, Gov. Tate Reeves, Coastal Mississippi and Mississippi Gulf Seafood"
+    },
+    {
+      "id": "f3",
+      "statement": "The application counts items. A business enters the total number of seafood offerings and the number that qualify as domestic. At least 70% must be domestic, including all shrimp and all crawfish. The governor\u2019s office says domestic seafood must be harvested or raised in the United States and processed here.",
+      "source_ids": [
+        "gov",
+        "fishapp",
+        "partner"
+      ],
+      "evidence": "Checked the two count fields, separate shrimp and crawfish confirmations and the definition in the state release.",
+      "statistics": "At least 70% overall and 100% each for shrimp and crawfish.",
+      "date_context": "Program announced Tuesday, Dec. 15, 2026, in Biloxi. Enrollment information and partner standards checked that afternoon.",
+      "locality": "Pontotoc County and other Mississippi communities",
+      "identities": "Mississippi Department of Marine Resources, Gov. Tate Reeves, Coastal Mississippi and Mississippi Gulf Seafood"
+    },
+    {
+      "id": "f4",
+      "statement": "That distinction matters to diners. The seal allows a business to carry some imported fish. Someone who wants to know where a particular fillet came from can check the origin listed for that item or ask the server.",
+      "source_ids": [
+        "gov",
+        "eat",
+        "partner"
+      ],
+      "evidence": "The sourcing rule admits other imported items within the overall threshold. The restaurant guide recommends asking staff.",
+      "statistics": "None asserted",
+      "date_context": "Program announced Tuesday, Dec. 15, 2026, in Biloxi. Enrollment information and partner standards checked that afternoon.",
+      "locality": "Pontotoc County and other Mississippi communities",
+      "identities": "Mississippi Department of Marine Resources, Gov. Tate Reeves, Coastal Mississippi and Mississippi Gulf Seafood"
+    },
+    {
+      "id": "f5",
+      "statement": "Applicants can upload a menu or provide a link to it. The form also asks for seafood specials, supplier information and a signed affidavit. The program says review typically takes two to three business days.",
+      "source_ids": [
+        "partner",
+        "fishapp"
+      ],
+      "evidence": "The application accepts a PDF, an image or a menu link. The partner FAQ describes typical review time.",
+      "statistics": "Two to three business days.",
+      "date_context": "Program announced Tuesday, Dec. 15, 2026, in Biloxi. Enrollment information and partner standards checked that afternoon.",
+      "locality": "Pontotoc County and other Mississippi communities",
+      "identities": "Mississippi Department of Marine Resources, Gov. Tate Reeves, Coastal Mississippi and Mississippi Gulf Seafood"
+    },
+    {
+      "id": "f6",
+      "statement": "Approved businesses receive signs for the window and tabletop displays. The program maintains separate online guides for people looking for a restaurant and those shopping for seafood to cook at home.",
+      "source_ids": [
+        "gov",
+        "eat",
+        "buy"
+      ],
+      "evidence": "The release lists window clings and table tents. Both reader directories opened and identified their respective audiences.",
+      "statistics": "Two directories.",
+      "date_context": "Program announced Tuesday, Dec. 15, 2026, in Biloxi. Enrollment information and partner standards checked that afternoon.",
+      "locality": "Pontotoc County and other Mississippi communities",
+      "identities": "Mississippi Department of Marine Resources, Gov. Tate Reeves, Coastal Mississippi and Mississippi Gulf Seafood"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "A Pontotoc restaurant with 10 seafood items on its menu could qualify for Mississippi\u2019s new seafood seal with seven domestic choices. But even one imported shrimp or crawfish item would rule it out.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Gov. Tate Reeves announced the Mississippi Gulf Seafood Marketing Program on Tuesday in Biloxi. Restaurants, seafood markets and grocers anywhere in the state can apply for a free listing through the Mississippi Department of Marine Resources.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The application counts items. A business enters the total number of seafood offerings and the number that qualify as domestic. At least 70% must be domestic, including all shrimp and all crawfish. The governor\u2019s office says domestic seafood must be harvested or raised in the United States and processed here.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "That distinction matters to diners. The seal allows a business to carry some imported fish. Someone who wants to know where a particular fillet came from can check the origin listed for that item or ask the server.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Applicants can upload a menu or provide a link to it. The form also asks for seafood specials, supplier information and a signed affidavit. The program says review typically takes two to three business days.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Approved businesses receive signs for the window and tabletop displays. The program maintains separate online guides for people looking for a restaurant and those shopping for seafood to cook at home.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-seafood-seal-restaurants-markets-domestic-shrimp-crawfish.png",
+    "sha256": "0c3abf60a94e0922458f4d7b7201d6d7261bbe779e0d7226da99b17b069af885",
+    "alt_text": "The seal requires at least 70% domestic seafood items overall, with all shrimp and all crawfish sourced domestically.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-15T22:04:10.899170+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3",
+      "f4"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon shift on December 15, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
