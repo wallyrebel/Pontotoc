@@ -1,0 +1,184 @@
+{
+  "title": "Mississippi PERS sets Dec. 15 for lump-sum cost-of-living deposits, Jan. 4 for next monthly payment",
+  "excerpt": "The retirement system lists Dec. 14 for mailing annual adjustment checks. Its 2025 county breakdown showed 924 retirees and beneficiaries in Pontotoc County.",
+  "locality": "Pontotoc County, Mississippi, and statewide",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pers:2026-12-15:cola-deposit-and-january-benefit-calendar"
+  ],
+  "sources": [
+    {
+      "id": "pers",
+      "title": "PERS benefit schedule and cost-of-living options",
+      "url": "https://www.pers.ms.gov/retiree-resources",
+      "publisher": "Public Employees\u2019 Retirement System of Mississippi",
+      "role": "event",
+      "verified_at": "2026-12-15T15:22:09.952897+00:00",
+      "verification_url": "https://www.pers.ms.gov/retiree-resources",
+      "published_at": null
+    },
+    {
+      "id": "benefits",
+      "title": "PERS Facts and Figures, county table on page 8",
+      "url": "https://www.pers.ms.gov/Content/Supplemental/persfacts_figures.pdf",
+      "publisher": "Public Employees\u2019 Retirement System of Mississippi",
+      "role": "background",
+      "verified_at": "2026-12-15T15:22:09.952897+00:00",
+      "verification_url": "https://www.pers.ms.gov/Content/Supplemental/persfacts_figures.pdf",
+      "published_at": null
+    },
+    {
+      "id": "cola",
+      "title": "How to read the annual adjustment notice",
+      "url": "https://www.pers.ms.gov/Content/General/Understanding_your_COLA_Notice.pdf",
+      "publisher": "Public Employees\u2019 Retirement System of Mississippi",
+      "role": "background",
+      "verified_at": "2026-12-15T15:22:09.952897+00:00",
+      "verification_url": "https://www.pers.ms.gov/Content/General/Understanding_your_COLA_Notice.pdf",
+      "published_at": null
+    },
+    {
+      "id": "pers-contact",
+      "title": "PERS contact numbers and office hours",
+      "url": "https://www.pers.ms.gov/contact",
+      "publisher": "Public Employees\u2019 Retirement System of Mississippi",
+      "role": "background",
+      "verified_at": "2026-12-15T15:22:09.952897+00:00",
+      "verification_url": "https://www.pers.ms.gov/contact",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County retirees who receive their Mississippi public pension cost-of-living adjustment in a lump sum by direct deposit have a payment scheduled for Tuesday, Dec. 15. The Public Employees\u2019 Retirement System of Mississippi lists Monday, Dec. 14, as the mailing date for paper checks.",
+      "source_ids": [
+        "pers"
+      ],
+      "evidence": "The schedule labels separate direct deposit and check mailing dates for the annual COLA. A mailing date does not establish delivery.",
+      "statistics": "Dec. 15 direct deposit and Dec. 14 mailing.",
+      "date_context": "December 2026 annual cost-of-living payment and January 2027 regular benefit calendar. County counts are historical, as of June 30, 2025.",
+      "locality": "Pontotoc County, Mississippi, and statewide",
+      "identities": "Public Employees\u2019 Retirement System of Mississippi (PERS), eligible retirees and beneficiaries"
+    },
+    {
+      "id": "f2",
+      "statement": "The separate December payment applies to people who chose the annual option. Others receive their adjustment in monthly installments. PERS says retirees and beneficiaries qualify after receiving benefits for at least one full fiscal year.",
+      "source_ids": [
+        "pers"
+      ],
+      "evidence": "Reviewed eligibility language and the two payment options. No individual eligibility or amount assumed.",
+      "statistics": "One full fiscal year.",
+      "date_context": "December 2026 annual cost-of-living payment and January 2027 regular benefit calendar. County counts are historical, as of June 30, 2025.",
+      "locality": "Pontotoc County, Mississippi, and statewide",
+      "identities": "Public Employees\u2019 Retirement System of Mississippi (PERS), eligible retirees and beneficiaries"
+    },
+    {
+      "id": "f3",
+      "statement": "The next regular monthly benefit is scheduled for direct deposit Monday, Jan. 4, 2027. PERS lists Thursday, Dec. 31, as the mailing date for that payment.",
+      "source_ids": [
+        "pers"
+      ],
+      "evidence": "Read the rows immediately following the 2026 COLA in each 2026\u201327 calendar.",
+      "statistics": "Jan. 4, 2027 deposit and Dec. 31, 2026 mailing.",
+      "date_context": "December 2026 annual cost-of-living payment and January 2027 regular benefit calendar. County counts are historical, as of June 30, 2025.",
+      "locality": "Pontotoc County, Mississippi, and statewide",
+      "identities": "Public Employees\u2019 Retirement System of Mississippi (PERS), eligible retirees and beneficiaries"
+    },
+    {
+      "id": "f4",
+      "statement": "PERS counted 924 retirees and beneficiaries in Pontotoc County as of June 30, 2025. Their total benefits for that fiscal year came to about $26.7 million. Those figures include benefits throughout the year, and the county table does not break out how many people chose an annual adjustment.",
+      "source_ids": [
+        "benefits"
+      ],
+      "evidence": "Page 8 county row lists 924 under benefit payments, defined as retirees and beneficiaries, and $26,676,457 paid. The separate member column is excluded.",
+      "statistics": "924, $26,676,457 rounded to $26.7 million. Fiscal 2025.",
+      "date_context": "December 2026 annual cost-of-living payment and January 2027 regular benefit calendar. County counts are historical, as of June 30, 2025.",
+      "locality": "Pontotoc County, Mississippi, and statewide",
+      "identities": "Public Employees\u2019 Retirement System of Mississippi (PERS), eligible retirees and beneficiaries"
+    },
+    {
+      "id": "f5",
+      "statement": "The notice PERS sends in late June or early July lists the December amount and federal tax withholding. Retirees who did not get the notice can request a copy by calling 800-444-7377. The agency lists office hours of 8 a.m. to 5 p.m. weekdays except state holidays.",
+      "source_ids": [
+        "cola",
+        "pers-contact"
+      ],
+      "evidence": "Official notice explainer describes the mailing window and duplicate request. Confirmed toll-free number and holiday exception on the contact page.",
+      "statistics": "800-444-7377, 8 a.m.\u20135 p.m.",
+      "date_context": "December 2026 annual cost-of-living payment and January 2027 regular benefit calendar. County counts are historical, as of June 30, 2025.",
+      "locality": "Pontotoc County, Mississippi, and statewide",
+      "identities": "Public Employees\u2019 Retirement System of Mississippi (PERS), eligible retirees and beneficiaries"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County retirees who receive their Mississippi public pension cost-of-living adjustment in a lump sum by direct deposit have a payment scheduled for Tuesday, Dec. 15. The Public Employees\u2019 Retirement System of Mississippi lists Monday, Dec. 14, as the mailing date for paper checks.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The separate December payment applies to people who chose the annual option. Others receive their adjustment in monthly installments. PERS says retirees and beneficiaries qualify after receiving benefits for at least one full fiscal year.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The next regular monthly benefit is scheduled for direct deposit Monday, Jan. 4, 2027. PERS lists Thursday, Dec. 31, as the mailing date for that payment.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "PERS counted 924 retirees and beneficiaries in Pontotoc County as of June 30, 2025. Their total benefits for that fiscal year came to about $26.7 million. Those figures include benefits throughout the year, and the county table does not break out how many people chose an annual adjustment.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The notice PERS sends in late June or early July lists the December amount and federal tax withholding. Retirees who did not get the notice can request a copy by calling 800-444-7377. The agency lists office hours of 8 a.m. to 5 p.m. weekdays except state holidays.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-pers-december-cola-deposits-pontotoc-january-calendar.png",
+    "sha256": "70271c445e628cf29fd868dc2f042817b6bc91f87fccbfd81806eaf5de7d12a7",
+    "alt_text": "PERS schedules annual adjustment checks for mailing Dec. 14 and direct deposit Dec. 15. The next regular direct deposit is Jan. 4.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-15T15:22:09.952897+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 15, 2026 Pontotoc News morning editorial shift. Publish the reviewed article after authenticated preflight."
+  }
+}
