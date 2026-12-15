@@ -1,0 +1,197 @@
+{
+  "title": "Pontotoc Electric suggests a smart thermostat for Christmas. Does TVA\u2019s rebate apply?",
+  "excerpt": "Pontotoc Electric is absent from the current Smart Thermostat Rewards list. Here\u2019s what to check before buying a thermostat as a gift.",
+  "locality": "Pontotoc Electric service area, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:pepa:2026-12-15:smart-thermostat-gift-and-rewards"
+  ],
+  "sources": [
+    {
+      "id": "pepa",
+      "title": "Pontotoc Electric\u2019s holiday gift suggestion",
+      "url": "https://www.facebook.com/1527354935929168/posts/1872795501385108",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "event",
+      "verified_at": "2026-12-15T22:01:16.624499+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7nECOb1qN.rss",
+      "published_at": "2026-12-15T17:27:02+00:00"
+    },
+    {
+      "id": "tvalist",
+      "title": "Participating power companies",
+      "url": "https://greatergrid.com/enroll/programs/thermostats/tvaenergyright/faq/lpc",
+      "publisher": "TVA EnergyRight and EnergyHub",
+      "role": "background",
+      "verified_at": "2026-12-15T22:01:16.624499+00:00",
+      "verification_url": "https://greatergrid.com/enroll/programs/thermostats/tvaenergyright/faq/lpc",
+      "published_at": null
+    },
+    {
+      "id": "reward",
+      "title": "Smart Thermostat Rewards terms",
+      "url": "https://energyright.com/residential/rebates/smartthermostat/",
+      "publisher": "TVA EnergyRight",
+      "role": "background",
+      "verified_at": "2026-12-15T22:01:16.624499+00:00",
+      "verification_url": "https://energyright.com/residential/rebates/smartthermostat/",
+      "published_at": null
+    },
+    {
+      "id": "contact",
+      "title": "Pontotoc office contacts",
+      "url": "https://pepa.com/contact/",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "background",
+      "verified_at": "2026-12-15T22:01:16.624499+00:00",
+      "verification_url": "https://pepa.com/contact/",
+      "published_at": null
+    },
+    {
+      "id": "star",
+      "title": "Thermostat compatibility guide",
+      "url": "https://www.energystar.gov/products/energy_star_home_upgrade/smart_thermostats",
+      "publisher": "ENERGY STAR",
+      "role": "background",
+      "verified_at": "2026-12-15T22:01:16.624499+00:00",
+      "verification_url": "https://www.energystar.gov/products/energy_star_home_upgrade/smart_thermostats",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc Electric Power Association suggested a smart thermostat as a Christmas gift Tuesday. Shoppers counting on a TVA rebate should check the electric bill at the home where the gift will go. Pontotoc Electric did not appear on the Smart Thermostat Rewards list of participating utilities when Pontotoc News checked Dec. 15.",
+      "source_ids": [
+        "pepa",
+        "tvalist",
+        "reward"
+      ],
+      "evidence": "Read the cooperative\u2019s post and inspected the Christmas countdown illustration. It offers gift ideas without promising a rebate. Checked the roster linked directly from TVA, distinct from the newsletter menu.",
+      "statistics": "Dec. 15.",
+      "date_context": "PEPA post and participation list checked Tuesday, Dec. 15, 2026. All offers are conditional and the roster can change.",
+      "locality": "Pontotoc Electric service area, Mississippi",
+      "identities": "Pontotoc Electric Power Association, TVA EnergyRight, EnergyHub and ENERGY STAR"
+    },
+    {
+      "id": "f2",
+      "statement": "The list includes the City of New Albany\u2019s Light, Gas & Water department and Alcorn County Electric Power Association. TVA advises customers to confirm participation with their own utility. Pontotoc Electric\u2019s local office number is 662-489-3211.",
+      "source_ids": [
+        "tvalist",
+        "contact",
+        "reward"
+      ],
+      "evidence": "Both named providers appear in the enrollment directory. PEPA lists a separate office line for Pontotoc and one for Bruce.",
+      "statistics": "Pontotoc office 662-489-3211.",
+      "date_context": "PEPA post and participation list checked Tuesday, Dec. 15, 2026. All offers are conditional and the roster can change.",
+      "locality": "Pontotoc Electric service area, Mississippi",
+      "identities": "Pontotoc Electric Power Association, TVA EnergyRight, EnergyHub and ENERGY STAR"
+    },
+    {
+      "id": "f3",
+      "statement": "For eligible customers, TVA offers $65 to enroll a qualifying thermostat they already own. The offer of up to $100 applies to customers who buy a qualifying model through the EnergyRight Marketplace and enroll it in the program.",
+      "source_ids": [
+        "reward"
+      ],
+      "evidence": "TVA distinguishes enrollment of existing devices from its marketplace purchase and enrollment offer. Neither is a promise to PEPA customers.",
+      "statistics": "$65 or up to $100.",
+      "date_context": "PEPA post and participation list checked Tuesday, Dec. 15, 2026. All offers are conditional and the roster can change.",
+      "locality": "Pontotoc Electric service area, Mississippi",
+      "identities": "Pontotoc Electric Power Association, TVA EnergyRight, EnergyHub and ENERGY STAR"
+    },
+    {
+      "id": "f4",
+      "statement": "Enrollment lets the program adjust a thermostat by up to 4 degrees for as long as four hours when demand for electricity peaks. Customers can opt out of individual adjustments. A separate annual payment requires participation in at least 65% of those events.",
+      "source_ids": [
+        "reward"
+      ],
+      "evidence": "Verified duration, maximum change, individual opt-out and threshold for the annual incentive on the TVA program page.",
+      "statistics": "4 degrees, four hours, 65%.",
+      "date_context": "PEPA post and participation list checked Tuesday, Dec. 15, 2026. All offers are conditional and the roster can change.",
+      "locality": "Pontotoc Electric service area, Mississippi",
+      "identities": "Pontotoc Electric Power Association, TVA EnergyRight, EnergyHub and ENERGY STAR"
+    },
+    {
+      "id": "f5",
+      "statement": "Even without a rebate, the heating system can narrow the choice of gifts. ENERGY STAR says most smart thermostats sold in the United States won\u2019t work with electric baseboard or in-wall heaters. Many models also need a steady source of power through a common wire, often called a C-wire. A home without one may need an adapter or a different model.",
+      "source_ids": [
+        "star"
+      ],
+      "evidence": "The buying guide covers baseboard and in-wall systems, common wires and adapters. These are model-selection considerations.",
+      "statistics": "None asserted",
+      "date_context": "PEPA post and participation list checked Tuesday, Dec. 15, 2026. All offers are conditional and the roster can change.",
+      "locality": "Pontotoc Electric service area, Mississippi",
+      "identities": "Pontotoc Electric Power Association, TVA EnergyRight, EnergyHub and ENERGY STAR"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc Electric Power Association suggested a smart thermostat as a Christmas gift Tuesday. Shoppers counting on a TVA rebate should check the electric bill at the home where the gift will go. Pontotoc Electric did not appear on the Smart Thermostat Rewards list of participating utilities when Pontotoc News checked Dec. 15.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The list includes the City of New Albany\u2019s Light, Gas & Water department and Alcorn County Electric Power Association. TVA advises customers to confirm participation with their own utility. Pontotoc Electric\u2019s local office number is 662-489-3211.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For eligible customers, TVA offers $65 to enroll a qualifying thermostat they already own. The offer of up to $100 applies to customers who buy a qualifying model through the EnergyRight Marketplace and enroll it in the program.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Enrollment lets the program adjust a thermostat by up to 4 degrees for as long as four hours when demand for electricity peaks. Customers can opt out of individual adjustments. A separate annual payment requires participation in at least 65% of those events.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Even without a rebate, the heating system can narrow the choice of gifts. ENERGY STAR says most smart thermostats sold in the United States won\u2019t work with electric baseboard or in-wall heaters. Many models also need a steady source of power through a common wire, often called a C-wire. A home without one may need an adapter or a different model.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-electric-smart-thermostat-tva-rewards-list.png",
+    "sha256": "25c8c0f1df3af607254e50521fe21f8555dc025c4c56e9c47e29ce02fd44de32",
+    "alt_text": "Pontotoc Electric was absent from the Dec. 15 rewards list. Call 662-489-3211 and check the home\u2019s heating system and wiring.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-15T22:01:16.624499+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f5"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon shift on December 15, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
