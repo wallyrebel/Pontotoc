@@ -1,0 +1,176 @@
+{
+  "title": "Itawamba shuts out Pontotoc boys 1\u20130 in Fulton",
+  "excerpt": "The loss ended a five-match road stretch for the Warriors, who bring a 3\u20130 district record home Tuesday against unbeaten New Hope.",
+  "locality": "Fulton and Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:boys-varsity-soccer:itawamba-agricultural:pontotoc:2026-12-12:final"
+  ],
+  "sources": [
+    {
+      "id": "final",
+      "title": "Saturday\u2019s boys match sheet in Fulton",
+      "url": "https://www.maxpreps.com/ms/soccer/match/itawamba-agricultural-fulton-vs-pontotoc/12-12-2026/?c=b72793a3-d9b8-42bb-9831-7e51d03e8b63",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-15T01:53:32.332665+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/soccer/match/itawamba-agricultural-fulton-vs-pontotoc/12-12-2026/?c=b72793a3-d9b8-42bb-9831-7e51d03e8b63",
+      "published_at": null
+    },
+    {
+      "id": "pont",
+      "title": "Pontotoc boys varsity schedule",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/soccer/winter/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-15T01:53:32.332665+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/soccer/winter/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "iahs",
+      "title": "Itawamba Agricultural boys varsity schedule",
+      "url": "https://www.maxpreps.com/ms/fulton/itawamba-agricultural-indians/soccer/winter/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-15T01:53:32.332665+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/fulton/itawamba-agricultural-indians/soccer/winter/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "cor",
+      "title": "Dec. 7 match sheet at Corinth",
+      "url": "https://www.maxpreps.com/ms/soccer/match/corinth-vs-pontotoc/12-7-2026/?c=3f3b62d1-112d-433e-8857-f1e3eb62345d",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-15T01:53:32.332665+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/soccer/match/corinth-vs-pontotoc/12-7-2026/?c=3f3b62d1-112d-433e-8857-f1e3eb62345d",
+      "published_at": null
+    },
+    {
+      "id": "corsched",
+      "title": "Corinth boys varsity schedule",
+      "url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/soccer/winter/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-15T01:53:32.332665+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/soccer/winter/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "hope",
+      "title": "New Hope boys varsity schedule",
+      "url": "https://www.maxpreps.com/ms/columbus/new-hope-trojans/soccer/winter/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-15T01:53:32.332665+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/columbus/new-hope-trojans/soccer/winter/schedule/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Itawamba Agricultural beat Pontotoc 1\u20130 in boys soccer Saturday in Fulton. It was the second time in six days the Warriors had been shut out on the road. They finished the trip 7\u20134 overall and still have a perfect district record.",
+      "source_ids": [
+        "final",
+        "pont",
+        "iahs",
+        "cor",
+        "corsched"
+      ],
+      "evidence": "Final and both schedules agree on the Dec. 12 result. The Dec. 7 Corinth sheet and both schedules confirm the earlier shutout. Saturday was a non-district match.",
+      "statistics": "1\u20130 final; two shutouts in six days; 7\u20134 overall.",
+      "date_context": "Saturday, Dec. 12, 2026 in Fulton. Tuesday, Dec. 15 is the next scheduled match for Pontotoc.",
+      "locality": "Fulton and Pontotoc, Mississippi",
+      "identities": "Pontotoc High School Warriors; Itawamba Agricultural High School Indians; Corinth Warriors; New Hope Trojans"
+    },
+    {
+      "id": "f2",
+      "statement": "Pontotoc won all three district games on its five-match road trip, at Lafayette, Columbus and West Point. Its two losses came outside the district, first at Corinth on Dec. 7 and then at Itawamba. The Indians drew even at 6\u20136 with Saturday\u2019s win, their second straight at home after beating Mooreville on Thursday.",
+      "source_ids": [
+        "pont",
+        "iahs",
+        "final",
+        "cor",
+        "corsched"
+      ],
+      "evidence": "The dated schedules list each opponent, result and home/away designation. Asterisks identify the three district games. The Itawamba schedule shows consecutive home wins on Dec. 10 and 12.",
+      "statistics": "Five matches; three district wins; two losses; Itawamba 6\u20136.",
+      "date_context": "Saturday, Dec. 12, 2026 in Fulton. Tuesday, Dec. 15 is the next scheduled match for Pontotoc.",
+      "locality": "Fulton and Pontotoc, Mississippi",
+      "identities": "Pontotoc High School Warriors; Itawamba Agricultural High School Indians; Corinth Warriors; New Hope Trojans"
+    },
+    {
+      "id": "f3",
+      "statement": "Pontotoc\u2019s first chance to play a district match at home comes Tuesday, Dec. 15, when New Hope visits at 7 p.m. The teams enter that game tied at 3\u20130 in district play. New Hope has won all nine of its matches. Pontotoc last played at home on Nov. 19 against Strayhorn.",
+      "source_ids": [
+        "pont",
+        "hope"
+      ],
+      "evidence": "Both schedules list the Tuesday game. Pontotoc and New Hope each report 3\u20130 district records. New Hope reports a 9\u20130 overall record. Pontotoc\u2019s last listed home game was Nov. 19.",
+      "statistics": "7 p.m.; 3\u20130 district records; New Hope 9\u20130.",
+      "date_context": "Saturday, Dec. 12, 2026 in Fulton. Tuesday, Dec. 15 is the next scheduled match for Pontotoc.",
+      "locality": "Fulton and Pontotoc, Mississippi",
+      "identities": "Pontotoc High School Warriors; Itawamba Agricultural High School Indians; Corinth Warriors; New Hope Trojans"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Itawamba Agricultural beat Pontotoc 1\u20130 in boys soccer Saturday in Fulton. It was the second time in six days the Warriors had been shut out on the road. They finished the trip 7\u20134 overall and still have a perfect district record.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Pontotoc won all three district games on its five-match road trip, at Lafayette, Columbus and West Point. Its two losses came outside the district, first at Corinth on Dec. 7 and then at Itawamba. The Indians drew even at 6\u20136 with Saturday\u2019s win, their second straight at home after beating Mooreville on Thursday.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Pontotoc\u2019s first chance to play a district match at home comes Tuesday, Dec. 15, when New Hope visits at 7 p.m. The teams enter that game tied at 3\u20130 in district play. New Hope has won all nine of its matches. Pontotoc last played at home on Nov. 19 against Strayhorn.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/itawamba-pontotoc-boys-soccer-fulton-december-12-final.png",
+    "sha256": "0a1cc647ce69097155f6befc4e7be042e607e4733433a1c178bde8f7bc7c704a",
+    "alt_text": "Itawamba Agricultural 1, Pontotoc 0. The Indians are 6\u20136 and Pontotoc is 7\u20134. Pontotoc hosts New Hope Tuesday at 7 p.m.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-15T01:53:32.332665+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 14, 2026 supplemental editorial shift. Publish the reviewed article after authenticated preflight."
+  }
+}
