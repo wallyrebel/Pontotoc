@@ -1,0 +1,169 @@
+{
+  "title": "Pontotoc theater sets final auditions Tuesday, school choir to sing outside PEPA Thursday",
+  "excerpt": "Monday\u2019s actors need not return for the second audition. Thursday\u2019s caroling starts at 5:30 p.m. on the sidewalk outside Pontotoc Electric.",
+  "locality": "Main Street in Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:theater:2026-12-15:second-night-audition-instructions",
+    "ms:pontotoc:chamber:2026-12-17:choir-sidewalk-location"
+  ],
+  "sources": [
+    {
+      "id": "stage",
+      "title": "Second-night audition instructions",
+      "url": "https://www.facebook.com/1413015530835728/posts/1734248715379073",
+      "publisher": "Pontotoc Community Theater",
+      "role": "event",
+      "verified_at": "2026-12-15T15:05:15.601573+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7jv1zDFal.rss",
+      "published_at": "2026-12-15T01:13:27+00:00"
+    },
+    {
+      "id": "choir",
+      "title": "Choir location and Mistletoe Madness flyer",
+      "url": "https://www.facebook.com/1162843435852264/posts/1815709327232335",
+      "publisher": "Pontotoc County Chamber Main Street",
+      "role": "event",
+      "verified_at": "2026-12-15T15:05:15.601573+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7lo1260by.rss",
+      "published_at": "2026-12-14T14:30:38+00:00"
+    },
+    {
+      "id": "chamber",
+      "title": "Thursday shopping hours and gift wrapping",
+      "url": "https://pontotocchamber.com/event-page-in-progress/",
+      "publisher": "Pontotoc County Chamber of Commerce",
+      "role": "background",
+      "verified_at": "2026-12-15T15:05:15.601573+00:00",
+      "verification_url": "https://pontotocchamber.com/event-page-in-progress/",
+      "published_at": null
+    },
+    {
+      "id": "contact",
+      "title": "Pontotoc office address",
+      "url": "https://pepa.com/contact/",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "background",
+      "verified_at": "2026-12-15T15:05:15.601573+00:00",
+      "verification_url": "https://pepa.com/contact/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Anyone who missed Monday\u2019s auditions for \u201cThe Mouse in the House\u201d has one more chance Tuesday, Dec. 15, from 6 to 7 p.m. Pontotoc Community Theater says people who read for a part Monday do not need to come back.",
+      "source_ids": [
+        "stage"
+      ],
+      "evidence": "After the first session, the theater clarified that Tuesday is for those who missed Monday. The accompanying photograph shows an indoor reading and supplies no additional schedule information.",
+      "statistics": "Dec. 15, 6\u20137 p.m.",
+      "date_context": "Notices Monday, Dec. 14, for Tuesday, Dec. 15, and Thursday, Dec. 17, 2026. All times Central. The play runs in March 2027.",
+      "locality": "Main Street in Pontotoc, Mississippi",
+      "identities": "Pontotoc Community Theater, Pontotoc City School Choir, Pontotoc County Chamber Main Street and Pontotoc Electric Power Association"
+    },
+    {
+      "id": "f2",
+      "statement": "The theater at 106A North Main Street is casting actors ages 9 through adult. Performances are set for March 5\u20137, 2027.",
+      "source_ids": [
+        "stage"
+      ],
+      "evidence": "The theater gives its full address, minimum age and three March performance dates in the post.",
+      "statistics": "106A North Main Street, age 9 and up, March 5\u20137, 2027.",
+      "date_context": "Notices Monday, Dec. 14, for Tuesday, Dec. 15, and Thursday, Dec. 17, 2026. All times Central. The play runs in March 2027.",
+      "locality": "Main Street in Pontotoc, Mississippi",
+      "identities": "Pontotoc Community Theater, Pontotoc City School Choir, Pontotoc County Chamber Main Street and Pontotoc Electric Power Association"
+    },
+    {
+      "id": "f3",
+      "statement": "On Thursday, Dec. 17, the Pontotoc City School Choir will lead caroling from 5:30 to 6:30 p.m. The Chamber\u2019s latest notice puts the singers on the sidewalk outside Pontotoc Electric Power Association. The cooperative\u2019s Pontotoc office is at 12 South Main Street.",
+      "source_ids": [
+        "choir",
+        "contact",
+        "chamber"
+      ],
+      "evidence": "Monday\u2019s Chamber update specifies the PEPA sidewalk. The official contact page distinguishes the Pontotoc office from Bruce. The Chamber calendar and attached flyer agree on Dec. 17.",
+      "statistics": "5:30\u20136:30 p.m., 12 South Main Street.",
+      "date_context": "Notices Monday, Dec. 14, for Tuesday, Dec. 15, and Thursday, Dec. 17, 2026. All times Central. The play runs in March 2027.",
+      "locality": "Main Street in Pontotoc, Mississippi",
+      "identities": "Pontotoc Community Theater, Pontotoc City School Choir, Pontotoc County Chamber Main Street and Pontotoc Electric Power Association"
+    },
+    {
+      "id": "f4",
+      "statement": "The choir\u2019s hour falls in the middle of Mistletoe Madness, which runs from 4 to 7 p.m. Participating stores will wrap gifts free with a purchase.",
+      "source_ids": [
+        "choir",
+        "chamber"
+      ],
+      "evidence": "Read the flyer\u2019s purchase requirement and participating-store limitation. Confirmed hours and offer on the Chamber calendar.",
+      "statistics": "4\u20137 p.m. shopping, one hour of singing.",
+      "date_context": "Notices Monday, Dec. 14, for Tuesday, Dec. 15, and Thursday, Dec. 17, 2026. All times Central. The play runs in March 2027.",
+      "locality": "Main Street in Pontotoc, Mississippi",
+      "identities": "Pontotoc Community Theater, Pontotoc City School Choir, Pontotoc County Chamber Main Street and Pontotoc Electric Power Association"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Anyone who missed Monday\u2019s auditions for \u201cThe Mouse in the House\u201d has one more chance Tuesday, Dec. 15, from 6 to 7 p.m. Pontotoc Community Theater says people who read for a part Monday do not need to come back.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The theater at 106A North Main Street is casting actors ages 9 through adult. Performances are set for March 5\u20137, 2027.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "On Thursday, Dec. 17, the Pontotoc City School Choir will lead caroling from 5:30 to 6:30 p.m. The Chamber\u2019s latest notice puts the singers on the sidewalk outside Pontotoc Electric Power Association. The cooperative\u2019s Pontotoc office is at 12 South Main Street.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The choir\u2019s hour falls in the middle of Mistletoe Madness, which runs from 4 to 7 p.m. Participating stores will wrap gifts free with a purchase.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-main-street-final-auditions-choir-caroling-pepa.png",
+    "sha256": "5aebf38f8527801e225af621a974b0714b8ddc8007a788f5b98664e17dbc7833",
+    "alt_text": "Tuesday auditions at 106A North Main Street and Thursday caroling outside 12 South Main Street in Pontotoc.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-15T15:05:15.601573+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 15, 2026 Pontotoc News morning editorial shift. Publish the reviewed article after authenticated preflight."
+  }
+}
