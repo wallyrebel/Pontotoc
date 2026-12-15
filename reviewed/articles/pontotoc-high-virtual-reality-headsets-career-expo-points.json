@@ -1,0 +1,169 @@
+{
+  "title": "Pontotoc High gets 30 virtual reality headsets for college and career exploration",
+  "excerpt": "Get2College provided the gear for a few months. In a separate virtual career expo, sophomores who earn 120 points qualify for February prize drawings.",
+  "locality": "Pontotoc High School, Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:phs:2026-12-08:get2college-vr-headsets",
+    "ms:pontotoc:phs:2026-12-08:career-expo-sophomore-points"
+  ],
+  "sources": [
+    {
+      "id": "phs-item-2",
+      "title": "Equipment supplied to Pontotoc High by Get2College",
+      "url": "https://phs.pontotoc.school/apps/news/article/2263761?categoryId=17400",
+      "publisher": "Pontotoc High School",
+      "role": "event",
+      "verified_at": "2026-12-15T15:15:51.281298+00:00",
+      "verification_url": "https://phs.pontotoc.school/apps/news/article/2263761?categoryId=17400",
+      "published_at": null
+    },
+    {
+      "id": "phs-item-3",
+      "title": "Pontotoc High\u2019s sophomore points and prize information",
+      "url": "https://phs.pontotoc.school/apps/news/article/2263685?categoryId=17400",
+      "publisher": "Pontotoc High School",
+      "role": "event",
+      "verified_at": "2026-12-15T15:15:51.281298+00:00",
+      "verification_url": "https://phs.pontotoc.school/apps/news/article/2263685?categoryId=17400",
+      "published_at": null
+    },
+    {
+      "id": "career",
+      "title": "Virtual career pathways and resources",
+      "url": "https://itpcareerexpo.com/",
+      "publisher": "Imagine the Possibilities Career Expo",
+      "role": "background",
+      "verified_at": "2026-12-15T15:15:51.281298+00:00",
+      "verification_url": "https://itpcareerexpo.com/",
+      "published_at": null
+    },
+    {
+      "id": "aboutg",
+      "title": "Get2College staff directory",
+      "url": "https://get2college.org/about/",
+      "publisher": "Get2College",
+      "role": "background",
+      "verified_at": "2026-12-15T15:15:51.281298+00:00",
+      "verification_url": "https://get2college.org/about/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc High School has 30 virtual reality headsets to use over the next couple of months as students explore colleges and careers. Get2College also provided a charging station and two rolling cases, the school said in a Dec. 8 announcement.",
+      "source_ids": [
+        "phs-item-2"
+      ],
+      "evidence": "School specifies 30 headsets, temporary use, a charging station and two rolling cases. No claim of permanent ownership or hardware price.",
+      "statistics": "30 headsets, one station and two cases. Dec. 8.",
+      "date_context": "School notices dated Dec. 8, 2026. The prize drawings are described as taking place in February. No day or entry deadline is asserted.",
+      "locality": "Pontotoc High School, Pontotoc, Mississippi",
+      "identities": "Pontotoc High School, Get2College, Danny Thompson, Imagine the Possibilities Career Expo, CREATE Foundation and Toyota Wellspring Education Fund"
+    },
+    {
+      "id": "f2",
+      "statement": "Danny Thompson, Get2College\u2019s deputy director of GEAR UP outreach, brought the equipment to the school.",
+      "source_ids": [
+        "phs-item-2",
+        "aboutg"
+      ],
+      "evidence": "The school confirms Thompson\u2019s visit. His role matches the Get2College staff listing.",
+      "statistics": "None asserted",
+      "date_context": "School notices dated Dec. 8, 2026. The prize drawings are described as taking place in February. No day or entry deadline is asserted.",
+      "locality": "Pontotoc High School, Pontotoc, Mississippi",
+      "identities": "Pontotoc High School, Get2College, Danny Thompson, Imagine the Possibilities Career Expo, CREATE Foundation and Toyota Wellspring Education Fund"
+    },
+    {
+      "id": "f3",
+      "statement": "In a separate online program, Pontotoc High sophomores can earn points by exploring 18 career paths. The Imagine the Possibilities Career Expo offers videos, short talks by mentors and podcasts. Students need to log in to earn points.",
+      "source_ids": [
+        "career",
+        "phs-item-3"
+      ],
+      "evidence": "Expo describes 18 paths, mentor clips and podcasts, and displays a reminder to log in for points. The school specifies sophomores.",
+      "statistics": "18 career paths.",
+      "date_context": "School notices dated Dec. 8, 2026. The prize drawings are described as taking place in February. No day or entry deadline is asserted.",
+      "locality": "Pontotoc High School, Pontotoc, Mississippi",
+      "identities": "Pontotoc High School, Get2College, Danny Thompson, Imagine the Possibilities Career Expo, CREATE Foundation and Toyota Wellspring Education Fund"
+    },
+    {
+      "id": "f4",
+      "statement": "Pontotoc High recognized students who had reached 120 points with candy canes. The school says sophomores who earn at least that many points qualify for February drawings for Apple products.",
+      "source_ids": [
+        "phs-item-3",
+        "career"
+      ],
+      "evidence": "School\u2019s Dec. 8 expo notice sets 120 or more points for the drawings and describes the recognition. The expo confirms prizes for 10th graders.",
+      "statistics": "120 points or more. February.",
+      "date_context": "School notices dated Dec. 8, 2026. The prize drawings are described as taking place in February. No day or entry deadline is asserted.",
+      "locality": "Pontotoc High School, Pontotoc, Mississippi",
+      "identities": "Pontotoc High School, Get2College, Danny Thompson, Imagine the Possibilities Career Expo, CREATE Foundation and Toyota Wellspring Education Fund"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc High School has 30 virtual reality headsets to use over the next couple of months as students explore colleges and careers. Get2College also provided a charging station and two rolling cases, the school said in a Dec. 8 announcement.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Danny Thompson, Get2College\u2019s deputy director of GEAR UP outreach, brought the equipment to the school.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "In a separate online program, Pontotoc High sophomores can earn points by exploring 18 career paths. The Imagine the Possibilities Career Expo offers videos, short talks by mentors and podcasts. Students need to log in to earn points.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Pontotoc High recognized students who had reached 120 points with candy canes. The school says sophomores who earn at least that many points qualify for February drawings for Apple products.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-high-virtual-reality-headsets-career-expo-points.png",
+    "sha256": "37406b2b5247355f315346a9118a4f2850e70ddfe228882da98ec7a0655f6f44",
+    "alt_text": "Get2College supplied 30 headsets. Separately, the career expo offers 18 paths and a 120-point prize drawing threshold for sophomores.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-15T15:15:51.281298+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 15, 2026 Pontotoc News morning editorial shift. Publish the reviewed article after authenticated preflight."
+  }
+}
