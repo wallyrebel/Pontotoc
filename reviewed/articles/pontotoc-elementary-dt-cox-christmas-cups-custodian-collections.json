@@ -1,0 +1,147 @@
+{
+  "title": "DT Cox sets Tuesday deadline for Christmas Cups as two Pontotoc schools honor custodians",
+  "excerpt": "DT Cox homerooms are competing to collect the most money. Pontotoc Elementary\u2019s separate Jingle for Janitors drive welcomes loose change.",
+  "locality": "Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:dt-cox:2026-12-15:christmas-cups-custodians",
+    "ms:pontotoc:elementary:2026-12:jingle-for-janitors"
+  ],
+  "sources": [
+    {
+      "id": "dtc-item-6",
+      "title": "Christmas Cups homeroom collection",
+      "url": "https://dtc.pontotoc.school/apps/news/article/2262875?categoryId=17397",
+      "publisher": "DT Cox Elementary School",
+      "role": "event",
+      "verified_at": "2026-12-15T15:14:13.867368+00:00",
+      "verification_url": "https://dtc.pontotoc.school/apps/news/article/2262875?categoryId=17397",
+      "published_at": null
+    },
+    {
+      "id": "pes-item-0",
+      "title": "Jingle for Janitors announcement and flyer",
+      "url": "https://pes.pontotoc.school/apps/news/article/2262529?categoryId=17396",
+      "publisher": "Pontotoc Elementary School",
+      "role": "event",
+      "verified_at": "2026-12-15T15:14:13.867368+00:00",
+      "verification_url": "https://pes.pontotoc.school/apps/news/article/2262529?categoryId=17396",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Tuesday, Dec. 15, is the deadline for DT Cox Elementary School students to bring coins or bills to their homerooms for Christmas Cups, a collection for the school\u2019s custodians.",
+      "source_ids": [
+        "dtc-item-6"
+      ],
+      "evidence": "Dec. 7 school announcement accepts change or bills in homerooms by Dec. 15. The school\u2019s post and dated image identify this month\u2019s drive.",
+      "statistics": "Dec. 15, 2026.",
+      "date_context": "DT Cox notice dated Dec. 7, 2026, with a Tuesday, Dec. 15 deadline. Pontotoc Elementary notice dated Dec. 4, 2026. Central time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "DT Cox Elementary School and Pontotoc Elementary School"
+    },
+    {
+      "id": "f2",
+      "statement": "The Pontotoc school is making the drive a competition. The homeroom that collects the most money will get a sweet treat, according to the school\u2019s announcement.",
+      "source_ids": [
+        "dtc-item-6"
+      ],
+      "evidence": "The homeroom prize is based on money raised. No collection amount has been assumed.",
+      "statistics": "None asserted",
+      "date_context": "DT Cox notice dated Dec. 7, 2026, with a Tuesday, Dec. 15 deadline. Pontotoc Elementary notice dated Dec. 4, 2026. Central time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "DT Cox Elementary School and Pontotoc Elementary School"
+    },
+    {
+      "id": "f3",
+      "statement": "Pontotoc Elementary School has a separate collection called Jingle for Janitors. Its flyer asks families to send loose change or other contributions of money. The school says it will cash in the donations and present the proceeds to its janitors.",
+      "source_ids": [
+        "pes-item-0"
+      ],
+      "evidence": "Read the linked Dec. 4 red-and-white flyer. The flyer confirms accepted money and distribution to janitors. It does not give the DT Cox cutoff.",
+      "statistics": "None asserted",
+      "date_context": "DT Cox notice dated Dec. 7, 2026, with a Tuesday, Dec. 15 deadline. Pontotoc Elementary notice dated Dec. 4, 2026. Central time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "DT Cox Elementary School and Pontotoc Elementary School"
+    },
+    {
+      "id": "f4",
+      "statement": "The two schools are collecting at different campuses. DT Cox is at 304 Clark Street. Pontotoc Elementary is at 145 Fred Dowdy Avenue.",
+      "source_ids": [
+        "dtc-item-6",
+        "pes-item-0"
+      ],
+      "evidence": "Campus addresses in the schools\u2019 announcement footers. No public drop-off or delivery hours asserted.",
+      "statistics": "304 Clark Street and 145 Fred Dowdy Avenue.",
+      "date_context": "DT Cox notice dated Dec. 7, 2026, with a Tuesday, Dec. 15 deadline. Pontotoc Elementary notice dated Dec. 4, 2026. Central time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "DT Cox Elementary School and Pontotoc Elementary School"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Tuesday, Dec. 15, is the deadline for DT Cox Elementary School students to bring coins or bills to their homerooms for Christmas Cups, a collection for the school\u2019s custodians.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Pontotoc school is making the drive a competition. The homeroom that collects the most money will get a sweet treat, according to the school\u2019s announcement.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Pontotoc Elementary School has a separate collection called Jingle for Janitors. Its flyer asks families to send loose change or other contributions of money. The school says it will cash in the donations and present the proceeds to its janitors.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The two schools are collecting at different campuses. DT Cox is at 304 Clark Street. Pontotoc Elementary is at 145 Fred Dowdy Avenue.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-elementary-dt-cox-christmas-cups-custodian-collections.png",
+    "sha256": "e2564402f50a2aab491c8f60bc3b5f4e91d37c90cd026b99a1e28242e2af5e87",
+    "alt_text": "DT Cox lists Dec. 15 for Christmas Cups. Pontotoc Elementary calls its separate collection Jingle for Janitors.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-15T15:14:13.867368+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 15, 2026 Pontotoc News morning editorial shift. Publish the reviewed article after authenticated preflight."
+  }
+}
