@@ -1,0 +1,188 @@
+{
+  "title": "MSU urges cattle producers to test hay after drought cuts Mississippi yields by a third",
+  "excerpt": "Winter grass will take weeks to replace stored feed. Pontotoc\u2019s experiment station recorded 0.06 inch of rain in the week ending Dec. 14.",
+  "locality": "Pontotoc, Mississippi, and north Mississippi. Hay estimate is statewide.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:agriculture:2026-12-14:msu-fall-hay-feed-assessment",
+    "ms:pontotoc:exp-stn:2026-12-14:two-week-rainfall-comparison"
+  ],
+  "sources": [
+    {
+      "id": "hay",
+      "title": "Dec. 14 report on drought and winter feed supplies",
+      "url": "https://extension.msstate.edu/news/crop-report/2026/summer-fall-drought-hurt-state-hay-pastures",
+      "publisher": "Mississippi State University Extension Service",
+      "role": "event",
+      "verified_at": "2026-12-15T15:22:09.952897+00:00",
+      "verification_url": "https://extension.msstate.edu/news/crop-report/2026/summer-fall-drought-hurt-state-hay-pastures",
+      "published_at": "2026-12-14T09:49:00-06:00"
+    },
+    {
+      "id": "station-days",
+      "title": "Pontotoc Experiment Station daily observations",
+      "url": "https://deltaweather.extension.msstate.edu/30-days-daily-table/DREC-2023",
+      "publisher": "Delta Agricultural Weather Center",
+      "role": "background",
+      "verified_at": "2026-12-15T15:22:09.952897+00:00",
+      "verification_url": "https://deltaweather.extension.msstate.edu/30-days-daily-table/DREC-2023",
+      "published_at": null
+    },
+    {
+      "id": "haytest",
+      "title": "Hay testing and forage quality",
+      "url": "https://extension.msstate.edu/publications/hay-testing-and-understanding-forage-quality",
+      "publisher": "Mississippi State University Extension Service",
+      "role": "background",
+      "verified_at": "2026-12-15T15:22:09.952897+00:00",
+      "verification_url": "https://extension.msstate.edu/publications/hay-testing-and-understanding-forage-quality",
+      "published_at": null
+    },
+    {
+      "id": "extension",
+      "title": "Pontotoc County Extension office",
+      "url": "https://extension.msstate.edu/msu-extension-pontotoc-county",
+      "publisher": "Mississippi State University Extension Service",
+      "role": "background",
+      "verified_at": "2026-12-15T15:22:09.952897+00:00",
+      "verification_url": "https://extension.msstate.edu/msu-extension-pontotoc-county",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Mississippi State University Extension is urging cattle producers to test the hay they have on hand as winter grasses slowly emerge. Around Pontotoc, the experiment station recorded 0.06 inch of rain in the seven days ending Monday, Dec. 14, after 3.65 inches in the first week of December.",
+      "source_ids": [
+        "station-days",
+        "hay"
+      ],
+      "evidence": "Calculated daily precipitation for Dec. 1\u20137 and 8\u201314 at the single Pontotoc station. The crop report explains why emerging grasses cannot replace hay immediately.",
+      "statistics": "0.76 + 0.79 + 0.02 + 2.08 = 3.65 inches. 0.01 + 0.05 = 0.06 inch.",
+      "date_context": "Dec. 14, 2026, Extension crop report. Completed daily station records from Dec. 1 through Dec. 14, 2026.",
+      "locality": "Pontotoc, Mississippi, and north Mississippi. Hay estimate is statewide.",
+      "identities": "Mississippi State University Extension Service, forage specialist Rocky Lemus, Delta Agricultural Weather Center and Pontotoc Experiment Station"
+    },
+    {
+      "id": "f2",
+      "statement": "In a report released Monday, Extension forage specialist Rocky Lemus estimated that summer stress and fall drought cut Mississippi hay production per acre by about 33%. That estimate covers the state. The Pontotoc station measures rainfall at one location.",
+      "source_ids": [
+        "hay",
+        "station-days"
+      ],
+      "evidence": "The Dec. 14 report attributes a roughly one-third decline per acre to Lemus. No county yield estimate inferred.",
+      "statistics": "About 33% statewide.",
+      "date_context": "Dec. 14, 2026, Extension crop report. Completed daily station records from Dec. 1 through Dec. 14, 2026.",
+      "locality": "Pontotoc, Mississippi, and north Mississippi. Hay estimate is statewide.",
+      "identities": "Mississippi State University Extension Service, forage specialist Rocky Lemus, Delta Agricultural Weather Center and Pontotoc Experiment Station"
+    },
+    {
+      "id": "f3",
+      "statement": "Some cattle producers started feeding hay earlier than usual because pasture grass was scarce. Even where rain has helped winter grasses sprout, the report says herds will still need stored hay and supplements for at least six to 10 weeks. Grass grows slowly through the short days of December and January.",
+      "source_ids": [
+        "hay"
+      ],
+      "evidence": "The report describes early hay use and a six-to-10-week or longer need for stored feed even with germination.",
+      "statistics": "Six to 10 weeks.",
+      "date_context": "Dec. 14, 2026, Extension crop report. Completed daily station records from Dec. 1 through Dec. 14, 2026.",
+      "locality": "Pontotoc, Mississippi, and north Mississippi. Hay estimate is statewide.",
+      "identities": "Mississippi State University Extension Service, forage specialist Rocky Lemus, Delta Agricultural Weather Center and Pontotoc Experiment Station"
+    },
+    {
+      "id": "f4",
+      "statement": "In north Mississippi, Lemus said, cold weather makes planting annual ryegrass in December riskier. He advised producers to weigh the planting cost against the likely return and to test the feed value of hay cut from drought-stressed fields before deciding how much supplemental feed to use.",
+      "source_ids": [
+        "hay"
+      ],
+      "evidence": "Read the north Mississippi guidance separately from the advice for central and southern parts of the state. Lemus recommends testing because quality varies.",
+      "statistics": "None asserted",
+      "date_context": "Dec. 14, 2026, Extension crop report. Completed daily station records from Dec. 1 through Dec. 14, 2026.",
+      "locality": "Pontotoc, Mississippi, and north Mississippi. Hay estimate is statewide.",
+      "identities": "Mississippi State University Extension Service, forage specialist Rocky Lemus, Delta Agricultural Weather Center and Pontotoc Experiment Station"
+    },
+    {
+      "id": "f5",
+      "statement": "Extension\u2019s testing guide recommends separate samples for hay from different fields or cuttings. The Pontotoc County Extension office can be reached at 662-489-3910.",
+      "source_ids": [
+        "haytest",
+        "extension"
+      ],
+      "evidence": "The sampling guide defines a lot by field, cutting, conditions and composition, with a separate sample per lot. County directory supplies the telephone number.",
+      "statistics": "662-489-3910.",
+      "date_context": "Dec. 14, 2026, Extension crop report. Completed daily station records from Dec. 1 through Dec. 14, 2026.",
+      "locality": "Pontotoc, Mississippi, and north Mississippi. Hay estimate is statewide.",
+      "identities": "Mississippi State University Extension Service, forage specialist Rocky Lemus, Delta Agricultural Weather Center and Pontotoc Experiment Station"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Mississippi State University Extension is urging cattle producers to test the hay they have on hand as winter grasses slowly emerge. Around Pontotoc, the experiment station recorded 0.06 inch of rain in the seven days ending Monday, Dec. 14, after 3.65 inches in the first week of December.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "In a report released Monday, Extension forage specialist Rocky Lemus estimated that summer stress and fall drought cut Mississippi hay production per acre by about 33%. That estimate covers the state. The Pontotoc station measures rainfall at one location.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Some cattle producers started feeding hay earlier than usual because pasture grass was scarce. Even where rain has helped winter grasses sprout, the report says herds will still need stored hay and supplements for at least six to 10 weeks. Grass grows slowly through the short days of December and January.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "In north Mississippi, Lemus said, cold weather makes planting annual ryegrass in December riskier. He advised producers to weigh the planting cost against the likely return and to test the feed value of hay cut from drought-stressed fields before deciding how much supplemental feed to use.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Extension\u2019s testing guide recommends separate samples for hay from different fields or cuttings. The Pontotoc County Extension office can be reached at 662-489-3910.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-rainfall-hay-feeding-mississippi-pasture-drought.png",
+    "sha256": "110f570502ad481bf8d26407a49fa4655328ccd9d690c8f0d0fbeb1e98a496f0",
+    "alt_text": "Rainfall at the Pontotoc Experiment Station totaled 3.65 inches Dec. 1\u20137 and 0.06 inch Dec. 8\u201314, or 3.71 inches in two weeks.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-15T15:22:09.952897+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2",
+      "f4"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 15, 2026 Pontotoc News morning editorial shift. Publish the reviewed article after authenticated preflight."
+  }
+}
