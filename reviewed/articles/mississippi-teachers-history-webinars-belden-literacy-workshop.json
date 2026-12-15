@@ -1,6 +1,6 @@
 {
   "title": "Mississippi teachers can make up five history webinars Dec. 21. Literacy training follows in Belden",
-  "excerpt": "Teachers can watch just the sessions they missed. The January literacy workshop listed under Tupelo meets at ICC\u2019s Belden Center on Adams Farm Road.",
+  "excerpt": "Teachers can watch just the sessions they missed. The literacy workshop listed under Tupelo meets Jan. 25 at Itawamba Community College in Belden.",
   "locality": "Pontotoc County educators, Belden and Mississippi schools",
   "schema_version": 1,
   "event_keys": [
@@ -15,7 +15,7 @@
       "url": "https://msachieves.mdek12.org/final-primary-source-webinars-makeup-date-is-dec-21/",
       "publisher": "Mississippi Department of Education",
       "role": "event",
-      "verified_at": "2026-12-15T22:05:12.954607+00:00",
+      "verified_at": "2026-12-15T22:23:53.736059+00:00",
       "verification_url": "https://msachieves.mdek12.org/final-primary-source-webinars-makeup-date-is-dec-21/",
       "published_at": "2026-12-15T15:00:12+00:00"
     },
@@ -25,7 +25,7 @@
       "url": "https://msachieves.mdek12.org/mcee-announces-stock-market-game-january-professional-development-for-educators/",
       "publisher": "Mississippi Department of Education",
       "role": "event",
-      "verified_at": "2026-12-15T22:05:12.954607+00:00",
+      "verified_at": "2026-12-15T22:23:53.736059+00:00",
       "verification_url": "https://msachieves.mdek12.org/mcee-announces-stock-market-game-january-professional-development-for-educators/",
       "published_at": "2026-12-14T19:19:10+00:00"
     },
@@ -35,7 +35,7 @@
       "url": "https://www.mscee.org/stock-market-game",
       "publisher": "Mississippi Council on Economic Education",
       "role": "event",
-      "verified_at": "2026-12-15T22:05:12.954607+00:00",
+      "verified_at": "2026-12-15T22:23:53.736059+00:00",
       "verification_url": "https://www.mscee.org/stock-market-game",
       "published_at": null
     },
@@ -45,7 +45,7 @@
       "url": "https://msachieves.mdek12.org/spring-regional-literacy-professional-development-offered-in-january-2027/",
       "publisher": "Mississippi Department of Education",
       "role": "event",
-      "verified_at": "2026-12-15T22:05:12.954607+00:00",
+      "verified_at": "2026-12-15T22:23:53.736059+00:00",
       "verification_url": "https://msachieves.mdek12.org/spring-regional-literacy-professional-development-offered-in-january-2027/",
       "published_at": "2026-12-08T18:15:56+00:00"
     },
@@ -55,18 +55,8 @@
       "url": "https://nmec.msresaservices.com/events-regional_literacy_professional%20learning_Tupelospring27",
       "publisher": "North MS Education Consortium",
       "role": "event",
-      "verified_at": "2026-12-15T22:05:12.954607+00:00",
+      "verified_at": "2026-12-15T22:23:53.736059+00:00",
       "verification_url": "https://nmec.msresaservices.com/events-regional_literacy_professional%20learning_Tupelospring27",
-      "published_at": null
-    },
-    {
-      "id": "icc",
-      "title": "ICC campus addresses",
-      "url": "https://www.iccms.edu/",
-      "publisher": "Itawamba Community College",
-      "role": "background",
-      "verified_at": "2026-12-15T22:05:12.954607+00:00",
-      "verification_url": "https://www.iccms.edu/",
       "published_at": null
     }
   ],
@@ -122,14 +112,13 @@
     },
     {
       "id": "f5",
-      "statement": "Educators signing up for the Jan. 25 literacy workshop should check the address before leaving Pontotoc. The state lists the session under Tupelo, but the registration page puts it at Itawamba Community College\u2019s Belden Center, 3200 Adams Farm Road. ICC lists a separate Tupelo campus on South Eason Boulevard.",
+      "statement": "Educators signing up for the Jan. 25 literacy workshop should look for Tupelo on the state\u2019s list of sessions. Follow that link to the North MS Education Consortium and the venue is more specific. The workshop meets at Itawamba Community College\u2019s Belden campus.",
       "source_ids": [
         "literacy",
-        "tupelo",
-        "icc"
+        "tupelo"
       ],
-      "evidence": "Followed MDE\u2019s Tupelo registration link to its venue field, then matched Belden Center and the separate Tupelo campus to the ICC directory.",
-      "statistics": "Jan. 25, 2027. 3200 Adams Farm Road.",
+      "evidence": "The dated state listing links its Tupelo session to the registration page. The organizer identifies the venue as ICC (Belden Campus).",
+      "statistics": "Jan. 25, 2027.",
       "date_context": "Mississippi notices on Dec. 8, 14 and 15, 2026. Online sessions Monday, Dec. 21, 2026. School events in January through April 2027. Times Central.",
       "locality": "Pontotoc County educators, Belden and Mississippi schools",
       "identities": "Mississippi Department of Education, North MS Education Consortium, Itawamba Community College and Mississippi Council on Economic Education"
@@ -174,7 +163,7 @@
       ]
     },
     {
-      "text": "Educators signing up for the Jan. 25 literacy workshop should check the address before leaving Pontotoc. The state lists the session under Tupelo, but the registration page puts it at Itawamba Community College\u2019s Belden Center, 3200 Adams Farm Road. ICC lists a separate Tupelo campus on South Eason Boulevard.",
+      "text": "Educators signing up for the Jan. 25 literacy workshop should look for Tupelo on the state\u2019s list of sessions. Follow that link to the North MS Education Consortium and the venue is more specific. The workshop meets at Itawamba Community College\u2019s Belden campus.",
       "fact_ids": [
         "f5"
       ]
@@ -189,14 +178,14 @@
   "image": {
     "path": "reviewed/assets/mississippi-teachers-history-webinars-belden-literacy-workshop.png",
     "sha256": "085148eacb43a4e922e5d6e0e9a8eef4d40640aa2b70ca31b1d03e2c0760ebf8",
-    "alt_text": "History webinars on Dec. 21, the Stock Market Game on Jan. 19 and literacy training at ICC\u2019s Belden Center on Jan. 25.",
+    "alt_text": "History webinars on Dec. 21, the Stock Market Game on Jan. 19 and literacy training at ICC\u2019s Belden campus on Jan. 25.",
     "credit": "Pontotoc News original graphic",
     "rights": "owned",
     "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
   },
   "review": {
     "reviewer": "Pontotoc News afternoon desk",
-    "reviewed_at": "2026-12-15T22:05:12.954607+00:00",
+    "reviewed_at": "2026-12-15T22:23:53.736059+00:00",
     "decision": "publish",
     "checks": {
       "dates": true,
