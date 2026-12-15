@@ -1,0 +1,198 @@
+{
+  "title": "Pontotoc High students take on second and third jobs in a classroom budget exercise",
+  "excerpt": "Students worked out how to pay for housing, child care and groceries on an assigned salary in a simulation led by Mississippi State Extension agents.",
+  "locality": "Pontotoc High School, Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:phs:2026-12-10:welcome-to-the-real-world-budget-simulation"
+  ],
+  "sources": [
+    {
+      "id": "phs-item-0",
+      "title": "Pontotoc High\u2019s account of the budgeting exercise",
+      "url": "https://phs.pontotoc.school/apps/news/article/2264579?categoryId=17400",
+      "publisher": "Pontotoc High School",
+      "role": "event",
+      "verified_at": "2026-12-15T15:15:51.281298+00:00",
+      "verification_url": "https://phs.pontotoc.school/apps/news/article/2264579?categoryId=17400",
+      "published_at": null
+    },
+    {
+      "id": "extension",
+      "title": "Pontotoc County Extension staff and contact information",
+      "url": "https://extension.msstate.edu/msu-extension-pontotoc-county",
+      "publisher": "Mississippi State University Extension Service",
+      "role": "background",
+      "verified_at": "2026-12-15T15:15:51.281298+00:00",
+      "verification_url": "https://extension.msstate.edu/msu-extension-pontotoc-county",
+      "published_at": null
+    },
+    {
+      "id": "lafayette",
+      "title": "Lafayette County Extension staff directory",
+      "url": "https://extension.msstate.edu/msu-extension-lafayette-county",
+      "publisher": "Mississippi State University Extension Service",
+      "role": "background",
+      "verified_at": "2026-12-15T15:15:51.281298+00:00",
+      "verification_url": "https://extension.msstate.edu/msu-extension-lafayette-county",
+      "published_at": null
+    },
+    {
+      "id": "msu-g",
+      "title": "Logan Dempsey\u2019s Extension assignments",
+      "url": "https://extension.msstate.edu/directory/logan-dempsey",
+      "publisher": "Mississippi State University Extension Service",
+      "role": "background",
+      "verified_at": "2026-12-15T15:15:51.281298+00:00",
+      "verification_url": "https://extension.msstate.edu/directory/logan-dempsey",
+      "published_at": null
+    },
+    {
+      "id": "real",
+      "title": "Welcome to the Real World financial literacy program",
+      "url": "https://extension.msstate.edu/family/financial-health-and-wellness/youth-financial-literacy",
+      "publisher": "Mississippi State University Extension Service",
+      "role": "background",
+      "verified_at": "2026-12-15T15:15:51.281298+00:00",
+      "verification_url": "https://extension.msstate.edu/family/financial-health-and-wellness/youth-financial-literacy",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Running out of money before the bills were paid meant finding a second job, sometimes even a third, for Pontotoc High School students working through a simulated household budget.",
+      "source_ids": [
+        "phs-item-0"
+      ],
+      "evidence": "School reports that participants who exhausted their money got a second or third job in the exercise. These are simulated jobs.",
+      "statistics": "Second or third job.",
+      "date_context": "School report dated Thursday, Dec. 10, 2026, during the fall semester. Local time in Pontotoc.",
+      "locality": "Pontotoc High School, Pontotoc, Mississippi",
+      "identities": "Pontotoc High School, Mississippi State University Extension Service, Laura Reed, Steven Tucker, Logan Dempsey and Mabrey Briscoe"
+    },
+    {
+      "id": "f2",
+      "statement": "In the \u201cWelcome to the Real World\u201d exercise, each student started with a job, an education level and a family situation. The students moved from station to station, paying expenses out of their assigned income and keeping a running checkbook balance.",
+      "source_ids": [
+        "phs-item-0",
+        "real"
+      ],
+      "evidence": "The school describes assigned roles, income, expenses and checkbook updates. Extension identifies this as a budget simulation.",
+      "statistics": "None asserted",
+      "date_context": "School report dated Thursday, Dec. 10, 2026, during the fall semester. Local time in Pontotoc.",
+      "locality": "Pontotoc High School, Pontotoc, Mississippi",
+      "identities": "Pontotoc High School, Mississippi State University Extension Service, Laura Reed, Steven Tucker, Logan Dempsey and Mabrey Briscoe"
+    },
+    {
+      "id": "f3",
+      "statement": "Housing, child care and groceries competed for a share of the paycheck alongside phone bills, insurance and credit card debt. Students also had to consider savings and emergencies as they talked through which purchases they could afford.",
+      "source_ids": [
+        "phs-item-0"
+      ],
+      "evidence": "The school lists all eight budget categories and describes discussions about spending decisions.",
+      "statistics": "None asserted",
+      "date_context": "School report dated Thursday, Dec. 10, 2026, during the fall semester. Local time in Pontotoc.",
+      "locality": "Pontotoc High School, Pontotoc, Mississippi",
+      "identities": "Pontotoc High School, Mississippi State University Extension Service, Laura Reed, Steven Tucker, Logan Dempsey and Mabrey Briscoe"
+    },
+    {
+      "id": "f4",
+      "statement": "The school\u2019s Dec. 10 report credits four Mississippi State University Extension agents with leading the activity. Laura Reed and Steven Tucker work in Pontotoc County. Logan Dempsey serves Chickasaw and Clay counties, and Mabrey Briscoe works in Lafayette County.",
+      "source_ids": [
+        "phs-item-0",
+        "extension",
+        "msu-g",
+        "lafayette"
+      ],
+      "evidence": "School identifies the four agents. Used the Extension directories for the spelling of Mabrey Briscoe and Chickasaw County and verified the two local agents.",
+      "statistics": "Four agents, Dec. 10.",
+      "date_context": "School report dated Thursday, Dec. 10, 2026, during the fall semester. Local time in Pontotoc.",
+      "locality": "Pontotoc High School, Pontotoc, Mississippi",
+      "identities": "Pontotoc High School, Mississippi State University Extension Service, Laura Reed, Steven Tucker, Logan Dempsey and Mabrey Briscoe"
+    },
+    {
+      "id": "f5",
+      "statement": "Extension offers the simulation to middle school, high school and college students. Educators can ask about the program through the Pontotoc County office at 662-489-3910.",
+      "source_ids": [
+        "real",
+        "extension"
+      ],
+      "evidence": "Extension\u2019s financial literacy page directs inquiries to the county office. Checked the Pontotoc office directory, including telephone rather than fax.",
+      "statistics": "662-489-3910.",
+      "date_context": "School report dated Thursday, Dec. 10, 2026, during the fall semester. Local time in Pontotoc.",
+      "locality": "Pontotoc High School, Pontotoc, Mississippi",
+      "identities": "Pontotoc High School, Mississippi State University Extension Service, Laura Reed, Steven Tucker, Logan Dempsey and Mabrey Briscoe"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Running out of money before the bills were paid meant finding a second job, sometimes even a third, for Pontotoc High School students working through a simulated household budget.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "In the \u201cWelcome to the Real World\u201d exercise, each student started with a job, an education level and a family situation. The students moved from station to station, paying expenses out of their assigned income and keeping a running checkbook balance.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Housing, child care and groceries competed for a share of the paycheck alongside phone bills, insurance and credit card debt. Students also had to consider savings and emergencies as they talked through which purchases they could afford.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The school\u2019s Dec. 10 report credits four Mississippi State University Extension agents with leading the activity. Laura Reed and Steven Tucker work in Pontotoc County. Logan Dempsey serves Chickasaw and Clay counties, and Mabrey Briscoe works in Lafayette County.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Extension offers the simulation to middle school, high school and college students. Educators can ask about the program through the Pontotoc County office at 662-489-3910.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-high-paycheck-budget-exercise-extension-agents.png",
+    "sha256": "8e5689c273c31c7405b97c46b6d637e1bcecdd8f9d47d66b310f7ff187661c91",
+    "alt_text": "Pontotoc High students paid expenses from assigned incomes and tracked their remaining balances during a budgeting simulation.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-15T15:15:51.281298+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized December 15, 2026 Pontotoc News morning editorial shift. Publish the reviewed article after authenticated preflight."
+  }
+}
