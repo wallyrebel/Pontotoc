@@ -1,0 +1,177 @@
+{
+  "title": "State stocks 700 rainbow trout in the bank-fishing pond at Lake Lamar Bruce",
+  "excerpt": "The pond near Saltillo has a daily limit of three rainbow trout per person. A daily permit for bank fishing costs $5 and is free for children under 16.",
+  "locality": "Lake Lamar Bruce near Saltillo in Lee County, a regional fishing destination for Pontotoc County readers in northeast Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:mdwfp:lake-lamar-bruce:2026-12-15:rainbow-trout-stocking"
+  ],
+  "sources": [
+    {
+      "id": "lake",
+      "title": "Dec. 15 rainbow trout stocking notice",
+      "url": "https://www.mdwfp.com/news/rainbow-trout-stocked-lake-lamar-bruce-pond",
+      "publisher": "Mississippi Department of Wildlife, Fisheries, and Parks",
+      "role": "event",
+      "verified_at": "2026-12-16T22:07:46.176637+00:00",
+      "verification_url": "https://www.mdwfp.com/news/rainbow-trout-stocked-lake-lamar-bruce-pond",
+      "published_at": "2026-12-15T08:00:00-06:00"
+    },
+    {
+      "id": "park",
+      "title": "Lake Lamar Bruce map, contact information and catch limits",
+      "url": "https://www.mdwfp.com/fishing-boating/lakes/lake-lamar-bruce",
+      "publisher": "Mississippi Department of Wildlife, Fisheries, and Parks",
+      "role": "background",
+      "verified_at": "2026-12-16T22:07:46.176637+00:00",
+      "verification_url": "https://www.mdwfp.com/fishing-boating/lakes/lake-lamar-bruce",
+      "published_at": null
+    },
+    {
+      "id": "fees",
+      "title": "State lake fishing permit prices and processing fees",
+      "url": "https://www.mdwfp.com/fishing-boating/state-fishing-lake-permit-fees",
+      "publisher": "Mississippi Department of Wildlife, Fisheries, and Parks",
+      "role": "background",
+      "verified_at": "2026-12-16T22:07:46.176637+00:00",
+      "verification_url": "https://www.mdwfp.com/fishing-boating/state-fishing-lake-permit-fees",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County anglers heading to Lake Lamar Bruce for rainbow trout should look for the bank-fishing pond at the 300-acre lake. That\u2019s where state fisheries staff released 700 trout Tuesday, Dec. 15.",
+      "source_ids": [
+        "lake",
+        "park"
+      ],
+      "evidence": "The agency identifies the bank-fishing pond as the stocking site. Its lake page distinguishes the pond from the main lake and lists the lake acreage.",
+      "statistics": "700 trout in the pond, 300 acres in the main lake.",
+      "date_context": "Tuesday, Dec. 15, 2026, Central time. State permit table and lake listing checked Dec. 16.",
+      "locality": "Lake Lamar Bruce near Saltillo in Lee County, a regional fishing destination for Pontotoc County readers in northeast Mississippi.",
+      "identities": "Mississippi Department of Wildlife, Fisheries, and Parks, Greers Ferry National Fish Hatchery and Bob Tyler Fish Hatchery."
+    },
+    {
+      "id": "f2",
+      "statement": "The Mississippi Department of Wildlife, Fisheries, and Parks says the pond near Saltillo is the only public water in Mississippi where anglers can catch rainbow trout. Each angler can keep up to three a day, with no minimum length.",
+      "source_ids": [
+        "lake",
+        "park"
+      ],
+      "evidence": "The Dec. 15 announcement describes the statewide distinction. The lake-specific table confirms the daily creel and no length limit.",
+      "statistics": "Three trout per angler per day.",
+      "date_context": "Tuesday, Dec. 15, 2026, Central time. State permit table and lake listing checked Dec. 16.",
+      "locality": "Lake Lamar Bruce near Saltillo in Lee County, a regional fishing destination for Pontotoc County readers in northeast Mississippi.",
+      "identities": "Mississippi Department of Wildlife, Fisheries, and Parks, Greers Ferry National Fish Hatchery and Bob Tyler Fish Hatchery."
+    },
+    {
+      "id": "f3",
+      "statement": "The department lists a $5 daily fishing permit for people who won\u2019t be launching a boat. The daily permit is free for children under 16. The state lake permit is separate from a Mississippi fishing license, and the agency also accepts an annual lake permit. Credit card payments carry additional fees.",
+      "source_ids": [
+        "fees",
+        "lake",
+        "park"
+      ],
+      "evidence": "The daily table lists youth under 16 free, fishing without boat launching $5. The stocking notice lists fishing license plus state lake permit. The fee page lists extra charges for credit cards.",
+      "statistics": "$5 daily without boat launching, free daily youth permit for children under 16.",
+      "date_context": "Tuesday, Dec. 15, 2026, Central time. State permit table and lake listing checked Dec. 16.",
+      "locality": "Lake Lamar Bruce near Saltillo in Lee County, a regional fishing destination for Pontotoc County readers in northeast Mississippi.",
+      "identities": "Mississippi Department of Wildlife, Fisheries, and Parks, Greers Ferry National Fish Hatchery and Bob Tyler Fish Hatchery."
+    },
+    {
+      "id": "f4",
+      "statement": "For bait, the department suggests corn kernels. Anglers who prefer artificial lures can try small grubs or inline spinners. The trout came from the U.S. Fish and Wildlife Service\u2019s Greers Ferry National Fish Hatchery. Staff from the Bob Tyler Fish Hatchery in Enid stocked the pond.",
+      "source_ids": [
+        "lake"
+      ],
+      "evidence": "Agency identifies three options for bait and lures and distinguishes the supplying hatchery from the one stocking the pond.",
+      "statistics": "None asserted.",
+      "date_context": "Tuesday, Dec. 15, 2026, Central time. State permit table and lake listing checked Dec. 16.",
+      "locality": "Lake Lamar Bruce near Saltillo in Lee County, a regional fishing destination for Pontotoc County readers in northeast Mississippi.",
+      "identities": "Mississippi Department of Wildlife, Fisheries, and Parks, Greers Ferry National Fish Hatchery and Bob Tyler Fish Hatchery."
+    },
+    {
+      "id": "f5",
+      "statement": "The lake is in Lee County, about 1\u00bd miles northeast of Saltillo off U.S. 45. The department lists the lake\u2019s phone number as 662-869-2009.",
+      "source_ids": [
+        "park"
+      ],
+      "evidence": "State lake listing places the site off U.S. 45 and supplies its contact number.",
+      "statistics": "1\u00bd miles northeast of Saltillo, 662-869-2009.",
+      "date_context": "Tuesday, Dec. 15, 2026, Central time. State permit table and lake listing checked Dec. 16.",
+      "locality": "Lake Lamar Bruce near Saltillo in Lee County, a regional fishing destination for Pontotoc County readers in northeast Mississippi.",
+      "identities": "Mississippi Department of Wildlife, Fisheries, and Parks, Greers Ferry National Fish Hatchery and Bob Tyler Fish Hatchery."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County anglers heading to Lake Lamar Bruce for rainbow trout should look for the bank-fishing pond at the 300-acre lake. That\u2019s where state fisheries staff released 700 trout Tuesday, Dec. 15.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Mississippi Department of Wildlife, Fisheries, and Parks says the pond near Saltillo is the only public water in Mississippi where anglers can catch rainbow trout. Each angler can keep up to three a day, with no minimum length.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The department lists a $5 daily fishing permit for people who won\u2019t be launching a boat. The daily permit is free for children under 16. The state lake permit is separate from a Mississippi fishing license, and the agency also accepts an annual lake permit. Credit card payments carry additional fees.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "For bait, the department suggests corn kernels. Anglers who prefer artificial lures can try small grubs or inline spinners. The trout came from the U.S. Fish and Wildlife Service\u2019s Greers Ferry National Fish Hatchery. Staff from the Bob Tyler Fish Hatchery in Enid stocked the pond.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The lake is in Lee County, about 1\u00bd miles northeast of Saltillo off U.S. 45. The department lists the lake\u2019s phone number as 662-869-2009.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/rainbow-trout-lake-lamar-bruce-bank-pond-saltillo.png",
+    "sha256": "b84787c8b5607b980476f73e93b4962f0a18e424f0efb44e237767ca18954e6a",
+    "alt_text": "The bank-fishing pond at Lake Lamar Bruce received 700 rainbow trout. Anglers can keep three per day with no length limit.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-16T22:07:46.176637+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon shift on December 16, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
