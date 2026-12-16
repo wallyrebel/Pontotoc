@@ -1,0 +1,159 @@
+{
+  "title": "Peeples Building Materials marks 50 years in Pontotoc with a Highway 15 celebration",
+  "excerpt": "The Chamber invites visitors to stop by around 11 a.m. Wednesday, Dec. 16, exactly 50 years after the family business opened.",
+  "locality": "Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:peeples-building-materials:50th-anniversary:2026-12-16"
+  ],
+  "sources": [
+    {
+      "id": "chamber",
+      "title": "Chamber invitation and anniversary flyer",
+      "url": "https://www.facebook.com/1162843435852264/posts/1821677356635532",
+      "publisher": "Pontotoc Chamber of Commerce and Main Street",
+      "role": "event",
+      "verified_at": "2026-12-16T15:04:04.121067+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7lo1260by.rss",
+      "published_at": "2026-12-16T01:59:39+00:00"
+    },
+    {
+      "id": "bill",
+      "title": "Bill Peeples and the history of the business",
+      "url": "https://www.dignitymemorial.com/obituaries/pontotoc-ms/bill-peeples-12145608",
+      "publisher": "Browning Funeral Home",
+      "role": "background",
+      "verified_at": "2026-12-16T15:04:04.121067+00:00",
+      "verification_url": "https://www.dignitymemorial.com/obituaries/pontotoc-ms/bill-peeples-12145608",
+      "published_at": null
+    },
+    {
+      "id": "paint",
+      "title": "Farrell-Calhoun dealer directory for Pontotoc",
+      "url": "https://www.farrellcalhoun.com/",
+      "publisher": "Farrell-Calhoun",
+      "role": "background",
+      "verified_at": "2026-12-16T15:04:04.121067+00:00",
+      "verification_url": "https://www.farrellcalhoun.com/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Peeples Building Materials marks 50 years in Pontotoc on Wednesday, Dec. 16, with a celebration starting around 11 a.m. The Pontotoc Chamber of Commerce and Main Street has invited the public to stop by for food and door prizes.",
+      "source_ids": [
+        "chamber"
+      ],
+      "evidence": "The invitation specifies an approximate start. Inspected the graphic naming the family-owned business, the 50th anniversary, Dec. 16, food and prizes.",
+      "statistics": "50 years, Dec. 16, around 11 a.m.",
+      "date_context": "Opening Dec. 16, 1976. Family handoff in 1994. Chamber posted Tuesday evening, Dec. 15, 2026, about Wednesday, Dec. 16, 2026. Central time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Peeples Building Materials Inc., Bill Peeples, his son Mike, Pontotoc Chamber of Commerce and Main Street, Browning Funeral Home, Triangle Distributors and Farrell-Calhoun"
+    },
+    {
+      "id": "f2",
+      "statement": "The store is at 192 Highway 15 North in Pontotoc. Paint supplier Farrell-Calhoun lists the store\u2019s phone number as 662-489-6132.",
+      "source_ids": [
+        "paint"
+      ],
+      "evidence": "The Peeples Building Materials entry gives the street address, city and business telephone.",
+      "statistics": "192 Highway 15 North, 662-489-6132.",
+      "date_context": "Opening Dec. 16, 1976. Family handoff in 1994. Chamber posted Tuesday evening, Dec. 15, 2026, about Wednesday, Dec. 16, 2026. Central time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Peeples Building Materials Inc., Bill Peeples, his son Mike, Pontotoc Chamber of Commerce and Main Street, Browning Funeral Home, Triangle Distributors and Farrell-Calhoun"
+    },
+    {
+      "id": "f3",
+      "statement": "The celebration falls on the anniversary of the day the business opened. Bill Peeples learned the building materials trade at Triangle Distributors in Tupelo before opening the Pontotoc store on Dec. 16, 1976, according to his obituary published by Browning Funeral Home.",
+      "source_ids": [
+        "bill",
+        "chamber"
+      ],
+      "evidence": "The family history describes the job in Tupelo and gives the exact opening date in Pontotoc. The Chamber identifies the anniversary.",
+      "statistics": "2026 minus 1976 is 50 years.",
+      "date_context": "Opening Dec. 16, 1976. Family handoff in 1994. Chamber posted Tuesday evening, Dec. 15, 2026, about Wednesday, Dec. 16, 2026. Central time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Peeples Building Materials Inc., Bill Peeples, his son Mike, Pontotoc Chamber of Commerce and Main Street, Browning Funeral Home, Triangle Distributors and Farrell-Calhoun"
+    },
+    {
+      "id": "f4",
+      "statement": "Peeples handed the business over to his son Mike in 1994, the obituary says. The Chamber describes the store as a family-owned business.",
+      "source_ids": [
+        "bill",
+        "chamber"
+      ],
+      "evidence": "The obituary documents the handoff to Mike and the Chamber identifies the family business. No current individual owner is inferred.",
+      "statistics": "1994.",
+      "date_context": "Opening Dec. 16, 1976. Family handoff in 1994. Chamber posted Tuesday evening, Dec. 15, 2026, about Wednesday, Dec. 16, 2026. Central time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Peeples Building Materials Inc., Bill Peeples, his son Mike, Pontotoc Chamber of Commerce and Main Street, Browning Funeral Home, Triangle Distributors and Farrell-Calhoun"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Peeples Building Materials marks 50 years in Pontotoc on Wednesday, Dec. 16, with a celebration starting around 11 a.m. The Pontotoc Chamber of Commerce and Main Street has invited the public to stop by for food and door prizes.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The store is at 192 Highway 15 North in Pontotoc. Paint supplier Farrell-Calhoun lists the store\u2019s phone number as 662-489-6132.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The celebration falls on the anniversary of the day the business opened. Bill Peeples learned the building materials trade at Triangle Distributors in Tupelo before opening the Pontotoc store on Dec. 16, 1976, according to his obituary published by Browning Funeral Home.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Peeples handed the business over to his son Mike in 1994, the obituary says. The Chamber describes the store as a family-owned business.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/peeples-building-materials-pontotoc-fifty-years-highway-celebration.png",
+    "sha256": "d2ec0d94c2e22d222eb3e2afedecafc6d18f8bbbd4b3941b5d5da40f432203af",
+    "alt_text": "Peeples Building Materials marks 50 years on Dec. 16 at 192 Highway 15 North in Pontotoc. The celebration starts around 11 a.m.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-16T15:04:04.121067+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning shift on December 16, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
