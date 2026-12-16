@@ -1,0 +1,204 @@
+{
+  "title": "Mississippi families tell medical students what they want doctors to hear at a genetics visit",
+  "excerpt": "Three families spoke at UMMC about caring for children with rare conditions. The Tupelo clinic offers guidance on what to bring to a first genetics appointment.",
+  "locality": "Mississippi medical education and services in Tupelo and statewide for Pontotoc County families.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ummc:genetics-patient-panel:2026-12-14:report"
+  ],
+  "sources": [
+    {
+      "id": "ummc",
+      "title": "Families speak to medical students about rare genetic conditions",
+      "url": "https://umc.edu/news/News_Articles/2026/12/exploring-medical-genetics.html",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "event",
+      "verified_at": "2026-12-16T22:13:34.421421+00:00",
+      "verification_url": "https://umc.edu/news/News_Articles/2026/12/exploring-medical-genetics.html",
+      "published_at": null
+    },
+    {
+      "id": "tupelo",
+      "title": "Tupelo specialty clinic services, hours and phone numbers",
+      "url": "https://www.umc.edu/Locations/Children_s_of_Mississippi_Tupelo_Specialty_Clinic/",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "background",
+      "verified_at": "2026-12-16T22:13:34.421421+00:00",
+      "verification_url": "https://www.umc.edu/Locations/Children_s_of_Mississippi_Tupelo_Specialty_Clinic/",
+      "published_at": null
+    },
+    {
+      "id": "clinicfaq",
+      "title": "How to prepare for a first genetics visit",
+      "url": "https://umc.edu/Childrens/Childrens%20Medical%20Genetics/FAQs.html",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "background",
+      "verified_at": "2026-12-16T22:13:34.421421+00:00",
+      "verification_url": "https://umc.edu/Childrens/Childrens%20Medical%20Genetics/FAQs.html",
+      "published_at": null
+    },
+    {
+      "id": "first",
+      "title": "First Steps eligibility and referral options",
+      "url": "https://msdh.ms.gov/programs-services/infant-and-child-health/early-intervention",
+      "publisher": "Mississippi State Department of Health",
+      "role": "background",
+      "verified_at": "2026-12-16T22:13:34.421421+00:00",
+      "verification_url": "https://msdh.ms.gov/programs-services/infant-and-child-health/early-intervention",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Three Mississippi families asked future doctors to pay attention to what parents notice at home. At a University of Mississippi Medical Center panel on rare genetic conditions, one father also asked students to consider how frightening a visit can be for the person bringing a child in.",
+      "source_ids": [
+        "ummc"
+      ],
+      "evidence": "The medical school account describes the shared emphasis on listening and a father\u2019s request that physicians extend care to caregivers. No personal diagnoses or family identifiers included.",
+      "statistics": "Three families.",
+      "date_context": "UMMC published its account Monday, Dec. 14, 2026. The panel date is not given. Service information checked Dec. 16, local Central time.",
+      "locality": "Mississippi medical education and services in Tupelo and statewide for Pontotoc County families.",
+      "identities": "University of Mississippi Medical Center, Children\u2019s of Mississippi and Mississippi State Department of Health."
+    },
+    {
+      "id": "f2",
+      "statement": "The university described the discussion in a report published Monday, Dec. 14. Its Genetic Student Interest Group organized the panel for medical students. The families described making decisions about care while they still had unanswered questions.",
+      "source_ids": [
+        "ummc"
+      ],
+      "evidence": "The Dec. 14 account identifies the student group as host. UMMC described unresolved questions and difficult choices families faced. The publication date is separate from the undated session.",
+      "statistics": "Dec. 14, 2026, publication.",
+      "date_context": "UMMC published its account Monday, Dec. 14, 2026. The panel date is not given. Service information checked Dec. 16, local Central time.",
+      "locality": "Mississippi medical education and services in Tupelo and statewide for Pontotoc County families.",
+      "identities": "University of Mississippi Medical Center, Children\u2019s of Mississippi and Mississippi State Department of Health."
+    },
+    {
+      "id": "f3",
+      "statement": "For Pontotoc County families preparing for a genetics visit, Children\u2019s of Mississippi lists the specialty at its Tupelo clinic. The first conversation with a geneticist or nurse practitioner covers the child\u2019s medical history and the family\u2019s.",
+      "source_ids": [
+        "tupelo",
+        "clinicfaq"
+      ],
+      "evidence": "Children\u2019s Genetics appears among the Tupelo clinic specialties. The clinic FAQ identifies two types of providers and the history taken at an initial appointment.",
+      "statistics": "None asserted.",
+      "date_context": "UMMC published its account Monday, Dec. 14, 2026. The panel date is not given. Service information checked Dec. 16, local Central time.",
+      "locality": "Mississippi medical education and services in Tupelo and statewide for Pontotoc County families.",
+      "identities": "University of Mississippi Medical Center, Children\u2019s of Mississippi and Mississippi State Department of Health."
+    },
+    {
+      "id": "f4",
+      "statement": "The clinic suggests thinking about questions and reviewing family history ahead of time. If a relative or the child has seen another genetics specialist, the office asks families to let staff know in advance or bring any available records or test results.",
+      "source_ids": [
+        "clinicfaq"
+      ],
+      "evidence": "The preparation section covers family history, thinking through questions and advance notice or available outside records.",
+      "statistics": "None asserted.",
+      "date_context": "UMMC published its account Monday, Dec. 14, 2026. The panel date is not given. Service information checked Dec. 16, local Central time.",
+      "locality": "Mississippi medical education and services in Tupelo and statewide for Pontotoc County families.",
+      "identities": "University of Mississippi Medical Center, Children\u2019s of Mississippi and Mississippi State Department of Health."
+    },
+    {
+      "id": "f5",
+      "statement": "The Tupelo clinic is at 844 South Madison St. Its business hours are 8 a.m. to 4:30 p.m. Monday through Friday. The clinic lists 601-815-3575 for general inquiries and 888-815-2005 for appointment requests.",
+      "source_ids": [
+        "tupelo"
+      ],
+      "evidence": "The Tupelo location page lists business hours, street address, clinic contact and a separate appointment request number. No specific provider schedule is asserted.",
+      "statistics": "844 South Madison St., 8 a.m.\u20134:30 p.m. weekdays, 601-815-3575 and 888-815-2005.",
+      "date_context": "UMMC published its account Monday, Dec. 14, 2026. The panel date is not given. Service information checked Dec. 16, local Central time.",
+      "locality": "Mississippi medical education and services in Tupelo and statewide for Pontotoc County families.",
+      "identities": "University of Mississippi Medical Center, Children\u2019s of Mississippi and Mississippi State Department of Health."
+    },
+    {
+      "id": "f6",
+      "statement": "Parents who have noticed a developmental delay in a child younger than 3 can also start a referral to Mississippi\u2019s First Steps program themselves. The state health department takes referrals by phone at 800-451-3903 and posts a form online. The program helps families work with children at home and in child care.",
+      "source_ids": [
+        "first"
+      ],
+      "evidence": "The state\u2019s First Steps page describes the age range, referral by a family or provider, the toll-free line, downloadable form and support in the child\u2019s everyday settings.",
+      "statistics": "Under age 3. Toll-free 800-451-3903.",
+      "date_context": "UMMC published its account Monday, Dec. 14, 2026. The panel date is not given. Service information checked Dec. 16, local Central time.",
+      "locality": "Mississippi medical education and services in Tupelo and statewide for Pontotoc County families.",
+      "identities": "University of Mississippi Medical Center, Children\u2019s of Mississippi and Mississippi State Department of Health."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Three Mississippi families asked future doctors to pay attention to what parents notice at home. At a University of Mississippi Medical Center panel on rare genetic conditions, one father also asked students to consider how frightening a visit can be for the person bringing a child in.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The university described the discussion in a report published Monday, Dec. 14. Its Genetic Student Interest Group organized the panel for medical students. The families described making decisions about care while they still had unanswered questions.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For Pontotoc County families preparing for a genetics visit, Children\u2019s of Mississippi lists the specialty at its Tupelo clinic. The first conversation with a geneticist or nurse practitioner covers the child\u2019s medical history and the family\u2019s.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The clinic suggests thinking about questions and reviewing family history ahead of time. If a relative or the child has seen another genetics specialist, the office asks families to let staff know in advance or bring any available records or test results.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The Tupelo clinic is at 844 South Madison St. Its business hours are 8 a.m. to 4:30 p.m. Monday through Friday. The clinic lists 601-815-3575 for general inquiries and 888-815-2005 for appointment requests.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Parents who have noticed a developmental delay in a child younger than 3 can also start a referral to Mississippi\u2019s First Steps program themselves. The state health department takes referrals by phone at 800-451-3903 and posts a form online. The program helps families work with children at home and in child care.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-families-medical-students-genetics-tupelo-clinic.png",
+    "sha256": "9dd3cb4a1cecf0fab218f802174b09625447141ef9d51b319b48024963f37641",
+    "alt_text": "Tupelo clinic 601-815-3575, appointment requests 888-815-2005 and Mississippi First Steps referrals 800-451-3903.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-16T22:13:34.421421+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon shift on December 16, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
