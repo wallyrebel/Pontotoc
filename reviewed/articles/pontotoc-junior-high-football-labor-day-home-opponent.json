@@ -1,0 +1,167 @@
+{
+  "title": "Pontotoc Junior High seeks a football opponent for Labor Day 2027",
+  "excerpt": "The Warriors want to host a visiting team on Monday, Sept. 6. Interested schools can contact Pontotoc athletic director Jamaal Jackson.",
+  "locality": "Pontotoc Junior High School, Pontotoc City School District, Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:junior-high:football:2027-09-06:home-opening"
+  ],
+  "sources": [
+    {
+      "id": "open",
+      "title": "Pontotoc Junior High\u2019s request for a visiting opponent",
+      "url": "https://www.misshsaa.com/2026/12/15/pontotoc-city-school-district-football/",
+      "publisher": "Mississippi High School Activities Association",
+      "role": "event",
+      "verified_at": "2026-12-16T01:46:36.737842+00:00",
+      "verification_url": "https://www.misshsaa.com/2026/12/15/pontotoc-city-school-district-football/",
+      "published_at": "2026-12-15T21:06:34+00:00"
+    },
+    {
+      "id": "athletics",
+      "title": "Athletics contacts for Pontotoc schools",
+      "url": "https://www.pontotoc.school/apps/pages/athletics",
+      "publisher": "Pontotoc City School District",
+      "role": "background",
+      "verified_at": "2026-12-16T01:46:36.737842+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/pages/athletics",
+      "published_at": null
+    },
+    {
+      "id": "holiday",
+      "title": "2027 federal holiday calendar",
+      "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+      "publisher": "U.S. Office of Personnel Management",
+      "role": "background",
+      "verified_at": "2026-12-16T01:46:36.737842+00:00",
+      "verification_url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+      "published_at": null
+    },
+    {
+      "id": "varsity",
+      "title": "Separate Pontotoc High School football listing",
+      "url": "https://www.misshsaa.com/2026/12/11/pontotoc-high-school-football-2/",
+      "publisher": "Mississippi High School Activities Association",
+      "role": "background",
+      "verified_at": "2026-12-16T01:46:36.737842+00:00",
+      "verification_url": "https://www.misshsaa.com/2026/12/11/pontotoc-high-school-football-2/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc Junior High is looking for a football team willing to travel to Pontotoc on Labor Day next year. The Warriors want to play at home Monday, Sept. 6, 2027.",
+      "source_ids": [
+        "open",
+        "holiday"
+      ],
+      "evidence": "The junior high requests a visiting team for Sept. 6, 2027. The federal holiday calendar identifies that Monday as Labor Day.",
+      "statistics": "Sept. 6, 2027.",
+      "date_context": "Open date posted Tuesday, Dec. 15, 2026, for Monday, Sept. 6, 2027. Separate varsity request for Aug. 27.",
+      "locality": "Pontotoc Junior High School, Pontotoc City School District, Pontotoc, Mississippi",
+      "identities": "Pontotoc Junior High Warriors, district athletic director Jamaal Jackson, Mississippi High School Activities Association and Pontotoc High School"
+    },
+    {
+      "id": "f2",
+      "statement": "Schools interested in the date can email Pontotoc City School District athletic director Jamaal Jackson at jjackson@pontotoc.k12.ms.us.",
+      "source_ids": [
+        "open",
+        "athletics"
+      ],
+      "evidence": "The activities association lists Jackson and this school email. The district directory confirms his role.",
+      "statistics": "No game time announced.",
+      "date_context": "Open date posted Tuesday, Dec. 15, 2026, for Monday, Sept. 6, 2027. Separate varsity request for Aug. 27.",
+      "locality": "Pontotoc Junior High School, Pontotoc City School District, Pontotoc, Mississippi",
+      "identities": "Pontotoc Junior High Warriors, district athletic director Jamaal Jackson, Mississippi High School Activities Association and Pontotoc High School"
+    },
+    {
+      "id": "f3",
+      "statement": "The Mississippi High School Activities Association posted the district\u2019s request Tuesday, Dec. 15. The open-date listing gives no kickoff time or breakdown by grade level.",
+      "source_ids": [
+        "open"
+      ],
+      "evidence": "The dated bulletin names the junior high, proposed date, travel request and contact. It gives neither a game time nor a grade breakdown.",
+      "statistics": "Dec. 15.",
+      "date_context": "Open date posted Tuesday, Dec. 15, 2026, for Monday, Sept. 6, 2027. Separate varsity request for Aug. 27.",
+      "locality": "Pontotoc Junior High School, Pontotoc City School District, Pontotoc, Mississippi",
+      "identities": "Pontotoc Junior High Warriors, district athletic director Jamaal Jackson, Mississippi High School Activities Association and Pontotoc High School"
+    },
+    {
+      "id": "f4",
+      "statement": "The junior high opening is separate from Pontotoc High School\u2019s search for a Week 1 opponent on Aug. 27. The high school notice directs varsity inquiries to Baylor Dampeer.",
+      "source_ids": [
+        "open",
+        "varsity"
+      ],
+      "evidence": "The two MHSAA listings have different dates, teams and contacts. The high school notice identifies Dampeer as its contact for Week 1.",
+      "statistics": "Week 1, Aug. 27.",
+      "date_context": "Open date posted Tuesday, Dec. 15, 2026, for Monday, Sept. 6, 2027. Separate varsity request for Aug. 27.",
+      "locality": "Pontotoc Junior High School, Pontotoc City School District, Pontotoc, Mississippi",
+      "identities": "Pontotoc Junior High Warriors, district athletic director Jamaal Jackson, Mississippi High School Activities Association and Pontotoc High School"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc Junior High is looking for a football team willing to travel to Pontotoc on Labor Day next year. The Warriors want to play at home Monday, Sept. 6, 2027.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Schools interested in the date can email Pontotoc City School District athletic director Jamaal Jackson at jjackson@pontotoc.k12.ms.us.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The Mississippi High School Activities Association posted the district\u2019s request Tuesday, Dec. 15. The open-date listing gives no kickoff time or breakdown by grade level.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The junior high opening is separate from Pontotoc High School\u2019s search for a Week 1 opponent on Aug. 27. The high school notice directs varsity inquiries to Baylor Dampeer.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-junior-high-football-labor-day-home-opponent.png",
+    "sha256": "fcb88e5417e842a68de31f5cfc25b8b2c3be32c353c8a8c2af6de275678c33e1",
+    "alt_text": "Pontotoc Junior High wants a home football opponent for Sept. 6, 2027. Jamaal Jackson is the school contact.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-16T01:46:36.737842+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News evening shift on December 15, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
