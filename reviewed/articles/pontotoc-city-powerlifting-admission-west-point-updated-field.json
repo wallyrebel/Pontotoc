@@ -1,0 +1,129 @@
+{
+  "title": "Pontotoc lists $5 admission and a change in the field for city powerlifting meet",
+  "excerpt": "West Point appears on the new eight-school poster. Girls lift Thursday and boys Friday, with both sessions starting at 9 a.m.",
+  "locality": "Pontotoc County Agri-Center, Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:athletics:2026-12-16:city-powerlifting-field-revision-admission"
+  ],
+  "sources": [
+    {
+      "id": "latest",
+      "title": "Dec. 16 admission notice and revised team poster",
+      "url": "https://www.facebook.com/1409956404473934/posts/1733815618754676",
+      "publisher": "Pontotoc Athletics",
+      "role": "event",
+      "verified_at": "2026-12-16T15:08:00.579514+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7kh8MV2fT.rss",
+      "published_at": "2026-12-16T12:20:20+00:00"
+    },
+    {
+      "id": "earlylift",
+      "title": "Earlier team list, venue and competition dates",
+      "url": "https://pontotocnews.com/pontotoc-news/pontotoc-city-powerlifting-invitational-eight-schools-december-17-18/",
+      "publisher": "Pontotoc News",
+      "role": "background",
+      "verified_at": "2026-12-16T15:08:00.579514+00:00",
+      "verification_url": "https://pontotocnews.com/pontotoc-news/pontotoc-city-powerlifting-invitational-eight-schools-december-17-18/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Admission to the Pontotoc City Powerlifting Invitational will be $5, Pontotoc Athletics announced Wednesday. The host\u2019s updated poster also lists West Point in place of Tupelo in the eight-school field.",
+      "source_ids": [
+        "latest",
+        "earlylift"
+      ],
+      "evidence": "Dec. 16 host post gives admission. Compared both dated host graphics. The new poster includes West Point and the older one listed Tupelo. No withdrawal or reason is asserted.",
+      "statistics": "$5, eight schools.",
+      "date_context": "Updated announcement Wednesday, Dec. 16, 2026, ahead of Dec. 17\u201318 sessions. Original host notice Nov. 29. Central time.",
+      "locality": "Pontotoc County Agri-Center, Pontotoc, Mississippi",
+      "identities": "Pontotoc Athletics, Pontotoc, South Pontotoc, Lafayette, Saltillo, Myrtle, Water Valley, Smithville, West Point and Tupelo"
+    },
+    {
+      "id": "f2",
+      "statement": "Lifting starts at 9 a.m. both days. Girls compete Thursday, Dec. 17, and boys compete Friday, Dec. 18. The host\u2019s original announcement listed the Pontotoc County Agri-Center as the venue.",
+      "source_ids": [
+        "latest",
+        "earlylift"
+      ],
+      "evidence": "Wednesday\u2019s post confirms both start times and days. Original Nov. 29 notice gives venue and absolute dates, also reported by Pontotoc News.",
+      "statistics": "9 a.m. Dec. 17 and 18.",
+      "date_context": "Updated announcement Wednesday, Dec. 16, 2026, ahead of Dec. 17\u201318 sessions. Original host notice Nov. 29. Central time.",
+      "locality": "Pontotoc County Agri-Center, Pontotoc, Mississippi",
+      "identities": "Pontotoc Athletics, Pontotoc, South Pontotoc, Lafayette, Saltillo, Myrtle, Water Valley, Smithville, West Point and Tupelo"
+    },
+    {
+      "id": "f3",
+      "statement": "Pontotoc and South Pontotoc are the two local schools on the new poster. Lafayette, Saltillo, Myrtle, Water Valley and Smithville appear on both versions of the team list.",
+      "source_ids": [
+        "latest",
+        "earlylift"
+      ],
+      "evidence": "Inspected all eight names in the two lines below the barbell on both the Nov. 29 and Dec. 16 posters. Seven names are unchanged.",
+      "statistics": "Two local schools and five other returning names.",
+      "date_context": "Updated announcement Wednesday, Dec. 16, 2026, ahead of Dec. 17\u201318 sessions. Original host notice Nov. 29. Central time.",
+      "locality": "Pontotoc County Agri-Center, Pontotoc, Mississippi",
+      "identities": "Pontotoc Athletics, Pontotoc, South Pontotoc, Lafayette, Saltillo, Myrtle, Water Valley, Smithville, West Point and Tupelo"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Admission to the Pontotoc City Powerlifting Invitational will be $5, Pontotoc Athletics announced Wednesday. The host\u2019s updated poster also lists West Point in place of Tupelo in the eight-school field.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Lifting starts at 9 a.m. both days. Girls compete Thursday, Dec. 17, and boys compete Friday, Dec. 18. The host\u2019s original announcement listed the Pontotoc County Agri-Center as the venue.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Pontotoc and South Pontotoc are the two local schools on the new poster. Lafayette, Saltillo, Myrtle, Water Valley and Smithville appear on both versions of the team list.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-city-powerlifting-admission-west-point-updated-field.png",
+    "sha256": "1ad5000774074972bcd6bb8245787c6b336993190c45f0b19a667d347109f335",
+    "alt_text": "Pontotoc City Powerlifting Invitational, $5 admission. Girls lift Dec. 17 and boys Dec. 18 at 9 a.m.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-16T15:08:00.579514+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning shift on December 16, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
