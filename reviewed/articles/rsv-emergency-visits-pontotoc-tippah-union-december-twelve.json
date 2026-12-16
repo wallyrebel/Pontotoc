@@ -1,0 +1,213 @@
+{
+  "title": "RSV accounts for 1.19% of emergency visits in Pontotoc, Tippah and Union, more than triple the state share",
+  "excerpt": "RSV rose to 1.19% of emergency visits in the three-county area in the week ending Dec. 12, compared with 0.32% across Mississippi.",
+  "locality": "Pontotoc, Tippah and Union counties in Mississippi, CDC health service area 482.",
+  "schema_version": 1,
+  "event_keys": [
+    "us:cdc:nssp:hsa-482:2026-12-12:respiratory-emergency-visits"
+  ],
+  "sources": [
+    {
+      "id": "week",
+      "title": "Three-county emergency department figures for Dec. 12",
+      "url": "https://data.cdc.gov/resource/rdmq-nq56.json?fips=28115&week_end=2026-12-12T00%3A00%3A00.000",
+      "publisher": "Centers for Disease Control and Prevention",
+      "role": "event",
+      "verified_at": "2026-12-16T22:02:39.289532+00:00",
+      "verification_url": "https://data.cdc.gov/resource/rdmq-nq56.json?fips=28115&week_end=2026-12-12T00%3A00%3A00.000",
+      "published_at": null
+    },
+    {
+      "id": "dec5",
+      "title": "Updated figures for Dec. 5",
+      "url": "https://data.cdc.gov/resource/rdmq-nq56.json?fips=28115&week_end=2026-12-05T00%3A00%3A00.000",
+      "publisher": "Centers for Disease Control and Prevention",
+      "role": "background",
+      "verified_at": "2026-12-16T22:02:39.289532+00:00",
+      "verification_url": "https://data.cdc.gov/resource/rdmq-nq56.json?fips=28115&week_end=2026-12-05T00%3A00%3A00.000",
+      "published_at": null
+    },
+    {
+      "id": "nov28",
+      "title": "Figures for Nov. 28",
+      "url": "https://data.cdc.gov/resource/rdmq-nq56.json?fips=28115&week_end=2026-11-28T00%3A00%3A00.000",
+      "publisher": "Centers for Disease Control and Prevention",
+      "role": "background",
+      "verified_at": "2026-12-16T22:02:39.289532+00:00",
+      "verification_url": "https://data.cdc.gov/resource/rdmq-nq56.json?fips=28115&week_end=2026-11-28T00%3A00%3A00.000",
+      "published_at": null
+    },
+    {
+      "id": "statenow",
+      "title": "Mississippi statewide figures for Dec. 12",
+      "url": "https://data.cdc.gov/resource/rdmq-nq56.json?fips=28000&week_end=2026-12-12T00%3A00%3A00.000",
+      "publisher": "Centers for Disease Control and Prevention",
+      "role": "background",
+      "verified_at": "2026-12-16T22:02:39.289532+00:00",
+      "verification_url": "https://data.cdc.gov/resource/rdmq-nq56.json?fips=28000&week_end=2026-12-12T00%3A00%3A00.000",
+      "published_at": null
+    },
+    {
+      "id": "cdcpage",
+      "title": "How CDC groups counties and calculates trends",
+      "url": "https://data.cdc.gov/Public-Health-Surveillance/NSSP-Emergency-Department-Visit-Trajectories-by-St/rdmq-nq56",
+      "publisher": "Centers for Disease Control and Prevention",
+      "role": "background",
+      "verified_at": "2026-12-16T22:02:39.289532+00:00",
+      "verification_url": "https://data.cdc.gov/Public-Health-Surveillance/NSSP-Emergency-Department-Visit-Trajectories-by-St/rdmq-nq56",
+      "published_at": null
+    },
+    {
+      "id": "earlier",
+      "title": "What the Dec. 5 figures showed last week",
+      "url": "https://pontotocnews.com/pontotoc-news/pontotoc-tippah-union-emergency-visits-flu-rsv-december-five/",
+      "publisher": "Pontotoc News",
+      "role": "background",
+      "verified_at": "2026-12-16T22:02:39.289532+00:00",
+      "verification_url": "https://pontotocnews.com/pontotoc-news/pontotoc-tippah-union-emergency-visits-flu-rsv-december-five/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Respiratory syncytial virus accounted for 1.19% of emergency department visits in the area covering Pontotoc, Tippah and Union counties in the week ending Dec. 12. That was more than three times the statewide share of 0.32%.",
+      "source_ids": [
+        "week",
+        "statenow",
+        "cdcpage"
+      ],
+      "evidence": "The local and statewide rows measure the share of all reported emergency visits associated with RSV. Three times 0.32% is 0.96%.",
+      "statistics": "Dec. 12, 1.19% locally and 0.32% statewide.",
+      "date_context": "Reporting weeks ending Nov. 28, Dec. 5 and Dec. 12, 2026, in the Dec. 16 data release. Calendar weeks, local time.",
+      "locality": "Pontotoc, Tippah and Union counties in Mississippi, CDC health service area 482.",
+      "identities": "Centers for Disease Control and Prevention, National Syndromic Surveillance Program."
+    },
+    {
+      "id": "f2",
+      "statement": "It was the second straight weekly increase. RSV accounted for 0.10% of visits in the three counties in the week ending Nov. 28 and 0.85% the following week. The Centers for Disease Control and Prevention classified the local RSV trend as increasing and the statewide trend as unchanged.",
+      "source_ids": [
+        "nov28",
+        "dec5",
+        "week",
+        "statenow"
+      ],
+      "evidence": "Both local changes are positive. The latest CDC RSV trend fields read Increasing for the service area and No Change for Mississippi.",
+      "statistics": "Nov. 28, 0.10%. Dec. 5, 0.85%. Dec. 12, 1.19%.",
+      "date_context": "Reporting weeks ending Nov. 28, Dec. 5 and Dec. 12, 2026, in the Dec. 16 data release. Calendar weeks, local time.",
+      "locality": "Pontotoc, Tippah and Union counties in Mississippi, CDC health service area 482.",
+      "identities": "Centers for Disease Control and Prevention, National Syndromic Surveillance Program."
+    },
+    {
+      "id": "f3",
+      "statement": "Flu still accounted for the largest share of visits among the three viruses CDC tracks in this report. Its local share fell from 7.14% to 5.77% in a week. Statewide, flu accounted for 4.24% of visits in the latest week.",
+      "source_ids": [
+        "week",
+        "dec5",
+        "statenow"
+      ],
+      "evidence": "The latest unsmoothed area shares are 5.77 for flu, 1.99 for COVID-19 and 1.19 for RSV. The earlier local flu share was 7.14.",
+      "statistics": "Local flu 7.14% to 5.77%, statewide 4.24%.",
+      "date_context": "Reporting weeks ending Nov. 28, Dec. 5 and Dec. 12, 2026, in the Dec. 16 data release. Calendar weeks, local time.",
+      "locality": "Pontotoc, Tippah and Union counties in Mississippi, CDC health service area 482.",
+      "identities": "Centers for Disease Control and Prevention, National Syndromic Surveillance Program."
+    },
+    {
+      "id": "f4",
+      "statement": "COVID-19 accounted for 1.99% of local visits, down from a revised 3.66% the week before. The Dec. 5 figure was 3.57% when Pontotoc News reported it last week.",
+      "source_ids": [
+        "week",
+        "dec5",
+        "earlier"
+      ],
+      "evidence": "The December 16 data file gives 3.66% for the earlier week. The prior article recorded the then-published 3.57%.",
+      "statistics": "Dec. 5 revised from 3.57% to 3.66%. Dec. 12, 1.99%.",
+      "date_context": "Reporting weeks ending Nov. 28, Dec. 5 and Dec. 12, 2026, in the Dec. 16 data release. Calendar weeks, local time.",
+      "locality": "Pontotoc, Tippah and Union counties in Mississippi, CDC health service area 482.",
+      "identities": "Centers for Disease Control and Prevention, National Syndromic Surveillance Program."
+    },
+    {
+      "id": "f5",
+      "statement": "CDC groups the three counties into one health service area based on where people seek care. The percentages describe visits to participating emergency departments across that area. They cannot tell readers how many Pontotoc County residents got sick.",
+      "source_ids": [
+        "week",
+        "cdcpage"
+      ],
+      "evidence": "CDC reports one service-area value under each member county, with participating facilities reporting visits. No separate county case count is available here.",
+      "statistics": "Three counties in health service area 482.",
+      "date_context": "Reporting weeks ending Nov. 28, Dec. 5 and Dec. 12, 2026, in the Dec. 16 data release. Calendar weeks, local time.",
+      "locality": "Pontotoc, Tippah and Union counties in Mississippi, CDC health service area 482.",
+      "identities": "Centers for Disease Control and Prevention, National Syndromic Surveillance Program."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Respiratory syncytial virus accounted for 1.19% of emergency department visits in the area covering Pontotoc, Tippah and Union counties in the week ending Dec. 12. That was more than three times the statewide share of 0.32%.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "It was the second straight weekly increase. RSV accounted for 0.10% of visits in the three counties in the week ending Nov. 28 and 0.85% the following week. The Centers for Disease Control and Prevention classified the local RSV trend as increasing and the statewide trend as unchanged.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Flu still accounted for the largest share of visits among the three viruses CDC tracks in this report. Its local share fell from 7.14% to 5.77% in a week. Statewide, flu accounted for 4.24% of visits in the latest week.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "COVID-19 accounted for 1.99% of local visits, down from a revised 3.66% the week before. The Dec. 5 figure was 3.57% when Pontotoc News reported it last week.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "CDC groups the three counties into one health service area based on where people seek care. The percentages describe visits to participating emergency departments across that area. They cannot tell readers how many Pontotoc County residents got sick.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/rsv-emergency-visits-pontotoc-tippah-union-december-twelve.png",
+    "sha256": "e9c75bb0c94cd19d99b09a9789eef08e8ec82d9de1bb5098e08f1a42c7e2a650",
+    "alt_text": "RSV rose from 0.10% to 0.85% to 1.19% of emergency visits over three weeks in the Pontotoc, Tippah and Union service area.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-16T22:02:39.289532+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon shift on December 16, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
