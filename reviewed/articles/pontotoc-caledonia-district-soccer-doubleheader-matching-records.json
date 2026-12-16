@@ -8,16 +8,6 @@
   ],
   "sources": [
     {
-      "id": "calendar-game",
-      "title": "Dec. 17 home soccer date",
-      "url": "https://www.pontotoc.school/apps/events/2026/12/17/49985040/?id=0",
-      "publisher": "Pontotoc City School District",
-      "role": "event",
-      "verified_at": "2026-12-16T15:13:37.963208+00:00",
-      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/17/49985040/?id=0",
-      "published_at": null
-    },
-    {
       "id": "soc-b-17",
       "title": "Thursday boys match at Pontotoc",
       "url": "https://www.maxpreps.com/ms/soccer/match/caledonia-vs-pontotoc/12-17-2026/?c=5f021172-95d7-4381-b91d-d498a4515856",
@@ -113,13 +103,12 @@
       "id": "f1",
       "statement": "Pontotoc and Caledonia will play twice Thursday, Dec. 17, with identical district records in each matchup. Both girls teams are 2\u20132 in Class 5A Region 1. Both boys teams are 3\u20131.",
       "source_ids": [
-        "calendar-game",
         "soc-g-standings",
         "soc-b-standings",
         "soc-g",
         "soc-b-17"
       ],
-      "evidence": "League tables checked after the Tuesday results give the same records to both pairs of teams. District calendar and team schedules confirm the home date.",
+      "evidence": "League tables after the Tuesday results give matching district records to each pair of teams. Team schedules confirm both home games on Thursday.",
       "statistics": "Dec. 17, 5A Region 1, girls 2\u20132, boys 3\u20131.",
       "date_context": "Matchups Thursday, Dec. 17, 2026. Standings checked Wednesday, Dec. 16 after Dec. 15 finals. All times Central.",
       "locality": "Pontotoc High School, Pontotoc, Mississippi. Class 5A Region 1 soccer.",
@@ -129,13 +118,13 @@
       "id": "f2",
       "statement": "The girls kick off at 5 p.m. in Pontotoc. The boys follow at 7 p.m., according to the teams\u2019 MaxPreps schedules.",
       "source_ids": [
-        "calendar-game",
         "soc-g",
         "soc-g-17-opp",
         "soc-b-17",
-        "soc-b-17-opp"
+        "soc-b-17-opp",
+        "soc-b"
       ],
-      "evidence": "City district lists a 5 p.m. home start. The team schedules and match listings agree on separate kickoff times.",
+      "evidence": "Pontotoc lists Caledonia at home and Caledonia lists road games at Pontotoc. Both girls schedules show 5 p.m. and both boys schedules show 7 p.m.",
       "statistics": "5 and 7 p.m.",
       "date_context": "Matchups Thursday, Dec. 17, 2026. Standings checked Wednesday, Dec. 16 after Dec. 15 finals. All times Central.",
       "locality": "Pontotoc High School, Pontotoc, Mississippi. Class 5A Region 1 soccer.",
@@ -225,7 +214,7 @@
   },
   "review": {
     "reviewer": "Pontotoc News morning desk",
-    "reviewed_at": "2026-12-16T15:13:37.963208+00:00",
+    "reviewed_at": "2026-12-16T15:40:29.106812+00:00",
     "decision": "publish",
     "checks": {
       "dates": true,
