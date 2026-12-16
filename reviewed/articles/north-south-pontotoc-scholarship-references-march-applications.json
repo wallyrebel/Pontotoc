@@ -1,0 +1,216 @@
+{
+  "title": "Two scholarships for North and South Pontotoc students call for different references",
+  "excerpt": "Pontotoc Electric needs a letter from outside the applicant\u2019s school district. The Dylan Ramage scholarship asks for a teacher\u2019s recommendation. Both deadlines fall in March.",
+  "locality": "Pontotoc County, Mississippi, including North Pontotoc and South Pontotoc high schools and the Pontotoc Electric service area",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:pepa:2027:scholarship-application",
+    "ms:pontotoc:create:2027:dylan-ramage-big-smile-scholarship"
+  ],
+  "sources": [
+    {
+      "id": "scholarship",
+      "title": "Pontotoc Electric eligibility and application",
+      "url": "https://pepa.com/my-cooperative/pepa-scholarship-program/",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "event",
+      "verified_at": "2026-12-16T15:22:40.693914+00:00",
+      "verification_url": "https://pepa.com/my-cooperative/pepa-scholarship-program/",
+      "published_at": null
+    },
+    {
+      "id": "ramage",
+      "title": "Dylan Ramage scholarship criteria and application",
+      "url": "https://createfoundation.com/scholarship-dylan-ramage-big-smile/",
+      "publisher": "CREATE Foundation",
+      "role": "event",
+      "verified_at": "2026-12-16T15:22:40.693914+00:00",
+      "verification_url": "https://createfoundation.com/scholarship-dylan-ramage-big-smile/",
+      "published_at": null
+    },
+    {
+      "id": "create",
+      "title": "Scholarship directory by school",
+      "url": "https://createfoundation.com/scholarships/",
+      "publisher": "CREATE Foundation",
+      "role": "background",
+      "verified_at": "2026-12-16T15:22:40.693914+00:00",
+      "verification_url": "https://createfoundation.com/scholarships/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "North Pontotoc and South Pontotoc students lining up scholarship references before the holidays will need to look beyond their schools for one application and ask a teacher for another.",
+      "source_ids": [
+        "scholarship",
+        "ramage",
+        "create"
+      ],
+      "evidence": "PEPA requires a reference outside the school district. CREATE identifies the two schools for the Ramage award and requires a teacher. The holidays are a planning context, not a cutoff.",
+      "statistics": "None asserted",
+      "date_context": "Applications checked Dec. 16, 2026. Deadlines March 1 and March 5, 2027. Only the cooperative gives a 4:30 p.m. cutoff. Central time.",
+      "locality": "Pontotoc County, Mississippi, including North Pontotoc and South Pontotoc high schools and the Pontotoc Electric service area",
+      "identities": "Pontotoc Electric Power Association, CREATE Foundation and the Dylan Ramage Big Smile Scholarship"
+    },
+    {
+      "id": "f2",
+      "statement": "Pontotoc Electric Power Association requires two letters of recommendation. At least one must come from someone who does not work for the applicant\u2019s school district. The co-op must receive the application by 4:30 p.m. Monday, March 1, 2027.",
+      "source_ids": [
+        "scholarship"
+      ],
+      "evidence": "The judging criteria specify two letters and the outside reference rule. The deadline appears in both the program description and the submission form.",
+      "statistics": "Two letters, at least one outside the district. March 1, 2027, 4:30 p.m.",
+      "date_context": "Applications checked Dec. 16, 2026. Deadlines March 1 and March 5, 2027. Only the cooperative gives a 4:30 p.m. cutoff. Central time.",
+      "locality": "Pontotoc County, Mississippi, including North Pontotoc and South Pontotoc high schools and the Pontotoc Electric service area",
+      "identities": "Pontotoc Electric Power Association, CREATE Foundation and the Dylan Ramage Big Smile Scholarship"
+    },
+    {
+      "id": "f3",
+      "statement": "The co-op plans to award ten $1,000 scholarships to graduating seniors. Its program lists Bruce, Ingomar, North Pontotoc, Pontotoc City and South Pontotoc high schools. Eligible home-school graduates can also apply.",
+      "source_ids": [
+        "scholarship"
+      ],
+      "evidence": "Award section lists the five schools and separately includes home-school graduates.",
+      "statistics": "Ten awards of $1,000.",
+      "date_context": "Applications checked Dec. 16, 2026. Deadlines March 1 and March 5, 2027. Only the cooperative gives a 4:30 p.m. cutoff. Central time.",
+      "locality": "Pontotoc County, Mississippi, including North Pontotoc and South Pontotoc high schools and the Pontotoc Electric service area",
+      "identities": "Pontotoc Electric Power Association, CREATE Foundation and the Dylan Ramage Big Smile Scholarship"
+    },
+    {
+      "id": "f4",
+      "statement": "Students must be U.S. citizens living in the co-op\u2019s service area and have a parent or guardian who is a member receiving service. Recipients must start full-time undergraduate study in the fall and use the money for educational costs. Accredited two-year and four-year colleges, universities and vocational or technical schools qualify.",
+      "source_ids": [
+        "scholarship"
+      ],
+      "evidence": "Scope and eligibility specify residence, service, membership, citizenship, fall entry, full-time study, use of the award and eligible institutions.",
+      "statistics": "Two-year and four-year colleges.",
+      "date_context": "Applications checked Dec. 16, 2026. Deadlines March 1 and March 5, 2027. Only the cooperative gives a 4:30 p.m. cutoff. Central time.",
+      "locality": "Pontotoc County, Mississippi, including North Pontotoc and South Pontotoc high schools and the Pontotoc Electric service area",
+      "identities": "Pontotoc Electric Power Association, CREATE Foundation and the Dylan Ramage Big Smile Scholarship"
+    },
+    {
+      "id": "f5",
+      "statement": "Pontotoc Electric also asks for an essay of no more than one page on how a cooperative can build a culture that serves its members. The co-op says it will announce winners by March 31.",
+      "source_ids": [
+        "scholarship"
+      ],
+      "evidence": "One page is the maximum for the cooperative essay. Announcement by March 31 is separate from the application deadline.",
+      "statistics": "One page, March 31, 2027.",
+      "date_context": "Applications checked Dec. 16, 2026. Deadlines March 1 and March 5, 2027. Only the cooperative gives a 4:30 p.m. cutoff. Central time.",
+      "locality": "Pontotoc County, Mississippi, including North Pontotoc and South Pontotoc high schools and the Pontotoc Electric service area",
+      "identities": "Pontotoc Electric Power Association, CREATE Foundation and the Dylan Ramage Big Smile Scholarship"
+    },
+    {
+      "id": "f6",
+      "statement": "The CREATE Foundation lists the Dylan Ramage \u201cBig Smile\u201d Scholarship specifically for North Pontotoc and South Pontotoc high schools. Its deadline is Friday, March 5, 2027.",
+      "source_ids": [
+        "create",
+        "ramage"
+      ],
+      "evidence": "CREATE directory pairs this scholarship with the two high schools. The individual application specifies the 2027 date.",
+      "statistics": "March 5, 2027.",
+      "date_context": "Applications checked Dec. 16, 2026. Deadlines March 1 and March 5, 2027. Only the cooperative gives a 4:30 p.m. cutoff. Central time.",
+      "locality": "Pontotoc County, Mississippi, including North Pontotoc and South Pontotoc high schools and the Pontotoc Electric service area",
+      "identities": "Pontotoc Electric Power Association, CREATE Foundation and the Dylan Ramage Big Smile Scholarship"
+    },
+    {
+      "id": "f7",
+      "statement": "Students planning to attend a college, university or trade school must upload one teacher recommendation and a paragraph explaining why they need the scholarship and what they hope to accomplish in the long term. The Ramage form limits each file to 10 megabytes.",
+      "source_ids": [
+        "ramage"
+      ],
+      "evidence": "The two required upload fields are the teacher letter and goals paragraph. Each upload field shows a 10 MB maximum.",
+      "statistics": "One teacher letter, one paragraph, 10 MB per file.",
+      "date_context": "Applications checked Dec. 16, 2026. Deadlines March 1 and March 5, 2027. Only the cooperative gives a 4:30 p.m. cutoff. Central time.",
+      "locality": "Pontotoc County, Mississippi, including North Pontotoc and South Pontotoc high schools and the Pontotoc Electric service area",
+      "identities": "Pontotoc Electric Power Association, CREATE Foundation and the Dylan Ramage Big Smile Scholarship"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "North Pontotoc and South Pontotoc students lining up scholarship references before the holidays will need to look beyond their schools for one application and ask a teacher for another.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Pontotoc Electric Power Association requires two letters of recommendation. At least one must come from someone who does not work for the applicant\u2019s school district. The co-op must receive the application by 4:30 p.m. Monday, March 1, 2027.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The co-op plans to award ten $1,000 scholarships to graduating seniors. Its program lists Bruce, Ingomar, North Pontotoc, Pontotoc City and South Pontotoc high schools. Eligible home-school graduates can also apply.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Students must be U.S. citizens living in the co-op\u2019s service area and have a parent or guardian who is a member receiving service. Recipients must start full-time undergraduate study in the fall and use the money for educational costs. Accredited two-year and four-year colleges, universities and vocational or technical schools qualify.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Pontotoc Electric also asks for an essay of no more than one page on how a cooperative can build a culture that serves its members. The co-op says it will announce winners by March 31.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "The CREATE Foundation lists the Dylan Ramage \u201cBig Smile\u201d Scholarship specifically for North Pontotoc and South Pontotoc high schools. Its deadline is Friday, March 5, 2027.",
+      "fact_ids": [
+        "f6"
+      ]
+    },
+    {
+      "text": "Students planning to attend a college, university or trade school must upload one teacher recommendation and a paragraph explaining why they need the scholarship and what they hope to accomplish in the long term. The Ramage form limits each file to 10 megabytes.",
+      "fact_ids": [
+        "f7"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/north-south-pontotoc-scholarship-references-march-applications.png",
+    "sha256": "3a6dba0c1173f6af293c3c5f18d54fbeaff526620858ff2d06ae7ca9e4b2770e",
+    "alt_text": "Pontotoc Electric applications are due March 1, 2027, at 4:30 p.m. The Dylan Ramage scholarship deadline is March 5.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-16T15:22:40.693914+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2",
+      "f6",
+      "f7"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f6",
+      "f7"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning shift on December 16, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
