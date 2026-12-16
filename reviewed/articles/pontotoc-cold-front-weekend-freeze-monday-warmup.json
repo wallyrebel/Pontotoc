@@ -1,0 +1,187 @@
+{
+  "title": "Pontotoc forecast shows three nights below freezing before a Monday high near 63",
+  "excerpt": "After a milder Wednesday night, the forecast puts Pontotoc below freezing for six hourly readings Friday and seven Saturday.",
+  "locality": "Pontotoc, Mississippi. National Weather Service Memphis forecast grid 82,28 and regional discussion.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:nws:2026-12-16:december-17-20-cold-front-weekend-freeze"
+  ],
+  "sources": [
+    {
+      "id": "discussion",
+      "title": "Wednesday morning forecast discussion",
+      "url": "https://api.weather.gov/products/3dfbbadb-b832-481c-aa4f-d953b8a202d2",
+      "publisher": "National Weather Service in Memphis",
+      "role": "event",
+      "verified_at": "2026-12-16T15:11:25.547031+00:00",
+      "verification_url": "https://api.weather.gov/products/3dfbbadb-b832-481c-aa4f-d953b8a202d2",
+      "published_at": "2026-12-16T12:00:00+00:00"
+    },
+    {
+      "id": "weather",
+      "title": "Pontotoc forecast for this week and weekend",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-16T15:11:25.547031+00:00",
+      "verification_url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "published_at": null
+    },
+    {
+      "id": "point",
+      "title": "Pontotoc daily forecast data",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-16T15:11:25.547031+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "published_at": null
+    },
+    {
+      "id": "hour",
+      "title": "Pontotoc hourly temperatures",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-16T15:11:25.547031+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc is forecast to get one night above freezing before temperatures drop into the 20s on two straight nights. The National Weather Service expects a low near 37 degrees Wednesday night, Dec. 16, followed by lows near 27 Thursday night and 26 Friday night.",
+      "source_ids": [
+        "weather",
+        "point"
+      ],
+      "evidence": "Point forecasts for Wednesday, Thursday and Friday nights agree with the human-readable local forecast. All temperatures Fahrenheit.",
+      "statistics": "Dec. 16, 37, 27 and 26 degrees.",
+      "date_context": "Memphis discussion issued at 6 a.m. CST Wednesday, Dec. 16, 2026. Point forecast checked Wednesday morning. Dates cover Dec. 16\u201321, 2026, Central time.",
+      "locality": "Pontotoc, Mississippi. National Weather Service Memphis forecast grid 82,28 and regional discussion.",
+      "identities": "National Weather Service in Memphis and its forecast point for Pontotoc, Mississippi"
+    },
+    {
+      "id": "f2",
+      "statement": "A cold front Thursday morning is expected to bring colder, drier air into the Mid-South, forecasters in Memphis said in their Wednesday morning discussion. Pontotoc\u2019s forecast high falls from 52 on Thursday to 49 on Friday.",
+      "source_ids": [
+        "discussion",
+        "point"
+      ],
+      "evidence": "Regional discussion describes the reinforcing front Thursday morning. Daytime highs are for the city, from its own forecast grid.",
+      "statistics": "52 and 49 degrees.",
+      "date_context": "Memphis discussion issued at 6 a.m. CST Wednesday, Dec. 16, 2026. Point forecast checked Wednesday morning. Dates cover Dec. 16\u201321, 2026, Central time.",
+      "locality": "Pontotoc, Mississippi. National Weather Service Memphis forecast grid 82,28 and regional discussion.",
+      "identities": "National Weather Service in Memphis and its forecast point for Pontotoc, Mississippi"
+    },
+    {
+      "id": "f3",
+      "statement": "The hourly forecast for Friday, Dec. 18, shows six readings below freezing from 2 through 7 a.m. Temperatures are expected to reach 27 at 5 a.m. and climb to 34 by 8 a.m.",
+      "source_ids": [
+        "hour"
+      ],
+      "evidence": "The point forecast lists 33 at 1, then 31, 30, 29, 27, 28 and 30 before 34 at 8 a.m.",
+      "statistics": "Six hourly readings. Dec. 18 from 2 to 7 a.m., 27 at 5 and 34 at 8.",
+      "date_context": "Memphis discussion issued at 6 a.m. CST Wednesday, Dec. 16, 2026. Point forecast checked Wednesday morning. Dates cover Dec. 16\u201321, 2026, Central time.",
+      "locality": "Pontotoc, Mississippi. National Weather Service Memphis forecast grid 82,28 and regional discussion.",
+      "identities": "National Weather Service in Memphis and its forecast point for Pontotoc, Mississippi"
+    },
+    {
+      "id": "f4",
+      "statement": "Saturday starts at the freezing mark in the forecast. The next seven hourly readings are below 32, with 26 degrees expected at both 5 and 6 a.m. The temperature is forecast to reach 33 by 8 a.m.",
+      "source_ids": [
+        "hour"
+      ],
+      "evidence": "Dec. 19 from midnight through 8 a.m. is 32, 31, 30, 29, 28, 26, 26, 29 and 33. Midnight is excluded from the count below freezing.",
+      "statistics": "Seven subfreezing readings, 26 at 5 and 6 a.m., 33 at 8 a.m.",
+      "date_context": "Memphis discussion issued at 6 a.m. CST Wednesday, Dec. 16, 2026. Point forecast checked Wednesday morning. Dates cover Dec. 16\u201321, 2026, Central time.",
+      "locality": "Pontotoc, Mississippi. National Weather Service Memphis forecast grid 82,28 and regional discussion.",
+      "identities": "National Weather Service in Memphis and its forecast point for Pontotoc, Mississippi"
+    },
+    {
+      "id": "f5",
+      "statement": "The weather service expects a high near 50 Saturday and a third night below freezing, with a low around 30. Highs are forecast to reach 57 Sunday and 63 Monday, Dec. 21.",
+      "source_ids": [
+        "point",
+        "weather"
+      ],
+      "evidence": "Saturday night is the third successive forecast low below 32 in the city. The Monday high is a forecast.",
+      "statistics": "Highs 50, 57 and 63. Low 30. Dec. 21.",
+      "date_context": "Memphis discussion issued at 6 a.m. CST Wednesday, Dec. 16, 2026. Point forecast checked Wednesday morning. Dates cover Dec. 16\u201321, 2026, Central time.",
+      "locality": "Pontotoc, Mississippi. National Weather Service Memphis forecast grid 82,28 and regional discussion.",
+      "identities": "National Weather Service in Memphis and its forecast point for Pontotoc, Mississippi"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc is forecast to get one night above freezing before temperatures drop into the 20s on two straight nights. The National Weather Service expects a low near 37 degrees Wednesday night, Dec. 16, followed by lows near 27 Thursday night and 26 Friday night.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "A cold front Thursday morning is expected to bring colder, drier air into the Mid-South, forecasters in Memphis said in their Wednesday morning discussion. Pontotoc\u2019s forecast high falls from 52 on Thursday to 49 on Friday.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The hourly forecast for Friday, Dec. 18, shows six readings below freezing from 2 through 7 a.m. Temperatures are expected to reach 27 at 5 a.m. and climb to 34 by 8 a.m.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Saturday starts at the freezing mark in the forecast. The next seven hourly readings are below 32, with 26 degrees expected at both 5 and 6 a.m. The temperature is forecast to reach 33 by 8 a.m.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The weather service expects a high near 50 Saturday and a third night below freezing, with a low around 30. Highs are forecast to reach 57 Sunday and 63 Monday, Dec. 21.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-cold-front-weekend-freeze-monday-warmup.png",
+    "sha256": "e30a57291e32ae722d4a1f4ab0051b5b3671c8778fb0e0ccd0be6d7e80e96f7c",
+    "alt_text": "Forecast lows for Pontotoc are 27 degrees Thursday night, 26 Friday night and 30 Saturday night.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-16T15:11:25.547031+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f5"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning shift on December 16, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
