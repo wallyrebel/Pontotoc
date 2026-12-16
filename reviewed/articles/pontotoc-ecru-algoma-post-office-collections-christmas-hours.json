@@ -1,0 +1,216 @@
+{
+  "title": "Algoma\u2019s last Saturday mail collection comes before the counter opens. Here\u2019s how Ecru and Pontotoc compare",
+  "excerpt": "USPS lists Saturday pickups at 9:45 a.m. in Algoma, 10 a.m. in Ecru and 2:30 p.m. in Pontotoc ahead of Christmas. Check retail hours separately.",
+  "locality": "Pontotoc, Ecru and Algoma post offices in Pontotoc County, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "us:usps:holiday-operating-schedule:2026-12-16:pontotoc-ecru-algoma"
+  ],
+  "sources": [
+    {
+      "id": "holiday",
+      "title": "Dec. 16 announcement of Christmas and New Year\u2019s closures",
+      "url": "https://about.usps.com/newsroom/national-releases/2026/1216-usps-announces-holiday-operating-schedule.htm",
+      "publisher": "U.S. Postal Service",
+      "role": "event",
+      "verified_at": "2026-12-16T22:06:03.403790+00:00",
+      "verification_url": "https://about.usps.com/newsroom/national-releases/2026/1216-usps-announces-holiday-operating-schedule.htm",
+      "published_at": null
+    },
+    {
+      "id": "usps",
+      "title": "Recommended holiday mailing dates by destination and service",
+      "url": "https://www.usps.com/holiday/holiday-shipping-dates.htm",
+      "publisher": "U.S. Postal Service",
+      "role": "background",
+      "verified_at": "2026-12-16T22:06:03.403790+00:00",
+      "verification_url": "https://www.usps.com/holiday/holiday-shipping-dates.htm",
+      "published_at": null
+    },
+    {
+      "id": "algoma",
+      "title": "Algoma retail and last collection hours",
+      "url": "https://tools.usps.com/locations/details/1352682",
+      "publisher": "U.S. Postal Service",
+      "role": "background",
+      "verified_at": "2026-12-16T22:06:03.403790+00:00",
+      "verification_url": "https://tools.usps.com/locations/details/1352682",
+      "published_at": null
+    },
+    {
+      "id": "ecru",
+      "title": "Ecru retail and last collection hours",
+      "url": "https://tools.usps.com/locations/details/1362019",
+      "publisher": "U.S. Postal Service",
+      "role": "background",
+      "verified_at": "2026-12-16T22:06:03.403790+00:00",
+      "verification_url": "https://tools.usps.com/locations/details/1362019",
+      "published_at": null
+    },
+    {
+      "id": "pontmail",
+      "title": "Pontotoc retail and last collection hours",
+      "url": "https://tools.usps.com/locations/home.htm?location=1378018",
+      "publisher": "U.S. Postal Service",
+      "role": "background",
+      "verified_at": "2026-12-16T22:06:03.403790+00:00",
+      "verification_url": "https://tools.usps.com/locations/home.htm?location=1378018",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The last mail collection at the Algoma post office on Saturday, Dec. 19, is scheduled for 9:45 a.m. The counter at 5 Main Ave. opens at noon, more than two hours later.",
+      "source_ids": [
+        "algoma"
+      ],
+      "evidence": "USPS branch 1352682, Hours panel checked Dec. 16 in Edge. Saturday last collection 9:45 a.m. and Saturday retail noon to 2 p.m.",
+      "statistics": "2 hours and 15 minutes between the two listings.",
+      "date_context": "Dec. 16, 2026, announcement. Local service times for Dec. 17\u201319 are Central. Closures Dec. 25, 2026, and Jan. 1, 2027.",
+      "locality": "Pontotoc, Ecru and Algoma post offices in Pontotoc County, Mississippi.",
+      "identities": "U.S. Postal Service and the three local branches."
+    },
+    {
+      "id": "f2",
+      "statement": "That gap matters this weekend. For packages traveling within the lower 48 states, the U.S. Postal Service recommends mailing by Saturday with Priority Mail Express for expected delivery before Christmas. Anyone buying postage at the counter should check the cutoff for the destination with a clerk.",
+      "source_ids": [
+        "algoma",
+        "usps"
+      ],
+      "evidence": "The lower 48 table gives Saturday, Dec. 19 for Priority Mail Express. A collection time and retail availability are separate entries. No Express acceptance time is inferred.",
+      "statistics": "Dec. 19, 2026.",
+      "date_context": "Dec. 16, 2026, announcement. Local service times for Dec. 17\u201319 are Central. Closures Dec. 25, 2026, and Jan. 1, 2027.",
+      "locality": "Pontotoc, Ecru and Algoma post offices in Pontotoc County, Mississippi.",
+      "identities": "U.S. Postal Service and the three local branches."
+    },
+    {
+      "id": "f3",
+      "statement": "Ecru\u2019s counter at 239 Main St. opens Saturday at 8 a.m. and closes at 10 a.m., the same time as its last collection. In Pontotoc, the window at 305 Highway 15 North opens at 9 a.m. and closes at 11 a.m. The last collection there is at 2:30 p.m.",
+      "source_ids": [
+        "ecru",
+        "pontmail"
+      ],
+      "evidence": "Checked both expanded USPS Hours panels in Edge. Retail and Last Collection are separate rows for each location.",
+      "statistics": "Ecru 8\u201310 a.m., collection 10 a.m. Pontotoc 9\u201311 a.m., collection 2:30 p.m.",
+      "date_context": "Dec. 16, 2026, announcement. Local service times for Dec. 17\u201319 are Central. Closures Dec. 25, 2026, and Jan. 1, 2027.",
+      "locality": "Pontotoc, Ecru and Algoma post offices in Pontotoc County, Mississippi.",
+      "identities": "U.S. Postal Service and the three local branches."
+    },
+    {
+      "id": "f4",
+      "statement": "The recommended mailing dates come earlier for most cards and packages going to the lower 48 states. USPS lists Thursday, Dec. 17, for First-Class Mail and Ground Advantage and Friday, Dec. 18, for Priority Mail.",
+      "source_ids": [
+        "usps"
+      ],
+      "evidence": "Contiguous United States table lists the two Thursday products and the Friday service. These are recommended dates for expected arrival.",
+      "statistics": "Dec. 17 and 18.",
+      "date_context": "Dec. 16, 2026, announcement. Local service times for Dec. 17\u201319 are Central. Closures Dec. 25, 2026, and Jan. 1, 2027.",
+      "locality": "Pontotoc, Ecru and Algoma post offices in Pontotoc County, Mississippi.",
+      "identities": "U.S. Postal Service and the three local branches."
+    },
+    {
+      "id": "f5",
+      "statement": "On Thursday and Friday, the last collection is at 3:15 p.m. in Algoma, 4 p.m. in Ecru and 4:45 p.m. in Pontotoc. Ecru\u2019s window closes for lunch from 12:30 to 1:30 p.m. The Pontotoc counter closes at 4:30 p.m. both days.",
+      "source_ids": [
+        "algoma",
+        "ecru",
+        "pontmail"
+      ],
+      "evidence": "USPS weekday Last Collection entries for all three. Weekday retail hours in Ecru are 9\u201312:30 and 1:30\u20134, and in Pontotoc 8:30\u20134:30.",
+      "statistics": "Dec. 17 and 18, local Central times.",
+      "date_context": "Dec. 16, 2026, announcement. Local service times for Dec. 17\u201319 are Central. Closures Dec. 25, 2026, and Jan. 1, 2027.",
+      "locality": "Pontotoc, Ecru and Algoma post offices in Pontotoc County, Mississippi.",
+      "identities": "U.S. Postal Service and the three local branches."
+    },
+    {
+      "id": "f6",
+      "statement": "USPS announced Wednesday that it will close post offices and suspend regular delivery and blue box collections on Friday, Dec. 25, and Friday, Jan. 1. Regular delivery and counter service resume on the Saturdays that follow. The agency advises checking local hours for Christmas Eve and New Year\u2019s Eve.",
+      "source_ids": [
+        "holiday"
+      ],
+      "evidence": "USPS Dec. 16 announcement covers both Friday closures, service resuming Dec. 26 and Jan. 2, and the possibility of varying hours Dec. 24 and 31.",
+      "statistics": "Dec. 25, 2026, and Jan. 1, 2027.",
+      "date_context": "Dec. 16, 2026, announcement. Local service times for Dec. 17\u201319 are Central. Closures Dec. 25, 2026, and Jan. 1, 2027.",
+      "locality": "Pontotoc, Ecru and Algoma post offices in Pontotoc County, Mississippi.",
+      "identities": "U.S. Postal Service and the three local branches."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The last mail collection at the Algoma post office on Saturday, Dec. 19, is scheduled for 9:45 a.m. The counter at 5 Main Ave. opens at noon, more than two hours later.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "That gap matters this weekend. For packages traveling within the lower 48 states, the U.S. Postal Service recommends mailing by Saturday with Priority Mail Express for expected delivery before Christmas. Anyone buying postage at the counter should check the cutoff for the destination with a clerk.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Ecru\u2019s counter at 239 Main St. opens Saturday at 8 a.m. and closes at 10 a.m., the same time as its last collection. In Pontotoc, the window at 305 Highway 15 North opens at 9 a.m. and closes at 11 a.m. The last collection there is at 2:30 p.m.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The recommended mailing dates come earlier for most cards and packages going to the lower 48 states. USPS lists Thursday, Dec. 17, for First-Class Mail and Ground Advantage and Friday, Dec. 18, for Priority Mail.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "On Thursday and Friday, the last collection is at 3:15 p.m. in Algoma, 4 p.m. in Ecru and 4:45 p.m. in Pontotoc. Ecru\u2019s window closes for lunch from 12:30 to 1:30 p.m. The Pontotoc counter closes at 4:30 p.m. both days.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "USPS announced Wednesday that it will close post offices and suspend regular delivery and blue box collections on Friday, Dec. 25, and Friday, Jan. 1. Regular delivery and counter service resume on the Saturdays that follow. The agency advises checking local hours for Christmas Eve and New Year\u2019s Eve.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-ecru-algoma-post-office-collections-christmas-hours.png",
+    "sha256": "18992be056a6ca07d1c2cb68e8c1cce6cc9714435b6b7c04bd3e171ac2154480",
+    "alt_text": "Saturday, Dec. 19, last collections at the post offices in Algoma at 9:45 a.m., Ecru at 10 a.m. and Pontotoc at 2:30 p.m.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-16T22:06:03.403790+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon shift on December 16, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
