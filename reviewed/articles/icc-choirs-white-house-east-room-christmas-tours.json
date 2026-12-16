@@ -1,0 +1,186 @@
+{
+  "title": "67 Itawamba Community College singers perform in the White House East Room",
+  "excerpt": "The ICC Choir and Chamber Choir sang during Christmas tours on Dec. 14. The college, which serves Pontotoc County, was selected from more than 1,000 entries.",
+  "locality": "Pontotoc County, Mississippi, in the Itawamba Community College service area. Performance in Washington, D.C.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:icc:choirs:white-house-christmas-tour:2026-12-14"
+  ],
+  "sources": [
+    {
+      "id": "icc-choir",
+      "title": "ICC reports on the White House performance",
+      "url": "https://www.iccms.edu/news/icc-choir-chamber-choir-perform-at-the-white-house",
+      "publisher": "Itawamba Community College",
+      "role": "event",
+      "verified_at": "2026-12-16T20:02:40.837852+00:00",
+      "verification_url": "https://www.iccms.edu/news/icc-choir-chamber-choir-perform-at-the-white-house",
+      "published_at": "2026-12-16T13:34:36-06:00"
+    },
+    {
+      "id": "choir1",
+      "title": "September selection announcement",
+      "url": "https://www.iccms.edu/news/icc-choirs-selected-to-perform-at-white-house",
+      "publisher": "Itawamba Community College",
+      "role": "background",
+      "verified_at": "2026-12-16T20:02:40.837852+00:00",
+      "verification_url": "https://www.iccms.edu/news/icc-choirs-selected-to-perform-at-white-house",
+      "published_at": "2026-09-30T09:56:34-05:00"
+    },
+    {
+      "id": "iccdist",
+      "title": "Counties served by ICC",
+      "url": "https://www.iccms.edu/Home/Information/Accountability-And-Transparency",
+      "publisher": "Itawamba Community College",
+      "role": "background",
+      "verified_at": "2026-12-16T20:02:40.837852+00:00",
+      "verification_url": "https://www.iccms.edu/Home/Information/Accountability-And-Transparency",
+      "published_at": null
+    },
+    {
+      "id": "choir0",
+      "title": "Choir membership, auditions and contacts",
+      "url": "https://www.iccms.edu/choir",
+      "publisher": "Itawamba Community College",
+      "role": "background",
+      "verified_at": "2026-12-16T20:02:40.837852+00:00",
+      "verification_url": "https://www.iccms.edu/choir",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Sixty-seven Itawamba Community College singers performed Christmas music in the East Room of the White House on Monday, Dec. 14, as visitors toured the decorated rooms, the college reported Wednesday.",
+      "source_ids": [
+        "icc-choir"
+      ],
+      "evidence": "The Dec. 16 account gives the actual number of performers, room, program and performance date.",
+      "statistics": "67 singers.",
+      "date_context": "ICC selection news Sept. 30, 2026. Performance Monday, Dec. 14, 2026. Actual count announced Dec. 16. College posting timestamps interpreted in Mississippi local time.",
+      "locality": "Pontotoc County, Mississippi, in the Itawamba Community College service area. Performance in Washington, D.C.",
+      "identities": "ICC Choir and Chamber Choir, director Kyle Davis, U.S. Sen. Roger Wicker and Itawamba Community College"
+    },
+    {
+      "id": "f2",
+      "statement": "Kyle Davis directed the ICC Choir and Chamber Choir in Washington. U.S. Sen. Roger Wicker of Mississippi attended the performance and met with the students, according to the college.",
+      "source_ids": [
+        "icc-choir"
+      ],
+      "evidence": "ICC names the director and describes Wicker\u2019s visit with students.",
+      "statistics": "None asserted.",
+      "date_context": "ICC selection news Sept. 30, 2026. Performance Monday, Dec. 14, 2026. Actual count announced Dec. 16. College posting timestamps interpreted in Mississippi local time.",
+      "locality": "Pontotoc County, Mississippi, in the Itawamba Community College service area. Performance in Washington, D.C.",
+      "identities": "ICC Choir and Chamber Choir, director Kyle Davis, U.S. Sen. Roger Wicker and Itawamba Community College"
+    },
+    {
+      "id": "f3",
+      "statement": "ICC announced the invitation Sept. 30 after a selection process that drew more than 1,000 entries. The college and private donors who contributed through the ICC Foundation helped pay for the trip.",
+      "source_ids": [
+        "choir1",
+        "icc-choir"
+      ],
+      "evidence": "The selection notice documents the pool and invitation. The later report credits the institution and private donors through the foundation.",
+      "statistics": "More than 1,000 entries. The September estimate of roughly 68 students is superseded by the reported attendance.",
+      "date_context": "ICC selection news Sept. 30, 2026. Performance Monday, Dec. 14, 2026. Actual count announced Dec. 16. College posting timestamps interpreted in Mississippi local time.",
+      "locality": "Pontotoc County, Mississippi, in the Itawamba Community College service area. Performance in Washington, D.C.",
+      "identities": "ICC Choir and Chamber Choir, director Kyle Davis, U.S. Sen. Roger Wicker and Itawamba Community College"
+    },
+    {
+      "id": "f4",
+      "statement": "Pontotoc is one of five counties the college primarily serves, along with Chickasaw, Itawamba, Lee and Monroe.",
+      "source_ids": [
+        "iccdist"
+      ],
+      "evidence": "The college mission identifies all five counties. No student hometown or individual participation inferred.",
+      "statistics": "Five counties.",
+      "date_context": "ICC selection news Sept. 30, 2026. Performance Monday, Dec. 14, 2026. Actual count announced Dec. 16. College posting timestamps interpreted in Mississippi local time.",
+      "locality": "Pontotoc County, Mississippi, in the Itawamba Community College service area. Performance in Washington, D.C.",
+      "identities": "ICC Choir and Chamber Choir, director Kyle Davis, U.S. Sen. Roger Wicker and Itawamba Community College"
+    },
+    {
+      "id": "f5",
+      "statement": "For local students interested in singing with the groups, the ICC Choir draws students from a range of majors. Its members can audition for the Chamber Choir. The college lists choir@iccms.edu and 662-862-8306 for questions about the program.",
+      "source_ids": [
+        "choir0"
+      ],
+      "evidence": "ICC describes the two ensembles, how Chamber Choir members are chosen and the public contact for Kyle Davis.",
+      "statistics": "None asserted.",
+      "date_context": "ICC selection news Sept. 30, 2026. Performance Monday, Dec. 14, 2026. Actual count announced Dec. 16. College posting timestamps interpreted in Mississippi local time.",
+      "locality": "Pontotoc County, Mississippi, in the Itawamba Community College service area. Performance in Washington, D.C.",
+      "identities": "ICC Choir and Chamber Choir, director Kyle Davis, U.S. Sen. Roger Wicker and Itawamba Community College"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Sixty-seven Itawamba Community College singers performed Christmas music in the East Room of the White House on Monday, Dec. 14, as visitors toured the decorated rooms, the college reported Wednesday.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Kyle Davis directed the ICC Choir and Chamber Choir in Washington. U.S. Sen. Roger Wicker of Mississippi attended the performance and met with the students, according to the college.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "ICC announced the invitation Sept. 30 after a selection process that drew more than 1,000 entries. The college and private donors who contributed through the ICC Foundation helped pay for the trip.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Pontotoc is one of five counties the college primarily serves, along with Chickasaw, Itawamba, Lee and Monroe.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "For local students interested in singing with the groups, the ICC Choir draws students from a range of majors. Its members can audition for the Chamber Choir. The college lists choir@iccms.edu and 662-862-8306 for questions about the program.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/icc-choirs-white-house-east-room-christmas-tours.png",
+    "sha256": "567a4c4c5a3acf0ccb3834f7db45b020f6f75f9e5b0984d002f05cc12bfa6321",
+    "alt_text": "Sixty-seven ICC Choir and Chamber Choir members sang in the White House East Room on Dec. 14, 2026.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-16T20:02:40.837852+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental shift on December 16, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
