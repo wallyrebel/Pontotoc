@@ -1,0 +1,196 @@
+{
+  "title": "Pontotoc Middle School students collect 262 cans for a local food pantry",
+  "excerpt": "Sixth graders earned an extra break in January with 157 cans. Fifth graders added 105, and the school\u2019s Peer Helpers counted donations each day.",
+  "locality": "Pontotoc Middle School, DT Cox Elementary School and Pontotoc High School in Pontotoc, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:middle-school:2026-12-17:peer-helpers-food-drive",
+    "ms:pontotoc:dt-cox:2026-12-17:canes-of-kindness",
+    "ms:pontotoc:high-school:2026-12-17:peerhelpers-training"
+  ],
+  "sources": [
+    {
+      "id": "food",
+      "title": "Fifth and sixth grade food drive totals",
+      "url": "https://pms.pontotoc.school/apps/news/article/2267662?categoryId=17398",
+      "publisher": "Pontotoc Middle School",
+      "role": "event",
+      "verified_at": "2026-12-17T22:12:17.986100+00:00",
+      "verification_url": "https://pms.pontotoc.school/apps/news/article/2267662?categoryId=17398",
+      "published_at": null
+    },
+    {
+      "id": "kind",
+      "title": "Canes of Kindness",
+      "url": "https://dtc.pontotoc.school/apps/news/article/2267893?categoryId=17397",
+      "publisher": "DT Cox Elementary School",
+      "role": "event",
+      "verified_at": "2026-12-17T22:12:17.986100+00:00",
+      "verification_url": "https://dtc.pontotoc.school/apps/news/article/2267893?categoryId=17397",
+      "published_at": null
+    },
+    {
+      "id": "high",
+      "title": "PeerHelpers training",
+      "url": "https://phs.pontotoc.school/apps/news/article/2267741?categoryId=17400",
+      "publisher": "Pontotoc High School",
+      "role": "event",
+      "verified_at": "2026-12-17T22:12:17.986100+00:00",
+      "verification_url": "https://phs.pontotoc.school/apps/news/article/2267741?categoryId=17400",
+      "published_at": null
+    },
+    {
+      "id": "contacts",
+      "title": "Counselors by grade and phone number",
+      "url": "https://phs.pontotoc.school/apps/pages/index.jsp?uREC_ID=2108317&type=d&pREC_ID=2148290",
+      "publisher": "Pontotoc High School",
+      "role": "background",
+      "verified_at": "2026-12-17T22:12:17.986100+00:00",
+      "verification_url": "https://phs.pontotoc.school/apps/pages/index.jsp?uREC_ID=2108317&type=d&pREC_ID=2148290",
+      "published_at": null
+    },
+    {
+      "id": "staff",
+      "title": "High school staff directory",
+      "url": "https://phs.pontotoc.school/apps/staff/",
+      "publisher": "Pontotoc High School",
+      "role": "background",
+      "verified_at": "2026-12-17T22:12:17.986100+00:00",
+      "verification_url": "https://phs.pontotoc.school/apps/staff/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Fifth and sixth graders at Pontotoc Middle School collected 262 cans of food for a local pantry, the school reported Thursday, Dec. 17.",
+      "source_ids": [
+        "food"
+      ],
+      "evidence": "The school reports separate grade totals and a local pantry as the planned recipient.",
+      "statistics": "105 plus 157 equals 262 cans.",
+      "date_context": "School notices dated Dec. 17, 2026. Fall semester training. Extra break planned for January 2027. Central time.",
+      "locality": "Pontotoc Middle School, DT Cox Elementary School and Pontotoc High School in Pontotoc, Mississippi.",
+      "identities": "Peer Helpers at the middle and elementary schools, high school PeerHelpers, Junior Auxiliary, Kelli Warren and Penny Kidd."
+    },
+    {
+      "id": "f2",
+      "statement": "The school\u2019s Peer Helpers sorted and counted donations each day. Sixth graders contributed 157 cans, 52 more than the fifth graders\u2019 105. The sixth grade will get an extra break in January.",
+      "source_ids": [
+        "food"
+      ],
+      "evidence": "The Dec. 17 notice identifies who kept the daily count and the grade receiving the extra break.",
+      "statistics": "157 minus 105 equals 52 cans.",
+      "date_context": "School notices dated Dec. 17, 2026. Fall semester training. Extra break planned for January 2027. Central time.",
+      "locality": "Pontotoc Middle School, DT Cox Elementary School and Pontotoc High School in Pontotoc, Mississippi.",
+      "identities": "Peer Helpers at the middle and elementary schools, high school PeerHelpers, Junior Auxiliary, Kelli Warren and Penny Kidd."
+    },
+    {
+      "id": "f3",
+      "statement": "Across town at DT Cox Elementary School, Peer Helpers had a different assignment Thursday. They used candy canes donated by Junior Auxiliary, parents and other community members for a project called Canes of Kindness.",
+      "source_ids": [
+        "kind"
+      ],
+      "evidence": "The elementary school names the project, student participants and three groups of donors.",
+      "statistics": "None asserted.",
+      "date_context": "School notices dated Dec. 17, 2026. Fall semester training. Extra break planned for January 2027. Central time.",
+      "locality": "Pontotoc Middle School, DT Cox Elementary School and Pontotoc High School in Pontotoc, Mississippi.",
+      "identities": "Peer Helpers at the middle and elementary schools, high school PeerHelpers, Junior Auxiliary, Kelli Warren and Penny Kidd."
+    },
+    {
+      "id": "f4",
+      "statement": "At Pontotoc High School, students in the PeerHelpers program spent part of the semester learning to spot classmates who could use encouragement. The school said the students can listen or help a classmate connect with a trusted adult.",
+      "source_ids": [
+        "high"
+      ],
+      "evidence": "High school update describes the purpose of the training and the role of a trusted adult.",
+      "statistics": "None asserted.",
+      "date_context": "School notices dated Dec. 17, 2026. Fall semester training. Extra break planned for January 2027. Central time.",
+      "locality": "Pontotoc Middle School, DT Cox Elementary School and Pontotoc High School in Pontotoc, Mississippi.",
+      "identities": "Peer Helpers at the middle and elementary schools, high school PeerHelpers, Junior Auxiliary, Kelli Warren and Penny Kidd."
+    },
+    {
+      "id": "f5",
+      "statement": "Students and families who want to speak with a high school counselor can call 662-489-1275. Kelli Warren works with ninth and 10th graders. Penny Kidd works with juniors and seniors.",
+      "source_ids": [
+        "contacts",
+        "staff"
+      ],
+      "evidence": "Both staff pages give the same grade assignments. The counseling page lists the same phone number for each counselor.",
+      "statistics": "Grades 9 and 10 go to Warren. Grades 11 and 12 go to Kidd.",
+      "date_context": "School notices dated Dec. 17, 2026. Fall semester training. Extra break planned for January 2027. Central time.",
+      "locality": "Pontotoc Middle School, DT Cox Elementary School and Pontotoc High School in Pontotoc, Mississippi.",
+      "identities": "Peer Helpers at the middle and elementary schools, high school PeerHelpers, Junior Auxiliary, Kelli Warren and Penny Kidd."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Fifth and sixth graders at Pontotoc Middle School collected 262 cans of food for a local pantry, the school reported Thursday, Dec. 17.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The school\u2019s Peer Helpers sorted and counted donations each day. Sixth graders contributed 157 cans, 52 more than the fifth graders\u2019 105. The sixth grade will get an extra break in January.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Across town at DT Cox Elementary School, Peer Helpers had a different assignment Thursday. They used candy canes donated by Junior Auxiliary, parents and other community members for a project called Canes of Kindness.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "At Pontotoc High School, students in the PeerHelpers program spent part of the semester learning to spot classmates who could use encouragement. The school said the students can listen or help a classmate connect with a trusted adult.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Students and families who want to speak with a high school counselor can call 662-489-1275. Kelli Warren works with ninth and 10th graders. Penny Kidd works with juniors and seniors.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-middle-school-food-drive-peer-helpers.png",
+    "sha256": "04ba674fef7e43c85e55c39003c38d54b6d23b21948b5ddad3d86bb2a5a09ca0",
+    "alt_text": "Pontotoc Middle School collected 262 cans of food, with 105 from fifth grade and 157 from sixth grade.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-17T22:12:17.986100+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon shift on December 17, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
