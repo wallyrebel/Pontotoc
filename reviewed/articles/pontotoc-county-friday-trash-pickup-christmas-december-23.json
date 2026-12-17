@@ -1,0 +1,117 @@
+{
+  "title": "Pontotoc County moves Friday trash pickup to Wednesday, Dec. 23, for Christmas",
+  "excerpt": "Pontotoc County Solid Waste will collect Friday routes two days early during Christmas week. The department will be closed Dec. 25.",
+  "locality": "Friday routes served by Pontotoc County Solid Waste in Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:solid-waste:2026-12-25:christmas-friday-routes"
+  ],
+  "sources": [
+    {
+      "id": "town",
+      "title": "Christmas collection notice from Pontotoc County Solid Waste",
+      "url": "https://www.facebook.com/1204361708550928/posts/1498333109153785",
+      "publisher": "Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-12-17T15:02:23.278543+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-12-16T19:20:15+00:00"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County Solid Waste customers whose trash normally goes out on Fridays will have pickup two days early during Christmas week. Crews will collect those routes Wednesday, Dec. 23.",
+      "source_ids": [
+        "town"
+      ],
+      "evidence": "The photographed county notice assigns Friday trash service to Wednesday, December 23rd. December 25 minus two days is December 23.",
+      "statistics": "Dec. 23 replaces Dec. 25 on Friday routes.",
+      "date_context": "Posted Wednesday, Dec. 16, 2026, Central time. Wednesday, Dec. 23, and Friday, Dec. 25, fall in Christmas week 2026.",
+      "locality": "Friday routes served by Pontotoc County Solid Waste in Mississippi.",
+      "identities": "Pontotoc County Solid Waste and the Town of Ecru, which shared the notice."
+    },
+    {
+      "id": "f2",
+      "statement": "The department will be closed Friday, Dec. 25, for Christmas, according to the notice the Town of Ecru shared Wednesday.",
+      "source_ids": [
+        "town"
+      ],
+      "evidence": "The top of the notice identifies Pontotoc County Solid Waste, the Friday closure and Christmas. Ecru posted the image Dec. 16 at 1:20 p.m. CST.",
+      "statistics": "Dec. 25 closure.",
+      "date_context": "Posted Wednesday, Dec. 16, 2026, Central time. Wednesday, Dec. 23, and Friday, Dec. 25, fall in Christmas week 2026.",
+      "locality": "Friday routes served by Pontotoc County Solid Waste in Mississippi.",
+      "identities": "Pontotoc County Solid Waste and the Town of Ecru, which shared the notice."
+    },
+    {
+      "id": "f3",
+      "statement": "The notice covers the Friday collection for Christmas week. It lists no changes for other routes or for New Year\u2019s Day.",
+      "source_ids": [
+        "town"
+      ],
+      "evidence": "The complete image specifies only Friday service and the Christmas closure. No dates or changes were inferred for other routes.",
+      "statistics": "None asserted.",
+      "date_context": "Posted Wednesday, Dec. 16, 2026, Central time. Wednesday, Dec. 23, and Friday, Dec. 25, fall in Christmas week 2026.",
+      "locality": "Friday routes served by Pontotoc County Solid Waste in Mississippi.",
+      "identities": "Pontotoc County Solid Waste and the Town of Ecru, which shared the notice."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County Solid Waste customers whose trash normally goes out on Fridays will have pickup two days early during Christmas week. Crews will collect those routes Wednesday, Dec. 23.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The department will be closed Friday, Dec. 25, for Christmas, according to the notice the Town of Ecru shared Wednesday.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The notice covers the Friday collection for Christmas week. It lists no changes for other routes or for New Year\u2019s Day.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-county-friday-trash-pickup-christmas-december-23.png",
+    "sha256": "a3d498478579806aa03579683b2379cb9d20b2a140befc70c200f54287d7308f",
+    "alt_text": "Pontotoc County Solid Waste will collect Friday routes on Wednesday, Dec. 23, and close for Christmas on Dec. 25.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-17T15:02:23.278543+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning shift on December 17, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
