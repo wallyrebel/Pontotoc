@@ -1,0 +1,204 @@
+{
+  "title": "Heather Graham to lead UMMC team that makes about 1,500 patient trips a day",
+  "excerpt": "UMMC\u2019s patient transport team serves 204 areas. For visitors headed to Jackson, a separate free shuttle connects stadium parking to the hospitals.",
+  "locality": "Statewide Mississippi hospital news and travel information for families visiting the University of Mississippi Medical Center in Jackson. No county-level patient counts are claimed.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ummc:2026-12-14:ambassador-services-manager-transition"
+  ],
+  "sources": [
+    {
+      "id": "teams",
+      "title": "Patient transport staff and the change in leadership",
+      "url": "https://www.umc.edu/news/News_Articles/2026/12/patient-transporters.html",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "event",
+      "verified_at": "2026-12-17T15:16:58.566864+00:00",
+      "verification_url": "https://www.umc.edu/news/News_Articles/2026/12/patient-transporters.html",
+      "published_at": "2026-12-14T00:00:00-06:00"
+    },
+    {
+      "id": "profile",
+      "title": "The medical center\u2019s Dec. 16 update on patient transport",
+      "url": "https://www.facebook.com/1291582679669685/posts/1613652290796054",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "event",
+      "verified_at": "2026-12-17T15:16:58.566864+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vcdHO6AP1zO.rss",
+      "published_at": "2026-12-16T16:21:01+00:00"
+    },
+    {
+      "id": "parking",
+      "title": "Patient and visitor parking in Jackson",
+      "url": "https://www.umc.edu/Healthcare/Patients-and-Visitors/Parking.html",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "background",
+      "verified_at": "2026-12-17T15:16:58.566864+00:00",
+      "verification_url": "https://www.umc.edu/Healthcare/Patients-and-Visitors/Parking.html",
+      "published_at": null
+    },
+    {
+      "id": "transportation",
+      "title": "Shuttle stops, weekday hours and holiday exceptions",
+      "url": "https://www.umc.edu/PHYSFAC/Parking/Shuttle-Service.html",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "background",
+      "verified_at": "2026-12-17T15:16:58.566864+00:00",
+      "verification_url": "https://www.umc.edu/PHYSFAC/Parking/Shuttle-Service.html",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Heather Graham will take over a team that moves patients between hospital rooms, clinics and testing areas about 1,500 times a day at the University of Mississippi Medical Center in Jackson.",
+      "source_ids": [
+        "teams",
+        "profile"
+      ],
+      "evidence": "UMMC identifies Graham as the incoming manager, gives daily trips and describes the destinations. The figure counts trips, not individual people.",
+      "statistics": "About 1,500 trips per day.",
+      "date_context": "Medical center article published Dec. 14, 2026, and shared Dec. 16. Retirement is planned for the end of 2026. Weekday shuttle hours are Central time and exclude UMMC holidays.",
+      "locality": "Statewide Mississippi hospital news and travel information for families visiting the University of Mississippi Medical Center in Jackson. No county-level patient counts are claimed.",
+      "identities": "University of Mississippi Medical Center, Ambassador Services, Erica Shayne Boackle and Heather Graham."
+    },
+    {
+      "id": "f2",
+      "statement": "Graham will succeed Erica Shayne Boackle, who plans to retire at the end of the year after 25 years at UMMC. The medical center announced the transition in a Dec. 14 profile of its Ambassador Services department.",
+      "source_ids": [
+        "teams"
+      ],
+      "evidence": "The story gives the outgoing manager\u2019s full name and years at UMMC, retirement timing and successor.",
+      "statistics": "25 years at UMMC. The profile appeared Dec. 14, 2026.",
+      "date_context": "Medical center article published Dec. 14, 2026, and shared Dec. 16. Retirement is planned for the end of 2026. Weekday shuttle hours are Central time and exclude UMMC holidays.",
+      "locality": "Statewide Mississippi hospital news and travel information for families visiting the University of Mississippi Medical Center in Jackson. No county-level patient counts are claimed.",
+      "identities": "University of Mississippi Medical Center, Ambassador Services, Erica Shayne Boackle and Heather Graham."
+    },
+    {
+      "id": "f3",
+      "statement": "Graham spent 11 of her 16 years as a radiologic technologist in UMMC\u2019s interventional radiology department. There, she saw how getting patients to procedures on time helped clinical teams avoid delays.",
+      "source_ids": [
+        "teams"
+      ],
+      "evidence": "UMMC describes Graham\u2019s experience with patient arrivals from the perspective of a radiologic technologist.",
+      "statistics": "16 years in the field, including 11 in interventional radiology at UMMC.",
+      "date_context": "Medical center article published Dec. 14, 2026, and shared Dec. 16. Retirement is planned for the end of 2026. Weekday shuttle hours are Central time and exclude UMMC holidays.",
+      "locality": "Statewide Mississippi hospital news and travel information for families visiting the University of Mississippi Medical Center in Jackson. No county-level patient counts are claimed.",
+      "identities": "University of Mississippi Medical Center, Ambassador Services, Erica Shayne Boackle and Heather Graham."
+    },
+    {
+      "id": "f4",
+      "statement": "About 70 employees in Ambassador Services cover 204 service areas. A patient may need a ride to surgery, a diagnostic test or an outpatient clinic, UMMC said.",
+      "source_ids": [
+        "teams",
+        "profile"
+      ],
+      "evidence": "The department supports 204 service areas and moves patients to surgeries, tests and clinics.",
+      "statistics": "Approximately 70 employees and 204 service areas.",
+      "date_context": "Medical center article published Dec. 14, 2026, and shared Dec. 16. Retirement is planned for the end of 2026. Weekday shuttle hours are Central time and exclude UMMC holidays.",
+      "locality": "Statewide Mississippi hospital news and travel information for families visiting the University of Mississippi Medical Center in Jackson. No county-level patient counts are claimed.",
+      "identities": "University of Mississippi Medical Center, Ambassador Services, Erica Shayne Boackle and Heather Graham."
+    },
+    {
+      "id": "f5",
+      "statement": "For families arriving by car, UMMC runs a separate free shuttle from Mississippi Veterans Memorial Stadium, where parking is free. The Blue Line serves University Hospital at stop 13 and the Sanderson and Batson towers at Children\u2019s of Mississippi at stop 29.",
+      "source_ids": [
+        "parking",
+        "transportation"
+      ],
+      "evidence": "Public parking guide identifies the free stadium lot. The separate campus transportation guide lists the Blue Line hospital stops.",
+      "statistics": "Blue Line stops 13 and 29.",
+      "date_context": "Medical center article published Dec. 14, 2026, and shared Dec. 16. Retirement is planned for the end of 2026. Weekday shuttle hours are Central time and exclude UMMC holidays.",
+      "locality": "Statewide Mississippi hospital news and travel information for families visiting the University of Mississippi Medical Center in Jackson. No county-level patient counts are claimed.",
+      "identities": "University of Mississippi Medical Center, Ambassador Services, Erica Shayne Boackle and Heather Graham."
+    },
+    {
+      "id": "f6",
+      "statement": "The Blue Line runs from 5:30 a.m. to 6 p.m. Monday through Friday, except on UMMC holidays.",
+      "source_ids": [
+        "transportation"
+      ],
+      "evidence": "The weekday exception is in the service overview. The hours are specific to the Blue Line.",
+      "statistics": "Weekdays 5:30 a.m. to 6 p.m. except UMMC holidays.",
+      "date_context": "Medical center article published Dec. 14, 2026, and shared Dec. 16. Retirement is planned for the end of 2026. Weekday shuttle hours are Central time and exclude UMMC holidays.",
+      "locality": "Statewide Mississippi hospital news and travel information for families visiting the University of Mississippi Medical Center in Jackson. No county-level patient counts are claimed.",
+      "identities": "University of Mississippi Medical Center, Ambassador Services, Erica Shayne Boackle and Heather Graham."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Heather Graham will take over a team that moves patients between hospital rooms, clinics and testing areas about 1,500 times a day at the University of Mississippi Medical Center in Jackson.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Graham will succeed Erica Shayne Boackle, who plans to retire at the end of the year after 25 years at UMMC. The medical center announced the transition in a Dec. 14 profile of its Ambassador Services department.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Graham spent 11 of her 16 years as a radiologic technologist in UMMC\u2019s interventional radiology department. There, she saw how getting patients to procedures on time helped clinical teams avoid delays.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "About 70 employees in Ambassador Services cover 204 service areas. A patient may need a ride to surgery, a diagnostic test or an outpatient clinic, UMMC said.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "For families arriving by car, UMMC runs a separate free shuttle from Mississippi Veterans Memorial Stadium, where parking is free. The Blue Line serves University Hospital at stop 13 and the Sanderson and Batson towers at Children\u2019s of Mississippi at stop 29.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "The Blue Line runs from 5:30 a.m. to 6 p.m. Monday through Friday, except on UMMC holidays.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ummc-patient-transport-heather-graham-jackson-hospital-shuttle.png",
+    "sha256": "5180c3a4b6fc1bac047938d6502ef91fd05ef6e25ce7cf22ba80f4c42cb8a8e0",
+    "alt_text": "UMMC Ambassador Services has about 70 employees making roughly 1,500 patient trips daily across 204 service areas.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-17T15:16:58.566864+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f4",
+      "f5"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning shift on December 17, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
