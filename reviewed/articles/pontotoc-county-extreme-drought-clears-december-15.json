@@ -1,0 +1,159 @@
+{
+  "title": "Extreme drought clears Pontotoc County, but 42.66% remains in severe drought",
+  "excerpt": "The share of Pontotoc County in severe drought or worse fell 45.75 percentage points in one week, according to the Dec. 15 U.S. Drought Monitor map.",
+  "locality": "Pontotoc County, Mississippi, FIPS 28115. Statewide figures describe Mississippi separately.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:usdm:2026-12-15:weekly-drought-assessment"
+  ],
+  "sources": [
+    {
+      "id": "dmcounty",
+      "title": "Pontotoc County data for Dec. 8 and 15 (CSV)",
+      "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=28115&startdate=12/08/2026&enddate=12/15/2026&statisticsType=1",
+      "publisher": "U.S. Drought Monitor",
+      "role": "event",
+      "verified_at": "2026-12-17T15:12:21.811372+00:00",
+      "verification_url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=28115&startdate=12/08/2026&enddate=12/15/2026&statisticsType=1",
+      "published_at": null
+    },
+    {
+      "id": "dmmap",
+      "title": "Dec. 15 Mississippi map and category key",
+      "url": "https://droughtmonitor.unl.edu/data/png/20261215/20261215_ms_text.png",
+      "publisher": "U.S. Drought Monitor",
+      "role": "event",
+      "verified_at": "2026-12-17T15:12:21.811372+00:00",
+      "verification_url": "https://droughtmonitor.unl.edu/data/png/20261215/20261215_ms_text.png",
+      "published_at": "2026-12-17T00:00:00-06:00"
+    },
+    {
+      "id": "dmstate",
+      "title": "Mississippi comparison for both weeks (CSV)",
+      "url": "https://usdmdataservices.unl.edu/api/StateStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=28&startdate=12/08/2026&enddate=12/15/2026&statisticsType=1",
+      "publisher": "U.S. Drought Monitor",
+      "role": "background",
+      "verified_at": "2026-12-17T15:12:21.811372+00:00",
+      "verification_url": "https://usdmdataservices.unl.edu/api/StateStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=28&startdate=12/08/2026&enddate=12/15/2026&statisticsType=1",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Extreme drought disappeared from the Pontotoc County map in a week. The U.S. Drought Monitor classified 42.54% of the county in extreme drought on Dec. 8. By Dec. 15, no part of the county was in either of the two most serious categories, extreme or exceptional.",
+      "source_ids": [
+        "dmcounty",
+        "dmmap"
+      ],
+      "evidence": "Dec. 8 county D3 was 42.54 and D4 was zero. Both D3 and D4 were zero Dec. 15. The map legend ranks D4 highest.",
+      "statistics": "42.54% to zero in extreme drought.",
+      "date_context": "Dec. 15, 2026, map released Thursday, Dec. 17. Dec. 8 is the previous weekly assessment. The map states 7 a.m. EST validity.",
+      "locality": "Pontotoc County, Mississippi, FIPS 28115. Statewide figures describe Mississippi separately.",
+      "identities": "U.S. Drought Monitor, Pontotoc County and Mississippi."
+    },
+    {
+      "id": "f2",
+      "statement": "The share of Pontotoc County in severe drought or worse fell from 88.41% to 42.66%. That amounts to a drop of 45.75 percentage points on the map released Thursday, Dec. 17.",
+      "source_ids": [
+        "dmcounty",
+        "dmmap"
+      ],
+      "evidence": "D2 or worse moved from 88.41 to 42.66. With D3 now zero, D2 alone also equals 42.66. The map header gives the release date.",
+      "statistics": "88.41 minus 42.66 equals 45.75 percentage points.",
+      "date_context": "Dec. 15, 2026, map released Thursday, Dec. 17. Dec. 8 is the previous weekly assessment. The map states 7 a.m. EST validity.",
+      "locality": "Pontotoc County, Mississippi, FIPS 28115. Statewide figures describe Mississippi separately.",
+      "identities": "U.S. Drought Monitor, Pontotoc County and Mississippi."
+    },
+    {
+      "id": "f3",
+      "statement": "Another 45.42% of the county was in moderate drought. The remaining 11.92% was abnormally dry, a category below drought. The percentages measure the share of county area in each category.",
+      "source_ids": [
+        "dmcounty",
+        "dmmap"
+      ],
+      "evidence": "The area table gives cumulative shares. Subtract the next higher category to isolate moderate drought and abnormal dryness. The legend distinguishes D0 from D1.",
+      "statistics": "88.08 minus 42.66 equals 45.42. 100 minus 88.08 equals 11.92.",
+      "date_context": "Dec. 15, 2026, map released Thursday, Dec. 17. Dec. 8 is the previous weekly assessment. The map states 7 a.m. EST validity.",
+      "locality": "Pontotoc County, Mississippi, FIPS 28115. Statewide figures describe Mississippi separately.",
+      "identities": "U.S. Drought Monitor, Pontotoc County and Mississippi."
+    },
+    {
+      "id": "f4",
+      "statement": "Across Mississippi, more than half the state remained in extreme or exceptional drought. Those two categories together covered 53.55% of the state, down from 61.56% a week earlier. The share in exceptional drought alone held at 11.86%.",
+      "source_ids": [
+        "dmstate",
+        "dmmap"
+      ],
+      "evidence": "Mississippi D3 includes D4. D3 declined and D4 was unchanged.",
+      "statistics": "D3 or higher fell from 61.56% to 53.55%. D4 was 11.86% both weeks.",
+      "date_context": "Dec. 15, 2026, map released Thursday, Dec. 17. Dec. 8 is the previous weekly assessment. The map states 7 a.m. EST validity.",
+      "locality": "Pontotoc County, Mississippi, FIPS 28115. Statewide figures describe Mississippi separately.",
+      "identities": "U.S. Drought Monitor, Pontotoc County and Mississippi."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Extreme drought disappeared from the Pontotoc County map in a week. The U.S. Drought Monitor classified 42.54% of the county in extreme drought on Dec. 8. By Dec. 15, no part of the county was in either of the two most serious categories, extreme or exceptional.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The share of Pontotoc County in severe drought or worse fell from 88.41% to 42.66%. That amounts to a drop of 45.75 percentage points on the map released Thursday, Dec. 17.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Another 45.42% of the county was in moderate drought. The remaining 11.92% was abnormally dry, a category below drought. The percentages measure the share of county area in each category.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Across Mississippi, more than half the state remained in extreme or exceptional drought. Those two categories together covered 53.55% of the state, down from 61.56% a week earlier. The share in exceptional drought alone held at 11.86%.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-county-extreme-drought-clears-december-15.png",
+    "sha256": "4914795cbc2c83c9b9cf8893de7e0e3809e2a60a38a8ea8cb9f18355c9beb138",
+    "alt_text": "Pontotoc County on Dec. 15 had 42.66% of its area in severe drought, 45.42% in moderate drought and 11.92% abnormally dry.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-17T15:12:21.811372+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning shift on December 17, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
