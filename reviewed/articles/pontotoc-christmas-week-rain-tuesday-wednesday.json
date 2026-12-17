@@ -1,0 +1,199 @@
+{
+  "title": "Pontotoc forecast puts rain chances at 70% Tuesday and Wednesday of Christmas week",
+  "excerpt": "Monday looks sunny in Pontotoc. Showers are likely by Tuesday, Dec. 22, and a thunderstorm is possible that night.",
+  "locality": "Pontotoc, Mississippi, grid MEG 82,28. Regional and statewide outlooks are identified separately.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:nws:2026-12-17:christmas-week-december-22-23-rain"
+  ],
+  "sources": [
+    {
+      "id": "meg",
+      "title": "Updated local forecast for Pontotoc",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "publisher": "National Weather Service in Memphis",
+      "role": "background",
+      "verified_at": "2026-12-17T15:14:42.852542+00:00",
+      "verification_url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "published_at": null
+    },
+    {
+      "id": "office",
+      "title": "Thursday morning forecast discussion",
+      "url": "https://api.weather.gov/products/e9da808a-f339-4ce2-a8a5-44da216ee8ac",
+      "publisher": "National Weather Service in Memphis",
+      "role": "event",
+      "verified_at": "2026-12-17T15:14:42.852542+00:00",
+      "verification_url": "https://api.weather.gov/products/e9da808a-f339-4ce2-a8a5-44da216ee8ac",
+      "published_at": "2026-12-17T11:33:00+00:00"
+    },
+    {
+      "id": "week",
+      "title": "Dec. 22\u201326 outlook maps shared Thursday",
+      "url": "https://www.facebook.com/373092268193391/posts/1602171138618825",
+      "publisher": "National Weather Service in Memphis",
+      "role": "event",
+      "verified_at": "2026-12-17T15:14:42.852542+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vdUpJ5VAA1j.rss",
+      "published_at": "2026-12-17T12:04:43+00:00"
+    },
+    {
+      "id": "cpc",
+      "title": "Outlook discussion and state tables",
+      "url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html",
+      "publisher": "NOAA Climate Prediction Center",
+      "role": "background",
+      "verified_at": "2026-12-17T15:14:42.852542+00:00",
+      "verification_url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/fxus06.html",
+      "published_at": null
+    },
+    {
+      "id": "point",
+      "title": "Pontotoc daily forecast data",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "publisher": "National Weather Service in Memphis",
+      "role": "background",
+      "verified_at": "2026-12-17T15:14:42.852542+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Monday looks like the driest day in Pontotoc during the first half of Christmas week. The National Weather Service forecasts sunshine and a high near 61 degrees Monday, Dec. 21, followed by a 70% chance of rain both Tuesday and Wednesday.",
+      "source_ids": [
+        "meg",
+        "point"
+      ],
+      "evidence": "The Dec. 17 point forecast for Pontotoc lists Monday as sunny. The day periods for Dec. 22 and 23 each give a 70% chance of precipitation.",
+      "statistics": "61 degrees Monday and 70% each day Tuesday and Wednesday.",
+      "date_context": "Thursday morning, Dec. 17, 2026, in Central time. Forecast for Dec. 21\u201323 and outlook for Dec. 22\u201326. Christmas is Friday, Dec. 25.",
+      "locality": "Pontotoc, Mississippi, grid MEG 82,28. Regional and statewide outlooks are identified separately.",
+      "identities": "National Weather Service in Memphis and NOAA Climate Prediction Center."
+    },
+    {
+      "id": "f2",
+      "statement": "The first chance of showers comes after midnight Monday night. The weather service puts the odds at 30% for that period. By Tuesday afternoon, Dec. 22, the temperature could reach 63 degrees under mostly cloudy skies.",
+      "source_ids": [
+        "meg",
+        "point"
+      ],
+      "evidence": "The Monday night entry begins the chance of showers after midnight. Tuesday is mostly cloudy with a high near 63.",
+      "statistics": "30% overnight and 63 degrees Tuesday.",
+      "date_context": "Thursday morning, Dec. 17, 2026, in Central time. Forecast for Dec. 21\u201323 and outlook for Dec. 22\u201326. Christmas is Friday, Dec. 25.",
+      "locality": "Pontotoc, Mississippi, grid MEG 82,28. Regional and statewide outlooks are identified separately.",
+      "identities": "National Weather Service in Memphis and NOAA Climate Prediction Center."
+    },
+    {
+      "id": "f3",
+      "statement": "A thunderstorm is possible Tuesday night, when the forecast calls for a low near 54. Showers remain likely Wednesday, Dec. 23, with a high near 62.",
+      "source_ids": [
+        "meg",
+        "point"
+      ],
+      "evidence": "Tuesday night allows thunderstorms and Wednesday lists likely showers in the detailed point forecast.",
+      "statistics": "54 degrees Tuesday night and 62 degrees Wednesday.",
+      "date_context": "Thursday morning, Dec. 17, 2026, in Central time. Forecast for Dec. 21\u201323 and outlook for Dec. 22\u201326. Christmas is Friday, Dec. 25.",
+      "locality": "Pontotoc, Mississippi, grid MEG 82,28. Regional and statewide outlooks are identified separately.",
+      "identities": "National Weather Service in Memphis and NOAA Climate Prediction Center."
+    },
+    {
+      "id": "f4",
+      "statement": "The Climate Prediction Center favors wetter conditions than usual across Mississippi for the five days from Dec. 22 through Dec. 26. That outlook covers the full period. It does not say whether it will rain in Pontotoc on Christmas Day.",
+      "source_ids": [
+        "week",
+        "cpc"
+      ],
+      "evidence": "NWS Memphis shared the 6\u201310 day precipitation map issued Dec. 16. Mississippi is A for precipitation in the first table. That category is above the median for the period.",
+      "statistics": "Five-day outlook for Dec. 22\u201326.",
+      "date_context": "Thursday morning, Dec. 17, 2026, in Central time. Forecast for Dec. 21\u201323 and outlook for Dec. 22\u201326. Christmas is Friday, Dec. 25.",
+      "locality": "Pontotoc, Mississippi, grid MEG 82,28. Regional and statewide outlooks are identified separately.",
+      "identities": "National Weather Service in Memphis and NOAA Climate Prediction Center."
+    },
+    {
+      "id": "f5",
+      "statement": "In their Thursday morning discussion, Memphis forecasters said they expect a cold front to bring colder weather into the region around Christmas. The timing of individual systems remains uncertain.",
+      "source_ids": [
+        "office"
+      ],
+      "evidence": "The forecast discussion refers to a cold front ushering in cold weather into Christmas and greater uncertainty about individual disturbances.",
+      "statistics": "None asserted.",
+      "date_context": "Thursday morning, Dec. 17, 2026, in Central time. Forecast for Dec. 21\u201323 and outlook for Dec. 22\u201326. Christmas is Friday, Dec. 25.",
+      "locality": "Pontotoc, Mississippi, grid MEG 82,28. Regional and statewide outlooks are identified separately.",
+      "identities": "National Weather Service in Memphis and NOAA Climate Prediction Center."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Monday looks like the driest day in Pontotoc during the first half of Christmas week. The National Weather Service forecasts sunshine and a high near 61 degrees Monday, Dec. 21, followed by a 70% chance of rain both Tuesday and Wednesday.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The first chance of showers comes after midnight Monday night. The weather service puts the odds at 30% for that period. By Tuesday afternoon, Dec. 22, the temperature could reach 63 degrees under mostly cloudy skies.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "A thunderstorm is possible Tuesday night, when the forecast calls for a low near 54. Showers remain likely Wednesday, Dec. 23, with a high near 62.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The Climate Prediction Center favors wetter conditions than usual across Mississippi for the five days from Dec. 22 through Dec. 26. That outlook covers the full period. It does not say whether it will rain in Pontotoc on Christmas Day.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "In their Thursday morning discussion, Memphis forecasters said they expect a cold front to bring colder weather into the region around Christmas. The timing of individual systems remains uncertain.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-christmas-week-rain-tuesday-wednesday.png",
+    "sha256": "94c30b919ac72b822defe62e9771f6f448fba8f3bc34d51feaf7045f5e614112",
+    "alt_text": "Pontotoc forecast highs of 61 Monday, 63 Tuesday and 62 Wednesday, with a 70% rain chance each of the last two days.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-17T15:14:42.852542+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3",
+      "f4"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning shift on December 17, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
