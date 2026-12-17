@@ -1,0 +1,215 @@
+{
+  "title": "Rachael Carter takes over MSU center that helps families plan who will run the farm",
+  "excerpt": "The 2022 farm census counted 424 Pontotoc County producers age 65 or older. The Southern Rural Development Center offers worksheets for planning a handoff.",
+  "locality": "Pontotoc County, Mississippi, and Mississippi State University\u2019s regional center in Starkville.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:msu:2026-12-15:rachael-carter-southern-rural-development-center"
+  ],
+  "sources": [
+    {
+      "id": "msu",
+      "title": "Mississippi State\u2019s appointment announcement",
+      "url": "https://www.msstate.edu/newsroom/article/2026/12/carter-named-head-msu-based-southern-rural-development-center",
+      "publisher": "Mississippi State University",
+      "role": "event",
+      "verified_at": "2026-12-17T22:17:40.530549+00:00",
+      "verification_url": "https://www.msstate.edu/newsroom/article/2026/12/carter-named-head-msu-based-southern-rural-development-center",
+      "published_at": "2026-12-15T10:28:44-06:00"
+    },
+    {
+      "id": "about",
+      "title": "Regional center responsibilities",
+      "url": "https://srdc.msstate.edu/about-us/overview",
+      "publisher": "Southern Rural Development Center",
+      "role": "background",
+      "verified_at": "2026-12-17T22:17:40.530549+00:00",
+      "verification_url": "https://srdc.msstate.edu/about-us/overview",
+      "published_at": null
+    },
+    {
+      "id": "farms",
+      "title": "Pontotoc County farm and producer figures, pages 1 and 2",
+      "url": "https://data.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/County_Profiles/Mississippi/cp28115.pdf",
+      "publisher": "USDA National Agricultural Statistics Service",
+      "role": "background",
+      "verified_at": "2026-12-17T22:17:40.530549+00:00",
+      "verification_url": "https://data.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/County_Profiles/Mississippi/cp28115.pdf",
+      "published_at": null
+    },
+    {
+      "id": "succession",
+      "title": "Who Will Fill My Shoes? Worksheets and recordings",
+      "url": "https://srdc.msstate.edu/succession-planning-curriculum",
+      "publisher": "Southern Rural Development Center",
+      "role": "background",
+      "verified_at": "2026-12-17T22:17:40.530549+00:00",
+      "verification_url": "https://srdc.msstate.edu/succession-planning-curriculum",
+      "published_at": null
+    },
+    {
+      "id": "localext",
+      "title": "Pontotoc County office and agent directory",
+      "url": "https://extension.msstate.edu/msu-extension-pontotoc-county",
+      "publisher": "Mississippi State University Extension Service",
+      "role": "background",
+      "verified_at": "2026-12-17T22:17:40.530549+00:00",
+      "verification_url": "https://extension.msstate.edu/msu-extension-pontotoc-county",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Mississippi State University has named Rachael Carter to lead the Southern Rural Development Center. One of the center\u2019s programs helps farm families decide who will take over the business.",
+      "source_ids": [
+        "msu",
+        "succession"
+      ],
+      "evidence": "MSU names Carter as the new center head. The center publishes a succession curriculum for farms and family businesses.",
+      "statistics": "None asserted.",
+      "date_context": "MSU announced the appointment Dec. 15, 2026. Local counts are historical 2022 Census of Agriculture figures. The succession materials are ongoing resources.",
+      "locality": "Pontotoc County, Mississippi, and Mississippi State University\u2019s regional center in Starkville.",
+      "identities": "Rachael Carter, Laura Reed, Steven Tucker, Southern Rural Development Center, MSU Extension and USDA."
+    },
+    {
+      "id": "f2",
+      "statement": "In Pontotoc County, 424 of the 1,032 producers counted in the 2022 Census of Agriculture were at least 65 years old. Another 80 were younger than 35. The U.S. Department of Agriculture classified 95% of the county\u2019s 647 farms as family farms.",
+      "source_ids": [
+        "farms"
+      ],
+      "evidence": "The Pontotoc County profile lists farms on page 1 and producers by age and the family farm percentage on page 2. The age figures count people.",
+      "statistics": "424 age 65 or older, 528 age 35 to 64 and 80 under 35 total 1,032 producers. The separate farm count is 647.",
+      "date_context": "MSU announced the appointment Dec. 15, 2026. Local counts are historical 2022 Census of Agriculture figures. The succession materials are ongoing resources.",
+      "locality": "Pontotoc County, Mississippi, and Mississippi State University\u2019s regional center in Starkville.",
+      "identities": "Rachael Carter, Laura Reed, Steven Tucker, Southern Rural Development Center, MSU Extension and USDA."
+    },
+    {
+      "id": "f3",
+      "statement": "The center\u2019s five-part program, \u201cWho Will Fill My Shoes,\u201d starts with how to talk about succession and work through disagreements. Families can download worksheets to identify who manages the operation now, locate important documents and set a timeline for a transfer.",
+      "source_ids": [
+        "succession"
+      ],
+      "evidence": "The program page lists five modules and materials on management structure, documents and the succession timeline.",
+      "statistics": "Five modules.",
+      "date_context": "MSU announced the appointment Dec. 15, 2026. Local counts are historical 2022 Census of Agriculture figures. The succession materials are ongoing resources.",
+      "locality": "Pontotoc County, Mississippi, and Mississippi State University\u2019s regional center in Starkville.",
+      "identities": "Rachael Carter, Laura Reed, Steven Tucker, Southern Rural Development Center, MSU Extension and USDA."
+    },
+    {
+      "id": "f4",
+      "statement": "The final section includes a sample meeting agenda and a guide to deciding who should be at the table. The center posts recordings alongside the materials for farmers, forest owners, other landowners and families who run businesses.",
+      "source_ids": [
+        "succession"
+      ],
+      "evidence": "Module 5 lists meeting logistics, agenda and minutes, participant selection and a webinar recording.",
+      "statistics": "None asserted.",
+      "date_context": "MSU announced the appointment Dec. 15, 2026. Local counts are historical 2022 Census of Agriculture figures. The succession materials are ongoing resources.",
+      "locality": "Pontotoc County, Mississippi, and Mississippi State University\u2019s regional center in Starkville.",
+      "identities": "Rachael Carter, Laura Reed, Steven Tucker, Southern Rural Development Center, MSU Extension and USDA."
+    },
+    {
+      "id": "f5",
+      "statement": "In its Dec. 15 announcement, Mississippi State said Carter has secured more than $10.3 million in grants and contracts over her career. She holds three degrees from the university, including a doctorate in forest resources. The center coordinates work among 30 land-grant institutions in the South.",
+      "source_ids": [
+        "msu",
+        "about"
+      ],
+      "evidence": "University lists announcement date, career grants and contracts and degrees in agribusiness, agribusiness management and forest resources. The center confirms the service area.",
+      "statistics": "More than $10.3 million in grants and contracts, three MSU degrees and 30 land-grant institutions.",
+      "date_context": "MSU announced the appointment Dec. 15, 2026. Local counts are historical 2022 Census of Agriculture figures. The succession materials are ongoing resources.",
+      "locality": "Pontotoc County, Mississippi, and Mississippi State University\u2019s regional center in Starkville.",
+      "identities": "Rachael Carter, Laura Reed, Steven Tucker, Southern Rural Development Center, MSU Extension and USDA."
+    },
+    {
+      "id": "f6",
+      "statement": "The Pontotoc County Extension office lists Laura Reed and Steven Tucker as agents who work on community development. The office is at 402 C.J. Hardin Jr. Drive in Pontotoc and can be reached at 662-489-3910.",
+      "source_ids": [
+        "localext"
+      ],
+      "evidence": "Both local agents list community resource development. The office directory supplies a street address and telephone number.",
+      "statistics": "Two county agents.",
+      "date_context": "MSU announced the appointment Dec. 15, 2026. Local counts are historical 2022 Census of Agriculture figures. The succession materials are ongoing resources.",
+      "locality": "Pontotoc County, Mississippi, and Mississippi State University\u2019s regional center in Starkville.",
+      "identities": "Rachael Carter, Laura Reed, Steven Tucker, Southern Rural Development Center, MSU Extension and USDA."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Mississippi State University has named Rachael Carter to lead the Southern Rural Development Center. One of the center\u2019s programs helps farm families decide who will take over the business.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "In Pontotoc County, 424 of the 1,032 producers counted in the 2022 Census of Agriculture were at least 65 years old. Another 80 were younger than 35. The U.S. Department of Agriculture classified 95% of the county\u2019s 647 farms as family farms.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The center\u2019s five-part program, \u201cWho Will Fill My Shoes,\u201d starts with how to talk about succession and work through disagreements. Families can download worksheets to identify who manages the operation now, locate important documents and set a timeline for a transfer.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The final section includes a sample meeting agenda and a guide to deciding who should be at the table. The center posts recordings alongside the materials for farmers, forest owners, other landowners and families who run businesses.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "In its Dec. 15 announcement, Mississippi State said Carter has secured more than $10.3 million in grants and contracts over her career. She holds three degrees from the university, including a doctorate in forest resources. The center coordinates work among 30 land-grant institutions in the South.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "The Pontotoc County Extension office lists Laura Reed and Steven Tucker as agents who work on community development. The office is at 402 C.J. Hardin Jr. Drive in Pontotoc and can be reached at 662-489-3910.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/rachael-carter-msu-pontotoc-family-farm-succession.png",
+    "sha256": "91bea31ed84de4b25194ce7558cd9078d0cfb79c42dd2c4209fd737dea19835b",
+    "alt_text": "USDA counted 1,032 Pontotoc County producers in 2022. Of those, 80 were under 35, 528 were 35 to 64 and 424 were at least 65.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-17T22:17:40.530549+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3",
+      "f5"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon shift on December 17, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
