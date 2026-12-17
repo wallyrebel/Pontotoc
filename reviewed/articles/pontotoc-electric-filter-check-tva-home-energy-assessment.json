@@ -1,0 +1,186 @@
+{
+  "title": "Pontotoc Electric urges a monthly filter change. TVA offers a free check of home energy use.",
+  "excerpt": "Renters and homeowners can check eligibility by address. TVA says the 15- to 20-minute survey includes a supply kit and a $10 home improvement gift card.",
+  "locality": "Pontotoc Electric Power Association customers and households served by participating Tennessee Valley Authority power companies.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:pepa:2026-12-16:heating-filter-register-reminder"
+  ],
+  "sources": [
+    {
+      "id": "power",
+      "title": "Winter reminder about filters and air registers",
+      "url": "https://www.facebook.com/1527354935929168/posts/1874407451223913",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "event",
+      "verified_at": "2026-12-17T15:16:23.795916+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7nECOb1qN.rss",
+      "published_at": "2026-12-16T22:28:03+00:00"
+    },
+    {
+      "id": "pepahome",
+      "title": "Residential services and conservation tips",
+      "url": "https://pepa.com/for-home/",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "background",
+      "verified_at": "2026-12-17T15:16:23.795916+00:00",
+      "verification_url": "https://pepa.com/for-home/",
+      "published_at": null
+    },
+    {
+      "id": "energycheck",
+      "title": "Winter furnace filter guidance",
+      "url": "https://www.energystar.gov/products/save-heating-costs-energy-star-season",
+      "publisher": "ENERGY STAR",
+      "role": "background",
+      "verified_at": "2026-12-17T15:16:23.795916+00:00",
+      "verification_url": "https://www.energystar.gov/products/save-heating-costs-energy-star-season",
+      "published_at": null
+    },
+    {
+      "id": "tvadiy",
+      "title": "Free home energy assessment and eligibility",
+      "url": "https://energyright.com/residential/programs-assessments-resources/home-energy-assessment/",
+      "publisher": "TVA EnergyRight",
+      "role": "background",
+      "verified_at": "2026-12-17T15:16:23.795916+00:00",
+      "verification_url": "https://energyright.com/residential/programs-assessments-resources/home-energy-assessment/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc Electric Power Association is asking customers to change their heating filters each month and keep air registers clean this winter. For households trying to find out where else they may be losing heat, the cooperative also points to a free online assessment from TVA EnergyRight.",
+      "source_ids": [
+        "power",
+        "pepahome"
+      ],
+      "evidence": "The Dec. 16 post and graphic call for monthly changes and clean air registers. The cooperative\u2019s residential page directs customers to the free DIY assessment.",
+      "statistics": "Monthly filter change.",
+      "date_context": "Pontotoc Electric posted its winter reminder Dec. 16, 2026, Central time. Program terms checked Dec. 17. No signup deadline is asserted.",
+      "locality": "Pontotoc Electric Power Association customers and households served by participating Tennessee Valley Authority power companies.",
+      "identities": "Pontotoc Electric Power Association, ENERGY STAR and Tennessee Valley Authority EnergyRight."
+    },
+    {
+      "id": "f2",
+      "statement": "A dirty furnace filter slows airflow and forces the system to work harder. ENERGY STAR recommends checking the filter monthly during the winter and cleaning or replacing it if it is dirty.",
+      "source_ids": [
+        "energycheck"
+      ],
+      "evidence": "The winter checklist explains restricted airflow, higher work and monthly inspection with cleaning or replacement when dirty.",
+      "statistics": "Once a month.",
+      "date_context": "Pontotoc Electric posted its winter reminder Dec. 16, 2026, Central time. Program terms checked Dec. 17. No signup deadline is asserted.",
+      "locality": "Pontotoc Electric Power Association customers and households served by participating Tennessee Valley Authority power companies.",
+      "identities": "Pontotoc Electric Power Association, ENERGY STAR and Tennessee Valley Authority EnergyRight."
+    },
+    {
+      "id": "f3",
+      "statement": "Renters and homeowners can take the assessment if their power company participates. To check, enter a service address or select the power company when starting the survey. TVA lists Pontotoc Electric Power Association among the utilities on its site.",
+      "source_ids": [
+        "tvadiy",
+        "pepahome"
+      ],
+      "evidence": "The program FAQ describes the participation check for renters and owners. Pontotoc Electric appears by name on the site and directs customers there.",
+      "statistics": "None asserted.",
+      "date_context": "Pontotoc Electric posted its winter reminder Dec. 16, 2026, Central time. Program terms checked Dec. 17. No signup deadline is asserted.",
+      "locality": "Pontotoc Electric Power Association customers and households served by participating Tennessee Valley Authority power companies.",
+      "identities": "Pontotoc Electric Power Association, ENERGY STAR and Tennessee Valley Authority EnergyRight."
+    },
+    {
+      "id": "f4",
+      "statement": "TVA says most people finish in 15 to 20 minutes. The questions cover the age of the home and major appliances, the type of heating and cooling system and whether the home has a smart thermostat. Estimates are fine.",
+      "source_ids": [
+        "tvadiy"
+      ],
+      "evidence": "Program FAQ lists these details to have ready and accepts estimates.",
+      "statistics": "15 to 20 minutes.",
+      "date_context": "Pontotoc Electric posted its winter reminder Dec. 16, 2026, Central time. Program terms checked Dec. 17. No signup deadline is asserted.",
+      "locality": "Pontotoc Electric Power Association customers and households served by participating Tennessee Valley Authority power companies.",
+      "identities": "Pontotoc Electric Power Association, ENERGY STAR and Tennessee Valley Authority EnergyRight."
+    },
+    {
+      "id": "f5",
+      "statement": "The survey shows recommendations online as soon as it is complete. TVA says it mails participants a kit with supplies such as weatherstripping and caulk, along with a $10 home improvement gift card, within a few weeks.",
+      "source_ids": [
+        "tvadiy"
+      ],
+      "evidence": "The program describes immediate results in the dashboard and a mailed kit and gift card in a few weeks.",
+      "statistics": "One $10 home improvement gift card.",
+      "date_context": "Pontotoc Electric posted its winter reminder Dec. 16, 2026, Central time. Program terms checked Dec. 17. No signup deadline is asserted.",
+      "locality": "Pontotoc Electric Power Association customers and households served by participating Tennessee Valley Authority power companies.",
+      "identities": "Pontotoc Electric Power Association, ENERGY STAR and Tennessee Valley Authority EnergyRight."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc Electric Power Association is asking customers to change their heating filters each month and keep air registers clean this winter. For households trying to find out where else they may be losing heat, the cooperative also points to a free online assessment from TVA EnergyRight.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "A dirty furnace filter slows airflow and forces the system to work harder. ENERGY STAR recommends checking the filter monthly during the winter and cleaning or replacing it if it is dirty.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Renters and homeowners can take the assessment if their power company participates. To check, enter a service address or select the power company when starting the survey. TVA lists Pontotoc Electric Power Association among the utilities on its site.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "TVA says most people finish in 15 to 20 minutes. The questions cover the age of the home and major appliances, the type of heating and cooling system and whether the home has a smart thermostat. Estimates are fine.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The survey shows recommendations online as soon as it is complete. TVA says it mails participants a kit with supplies such as weatherstripping and caulk, along with a $10 home improvement gift card, within a few weeks.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-electric-filter-check-tva-home-energy-assessment.png",
+    "sha256": "2cd73525d0278898d30ea5fefd5916877592d0492493b4957c1dc5e459ddd20b",
+    "alt_text": "Check heating filters monthly. TVA says eligible households can take a free 15- to 20-minute survey for a kit and a $10 gift card.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-17T15:16:23.795916+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3",
+      "f4",
+      "f5"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning shift on December 17, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
