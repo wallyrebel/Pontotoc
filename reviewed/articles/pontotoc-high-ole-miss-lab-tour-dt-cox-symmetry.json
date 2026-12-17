@@ -1,0 +1,157 @@
+{
+  "title": "Pontotoc students explore cell movement at Ole Miss and symmetry at D.T. Cox",
+  "excerpt": "High school chemistry and physics students explored how cells move material. At D.T. Cox, students paired up with friends and relatives to finish ornament designs.",
+  "locality": "Pontotoc City School District in Mississippi and the University of Mississippi in Oxford.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:phs:2026-12-16:stem-excursion-ole-miss-labs",
+    "ms:pontotoc:dt-cox:2026-12-16:symmetry-ornaments"
+  ],
+  "sources": [
+    {
+      "id": "school-2266927",
+      "title": "STEM Excursion Day at Ole Miss",
+      "url": "https://phs.pontotoc.school/apps/news/article/2266927?categoryId=17400",
+      "publisher": "Pontotoc High School",
+      "role": "event",
+      "verified_at": "2026-12-17T15:12:22.472530+00:00",
+      "verification_url": "https://phs.pontotoc.school/apps/news/article/2266927?categoryId=17400",
+      "published_at": null
+    },
+    {
+      "id": "school-2266941",
+      "title": "Symmetry ornaments in Mrs. Heatherly\u2019s class",
+      "url": "https://dtc.pontotoc.school/apps/news/article/2266941?categoryId=17397",
+      "publisher": "D.T. Cox Elementary School",
+      "role": "event",
+      "verified_at": "2026-12-17T15:12:22.472530+00:00",
+      "verification_url": "https://dtc.pontotoc.school/apps/news/article/2266941?categoryId=17397",
+      "published_at": null
+    },
+    {
+      "id": "research",
+      "title": "How molecular motors move cargo in cells",
+      "url": "https://sites.olemiss.edu/mbelab/research",
+      "publisher": "University of Mississippi Molecular Biophysics and Engineering Lab",
+      "role": "background",
+      "verified_at": "2026-12-17T15:12:22.472530+00:00",
+      "verification_url": "https://sites.olemiss.edu/mbelab/research",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc High School students visited two University of Mississippi research labs to see how scientists study movement inside cells. The visitors, from AP Chemistry and physics classes, also got a look at an electron microscope.",
+      "source_ids": [
+        "school-2266927"
+      ],
+      "evidence": "The high school names the classes and describes the afternoon visits and instrument. Its uncorroborated rarity claim is omitted.",
+      "statistics": "Two labs.",
+      "date_context": "Both Pontotoc school items carry a Dec. 16 label in the December 2026 school news. They describe activities already completed. Neither gives the exact day of instruction.",
+      "locality": "Pontotoc City School District in Mississippi and the University of Mississippi in Oxford.",
+      "identities": "Pontotoc High School, D.T. Cox Elementary School, Mrs. Heatherly\u2019s class and the University of Mississippi."
+    },
+    {
+      "id": "f2",
+      "statement": "Students heard a biomedical engineering lecture and worked in small groups led by Ole Miss undergraduate and graduate students, the high school said in a Dec. 16 update. In the labs that afternoon, researchers explained how their work could help scientists understand the way medicines move through the body.",
+      "source_ids": [
+        "school-2266927"
+      ],
+      "evidence": "School report describes the lecture and group leaders before the afternoon tours. Dec. 16 is the report label, not the trip date.",
+      "statistics": "Dec. 16 report.",
+      "date_context": "Both Pontotoc school items carry a Dec. 16 label in the December 2026 school news. They describe activities already completed. Neither gives the exact day of instruction.",
+      "locality": "Pontotoc City School District in Mississippi and the University of Mississippi in Oxford.",
+      "identities": "Pontotoc High School, D.T. Cox Elementary School, Mrs. Heatherly\u2019s class and the University of Mississippi."
+    },
+    {
+      "id": "f3",
+      "statement": "One example of movement inside cells comes from the university\u2019s Molecular Biophysics and Engineering Lab. It describes proteins called kinesins that walk along tiny tracks inside a cell, carrying material from place to place.",
+      "source_ids": [
+        "research"
+      ],
+      "evidence": "University research page describes kinesin moving on microtubule tracks. This explains the science without identifying a particular lab as a stop on the tour.",
+      "statistics": "None asserted.",
+      "date_context": "Both Pontotoc school items carry a Dec. 16 label in the December 2026 school news. They describe activities already completed. Neither gives the exact day of instruction.",
+      "locality": "Pontotoc City School District in Mississippi and the University of Mississippi in Oxford.",
+      "identities": "Pontotoc High School, D.T. Cox Elementary School, Mrs. Heatherly\u2019s class and the University of Mississippi."
+    },
+    {
+      "id": "f4",
+      "statement": "At D.T. Cox Elementary School, Mrs. Heatherly\u2019s students left half of each Christmas ornament design blank on purpose. Each student drew one half, then handed the design to a friend or family member to complete the other half as a lesson in symmetry, the school reported.",
+      "source_ids": [
+        "school-2266941"
+      ],
+      "evidence": "D.T. Cox names Mrs. Heatherly and describes the two participants drawing corresponding halves.",
+      "statistics": "Two halves per design.",
+      "date_context": "Both Pontotoc school items carry a Dec. 16 label in the December 2026 school news. They describe activities already completed. Neither gives the exact day of instruction.",
+      "locality": "Pontotoc City School District in Mississippi and the University of Mississippi in Oxford.",
+      "identities": "Pontotoc High School, D.T. Cox Elementary School, Mrs. Heatherly\u2019s class and the University of Mississippi."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc High School students visited two University of Mississippi research labs to see how scientists study movement inside cells. The visitors, from AP Chemistry and physics classes, also got a look at an electron microscope.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Students heard a biomedical engineering lecture and worked in small groups led by Ole Miss undergraduate and graduate students, the high school said in a Dec. 16 update. In the labs that afternoon, researchers explained how their work could help scientists understand the way medicines move through the body.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "One example of movement inside cells comes from the university\u2019s Molecular Biophysics and Engineering Lab. It describes proteins called kinesins that walk along tiny tracks inside a cell, carrying material from place to place.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "At D.T. Cox Elementary School, Mrs. Heatherly\u2019s students left half of each Christmas ornament design blank on purpose. Each student drew one half, then handed the design to a friend or family member to complete the other half as a lesson in symmetry, the school reported.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-high-ole-miss-lab-tour-dt-cox-symmetry.png",
+    "sha256": "49c1fee6d77dcf4c523dff672627a9cdc21d26a68c0d1c7a588c7b686e180448",
+    "alt_text": "Pontotoc High students visited two Ole Miss research labs. D.T. Cox students studied symmetry with ornaments.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-17T15:12:22.472530+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2",
+      "f4"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning shift on December 17, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
