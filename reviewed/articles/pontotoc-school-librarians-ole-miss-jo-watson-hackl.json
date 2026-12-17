@@ -1,0 +1,201 @@
+{
+  "title": "Pontotoc school librarians meet author Jo Watson Hackl at Ole Miss",
+  "excerpt": "The Mississippi setting of a children\u2019s novel became a writing lesson at a symposium that also covered 3D printers and library resources for English learners.",
+  "locality": "Pontotoc City School District and University of Mississippi Libraries, Oxford, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:city-schools:2026-12-15:school-library-symposium"
+  ],
+  "sources": [
+    {
+      "id": "local",
+      "title": "Pontotoc librarians\u2019 report from the symposium",
+      "url": "https://pms.pontotoc.school/apps/news/article/2267659?categoryId=17398",
+      "publisher": "Pontotoc Middle School",
+      "role": "event",
+      "verified_at": "2026-12-17T22:17:39.494238+00:00",
+      "verification_url": "https://pms.pontotoc.school/apps/news/article/2267659?categoryId=17398",
+      "published_at": null
+    },
+    {
+      "id": "sym",
+      "title": "School Library Symposium at Ole Miss",
+      "url": "https://guides.lib.olemiss.edu/sls",
+      "publisher": "University of Mississippi Libraries",
+      "role": "background",
+      "verified_at": "2026-12-17T22:17:39.494238+00:00",
+      "verification_url": "https://guides.lib.olemiss.edu/sls",
+      "published_at": null
+    },
+    {
+      "id": "program",
+      "title": "Dec. 15 workshops and keynote, page 4",
+      "url": "https://guides.lib.olemiss.edu/ld.php?content_id=86888325",
+      "publisher": "University of Mississippi Libraries",
+      "role": "event",
+      "verified_at": "2026-12-17T22:17:39.494238+00:00",
+      "verification_url": "https://guides.lib.olemiss.edu/ld.php?content_id=86888325",
+      "published_at": null
+    },
+    {
+      "id": "book",
+      "title": "About Smack Dab in the Middle of Maybe",
+      "url": "https://johackl.com/about-smack-dab-middle-maybe/",
+      "publisher": "Jo Watson Hackl",
+      "role": "background",
+      "verified_at": "2026-12-17T22:17:39.494238+00:00",
+      "verification_url": "https://johackl.com/about-smack-dab-middle-maybe/",
+      "published_at": null
+    },
+    {
+      "id": "resources",
+      "title": "Free classroom activities and writing materials",
+      "url": "https://johackl.com/activities/educators/",
+      "publisher": "Jo Watson Hackl",
+      "role": "background",
+      "verified_at": "2026-12-17T22:17:39.494238+00:00",
+      "verification_url": "https://johackl.com/activities/educators/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc City School District librarians met author Jo Watson Hackl this week at the University of Mississippi, where she used a Mississippi ghost town to show how students can bring a setting to life in their writing.",
+      "source_ids": [
+        "local",
+        "sym",
+        "program",
+        "book"
+      ],
+      "evidence": "The school identifies a meeting with the author of Smack Dab in the Middle of Maybe. The university program confirms the keynote, setting and author spelling. The author describes the ghost town.",
+      "statistics": "None asserted.",
+      "date_context": "Dec. 15, 2026 conference. Pontotoc Middle School report dated Dec. 17, 2026. Central time.",
+      "locality": "Pontotoc City School District and University of Mississippi Libraries, Oxford, Mississippi.",
+      "identities": "Pontotoc City School District librarians, Jo Watson Hackl, Sarah Katherine Glass, Jackie Coon and Sandra Elliott. The university program supplies the keynote speaker\u2019s correct name."
+    },
+    {
+      "id": "f2",
+      "statement": "Hackl gave the keynote at the School Library Symposium on Tuesday, Dec. 15. Her novel \u201cSmack Dab in the Middle of Maybe\u201d follows a 12-year-old named Cricket who searches for a hidden room in Electric City, Mississippi, using clues an artist left behind.",
+      "source_ids": [
+        "sym",
+        "program",
+        "book"
+      ],
+      "evidence": "The university lists the symposium date and keynote. The author\u2019s synopsis describes Cricket and the artist\u2019s clue trail.",
+      "statistics": "Cricket is 12.",
+      "date_context": "Dec. 15, 2026 conference. Pontotoc Middle School report dated Dec. 17, 2026. Central time.",
+      "locality": "Pontotoc City School District and University of Mississippi Libraries, Oxford, Mississippi.",
+      "identities": "Pontotoc City School District librarians, Jo Watson Hackl, Sarah Katherine Glass, Jackie Coon and Sandra Elliott. The university program supplies the keynote speaker\u2019s correct name."
+    },
+    {
+      "id": "f3",
+      "statement": "Before the keynote, Pontotoc librarians split up to attend different workshops, Pontotoc Middle School reported Thursday. Two of their choices ran at the same time on the first floor of the university library.",
+      "source_ids": [
+        "local",
+        "program"
+      ],
+      "evidence": "The Dec. 17 school report lists both sessions among those attended. The conference program places both on the first floor at 1:30 p.m.",
+      "statistics": "Two concurrent sessions.",
+      "date_context": "Dec. 15, 2026 conference. Pontotoc Middle School report dated Dec. 17, 2026. Central time.",
+      "locality": "Pontotoc City School District and University of Mississippi Libraries, Oxford, Mississippi.",
+      "identities": "Pontotoc City School District librarians, Jo Watson Hackl, Sarah Katherine Glass, Jackie Coon and Sandra Elliott. The university program supplies the keynote speaker\u2019s correct name."
+    },
+    {
+      "id": "f4",
+      "statement": "In the IDEALab, Sarah Katherine Glass and Jackie Coon of the university\u2019s library staff led a hands-on session on caring for 3D printers and spotting common problems. In Room 106D, Sandra Elliott of the Mississippi Department of Education covered how to choose books and other materials for English learners and work with classroom teachers.",
+      "source_ids": [
+        "program",
+        "local"
+      ],
+      "evidence": "The workshop program lists the presenters, rooms and subjects for the two concurrent sessions. The local account confirms the subjects.",
+      "statistics": "Room 106D and IDEALab.",
+      "date_context": "Dec. 15, 2026 conference. Pontotoc Middle School report dated Dec. 17, 2026. Central time.",
+      "locality": "Pontotoc City School District and University of Mississippi Libraries, Oxford, Mississippi.",
+      "identities": "Pontotoc City School District librarians, Jo Watson Hackl, Sarah Katherine Glass, Jackie Coon and Sandra Elliott. The university program supplies the keynote speaker\u2019s correct name."
+    },
+    {
+      "id": "f5",
+      "statement": "Teachers can find a free educator guide, writing and revision tools and a poetry challenge on Hackl\u2019s website. She also offers a book club kit for readers discussing the novel.",
+      "source_ids": [
+        "resources"
+      ],
+      "evidence": "The author\u2019s site lists these materials in its free resources section for educators.",
+      "statistics": "None asserted.",
+      "date_context": "Dec. 15, 2026 conference. Pontotoc Middle School report dated Dec. 17, 2026. Central time.",
+      "locality": "Pontotoc City School District and University of Mississippi Libraries, Oxford, Mississippi.",
+      "identities": "Pontotoc City School District librarians, Jo Watson Hackl, Sarah Katherine Glass, Jackie Coon and Sandra Elliott. The university program supplies the keynote speaker\u2019s correct name."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc City School District librarians met author Jo Watson Hackl this week at the University of Mississippi, where she used a Mississippi ghost town to show how students can bring a setting to life in their writing.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Hackl gave the keynote at the School Library Symposium on Tuesday, Dec. 15. Her novel \u201cSmack Dab in the Middle of Maybe\u201d follows a 12-year-old named Cricket who searches for a hidden room in Electric City, Mississippi, using clues an artist left behind.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Before the keynote, Pontotoc librarians split up to attend different workshops, Pontotoc Middle School reported Thursday. Two of their choices ran at the same time on the first floor of the university library.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "In the IDEALab, Sarah Katherine Glass and Jackie Coon of the university\u2019s library staff led a hands-on session on caring for 3D printers and spotting common problems. In Room 106D, Sandra Elliott of the Mississippi Department of Education covered how to choose books and other materials for English learners and work with classroom teachers.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Teachers can find a free educator guide, writing and revision tools and a poetry challenge on Hackl\u2019s website. She also offers a book club kit for readers discussing the novel.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-school-librarians-ole-miss-jo-watson-hackl.png",
+    "sha256": "23fc8fe29b8b7da78fc609ab85412bcbac36f906cbcbdf34909482c7ab2cffca",
+    "alt_text": "Dec. 15 School Library Symposium at Ole Miss. Workshops covered 3D printer care and English learners before Jo Watson Hackl\u2019s keynote.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-17T22:17:39.494238+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon shift on December 17, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
