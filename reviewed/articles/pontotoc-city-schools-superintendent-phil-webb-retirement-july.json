@@ -1,0 +1,116 @@
+{
+  "title": "Pontotoc City Schools Superintendent Phil Webb plans to retire in July 2027",
+  "excerpt": "The school board thanked Webb for his service to students, staff and families. The district plans to share details later about how it will recognize his work.",
+  "locality": "Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:city-schools:phil-webb:retirement:2027-07"
+  ],
+  "sources": [
+    {
+      "id": "notice",
+      "title": "District and board announcement shared by Pontotoc Athletics",
+      "url": "https://www.facebook.com/1409956404473934/posts/1735144231955148",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-12-18T19:50:47.769880+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7kh8MV2fT.rss",
+      "published_at": "2026-12-17T15:21:06+00:00"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Phil Webb plans to retire in July 2027 as superintendent of the Pontotoc City School District, the district and its Board of Trustees announced.",
+      "source_ids": [
+        "notice"
+      ],
+      "evidence": "The district names Webb as city superintendent and specifies his intended retirement month and year. The accompanying district graphic also identifies Webb and July.",
+      "statistics": "July 2027.",
+      "date_context": "The district announcement was shared by Pontotoc Athletics on Dec. 17, 2026, Central time. The stated retirement month is July 2027. The share date is not the first announcement date.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Phil Webb, Pontotoc City School District and its Board of Trustees"
+    },
+    {
+      "id": "f2",
+      "statement": "In a statement shared Thursday, Dec. 17, by Pontotoc Athletics, the board thanked Webb for his work with students, school employees and families and for supporting learning across the city schools.",
+      "source_ids": [
+        "notice"
+      ],
+      "evidence": "The board\u2019s message in the attached graphic recognizes service to those three groups. The feed timestamp is for the Thursday share.",
+      "statistics": "Dec. 17, 2026.",
+      "date_context": "The district announcement was shared by Pontotoc Athletics on Dec. 17, 2026, Central time. The stated retirement month is July 2027. The share date is not the first announcement date.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Phil Webb, Pontotoc City School District and its Board of Trustees"
+    },
+    {
+      "id": "f3",
+      "statement": "The district said it will announce plans to honor Webb at a later date. The notice did not name a successor or give a timetable for choosing the next superintendent.",
+      "source_ids": [
+        "notice"
+      ],
+      "evidence": "The public notice reserves recognition details for later. Neither the text nor the graphic identifies a replacement or a selection timeline.",
+      "statistics": "None asserted.",
+      "date_context": "The district announcement was shared by Pontotoc Athletics on Dec. 17, 2026, Central time. The stated retirement month is July 2027. The share date is not the first announcement date.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Phil Webb, Pontotoc City School District and its Board of Trustees"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Phil Webb plans to retire in July 2027 as superintendent of the Pontotoc City School District, the district and its Board of Trustees announced.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "In a statement shared Thursday, Dec. 17, by Pontotoc Athletics, the board thanked Webb for his work with students, school employees and families and for supporting learning across the city schools.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The district said it will announce plans to honor Webb at a later date. The notice did not name a successor or give a timetable for choosing the next superintendent.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-city-schools-superintendent-phil-webb-retirement-july.png",
+    "sha256": "81cee294e3074713f33f3c153d271f85d8721268b7b068132f9972e1921c06df",
+    "alt_text": "Pontotoc City School District Superintendent Phil Webb plans to retire in July 2027. Recognition plans will be announced later.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-18T19:50:47.769880+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental shift on December 18, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
