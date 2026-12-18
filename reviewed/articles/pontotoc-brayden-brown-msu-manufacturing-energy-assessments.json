@@ -1,0 +1,203 @@
+{
+  "title": "Pontotoc\u2019s Brayden Brown helps assess energy use at a Hattiesburg engine plant",
+  "excerpt": "Mississippi State identified the engineering student on a plant visit as it announced five more years of free energy assessments for manufacturers.",
+  "locality": "Pontotoc and Hattiesburg, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:msu-itac:brayden-brown:2026-12-17:renewal"
+  ],
+  "sources": [
+    {
+      "id": "msu",
+      "title": "MSU announcement and student identifications",
+      "url": "https://www.msstate.edu/newsroom/article/2026/12/dept-energy-selects-msu-continue-energy-assessments-states-manufacturers",
+      "publisher": "Mississippi State University",
+      "role": "event",
+      "verified_at": "2026-12-18T22:05:35.451665+00:00",
+      "verification_url": "https://www.msstate.edu/newsroom/article/2026/12/dept-energy-selects-msu-continue-energy-assessments-states-manufacturers",
+      "published_at": "2026-12-17T15:21:14-06:00"
+    },
+    {
+      "id": "training",
+      "title": "How students prepare for plant visits",
+      "url": "https://ideelab.bagley.msstate.edu/programs/itac/students/",
+      "publisher": "Mississippi State University",
+      "role": "background",
+      "verified_at": "2026-12-18T22:05:35.451665+00:00",
+      "verification_url": "https://ideelab.bagley.msstate.edu/programs/itac/students/",
+      "published_at": null
+    },
+    {
+      "id": "limits",
+      "title": "The center\u2019s published screening criteria",
+      "url": "https://ideelab.bagley.msstate.edu/programs/itac/assessments/",
+      "publisher": "Mississippi State University",
+      "role": "background",
+      "verified_at": "2026-12-18T22:05:35.451665+00:00",
+      "verification_url": "https://ideelab.bagley.msstate.edu/programs/itac/assessments/",
+      "published_at": null
+    },
+    {
+      "id": "contact",
+      "title": "Contact the assessment program",
+      "url": "https://ideelab.bagley.msstate.edu/programs/itac/contact-us/",
+      "publisher": "Mississippi State University",
+      "role": "background",
+      "verified_at": "2026-12-18T22:05:35.451665+00:00",
+      "verification_url": "https://ideelab.bagley.msstate.edu/programs/itac/contact-us/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Brayden Brown, a mechanical engineering sophomore from Pontotoc, was part of a Mississippi State University team that examined how efficiently the heating, cooling and ventilation systems ran at Rehlko Engines in Hattiesburg.",
+      "source_ids": [
+        "msu"
+      ],
+      "evidence": "The university identifies Brown by name, major, class and hometown in its caption for the Rehlko visit and describes the group\u2019s work. No visit date or individual findings are given.",
+      "statistics": "None asserted.",
+      "date_context": "MSU announced the renewal Dec. 17, 2026. The visit is undated. The five-year program cycle starts Jan. 1, 2027, and continues through 2031.",
+      "locality": "Pontotoc and Hattiesburg, Mississippi",
+      "identities": "Brayden Brown of Pontotoc, Rehlko Engines, Mississippi State University, John Davis and the U.S. Department of Energy"
+    },
+    {
+      "id": "f2",
+      "statement": "MSU identified Brown in a photo of the visit published Thursday, Dec. 17. The university announced that day that the U.S. Department of Energy had selected its Industrial Training and Assessment Center for another five years. The center plans to conduct 20 free assessments a year for small and midsize manufacturers from Jan. 1, 2027, through 2031.",
+      "source_ids": [
+        "msu"
+      ],
+      "evidence": "The dated university release describes a new five-year term starting Jan. 1 and ending in 2031. Its photo caption identifies the participants.",
+      "statistics": "20 free assessments annually over five years.",
+      "date_context": "MSU announced the renewal Dec. 17, 2026. The visit is undated. The five-year program cycle starts Jan. 1, 2027, and continues through 2031.",
+      "locality": "Pontotoc and Hattiesburg, Mississippi",
+      "identities": "Brayden Brown of Pontotoc, Rehlko Engines, Mississippi State University, John Davis and the U.S. Department of Energy"
+    },
+    {
+      "id": "f3",
+      "statement": "The work starts before students enter a plant. They learn to use diagnostic instruments and study the facility\u2019s utility bills. During a day on site, students work with plant employees to identify five to 10 ways to cut energy use. The center says it sends the company a report 60 days after the visit.",
+      "source_ids": [
+        "training",
+        "msu"
+      ],
+      "evidence": "The center describes training, bill review and a report at 60 days. The release describes a day on site and a range of recommendations.",
+      "statistics": "Five to 10 recommendations and a report after 60 days.",
+      "date_context": "MSU announced the renewal Dec. 17, 2026. The visit is undated. The five-year program cycle starts Jan. 1, 2027, and continues through 2031.",
+      "locality": "Pontotoc and Hattiesburg, Mississippi",
+      "identities": "Brayden Brown of Pontotoc, Rehlko Engines, Mississippi State University, John Davis and the U.S. Department of Energy"
+    },
+    {
+      "id": "f4",
+      "statement": "John Davis, the program manager, said the center has worked with furniture manufacturers in Tupelo, food processors in the Delta and defense suppliers on the Gulf Coast.",
+      "source_ids": [
+        "msu"
+      ],
+      "evidence": "Davis identifies those industries and regions in the release. No particular local factory is identified as a client.",
+      "statistics": "None asserted.",
+      "date_context": "MSU announced the renewal Dec. 17, 2026. The visit is undated. The five-year program cycle starts Jan. 1, 2027, and continues through 2031.",
+      "locality": "Pontotoc and Hattiesburg, Mississippi",
+      "identities": "Brayden Brown of Pontotoc, Rehlko Engines, Mississippi State University, John Davis and the U.S. Department of Energy"
+    },
+    {
+      "id": "f5",
+      "statement": "Pontotoc manufacturers checking whether they qualify will find two different upper limits for annual energy bills. MSU\u2019s Dec. 17 announcement gives a range of $100,000 to $3.5 million. The center\u2019s screening page lists bills above $100,000 and below $5 million. The announcement also specifies fewer than 500 employees and no energy staff on site.",
+      "source_ids": [
+        "msu",
+        "limits"
+      ],
+      "evidence": "The release and the public qualification page differ on the upper bound. Both are attributed, without telling readers that a firm qualifies.",
+      "statistics": "Release lists $100,000 to $3.5 million. Screening page specifies more than $100,000 and less than $5 million. The announcement specifies fewer than 500 employees.",
+      "date_context": "MSU announced the renewal Dec. 17, 2026. The visit is undated. The five-year program cycle starts Jan. 1, 2027, and continues through 2031.",
+      "locality": "Pontotoc and Hattiesburg, Mississippi",
+      "identities": "Brayden Brown of Pontotoc, Rehlko Engines, Mississippi State University, John Davis and the U.S. Department of Energy"
+    },
+    {
+      "id": "f6",
+      "statement": "Manufacturers can check which limits apply to their plant with Davis at 662-266-3797 or jdavis@me.msstate.edu.",
+      "source_ids": [
+        "contact",
+        "msu"
+      ],
+      "evidence": "The program contact page names Davis and gives the public office number and email address. The release directs assessment questions to him.",
+      "statistics": "Office phone 662-266-3797.",
+      "date_context": "MSU announced the renewal Dec. 17, 2026. The visit is undated. The five-year program cycle starts Jan. 1, 2027, and continues through 2031.",
+      "locality": "Pontotoc and Hattiesburg, Mississippi",
+      "identities": "Brayden Brown of Pontotoc, Rehlko Engines, Mississippi State University, John Davis and the U.S. Department of Energy"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Brayden Brown, a mechanical engineering sophomore from Pontotoc, was part of a Mississippi State University team that examined how efficiently the heating, cooling and ventilation systems ran at Rehlko Engines in Hattiesburg.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "MSU identified Brown in a photo of the visit published Thursday, Dec. 17. The university announced that day that the U.S. Department of Energy had selected its Industrial Training and Assessment Center for another five years. The center plans to conduct 20 free assessments a year for small and midsize manufacturers from Jan. 1, 2027, through 2031.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The work starts before students enter a plant. They learn to use diagnostic instruments and study the facility\u2019s utility bills. During a day on site, students work with plant employees to identify five to 10 ways to cut energy use. The center says it sends the company a report 60 days after the visit.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "John Davis, the program manager, said the center has worked with furniture manufacturers in Tupelo, food processors in the Delta and defense suppliers on the Gulf Coast.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Pontotoc manufacturers checking whether they qualify will find two different upper limits for annual energy bills. MSU\u2019s Dec. 17 announcement gives a range of $100,000 to $3.5 million. The center\u2019s screening page lists bills above $100,000 and below $5 million. The announcement also specifies fewer than 500 employees and no energy staff on site.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Manufacturers can check which limits apply to their plant with Davis at 662-266-3797 or jdavis@me.msstate.edu.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-brayden-brown-msu-manufacturing-energy-assessments.png",
+    "sha256": "03d1d3469b21ebeadea5ec8a42e657708aa42b275a5f0d793da36683fb800842",
+    "alt_text": "MSU students review utility bills, identify five to 10 energy-saving changes on site and send a report 60 days after the visit.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-18T22:05:35.451665+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon shift on December 18, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
