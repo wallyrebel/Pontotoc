@@ -1,7 +1,7 @@
 {
-  "title": "Pontotoc Middle School students return Jan. 5, get report cards Jan. 6",
-  "excerpt": "Pontotoc Middle School\u2019s holiday break ends Jan. 3, and teachers have training the following Monday. Students start the second semester Tuesday, Jan. 5.",
-  "locality": "Pontotoc Middle School in the Pontotoc City School District, Mississippi.",
+  "title": "Pontotoc Middle School sets Jan. 5 return, with report cards due the next day",
+  "excerpt": "Students have 17 days off. The school lists Jan. 4 for staff training, and the district schedules report cards for Wednesday, Jan. 6.",
+  "locality": "Pontotoc Middle School, Pontotoc City School District, Mississippi",
   "schema_version": 1,
   "event_keys": [
     "ms:pontotoc:city-schools:2027-01-05:student-return",
@@ -9,92 +9,80 @@
   ],
   "sources": [
     {
-      "id": "notice",
-      "title": "Dec. 18 Christmas break and return notice",
-      "url": "https://pms.pontotoc.school/apps/news/article/2268079?categoryId=17398",
+      "id": "school",
+      "title": "Pontotoc Middle School holiday flyer",
+      "url": "https://3.files.edl.io/5985/26/12/18/151644-cbccd424-2c5f-4f9f-bd9e-78568706e58e.png",
       "publisher": "Pontotoc Middle School",
       "role": "event",
-      "verified_at": "2026-12-18T15:22:49.832149+00:00",
-      "verification_url": "https://pms.pontotoc.school/apps/news/article/2268079?categoryId=17398",
+      "verified_at": "2026-12-18T22:20:04.808882+00:00",
+      "verification_url": "https://3.files.edl.io/5985/26/12/18/151644-cbccd424-2c5f-4f9f-bd9e-78568706e58e.png",
       "published_at": null
     },
     {
-      "id": "calendar",
-      "title": "January school calendar",
-      "url": "https://pms.pontotoc.school/apps/events/2027/1/?id=0",
-      "publisher": "Pontotoc Middle School",
+      "id": "district",
+      "title": "District report card date",
+      "url": "https://www.pontotoc.school/apps/events/2027/1/6/51058411/?id=0",
+      "publisher": "Pontotoc City School District",
       "role": "event",
-      "verified_at": "2026-12-18T15:22:49.832149+00:00",
-      "verification_url": "https://pms.pontotoc.school/apps/events/2027/1/?id=0",
-      "published_at": null
-    },
-    {
-      "id": "reports",
-      "title": "Jan. 6 report card notice",
-      "url": "https://pms.pontotoc.school/apps/events/2027/1/6/50502634/?id=0",
-      "publisher": "Pontotoc Middle School",
-      "role": "event",
-      "verified_at": "2026-12-18T15:22:49.832149+00:00",
-      "verification_url": "https://pms.pontotoc.school/apps/events/2027/1/6/50502634/?id=0",
+      "verified_at": "2026-12-18T22:20:04.808882+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2027/1/6/51058411/?id=0",
       "published_at": null
     }
   ],
   "facts": [
     {
       "id": "f1",
-      "statement": "Pontotoc Middle School students will have 17 days off starting Saturday, Dec. 19. The second semester begins Tuesday, Jan. 5, 2027.",
+      "statement": "Pontotoc Middle School students will get their report cards Wednesday, Jan. 6, a day after they return to class from Christmas break.",
       "source_ids": [
-        "notice",
-        "calendar"
+        "school",
+        "district"
       ],
-      "evidence": "The school says the break starts Dec. 19, with students returning Jan. 5. The January calendar identifies that Tuesday as the start of the second semester.",
-      "statistics": "13 days from Dec. 19 through 31 plus four days in January equals 17.",
-      "date_context": "Dec. 18, 2026, school update about Dec. 19 through Jan. 4, followed by January 2027 school dates. Dates local to Pontotoc.",
-      "locality": "Pontotoc Middle School in the Pontotoc City School District, Mississippi.",
-      "identities": "Pontotoc Middle School students, families and staff."
+      "evidence": "The school flyer says students return Jan. 5. The district event listing gives Jan. 6, 2027, for report cards, matching the middle school\u2019s own January calendar.",
+      "statistics": "Tuesday, Jan. 5, and Wednesday, Jan. 6, are one day apart.",
+      "date_context": "The school posted the holiday flyer Dec. 18, 2026. It lists Dec. 19 through Jan. 3, staff training Jan. 4 and student return Jan. 5. The district report card notice specifies Jan. 6, 2027. All dates local. Neither source gives an exact posting time.",
+      "locality": "Pontotoc Middle School, Pontotoc City School District, Mississippi",
+      "identities": "Pontotoc Middle School students and staff, Pontotoc City School District"
     },
     {
       "id": "f2",
-      "statement": "In a notice dated Friday, Dec. 18, the school lists the Christmas holidays as Dec. 19 through Sunday, Jan. 3. Students also have Monday, Jan. 4, off while teachers attend professional development.",
+      "statement": "The school\u2019s holiday notice lists Saturday, Dec. 19, through Sunday, Jan. 3, as Christmas holidays. Students also have Monday, Jan. 4, off while staff members attend professional development.",
       "source_ids": [
-        "notice",
-        "calendar"
+        "school"
       ],
-      "evidence": "The new message describes holiday dates separately from Monday\u2019s staff workday. The school calendar marks Monday as both a holiday and professional development.",
-      "statistics": "Dec. 19 through Jan. 3, followed by Jan. 4.",
-      "date_context": "Dec. 18, 2026, school update about Dec. 19 through Jan. 4, followed by January 2027 school dates. Dates local to Pontotoc.",
-      "locality": "Pontotoc Middle School in the Pontotoc City School District, Mississippi.",
-      "identities": "Pontotoc Middle School students, families and staff."
+      "evidence": "The school\u2019s original Dec. 18 graphic was read at full size. It lists Dec. 19 to Jan. 3 for holidays and Jan. 4 for staff development. The accompanying school announcement confirms the dates.",
+      "statistics": "Dec. 19, 2026, through Jan. 3, 2027, followed by staff training Jan. 4.",
+      "date_context": "The school posted the holiday flyer Dec. 18, 2026. It lists Dec. 19 through Jan. 3, staff training Jan. 4 and student return Jan. 5. The district report card notice specifies Jan. 6, 2027. All dates local. Neither source gives an exact posting time.",
+      "locality": "Pontotoc Middle School, Pontotoc City School District, Mississippi",
+      "identities": "Pontotoc Middle School students and staff, Pontotoc City School District"
     },
     {
       "id": "f3",
-      "statement": "The school will issue report cards Wednesday, Jan. 6, a day after students return. The January calendar lists the next school holiday on Monday, Jan. 18, for Martin Luther King Day.",
+      "statement": "That gives students 17 days away from class, including weekends. Their first day back is Tuesday, Jan. 5, 2027.",
       "source_ids": [
-        "reports",
-        "calendar"
+        "school"
       ],
-      "evidence": "The report card listing matches Jan. 6 on the monthly calendar. Jan. 18 is the next school holiday on that calendar.",
-      "statistics": "Jan. 6 and Jan. 18.",
-      "date_context": "Dec. 18, 2026, school update about Dec. 19 through Jan. 4, followed by January 2027 school dates. Dates local to Pontotoc.",
-      "locality": "Pontotoc Middle School in the Pontotoc City School District, Mississippi.",
-      "identities": "Pontotoc Middle School students, families and staff."
+      "evidence": "The flyer separately marks the Tuesday student return. Count calendar days from the Saturday break begins through the Monday staff day inclusive.",
+      "statistics": "13 days in December plus four in January equals 17.",
+      "date_context": "The school posted the holiday flyer Dec. 18, 2026. It lists Dec. 19 through Jan. 3, staff training Jan. 4 and student return Jan. 5. The district report card notice specifies Jan. 6, 2027. All dates local. Neither source gives an exact posting time.",
+      "locality": "Pontotoc Middle School, Pontotoc City School District, Mississippi",
+      "identities": "Pontotoc Middle School students and staff, Pontotoc City School District"
     }
   ],
   "paragraphs": [
     {
-      "text": "Pontotoc Middle School students will have 17 days off starting Saturday, Dec. 19. The second semester begins Tuesday, Jan. 5, 2027.",
+      "text": "Pontotoc Middle School students will get their report cards Wednesday, Jan. 6, a day after they return to class from Christmas break.",
       "fact_ids": [
         "f1"
       ]
     },
     {
-      "text": "In a notice dated Friday, Dec. 18, the school lists the Christmas holidays as Dec. 19 through Sunday, Jan. 3. Students also have Monday, Jan. 4, off while teachers attend professional development.",
+      "text": "The school\u2019s holiday notice lists Saturday, Dec. 19, through Sunday, Jan. 3, as Christmas holidays. Students also have Monday, Jan. 4, off while staff members attend professional development.",
       "fact_ids": [
         "f2"
       ]
     },
     {
-      "text": "The school will issue report cards Wednesday, Jan. 6, a day after students return. The January calendar lists the next school holiday on Monday, Jan. 18, for Martin Luther King Day.",
+      "text": "That gives students 17 days away from class, including weekends. Their first day back is Tuesday, Jan. 5, 2027.",
       "fact_ids": [
         "f3"
       ]
@@ -102,15 +90,15 @@
   ],
   "image": {
     "path": "reviewed/assets/pontotoc-city-schools-january-return-report-cards.png",
-    "sha256": "ad8f20913f543921fb4f2661141a1337986a7f491660c3bd2c57bacdb2cd3b64",
-    "alt_text": "Pontotoc Middle School students have Jan. 4 off, start the second semester Jan. 5 and receive report cards Jan. 6.",
+    "sha256": "d59257f833988c55a0323e7bda5ab11dcb816a13f674a9e1fa9aaf6bb017bad0",
+    "alt_text": "Pontotoc Middle School has staff training Jan. 4. Students return Jan. 5 and receive report cards Jan. 6.",
     "credit": "Pontotoc News original graphic",
     "rights": "owned",
     "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
   },
   "review": {
-    "reviewer": "Pontotoc News morning desk",
-    "reviewed_at": "2026-12-18T15:22:49.832149+00:00",
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-18T22:20:04.808882+00:00",
     "decision": "publish",
     "checks": {
       "dates": true,
@@ -130,12 +118,13 @@
     ],
     "excerpt_fact_ids": [
       "f1",
-      "f2"
+      "f2",
+      "f3"
     ]
   },
   "submission": {
     "kind": "assistant_review",
     "publish_intent": true,
-    "reference": "Dec. 18, 2026, authorized Pontotoc News morning shift. Same events, new school announcement, authenticated review before publishing."
+    "reference": "Authorized Pontotoc News Dec. 18 afternoon shift. Same two events and article ID. Verify new school flyer and district report card notice before publication."
   }
 }
