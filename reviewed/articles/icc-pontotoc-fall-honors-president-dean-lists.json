@@ -1,0 +1,174 @@
+{
+  "title": "ICC lists 90 students from Pontotoc on fall honor rolls",
+  "excerpt": "Itawamba Community College lists 51 students from Pontotoc on the president\u2019s list and 39 on the dean\u2019s list. Four nearby communities account for 31 more.",
+  "locality": "Pontotoc, Ecru, Randolph, Sherman and Thaxton, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:icc:2026-12-16:fall-honors-pontotoc-area"
+  ],
+  "sources": [
+    {
+      "id": "fall",
+      "title": "Fall 2026 honors by hometown",
+      "url": "https://www.iccms.edu/news/fall-2026-presidents-list-and-deans-list-released-by-icc",
+      "publisher": "Itawamba Community College",
+      "role": "event",
+      "verified_at": "2026-12-18T15:04:46.365036+00:00",
+      "verification_url": "https://www.iccms.edu/news/fall-2026-presidents-list-and-deans-list-released-by-icc",
+      "published_at": null
+    },
+    {
+      "id": "spring",
+      "title": "Spring 2026 honors by hometown",
+      "url": "https://www.iccms.edu/news/spring-2026-presidents-list-and-deans-list-released-by-icc",
+      "publisher": "Itawamba Community College",
+      "role": "background",
+      "verified_at": "2026-12-18T15:04:46.365036+00:00",
+      "verification_url": "https://www.iccms.edu/news/spring-2026-presidents-list-and-deans-list-released-by-icc",
+      "published_at": null
+    },
+    {
+      "id": "past",
+      "title": "Fall 2025 honors by hometown",
+      "url": "https://www.iccms.edu/news/icc-releases-fall-2025-presidents-list-and-deans-list",
+      "publisher": "Itawamba Community College",
+      "role": "background",
+      "verified_at": "2026-12-18T15:04:46.365036+00:00",
+      "verification_url": "https://www.iccms.edu/news/icc-releases-fall-2025-presidents-list-and-deans-list",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Ninety students listed under Pontotoc earned fall academic honors at Itawamba Community College. The college named 51 to the president\u2019s list and 39 to the dean\u2019s list in its Dec. 16 announcement.",
+      "source_ids": [
+        "fall"
+      ],
+      "evidence": "Counted each name once within the two Pontotoc entries of the fall 2026 release. No suffixes or repeated full names in those groups.",
+      "statistics": "51 plus 39 equals 90.",
+      "date_context": "ICC released fall 2026 honors on Dec. 16, 2026. Comparisons use its May 19, 2026, spring release and Dec. 15, 2025, fall release. The college provides dates without times.",
+      "locality": "Pontotoc, Ecru, Randolph, Sherman and Thaxton, Mississippi",
+      "identities": "Itawamba Community College"
+    },
+    {
+      "id": "f2",
+      "statement": "That puts Pontotoc 16 names ahead of the spring semester. The biggest change came on the dean\u2019s list, which grew from 27 to 39. The president\u2019s list grew from 47 to 51.",
+      "source_ids": [
+        "fall",
+        "spring"
+      ],
+      "evidence": "The spring Pontotoc entries have 47 names in the first group and 27 in the second. The fall counts add four and 12, respectively.",
+      "statistics": "74 in spring, 90 in fall, up 16.",
+      "date_context": "ICC released fall 2026 honors on Dec. 16, 2026. Comparisons use its May 19, 2026, spring release and Dec. 15, 2025, fall release. The college provides dates without times.",
+      "locality": "Pontotoc, Ecru, Randolph, Sherman and Thaxton, Mississippi",
+      "identities": "Itawamba Community College"
+    },
+    {
+      "id": "f3",
+      "statement": "The total was six below last fall\u2019s count. In fall 2025, ICC listed 52 students from Pontotoc on the president\u2019s list and 44 on the dean\u2019s list.",
+      "source_ids": [
+        "fall",
+        "past"
+      ],
+      "evidence": "The two Pontotoc sections in the college\u2019s Dec. 15, 2025, release total 96.",
+      "statistics": "52 plus 44 equals 96, six above 90.",
+      "date_context": "ICC released fall 2026 honors on Dec. 16, 2026. Comparisons use its May 19, 2026, spring release and Dec. 15, 2025, fall release. The college provides dates without times.",
+      "locality": "Pontotoc, Ecru, Randolph, Sherman and Thaxton, Mississippi",
+      "identities": "Itawamba Community College"
+    },
+    {
+      "id": "f4",
+      "statement": "This fall, Ecru had 11 names on the two lists, Thaxton had nine and Randolph had eight. Three students from Sherman made the president\u2019s list. Those four communities and Pontotoc accounted for 121 names in all.",
+      "source_ids": [
+        "fall"
+      ],
+      "evidence": "ICC grouped the names by hometown. President\u2019s and dean\u2019s counts were 7 and 4 for Ecru, 5 and 4 for Thaxton, and 4 and 4 for Randolph. Sherman appears with three on the president\u2019s list. This is a five-community count.",
+      "statistics": "90 + 11 + 9 + 8 + 3 = 121. The other four groups total 31.",
+      "date_context": "ICC released fall 2026 honors on Dec. 16, 2026. Comparisons use its May 19, 2026, spring release and Dec. 15, 2025, fall release. The college provides dates without times.",
+      "locality": "Pontotoc, Ecru, Randolph, Sherman and Thaxton, Mississippi",
+      "identities": "Itawamba Community College"
+    },
+    {
+      "id": "f5",
+      "statement": "ICC bases both honors on semester grades. Students needed a grade point average of 3.8 to 4.0 for the president\u2019s list and 3.5 to 3.79 for the dean\u2019s list. Families can find individual names under each hometown in the college\u2019s fall announcement.",
+      "source_ids": [
+        "fall"
+      ],
+      "evidence": "The announcement introduces each list with the semester GPA range, then groups recipients by community.",
+      "statistics": "3.8\u20134.0 and 3.5\u20133.79.",
+      "date_context": "ICC released fall 2026 honors on Dec. 16, 2026. Comparisons use its May 19, 2026, spring release and Dec. 15, 2025, fall release. The college provides dates without times.",
+      "locality": "Pontotoc, Ecru, Randolph, Sherman and Thaxton, Mississippi",
+      "identities": "Itawamba Community College"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Ninety students listed under Pontotoc earned fall academic honors at Itawamba Community College. The college named 51 to the president\u2019s list and 39 to the dean\u2019s list in its Dec. 16 announcement.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "That puts Pontotoc 16 names ahead of the spring semester. The biggest change came on the dean\u2019s list, which grew from 27 to 39. The president\u2019s list grew from 47 to 51.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The total was six below last fall\u2019s count. In fall 2025, ICC listed 52 students from Pontotoc on the president\u2019s list and 44 on the dean\u2019s list.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "This fall, Ecru had 11 names on the two lists, Thaxton had nine and Randolph had eight. Three students from Sherman made the president\u2019s list. Those four communities and Pontotoc accounted for 121 names in all.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "ICC bases both honors on semester grades. Students needed a grade point average of 3.8 to 4.0 for the president\u2019s list and 3.5 to 3.79 for the dean\u2019s list. Families can find individual names under each hometown in the college\u2019s fall announcement.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/icc-pontotoc-fall-honors-president-dean-lists.png",
+    "sha256": "6f6b55779a74658944173799ea978c778fe7878aba84a28ad7eb8eca89f18a11",
+    "alt_text": "ICC lists 51 students from Pontotoc on the president\u2019s list and 39 on the dean\u2019s list for fall 2026, a total of 90.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-18T15:04:46.365036+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning shift on December 18, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
