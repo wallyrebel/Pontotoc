@@ -1,0 +1,136 @@
+{
+  "title": "Christmas in Ecru moves from a morning Nativity to three afternoon movies Saturday",
+  "excerpt": "A Christmas reading starts at 9 a.m. Dec. 19 at Patty Turk Properties. The first of three films starts at 1 p.m. in the old Wood and Cloth building.",
+  "locality": "Ecru, Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ecru:christmas-in-ecru:2026-12-19:reading-nativity-movies"
+  ],
+  "sources": [
+    {
+      "id": "town",
+      "title": "Christmas in Ecru schedule and three event flyers",
+      "url": "https://www.facebook.com/1204361708550928/posts/1500382935615469",
+      "publisher": "Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-12-18T19:39:11.194202+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-12-18T17:24:46+00:00"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Families heading to Christmas in Ecru on Saturday, Dec. 19, will have two stops to plan for. Hayseed Cowboy Church will present a Christmas story reading and a live Nativity at Patty Turk Properties in the morning. The afternoon movie marathon moves to the old Wood and Cloth building.",
+      "source_ids": [
+        "town"
+      ],
+      "evidence": "The Friday notice identifies Saturday as the event day. The three attached flyers name the two venues and the church presenting the morning program.",
+      "statistics": "Two venues on Dec. 19.",
+      "date_context": "The town posted Friday, Dec. 18, 2026, about the following Saturday, Dec. 19. Times are local to Ecru, Central time.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "Town of Ecru, Hayseed Cowboy Church, Patty Turk Properties and the old Wood and Cloth building"
+    },
+    {
+      "id": "f2",
+      "statement": "The reading begins at 9 a.m. The live Nativity runs from 10 to 11 a.m., leaving two hours between the end of the morning program and the first movie, according to the schedule the Town of Ecru posted Friday.",
+      "source_ids": [
+        "town"
+      ],
+      "evidence": "Flyer one lists the reading at 9 a.m. Flyer two lists the live Nativity from 10 to 11. The movie flyer gives a 1 p.m. start.",
+      "statistics": "9 a.m., 10 to 11 a.m. and a two-hour break.",
+      "date_context": "The town posted Friday, Dec. 18, 2026, about the following Saturday, Dec. 19. Times are local to Ecru, Central time.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "Town of Ecru, Hayseed Cowboy Church, Patty Turk Properties and the old Wood and Cloth building"
+    },
+    {
+      "id": "f3",
+      "statement": "\u201cA Charlie Brown Christmas\u201d opens the movie lineup at 1 p.m. \u201cHome Alone\u201d follows at 3 p.m., and \u201cNational Lampoon\u2019s Christmas Vacation\u201d is scheduled for 5 p.m.",
+      "source_ids": [
+        "town"
+      ],
+      "evidence": "The third flyer pairs the three film titles with their start times in that order.",
+      "statistics": "1, 3 and 5 p.m.",
+      "date_context": "The town posted Friday, Dec. 18, 2026, about the following Saturday, Dec. 19. Times are local to Ecru, Central time.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "Town of Ecru, Hayseed Cowboy Church, Patty Turk Properties and the old Wood and Cloth building"
+    },
+    {
+      "id": "f4",
+      "statement": "The town\u2019s flyers name both buildings but do not list street addresses or say whether there is an admission charge.",
+      "source_ids": [
+        "town"
+      ],
+      "evidence": "Checked the full text of all three announcements for addresses and prices. No charge or free admission is asserted.",
+      "statistics": "None asserted.",
+      "date_context": "The town posted Friday, Dec. 18, 2026, about the following Saturday, Dec. 19. Times are local to Ecru, Central time.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "Town of Ecru, Hayseed Cowboy Church, Patty Turk Properties and the old Wood and Cloth building"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Families heading to Christmas in Ecru on Saturday, Dec. 19, will have two stops to plan for. Hayseed Cowboy Church will present a Christmas story reading and a live Nativity at Patty Turk Properties in the morning. The afternoon movie marathon moves to the old Wood and Cloth building.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The reading begins at 9 a.m. The live Nativity runs from 10 to 11 a.m., leaving two hours between the end of the morning program and the first movie, according to the schedule the Town of Ecru posted Friday.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "\u201cA Charlie Brown Christmas\u201d opens the movie lineup at 1 p.m. \u201cHome Alone\u201d follows at 3 p.m., and \u201cNational Lampoon\u2019s Christmas Vacation\u201d is scheduled for 5 p.m.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The town\u2019s flyers name both buildings but do not list street addresses or say whether there is an admission charge.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/christmas-ecru-saturday-nativity-movie-schedule.png",
+    "sha256": "23df304aac3cc8e1b7cfa2a911d767817bf78059514a46c83b7908829458dbb4",
+    "alt_text": "Christmas in Ecru on Dec. 19 includes a 9 a.m. reading, a live Nativity from 10 to 11 a.m. and films at 1, 3 and 5 p.m.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-18T19:39:11.194202+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental shift on December 18, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
