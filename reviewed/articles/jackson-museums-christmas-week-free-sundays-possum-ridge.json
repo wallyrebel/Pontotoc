@@ -1,0 +1,219 @@
+{
+  "title": "Two Mississippi Museums set Christmas hours, with free admission Dec. 20 and 27",
+  "excerpt": "The Jackson museums close at 2 p.m. Christmas Eve and reopen Dec. 26. Two free Sundays remain before the Possum Ridge model trains close for the season.",
+  "locality": "Jackson, Mississippi, with holiday travel information for Pontotoc County families",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:jackson:mdah:2026-12-24:christmas-closures",
+    "ms:jackson:two-mississippi-museums:2026-12-20:free-sunday",
+    "ms:jackson:two-mississippi-museums:2026-12-27:free-sunday"
+  ],
+  "sources": [
+    {
+      "id": "notice",
+      "title": "State holiday closure announcement",
+      "url": "https://mdah.ms.gov/news/mdah-announces-holiday-closures",
+      "publisher": "Mississippi Department of Archives and History",
+      "role": "event",
+      "verified_at": "2026-12-18T22:10:11.068102+00:00",
+      "verification_url": "https://mdah.ms.gov/news/mdah-announces-holiday-closures",
+      "published_at": null
+    },
+    {
+      "id": "sundays",
+      "title": "Free Sundays on Dec. 20 and 27",
+      "url": "https://www.mdah.ms.gov/event/free-sundays-two-mississippi-museums-1",
+      "publisher": "Mississippi Department of Archives and History",
+      "role": "event",
+      "verified_at": "2026-12-18T22:10:11.068102+00:00",
+      "verification_url": "https://www.mdah.ms.gov/event/free-sundays-two-mississippi-museums-1",
+      "published_at": null
+    },
+    {
+      "id": "hours",
+      "title": "Hours and admission prices",
+      "url": "https://2mm.mdah.ms.gov/visit/hours-admission",
+      "publisher": "Two Mississippi Museums",
+      "role": "background",
+      "verified_at": "2026-12-18T22:10:11.068102+00:00",
+      "verification_url": "https://2mm.mdah.ms.gov/visit/hours-admission",
+      "published_at": null
+    },
+    {
+      "id": "trains",
+      "title": "Possum Ridge model trains",
+      "url": "https://2mm.mdah.ms.gov/possum-ridge",
+      "publisher": "Two Mississippi Museums",
+      "role": "background",
+      "verified_at": "2026-12-18T22:10:11.068102+00:00",
+      "verification_url": "https://2mm.mdah.ms.gov/possum-ridge",
+      "published_at": null
+    },
+    {
+      "id": "parking",
+      "title": "Directions and parking",
+      "url": "https://2mm.mdah.ms.gov/visit/directions",
+      "publisher": "Two Mississippi Museums",
+      "role": "background",
+      "verified_at": "2026-12-18T22:10:11.068102+00:00",
+      "verification_url": "https://2mm.mdah.ms.gov/visit/directions",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc families planning a trip to Jackson have two Sundays left to see the Possum Ridge model trains and visit both state history museums for free this year. The Museum of Mississippi History and the Mississippi Civil Rights Museum will open from 11 a.m. to 5 p.m. on Dec. 20 and 27.",
+      "source_ids": [
+        "sundays",
+        "hours",
+        "trains"
+      ],
+      "evidence": "The state calendar lists both dates and hours. The museums include both galleries and special exhibitions in free Sunday admission. The trains remain on display through Dec. 31.",
+      "statistics": "Two Sundays, Dec. 20 and 27, 11 a.m. to 5 p.m.",
+      "date_context": "The state holiday notice is dated Dec. 17, 2026, with no publication time shown. All visit dates are December 2026 and times are Central. Sunday dates match the Dec. 20 and 27 state calendar entries.",
+      "locality": "Jackson, Mississippi, with holiday travel information for Pontotoc County families",
+      "identities": "Mississippi Department of Archives and History, Museum of Mississippi History, Mississippi Civil Rights Museum, Possum Ridge, Old Capitol Museum, Eudora Welty House & Garden, William F. Winter Archives and History Building"
+    },
+    {
+      "id": "f2",
+      "statement": "Visitors on Christmas Eve will have a shorter day. The Two Mississippi Museums will close at 2 p.m. Thursday, Dec. 24, and stay closed Christmas Day, the Mississippi Department of Archives and History announced Dec. 17. The museums will reopen Saturday, Dec. 26, from 9 a.m. to 5 p.m.",
+      "source_ids": [
+        "notice",
+        "hours"
+      ],
+      "evidence": "The notice supplies the early closing and regular Saturday reopening. The visitor page supplies Saturday hours.",
+      "statistics": "Dec. 24 closing at 2 p.m., Dec. 25 closed, Dec. 26 open 9 a.m. to 5 p.m.",
+      "date_context": "The state holiday notice is dated Dec. 17, 2026, with no publication time shown. All visit dates are December 2026 and times are Central. Sunday dates match the Dec. 20 and 27 state calendar entries.",
+      "locality": "Jackson, Mississippi, with holiday travel information for Pontotoc County families",
+      "identities": "Mississippi Department of Archives and History, Museum of Mississippi History, Mississippi Civil Rights Museum, Possum Ridge, Old Capitol Museum, Eudora Welty House & Garden, William F. Winter Archives and History Building"
+    },
+    {
+      "id": "f3",
+      "statement": "Three other Jackson sites will still be closed that Saturday. The Old Capitol Museum, the Eudora Welty House & Garden and the William F. Winter Archives and History Building will all close Dec. 24 through 26.",
+      "source_ids": [
+        "notice"
+      ],
+      "evidence": "The holiday release lists these three Jackson sites together with the state offices for the full three-day closure.",
+      "statistics": "Three other sites closed Dec. 24\u201326.",
+      "date_context": "The state holiday notice is dated Dec. 17, 2026, with no publication time shown. All visit dates are December 2026 and times are Central. Sunday dates match the Dec. 20 and 27 state calendar entries.",
+      "locality": "Jackson, Mississippi, with holiday travel information for Pontotoc County families",
+      "identities": "Mississippi Department of Archives and History, Museum of Mississippi History, Mississippi Civil Rights Museum, Possum Ridge, Old Capitol Museum, Eudora Welty House & Garden, William F. Winter Archives and History Building"
+    },
+    {
+      "id": "f4",
+      "statement": "A family with two adults paying full price and two school-age children can save $46 by visiting Sunday instead of Saturday. Before credit card fees, regular admission costs $15 per adult and $8 for visitors ages 4 to 22. The Sunday offer includes special exhibitions.",
+      "source_ids": [
+        "hours"
+      ],
+      "evidence": "Example for two full-price adults and two school-age visitors within the published youth price band. The comparison excludes payment processing fees.",
+      "statistics": "Two at $15 plus two at $8 equals $46. Youth rate covers ages 4 to 22.",
+      "date_context": "The state holiday notice is dated Dec. 17, 2026, with no publication time shown. All visit dates are December 2026 and times are Central. Sunday dates match the Dec. 20 and 27 state calendar entries.",
+      "locality": "Jackson, Mississippi, with holiday travel information for Pontotoc County families",
+      "identities": "Mississippi Department of Archives and History, Museum of Mississippi History, Mississippi Civil Rights Museum, Possum Ridge, Old Capitol Museum, Eudora Welty House & Garden, William F. Winter Archives and History Building"
+    },
+    {
+      "id": "f5",
+      "statement": "The Possum Ridge trains wind through a miniature Mississippi railroad town set in the 1940s. The annual exhibit closes Dec. 31. The museums are closed Mondays.",
+      "source_ids": [
+        "trains",
+        "hours"
+      ],
+      "evidence": "The 2026 exhibit page gives the setting and end date. The visitor page lists the weekly closure.",
+      "statistics": "1940s setting and Dec. 31 closing date.",
+      "date_context": "The state holiday notice is dated Dec. 17, 2026, with no publication time shown. All visit dates are December 2026 and times are Central. Sunday dates match the Dec. 20 and 27 state calendar entries.",
+      "locality": "Jackson, Mississippi, with holiday travel information for Pontotoc County families",
+      "identities": "Mississippi Department of Archives and History, Museum of Mississippi History, Mississippi Civil Rights Museum, Possum Ridge, Old Capitol Museum, Eudora Welty House & Garden, William F. Winter Archives and History Building"
+    },
+    {
+      "id": "f6",
+      "statement": "Both museums are at 222 North St. in Jackson. Free parking, including accessible spaces, is available in the garage behind the museums on Jefferson Street between Amite and Mississippi streets. For visitor information, call 601-576-6800.",
+      "source_ids": [
+        "parking",
+        "hours"
+      ],
+      "evidence": "The museums give a single street address, free parking location, accessibility information and a public visitor phone number.",
+      "statistics": "222 North St. and 601-576-6800.",
+      "date_context": "The state holiday notice is dated Dec. 17, 2026, with no publication time shown. All visit dates are December 2026 and times are Central. Sunday dates match the Dec. 20 and 27 state calendar entries.",
+      "locality": "Jackson, Mississippi, with holiday travel information for Pontotoc County families",
+      "identities": "Mississippi Department of Archives and History, Museum of Mississippi History, Mississippi Civil Rights Museum, Possum Ridge, Old Capitol Museum, Eudora Welty House & Garden, William F. Winter Archives and History Building"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc families planning a trip to Jackson have two Sundays left to see the Possum Ridge model trains and visit both state history museums for free this year. The Museum of Mississippi History and the Mississippi Civil Rights Museum will open from 11 a.m. to 5 p.m. on Dec. 20 and 27.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Visitors on Christmas Eve will have a shorter day. The Two Mississippi Museums will close at 2 p.m. Thursday, Dec. 24, and stay closed Christmas Day, the Mississippi Department of Archives and History announced Dec. 17. The museums will reopen Saturday, Dec. 26, from 9 a.m. to 5 p.m.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Three other Jackson sites will still be closed that Saturday. The Old Capitol Museum, the Eudora Welty House & Garden and the William F. Winter Archives and History Building will all close Dec. 24 through 26.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "A family with two adults paying full price and two school-age children can save $46 by visiting Sunday instead of Saturday. Before credit card fees, regular admission costs $15 per adult and $8 for visitors ages 4 to 22. The Sunday offer includes special exhibitions.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The Possum Ridge trains wind through a miniature Mississippi railroad town set in the 1940s. The annual exhibit closes Dec. 31. The museums are closed Mondays.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Both museums are at 222 North St. in Jackson. Free parking, including accessible spaces, is available in the garage behind the museums on Jefferson Street between Amite and Mississippi streets. For visitor information, call 601-576-6800.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/jackson-museums-christmas-week-free-sundays-possum-ridge.png",
+    "sha256": "281f25ea540d544359ef31e2c99f0e1c7e2e5d16f310d6ebeab92d20abf5044b",
+    "alt_text": "Two Mississippi Museums offer free admission Dec. 20 and 27 from 11 a.m. to 5 p.m. They close at 2 p.m. Christmas Eve and stay closed Christmas Day.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-18T22:10:11.068102+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f5"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon shift on December 18, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
