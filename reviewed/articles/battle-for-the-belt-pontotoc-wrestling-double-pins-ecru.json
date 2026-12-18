@@ -1,0 +1,218 @@
+{
+  "title": "Jaxon Johnson leads six wrestlers with two pins each at Battle For the Belt in Ecru",
+  "excerpt": "Pontotoc City\u2019s Johnson needed a combined 2 minutes, 12 seconds for two pins. South Pontotoc\u2019s Keeleigh Crowley and Pontotoc City\u2019s Lillee Ward each had two in girls competition.",
+  "locality": "North Pontotoc High School gym, Ecru, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:county-wrestling:battle-for-the-belt:2026-12-17:results"
+  ],
+  "sources": [
+    {
+      "id": "b1",
+      "title": "Varsity results at 106\u2013157 pounds",
+      "url": "https://www.usawmembership.com/usaw_results/22585/results",
+      "publisher": "USA Wrestling",
+      "role": "event",
+      "verified_at": "2026-12-18T19:54:01.796879+00:00",
+      "verification_url": "https://www.usawmembership.com/usaw_results/22585/results",
+      "published_at": null
+    },
+    {
+      "id": "b2",
+      "title": "Upper weights and opening girls bouts",
+      "url": "https://www.usawmembership.com/usaw_results/22585/results?page=2",
+      "publisher": "USA Wrestling",
+      "role": "event",
+      "verified_at": "2026-12-18T19:54:01.796879+00:00",
+      "verification_url": "https://www.usawmembership.com/usaw_results/22585/results?page=2",
+      "published_at": null
+    },
+    {
+      "id": "b3",
+      "title": "Girls results through 185 pounds",
+      "url": "https://www.usawmembership.com/usaw_results/22585/results?page=3",
+      "publisher": "USA Wrestling",
+      "role": "event",
+      "verified_at": "2026-12-18T19:54:01.796879+00:00",
+      "verification_url": "https://www.usawmembership.com/usaw_results/22585/results?page=3",
+      "published_at": null
+    },
+    {
+      "id": "b4",
+      "title": "Girls results at 235 pounds",
+      "url": "https://www.usawmembership.com/usaw_results/22585/results?page=4",
+      "publisher": "USA Wrestling",
+      "role": "event",
+      "verified_at": "2026-12-18T19:54:01.796879+00:00",
+      "verification_url": "https://www.usawmembership.com/usaw_results/22585/results?page=4",
+      "published_at": null
+    },
+    {
+      "id": "gym",
+      "title": "Battle For the Belt date and venue",
+      "url": "https://wrestlingtournaments.org/view.cfm?ID=121062",
+      "publisher": "WrestlingTournaments.org",
+      "role": "background",
+      "verified_at": "2026-12-18T19:54:01.796879+00:00",
+      "verification_url": "https://wrestlingtournaments.org/view.cfm?ID=121062",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Jaxon Johnson spent a combined 2 minutes, 12 seconds on the mat in his two wins at 215 pounds Thursday at North Pontotoc High School in Ecru. The Pontotoc City wrestler had the shortest total time among six competitors who pinned two opponents apiece at Battle For the Belt.",
+      "source_ids": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "gym"
+      ],
+      "evidence": "Checked all four pages of USA Wrestling results for falls against named opponents. Excluded forfeits and technical falls from the pin count. The event listing gives the Dec. 17 date and gym.",
+      "statistics": "Six wrestlers had two pins. Their combined times in seconds were 132, 180, 214, 235, 355 and 411.",
+      "date_context": "Battle For the Belt, Thursday, Dec. 17, 2026, in Ecru. Checked Friday, Dec. 18. Times are elapsed bout times.",
+      "locality": "North Pontotoc High School gym, Ecru, Mississippi",
+      "identities": "Pontotoc City, North Pontotoc and South Pontotoc wrestlers listed on USA Wrestling event 22585"
+    },
+    {
+      "id": "f2",
+      "statement": "Johnson pinned South Pontotoc\u2019s Zayden Files in 35 seconds and North Pontotoc\u2019s James Matthews in 1:37. Matthews also recorded a pin, beating South Pontotoc\u2019s Ryden Grant in 2:55.",
+      "source_ids": [
+        "b2"
+      ],
+      "evidence": "The three 215-pound rows identify the opponents, methods and elapsed times.",
+      "statistics": "35 plus 97 seconds equals 132. Matthews won in 175 seconds.",
+      "date_context": "Battle For the Belt, Thursday, Dec. 17, 2026, in Ecru. Checked Friday, Dec. 18. Times are elapsed bout times.",
+      "locality": "North Pontotoc High School gym, Ecru, Mississippi",
+      "identities": "Pontotoc City, North Pontotoc and South Pontotoc wrestlers listed on USA Wrestling event 22585"
+    },
+    {
+      "id": "f3",
+      "statement": "In the girls competition, Pontotoc City\u2019s Lillee Ward needed exactly three minutes for two pins at 235 pounds. She beat North Pontotoc\u2019s Jaelyn Elgin in 1:57 and South Pontotoc\u2019s Trinity Dawson in 1:03. North Pontotoc\u2019s McKinzie Pate pinned Dawson in 30 seconds.",
+      "source_ids": [
+        "b4"
+      ],
+      "evidence": "The three 235-pound results list Ward twice and Pate once as winners by fall.",
+      "statistics": "117 and 63 seconds total 180. Pate pinned in 30 seconds.",
+      "date_context": "Battle For the Belt, Thursday, Dec. 17, 2026, in Ecru. Checked Friday, Dec. 18. Times are elapsed bout times.",
+      "locality": "North Pontotoc High School gym, Ecru, Mississippi",
+      "identities": "Pontotoc City, North Pontotoc and South Pontotoc wrestlers listed on USA Wrestling event 22585"
+    },
+    {
+      "id": "f4",
+      "statement": "South Pontotoc\u2019s Keeleigh Crowley pinned Pontotoc City\u2019s Savannah Tootle in 45 seconds and North Pontotoc\u2019s Tori Matthews in 2:49 at 185 pounds. Matthews pinned Tootle in 1:19.",
+      "source_ids": [
+        "b3"
+      ],
+      "evidence": "The three girls 185-pound rows are distinct from the 152-pound results.",
+      "statistics": "45 and 169 seconds for Crowley. Matthews won in 79 seconds.",
+      "date_context": "Battle For the Belt, Thursday, Dec. 17, 2026, in Ecru. Checked Friday, Dec. 18. Times are elapsed bout times.",
+      "locality": "North Pontotoc High School gym, Ecru, Mississippi",
+      "identities": "Pontotoc City, North Pontotoc and South Pontotoc wrestlers listed on USA Wrestling event 22585"
+    },
+    {
+      "id": "f5",
+      "statement": "Pontotoc City had three more wrestlers with two pins each. Hudson Butler won in 27 seconds and 3:28 at 120 pounds. Ben Baldwin won in 1:31 and 5:20 at 190. Weston Cother pinned both of his opponents at 285, one in a minute and the other in 4:55.",
+      "source_ids": [
+        "b1",
+        "b2"
+      ],
+      "evidence": "Butler beat Alward and May, Baldwin beat Golliday and Harden, and Cother beat Coxey and Hill. Each has two falls.",
+      "statistics": "Butler 235 seconds combined, Baldwin 411 and Cother 355.",
+      "date_context": "Battle For the Belt, Thursday, Dec. 17, 2026, in Ecru. Checked Friday, Dec. 18. Times are elapsed bout times.",
+      "locality": "North Pontotoc High School gym, Ecru, Mississippi",
+      "identities": "Pontotoc City, North Pontotoc and South Pontotoc wrestlers listed on USA Wrestling event 22585"
+    },
+    {
+      "id": "f6",
+      "statement": "North Pontotoc\u2019s Simon Melton won twice at 113 pounds by different methods. He beat South Pontotoc\u2019s Jace Hobson by technical fall, 19\u20132, and pinned Pontotoc City\u2019s Aiden Stone in 1:09, according to USA Wrestling\u2019s bout records.",
+      "source_ids": [
+        "b1"
+      ],
+      "evidence": "The 113-pound rows show a technical fall against Hobson and a fall against Stone. No team scores or placings are inferred.",
+      "statistics": "19\u20132 technical fall and a pin in 69 seconds.",
+      "date_context": "Battle For the Belt, Thursday, Dec. 17, 2026, in Ecru. Checked Friday, Dec. 18. Times are elapsed bout times.",
+      "locality": "North Pontotoc High School gym, Ecru, Mississippi",
+      "identities": "Pontotoc City, North Pontotoc and South Pontotoc wrestlers listed on USA Wrestling event 22585"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Jaxon Johnson spent a combined 2 minutes, 12 seconds on the mat in his two wins at 215 pounds Thursday at North Pontotoc High School in Ecru. The Pontotoc City wrestler had the shortest total time among six competitors who pinned two opponents apiece at Battle For the Belt.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Johnson pinned South Pontotoc\u2019s Zayden Files in 35 seconds and North Pontotoc\u2019s James Matthews in 1:37. Matthews also recorded a pin, beating South Pontotoc\u2019s Ryden Grant in 2:55.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "In the girls competition, Pontotoc City\u2019s Lillee Ward needed exactly three minutes for two pins at 235 pounds. She beat North Pontotoc\u2019s Jaelyn Elgin in 1:57 and South Pontotoc\u2019s Trinity Dawson in 1:03. North Pontotoc\u2019s McKinzie Pate pinned Dawson in 30 seconds.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "South Pontotoc\u2019s Keeleigh Crowley pinned Pontotoc City\u2019s Savannah Tootle in 45 seconds and North Pontotoc\u2019s Tori Matthews in 2:49 at 185 pounds. Matthews pinned Tootle in 1:19.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Pontotoc City had three more wrestlers with two pins each. Hudson Butler won in 27 seconds and 3:28 at 120 pounds. Ben Baldwin won in 1:31 and 5:20 at 190. Weston Cother pinned both of his opponents at 285, one in a minute and the other in 4:55.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "North Pontotoc\u2019s Simon Melton won twice at 113 pounds by different methods. He beat South Pontotoc\u2019s Jace Hobson by technical fall, 19\u20132, and pinned Pontotoc City\u2019s Aiden Stone in 1:09, according to USA Wrestling\u2019s bout records.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/battle-for-the-belt-pontotoc-wrestling-double-pins-ecru.png",
+    "sha256": "8cb81f81c0d1d5c02188ff40f17e2cd3d3236b64ad05a488a8c66d5d2dd34841",
+    "alt_text": "Combined times for two pins at Battle For the Belt were 2:12 for Jaxon Johnson, 3:00 for Lillee Ward and 3:34 for Keeleigh Crowley.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-18T19:54:01.796879+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental shift on December 18, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
