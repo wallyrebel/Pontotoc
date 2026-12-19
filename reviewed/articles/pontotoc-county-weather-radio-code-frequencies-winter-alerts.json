@@ -1,0 +1,251 @@
+{
+  "title": "How to set a weather radio for Pontotoc County alerts this winter",
+  "excerpt": "Pontotoc County\u2019s alert code is 028115. Three NOAA transmitters cover the county. Here are the frequencies and how to check reception at home.",
+  "locality": "Pontotoc County, Mississippi, in the National Weather Service Memphis forecast area",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:nws-memphis:winter-preparedness-radio:2026-12-19"
+  ],
+  "sources": [
+    {
+      "id": "winter",
+      "title": "Saturday\u2019s winter preparedness reminder",
+      "url": "https://www.facebook.com/373092268193391/posts/1514367560829637?substory_index=1514367560829637",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-19T22:08:32.909051+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vdUpJ5VAA1j.rss",
+      "published_at": "2026-12-19T16:26:25+00:00"
+    },
+    {
+      "id": "kit",
+      "title": "Preparing at home and at work",
+      "url": "https://www.weather.gov/safety/winter-before",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-19T22:08:32.909051+00:00",
+      "verification_url": "https://www.weather.gov/safety/winter-before",
+      "published_at": null
+    },
+    {
+      "id": "code",
+      "title": "North Mississippi county codes",
+      "url": "https://www.weather.gov/meg/samecodesms",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-19T22:08:32.909051+00:00",
+      "verification_url": "https://www.weather.gov/meg/samecodesms",
+      "published_at": null
+    },
+    {
+      "id": "setup",
+      "title": "How to program a weather radio",
+      "url": "https://www.weather.gov/nwr/usingsame",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-19T22:08:32.909051+00:00",
+      "verification_url": "https://www.weather.gov/nwr/usingsame",
+      "published_at": null
+    },
+    {
+      "id": "area",
+      "title": "Specific Area Message Encoding",
+      "url": "https://www.weather.gov/nwr/nwrsame",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-19T22:08:32.909051+00:00",
+      "verification_url": "https://www.weather.gov/nwr/nwrsame",
+      "published_at": null
+    },
+    {
+      "id": "boone",
+      "title": "Booneville transmitter",
+      "url": "https://www.weather.gov/meg/boonevillenwr",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-19T22:08:32.909051+00:00",
+      "verification_url": "https://www.weather.gov/meg/boonevillenwr",
+      "published_at": null
+    },
+    {
+      "id": "aberdeen",
+      "title": "Aberdeen transmitter",
+      "url": "https://www.weather.gov/meg/aberdeennwr",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-19T22:08:32.909051+00:00",
+      "verification_url": "https://www.weather.gov/meg/aberdeennwr",
+      "published_at": null
+    },
+    {
+      "id": "oxford",
+      "title": "Oxford transmitter",
+      "url": "https://www.weather.gov/meg/oxfordnwr",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-19T22:08:32.909051+00:00",
+      "verification_url": "https://www.weather.gov/meg/oxfordnwr",
+      "published_at": null
+    },
+    {
+      "id": "reception",
+      "title": "Improving reception and using backup power",
+      "url": "https://www.weather.gov/iln/nwr_faq",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-19T22:08:32.909051+00:00",
+      "verification_url": "https://www.weather.gov/iln/nwr_faq",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County residents setting up a NOAA Weather Radio for winter need two pieces of information. The county alert code is 028115, including the first zero. The frequency depends on which of three transmitters comes through clearly at home.",
+      "source_ids": [
+        "code",
+        "setup",
+        "boone",
+        "aberdeen",
+        "oxford",
+        "reception"
+      ],
+      "evidence": "The Memphis office lists 028115 for Pontotoc. Each named transmitter includes Pontotoc in its coverage table. The radio guidance explains why reception differs from one home to another.",
+      "statistics": "Six digits, 028115. Three listed transmitters.",
+      "date_context": "Winter preparedness notice posted Saturday, Dec. 19, 2026, at 10:26 a.m. Central. County and transmitter tables checked that afternoon. General preparedness guidance only.",
+      "locality": "Pontotoc County, Mississippi, in the National Weather Service Memphis forecast area",
+      "identities": "National Weather Service Memphis, NOAA Weather Radio transmitters KIH53, KUT404 and KIH52"
+    },
+    {
+      "id": "f2",
+      "statement": "The National Weather Service in Memphis shared its winter preparedness guide Saturday. The agency recommends keeping a battery-powered weather radio handy at home or work in case a winter storm cuts power or phone service.",
+      "source_ids": [
+        "winter",
+        "kit"
+      ],
+      "evidence": "The Dec. 19 post directs readers to the agency\u2019s winter safety guide. The home and workplace checklist calls for a battery-powered NOAA radio. The photo shows snow on a fence and supplies no local forecast.",
+      "statistics": "Dec. 19, 2026.",
+      "date_context": "Winter preparedness notice posted Saturday, Dec. 19, 2026, at 10:26 a.m. Central. County and transmitter tables checked that afternoon. General preparedness guidance only.",
+      "locality": "Pontotoc County, Mississippi, in the National Weather Service Memphis forecast area",
+      "identities": "National Weather Service Memphis, NOAA Weather Radio transmitters KIH53, KUT404 and KIH52"
+    },
+    {
+      "id": "f3",
+      "statement": "The Memphis office lists three stations for Pontotoc County. Booneville\u2019s KIH53 broadcasts on 162.400 MHz, Aberdeen\u2019s KUT404 on 162.450 MHz and Oxford\u2019s KIH52 on 162.550 MHz.",
+      "source_ids": [
+        "boone",
+        "aberdeen",
+        "oxford"
+      ],
+      "evidence": "All three station tables name Pontotoc County. Frequencies are expressed to three decimal places for comparison on a radio display.",
+      "statistics": "KIH53 at 162.400 MHz, KUT404 at 162.450 MHz and KIH52 at 162.550 MHz.",
+      "date_context": "Winter preparedness notice posted Saturday, Dec. 19, 2026, at 10:26 a.m. Central. County and transmitter tables checked that afternoon. General preparedness guidance only.",
+      "locality": "Pontotoc County, Mississippi, in the National Weather Service Memphis forecast area",
+      "identities": "National Weather Service Memphis, NOAA Weather Radio transmitters KIH53, KUT404 and KIH52"
+    },
+    {
+      "id": "f4",
+      "statement": "On a radio with Specific Area Message Encoding, or SAME, the frequency selects the broadcast. The county code tells the receiver which local alerts to sound. Follow the radio\u2019s instructions to enter 028115 for Pontotoc County. A station outside the county\u2019s coverage list may sound clearer but leave the listener without local alerts.",
+      "source_ids": [
+        "area",
+        "setup",
+        "code",
+        "boone",
+        "aberdeen",
+        "oxford"
+      ],
+      "evidence": "The agency explains SAME, tells owners to program the six-digit location using the manual and cautions against choosing a stronger signal that does not carry the area\u2019s alerts.",
+      "statistics": "Pontotoc County SAME code 028115.",
+      "date_context": "Winter preparedness notice posted Saturday, Dec. 19, 2026, at 10:26 a.m. Central. County and transmitter tables checked that afternoon. General preparedness guidance only.",
+      "locality": "Pontotoc County, Mississippi, in the National Weather Service Memphis forecast area",
+      "identities": "National Weather Service Memphis, NOAA Weather Radio transmitters KIH53, KUT404 and KIH52"
+    },
+    {
+      "id": "f5",
+      "statement": "Try the radio in the room where you plan to keep it. If the signal is weak, the weather service suggests moving the receiver away from electronics and closer to a window facing the transmitter. For a plug-in radio, check that the backup batteries are in place.",
+      "source_ids": [
+        "reception",
+        "kit"
+      ],
+      "evidence": "The agency notes room-to-room differences, window placement, electronic interference and the importance of battery backup in a power outage.",
+      "statistics": "None asserted.",
+      "date_context": "Winter preparedness notice posted Saturday, Dec. 19, 2026, at 10:26 a.m. Central. County and transmitter tables checked that afternoon. General preparedness guidance only.",
+      "locality": "Pontotoc County, Mississippi, in the National Weather Service Memphis forecast area",
+      "identities": "National Weather Service Memphis, NOAA Weather Radio transmitters KIH53, KUT404 and KIH52"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County residents setting up a NOAA Weather Radio for winter need two pieces of information. The county alert code is 028115, including the first zero. The frequency depends on which of three transmitters comes through clearly at home.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The National Weather Service in Memphis shared its winter preparedness guide Saturday. The agency recommends keeping a battery-powered weather radio handy at home or work in case a winter storm cuts power or phone service.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The Memphis office lists three stations for Pontotoc County. Booneville\u2019s KIH53 broadcasts on 162.400 MHz, Aberdeen\u2019s KUT404 on 162.450 MHz and Oxford\u2019s KIH52 on 162.550 MHz.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "On a radio with Specific Area Message Encoding, or SAME, the frequency selects the broadcast. The county code tells the receiver which local alerts to sound. Follow the radio\u2019s instructions to enter 028115 for Pontotoc County. A station outside the county\u2019s coverage list may sound clearer but leave the listener without local alerts.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Try the radio in the room where you plan to keep it. If the signal is weak, the weather service suggests moving the receiver away from electronics and closer to a window facing the transmitter. For a plug-in radio, check that the backup batteries are in place.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-county-weather-radio-code-frequencies-winter-alerts.png",
+    "sha256": "404ac54c261eb056ea553a4b26af8e3e1c7bbe3430a118f7438121ad97dd8362",
+    "alt_text": "Pontotoc County SAME code 028115. NOAA Weather Radio frequencies are 162.400 MHz for Booneville, 162.450 for Aberdeen and 162.550 for Oxford.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-19T22:08:32.909051+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2",
+      "f3",
+      "f4"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3",
+      "f4",
+      "f5"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon shift on December 19, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
