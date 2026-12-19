@@ -1,0 +1,189 @@
+{
+  "title": "Pontotoc could see sunshine and a high near 47 on Christmas Day after a low of 25",
+  "excerpt": "The National Weather Service expects a low near 25 in Pontotoc on Christmas Eve night, a high near 47 on Christmas Day and a low near 26 Friday night.",
+  "locality": "Pontotoc, Mississippi, with regional comparisons for Tupelo and Oxford",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:nws:2026-12-19:christmas-day-forecast"
+  ],
+  "sources": [
+    {
+      "id": "local",
+      "title": "Current Pontotoc forecast",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "publisher": "National Weather Service in Memphis",
+      "role": "background",
+      "verified_at": "2026-12-19T15:08:53.664667+00:00",
+      "verification_url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "published_at": null
+    },
+    {
+      "id": "daily",
+      "title": "Pontotoc temperatures by day and night",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "publisher": "National Weather Service in Memphis",
+      "role": "background",
+      "verified_at": "2026-12-19T15:08:53.664667+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "published_at": null
+    },
+    {
+      "id": "outlook",
+      "title": "Dec. 19 regional temperature chart through Christmas Day",
+      "url": "https://www.facebook.com/373092268193391/posts/1604286815073924",
+      "publisher": "National Weather Service in Memphis",
+      "role": "event",
+      "verified_at": "2026-12-19T15:08:53.664667+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vdUpJ5VAA1j.rss",
+      "published_at": "2026-12-19T12:11:56+00:00"
+    },
+    {
+      "id": "forecast",
+      "title": "Saturday morning forecast discussion",
+      "url": "https://api.weather.gov/products/6f0295da-6864-42f1-8e4e-b951222e7c47",
+      "publisher": "National Weather Service in Memphis",
+      "role": "event",
+      "verified_at": "2026-12-19T15:08:53.664667+00:00",
+      "verification_url": "https://api.weather.gov/products/6f0295da-6864-42f1-8e4e-b951222e7c47",
+      "published_at": "2026-12-19T13:01:00+00:00"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Temperatures in Pontotoc could climb 22 degrees from Christmas Eve night to Christmas afternoon. The National Weather Service forecasts a low near 25 Thursday night, then sunshine and a high near 47 on Friday, Dec. 25.",
+      "source_ids": [
+        "daily",
+        "local",
+        "outlook"
+      ],
+      "evidence": "The Saturday morning forecast gives partly cloudy skies Thursday night, sun on Friday and clear skies Friday night. The regional outlook also puts highs in the 40s.",
+      "statistics": "47 minus 25 is 22 degrees Fahrenheit.",
+      "date_context": "Saturday morning, Dec. 19, 2026, for Dec. 22\u201325 and Friday night into Dec. 26. All times Central. Christmas Day is Friday, Dec. 25.",
+      "locality": "Pontotoc, Mississippi, with regional comparisons for Tupelo and Oxford",
+      "identities": "National Weather Service in Memphis"
+    },
+    {
+      "id": "f2",
+      "statement": "Saturday morning\u2019s forecast calls for three straight nights below freezing, starting with a low near 31 Wednesday night. Skies should be clear Christmas night, with a low near 26.",
+      "source_ids": [
+        "daily",
+        "local"
+      ],
+      "evidence": "The point forecast lists the three consecutive nightly lows from Wednesday through Friday.",
+      "statistics": "31, 25 and 26 degrees.",
+      "date_context": "Saturday morning, Dec. 19, 2026, for Dec. 22\u201325 and Friday night into Dec. 26. All times Central. Christmas Day is Friday, Dec. 25.",
+      "locality": "Pontotoc, Mississippi, with regional comparisons for Tupelo and Oxford",
+      "identities": "National Weather Service in Memphis"
+    },
+    {
+      "id": "f3",
+      "statement": "For those spending Christmas Day in nearby cities, the Memphis forecast office projects a high of 46 in Oxford and 48 in Tupelo.",
+      "source_ids": [
+        "outlook"
+      ],
+      "evidence": "Visually checked the Friday column on the Dec. 19 regional temperature chart for Oxford and Tupelo. The Pontotoc projection comes from the separate local forecast.",
+      "statistics": "Dec. 25 highs of 46 and 48 degrees respectively.",
+      "date_context": "Saturday morning, Dec. 19, 2026, for Dec. 22\u201325 and Friday night into Dec. 26. All times Central. Christmas Day is Friday, Dec. 25.",
+      "locality": "Pontotoc, Mississippi, with regional comparisons for Tupelo and Oxford",
+      "identities": "National Weather Service in Memphis"
+    },
+    {
+      "id": "f4",
+      "statement": "Travelers heading out Tuesday face an 80% chance of rain in Pontotoc, rising to 90% Tuesday night. Thunderstorms are possible that night. Winds could gust to 30 mph during the day and overnight.",
+      "source_ids": [
+        "daily",
+        "local"
+      ],
+      "evidence": "The Dec. 22 day and night periods include showers and the same peak gust speed. The night forecast includes thunder.",
+      "statistics": "80% and 90%, gusts to 30 mph.",
+      "date_context": "Saturday morning, Dec. 19, 2026, for Dec. 22\u201325 and Friday night into Dec. 26. All times Central. Christmas Day is Friday, Dec. 25.",
+      "locality": "Pontotoc, Mississippi, with regional comparisons for Tupelo and Oxford",
+      "identities": "National Weather Service in Memphis"
+    },
+    {
+      "id": "f5",
+      "statement": "The weather service expects a cold front to cross the Mid-South Wednesday. In Pontotoc, the chance of showers drops from 80% Wednesday to 30% that night, mainly before midnight. Christmas Eve looks partly sunny with a high near 43.",
+      "source_ids": [
+        "daily",
+        "local",
+        "forecast"
+      ],
+      "evidence": "Dec. 19 discussion puts frontal passage on Wednesday. Local periods show the precipitation probabilities and a partly sunny Thursday.",
+      "statistics": "Dec. 23 rain chances 80% then 30%. Dec. 24 high 43 degrees.",
+      "date_context": "Saturday morning, Dec. 19, 2026, for Dec. 22\u201325 and Friday night into Dec. 26. All times Central. Christmas Day is Friday, Dec. 25.",
+      "locality": "Pontotoc, Mississippi, with regional comparisons for Tupelo and Oxford",
+      "identities": "National Weather Service in Memphis"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Temperatures in Pontotoc could climb 22 degrees from Christmas Eve night to Christmas afternoon. The National Weather Service forecasts a low near 25 Thursday night, then sunshine and a high near 47 on Friday, Dec. 25.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Saturday morning\u2019s forecast calls for three straight nights below freezing, starting with a low near 31 Wednesday night. Skies should be clear Christmas night, with a low near 26.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For those spending Christmas Day in nearby cities, the Memphis forecast office projects a high of 46 in Oxford and 48 in Tupelo.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Travelers heading out Tuesday face an 80% chance of rain in Pontotoc, rising to 90% Tuesday night. Thunderstorms are possible that night. Winds could gust to 30 mph during the day and overnight.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The weather service expects a cold front to cross the Mid-South Wednesday. In Pontotoc, the chance of showers drops from 80% Wednesday to 30% that night, mainly before midnight. Christmas Eve looks partly sunny with a high near 43.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-christmas-day-sunny-forecast-overnight-freezes.png",
+    "sha256": "7a3db88f7faf7bd3b5f2f93c52020042f9d1451b648055d1927e58165ef69cc0",
+    "alt_text": "Pontotoc could see a low of 25\u00b0F on Christmas Eve night, sunshine and a high of 47\u00b0F Christmas Day and a low of 26\u00b0F that night.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-19T15:08:53.664667+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning shift on December 19, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
