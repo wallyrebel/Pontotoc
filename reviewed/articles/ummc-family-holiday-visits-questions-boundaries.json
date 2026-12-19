@@ -1,0 +1,158 @@
+{
+  "title": "UMMC psychologist offers ways to handle personal questions at holiday gatherings",
+  "excerpt": "Kristen J. Alston suggests deciding how long to stay and telling relatives ahead of time which topics you want to keep private.",
+  "locality": "Mississippi. Statewide guidance for families planning holiday visits, including readers in Pontotoc County.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ummc:consult:kristen-alston:holiday-family-visits:2026-12-01"
+  ],
+  "sources": [
+    {
+      "id": "consult",
+      "title": "Alston\u2019s advice on holiday gatherings in UMMC\u2019s CONSULT",
+      "url": "https://umc.edu/news/CONSULT/2026/December/CON120126A.html",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "event",
+      "verified_at": "2026-12-19T15:12:54.963899+00:00",
+      "verification_url": "https://umc.edu/news/CONSULT/2026/December/CON120126A.html",
+      "published_at": null
+    },
+    {
+      "id": "friday",
+      "title": "The medical center\u2019s Dec. 18 reminder",
+      "url": "https://www.facebook.com/1291582679669685/posts/1616200543874562",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "event",
+      "verified_at": "2026-12-19T15:12:54.963899+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vcdHO6AP1zO.rss",
+      "published_at": "2026-12-18T19:49:01+00:00"
+    },
+    {
+      "id": "profile",
+      "title": "Kristen J. Alston\u2019s UMMC profile",
+      "url": "https://www.umc.edu/Provider/Alston_Kristen_Janay/",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "background",
+      "verified_at": "2026-12-19T15:12:54.963899+00:00",
+      "verification_url": "https://www.umc.edu/Provider/Alston_Kristen_Janay/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "\u201cI\u2019d rather not talk about that\u201d can be a complete answer when a relative asks about money or parenting over Christmas dinner, according to University of Mississippi Medical Center psychologist Kristen J. Alston.",
+      "source_ids": [
+        "consult",
+        "profile"
+      ],
+      "evidence": "The newsletter gives the opening words as an example of a reply. Alston identifies finances and parenting as topics families can set aside and advises brief responses without explaining personal choices. Her UMMC profile confirms her name and role.",
+      "statistics": "None asserted.",
+      "date_context": "Published Tuesday, Dec. 1, 2026, in UMMC CONSULT. Shared again Friday, Dec. 18, 2026, at 1:49 p.m. Central. Christmas is Friday, Dec. 25.",
+      "locality": "Mississippi. Statewide guidance for families planning holiday visits, including readers in Pontotoc County.",
+      "identities": "Kristen J. Alston, clinical health psychologist, University of Mississippi Medical Center Department of Family Medicine."
+    },
+    {
+      "id": "f2",
+      "statement": "UMMC shared Alston\u2019s advice Friday, a week before Christmas. In the December issue of the medical center\u2019s newsletter, CONSULT, she suggests making two decisions before a family visit. Pick the subjects you\u2019d like to keep private and decide how long you want to stay.",
+      "source_ids": [
+        "friday",
+        "consult"
+      ],
+      "evidence": "The Dec. 18 post links the Dec. 1 newsletter. The newsletter covers topics to avoid and visit length as separate choices.",
+      "statistics": "Dec. 18 to Dec. 25 is seven days.",
+      "date_context": "Published Tuesday, Dec. 1, 2026, in UMMC CONSULT. Shared again Friday, Dec. 18, 2026, at 1:49 p.m. Central. Christmas is Friday, Dec. 25.",
+      "locality": "Mississippi. Statewide guidance for families planning holiday visits, including readers in Pontotoc County.",
+      "identities": "Kristen J. Alston, clinical health psychologist, University of Mississippi Medical Center Department of Family Medicine."
+    },
+    {
+      "id": "f3",
+      "statement": "If a particular question comes up every year, Alston suggests letting relatives know ahead of time that you\u2019d like to skip that subject. At the table, try starting with \u201cI\u201d and saying what you want to talk about without blaming the person who asked.",
+      "source_ids": [
+        "consult"
+      ],
+      "evidence": "Alston describes discussing boundaries in advance and speaking in the first person to convey preferences without blaming a relative. The recurring question is a conditional example.",
+      "statistics": "None asserted.",
+      "date_context": "Published Tuesday, Dec. 1, 2026, in UMMC CONSULT. Shared again Friday, Dec. 18, 2026, at 1:49 p.m. Central. Christmas is Friday, Dec. 25.",
+      "locality": "Mississippi. Statewide guidance for families planning holiday visits, including readers in Pontotoc County.",
+      "identities": "Kristen J. Alston, clinical health psychologist, University of Mississippi Medical Center Department of Family Medicine."
+    },
+    {
+      "id": "f4",
+      "statement": "A change of subject may be enough. If someone keeps pressing, Alston suggests taking a break in a quiet spot or talking with someone you trust. Leaving early or turning down an invitation are also options, she said.",
+      "source_ids": [
+        "consult"
+      ],
+      "evidence": "The newsletter advises redirecting the conversation, stepping away, talking with a trusted person and considering a shorter visit or declining an invitation.",
+      "statistics": "None asserted.",
+      "date_context": "Published Tuesday, Dec. 1, 2026, in UMMC CONSULT. Shared again Friday, Dec. 18, 2026, at 1:49 p.m. Central. Christmas is Friday, Dec. 25.",
+      "locality": "Mississippi. Statewide guidance for families planning holiday visits, including readers in Pontotoc County.",
+      "identities": "Kristen J. Alston, clinical health psychologist, University of Mississippi Medical Center Department of Family Medicine."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "\u201cI\u2019d rather not talk about that\u201d can be a complete answer when a relative asks about money or parenting over Christmas dinner, according to University of Mississippi Medical Center psychologist Kristen J. Alston.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "UMMC shared Alston\u2019s advice Friday, a week before Christmas. In the December issue of the medical center\u2019s newsletter, CONSULT, she suggests making two decisions before a family visit. Pick the subjects you\u2019d like to keep private and decide how long you want to stay.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "If a particular question comes up every year, Alston suggests letting relatives know ahead of time that you\u2019d like to skip that subject. At the table, try starting with \u201cI\u201d and saying what you want to talk about without blaming the person who asked.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "A change of subject may be enough. If someone keeps pressing, Alston suggests taking a break in a quiet spot or talking with someone you trust. Leaving early or turning down an invitation are also options, she said.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ummc-family-holiday-visits-questions-boundaries.png",
+    "sha256": "4d98bdf8dc98863fdb5eee4c18baff1439d0c4ec86c544baafe7a5f8d5d9b72e",
+    "alt_text": "UMMC psychologist Kristen J. Alston suggests choosing a visit length, keeping replies brief and taking a break if questions persist.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-19T15:12:54.963899+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning shift on December 19, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
