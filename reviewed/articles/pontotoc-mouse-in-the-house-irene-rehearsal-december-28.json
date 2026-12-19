@@ -1,0 +1,145 @@
+{
+  "title": "Henley Gillespie joins \u2018Mouse in the House\u2019 cast as Irene, rehearsals start Dec. 28",
+  "excerpt": "Pontotoc Community Theater will start rehearsals at 6 p.m. Dec. 28. Cast members can check their assigned pages to see which nights to attend.",
+  "locality": "Pontotoc Community Theater, 106A North Main Street, Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:pct:mouse-in-the-house:cast-revision-and-rehearsal:2026-12-18"
+  ],
+  "sources": [
+    {
+      "id": "update",
+      "title": "Revised cast and rehearsal instructions",
+      "url": "https://www.facebook.com/1413015530835728/posts/1739115454892399",
+      "publisher": "Pontotoc Community Theater",
+      "role": "event",
+      "verified_at": "2026-12-19T15:00:23.082245+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7jv1zDFal.rss",
+      "published_at": "2026-12-18T21:28:53+00:00"
+    },
+    {
+      "id": "original",
+      "title": "Earlier cast and read-through announcement",
+      "url": "https://www.facebook.com/1413015530835728/posts/1736820308455247",
+      "publisher": "Pontotoc Community Theater",
+      "role": "background",
+      "verified_at": "2026-12-19T15:00:23.082245+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7jv1zDFal.rss",
+      "published_at": "2026-12-17T02:42:41+00:00"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Henley Gillespie will play Irene in Pontotoc Community Theater\u2019s \u201cMouse in the House.\u201d The theater announced the casting change Friday and set the first rehearsal for 6 p.m. Monday, Dec. 28.",
+      "source_ids": [
+        "update"
+      ],
+      "evidence": "Friday\u2019s post names Gillespie, gives the character and announces the start time. The revised cast graphic lists Gillespie beside Irene.",
+      "statistics": "Dec. 18 announcement and Dec. 28 rehearsal at 6 p.m.",
+      "date_context": "Theater posts on Dec. 16 and 18, 2026, local time. Rehearsals begin Monday, Dec. 28, 2026, at 6 p.m. Central. Performances March 5\u20137, 2027.",
+      "locality": "Pontotoc Community Theater, 106A North Main Street, Pontotoc, Mississippi",
+      "identities": "Henley Gillespie as Irene, Jonathan Butler as director, Nicole Gray as assistant director, Pontotoc Community Theater"
+    },
+    {
+      "id": "f2",
+      "statement": "Cast members can use the page numbers on their rehearsal calendars to decide which evenings to attend. The theater asks them to come only on nights when their characters appear in the pages scheduled for rehearsal.",
+      "source_ids": [
+        "update"
+      ],
+      "evidence": "The theater directs performers to their rehearsal calendars and limits attendance to nights their characters appear.",
+      "statistics": "No other rehearsal dates given.",
+      "date_context": "Theater posts on Dec. 16 and 18, 2026, local time. Rehearsals begin Monday, Dec. 28, 2026, at 6 p.m. Central. Performances March 5\u20137, 2027.",
+      "locality": "Pontotoc Community Theater, 106A North Main Street, Pontotoc, Mississippi",
+      "identities": "Henley Gillespie as Irene, Jonathan Butler as director, Nicole Gray as assistant director, Pontotoc Community Theater"
+    },
+    {
+      "id": "f3",
+      "statement": "The revised list keeps all 33 roles from the original announcement. Jonathan Butler will direct the production, with Nicole Gray as assistant director.",
+      "source_ids": [
+        "update",
+        "original"
+      ],
+      "evidence": "Visual comparison of both theater graphics shows the same 17 roles in the left column and 16 on the right. The Irene credit changed. Both crew panels list Butler and Gray.",
+      "statistics": "17 plus 16 equals 33 roles.",
+      "date_context": "Theater posts on Dec. 16 and 18, 2026, local time. Rehearsals begin Monday, Dec. 28, 2026, at 6 p.m. Central. Performances March 5\u20137, 2027.",
+      "locality": "Pontotoc Community Theater, 106A North Main Street, Pontotoc, Mississippi",
+      "identities": "Henley Gillespie as Irene, Jonathan Butler as director, Nicole Gray as assistant director, Pontotoc Community Theater"
+    },
+    {
+      "id": "f4",
+      "statement": "The show is scheduled for Friday through Sunday, March 5\u20137, 2027. The theater is at 106A North Main St. in Pontotoc.",
+      "source_ids": [
+        "update"
+      ],
+      "evidence": "The updated theater graphic lists the three March dates at the top and the address at the bottom. The theater did not announce curtain times.",
+      "statistics": "March 5, 6 and 7, 2027. Street number 106A.",
+      "date_context": "Theater posts on Dec. 16 and 18, 2026, local time. Rehearsals begin Monday, Dec. 28, 2026, at 6 p.m. Central. Performances March 5\u20137, 2027.",
+      "locality": "Pontotoc Community Theater, 106A North Main Street, Pontotoc, Mississippi",
+      "identities": "Henley Gillespie as Irene, Jonathan Butler as director, Nicole Gray as assistant director, Pontotoc Community Theater"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Henley Gillespie will play Irene in Pontotoc Community Theater\u2019s \u201cMouse in the House.\u201d The theater announced the casting change Friday and set the first rehearsal for 6 p.m. Monday, Dec. 28.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Cast members can use the page numbers on their rehearsal calendars to decide which evenings to attend. The theater asks them to come only on nights when their characters appear in the pages scheduled for rehearsal.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The revised list keeps all 33 roles from the original announcement. Jonathan Butler will direct the production, with Nicole Gray as assistant director.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The show is scheduled for Friday through Sunday, March 5\u20137, 2027. The theater is at 106A North Main St. in Pontotoc.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-mouse-in-the-house-irene-rehearsal-december-28.png",
+    "sha256": "33f94919a515f6f9887850cd0cae13eee2850747f713637ba700b281b2ee432d",
+    "alt_text": "Henley Gillespie will play Irene. Rehearsals start Dec. 28 at 6 p.m. Performances are March 5\u20137, 2027.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-19T15:00:23.082245+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning shift on December 19, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
