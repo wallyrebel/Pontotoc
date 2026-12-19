@@ -9,16 +9,6 @@
   ],
   "sources": [
     {
-      "id": "calendar",
-      "title": "Grind2Shine on the district calendar",
-      "url": "https://www.pontotoc.school/apps/events/2026/12/22/49985052/?id=0",
-      "publisher": "Pontotoc City School District",
-      "role": "event",
-      "verified_at": "2026-12-19T19:54:44.224488+00:00",
-      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/22/49985052/?id=0",
-      "published_at": null
-    },
-    {
       "id": "boys",
       "title": "Pontotoc boys against Hamilton",
       "url": "https://www.maxpreps.com/ms/basketball/game/hamilton-vs-pontotoc/12-22-2026/?c=ba472335-59a7-4c60-9a77-21ecc9981b5d",
@@ -144,7 +134,6 @@
       "id": "f1",
       "statement": "Pontotoc\u2019s boys will face Hamilton at 3:15 p.m. Tuesday, Dec. 22, in the Grind2Shine basketball event in Marion County, Alabama. The Pontotoc girls are scheduled to play Marion County at 4:45 p.m. All times are Central.",
       "source_ids": [
-        "calendar",
         "boys",
         "girls",
         "pb",
@@ -152,7 +141,7 @@
         "ham",
         "mar"
       ],
-      "evidence": "The school calendar marks Grind2Shine as away. Both matchup details identify Marion County, Alabama. Both pairs of team schedules agree on times.",
+      "evidence": "Both MaxPreps matchup details name Marion County, Alabama. Both teams in each pairing list matching start times in Central time on Dec. 22. Boys details identify Grind2Shine.",
       "statistics": "Dec. 22 start times are 3:15 and 4:45 p.m. Central.",
       "date_context": "Upcoming games Tuesday, Dec. 22, 2026. Times Central. Earlier results from Nov. 30 and Dec. 14\u201317, 2026.",
       "locality": "Pontotoc County, Mississippi, and Marion County, Alabama.",
@@ -160,15 +149,14 @@
     },
     {
       "id": "f2",
-      "statement": "The boys game is listed under Pontotoc on the team schedules, but the Pontotoc City School District calendar marks the event as an away date. The MaxPreps game details put Grind2Shine in Marion County. The girls matchup lists the host school in Guin.",
+      "statement": "Fans checking the boys schedule will see Pontotoc listed as the home team. The MaxPreps game details put the event in Marion County, Alabama. The girls matchup lists Marion County High School in Guin.",
       "source_ids": [
         "boys",
         "girls",
-        "calendar",
         "pb",
         "pg"
       ],
-      "evidence": "The boys schedule uses a home designation. The event detail gives Marion County, Alabama. The school\u2019s own entry marks the trip away. The girls listing identifies Guin, Alabama.",
+      "evidence": "Hamilton is listed at Pontotoc on the schedule. The game details give Grind2Shine at Marion County, Alabama. The separate girls game listing identifies Marion County in Guin.",
       "statistics": "No additional statistics.",
       "date_context": "Upcoming games Tuesday, Dec. 22, 2026. Times Central. Earlier results from Nov. 30 and Dec. 14\u201317, 2026.",
       "locality": "Pontotoc County, Mississippi, and Marion County, Alabama.",
@@ -238,7 +226,7 @@
       ]
     },
     {
-      "text": "The boys game is listed under Pontotoc on the team schedules, but the Pontotoc City School District calendar marks the event as an away date. The MaxPreps game details put Grind2Shine in Marion County. The girls matchup lists the host school in Guin.",
+      "text": "Fans checking the boys schedule will see Pontotoc listed as the home team. The MaxPreps game details put the event in Marion County, Alabama. The girls matchup lists Marion County High School in Guin.",
       "fact_ids": [
         "f2"
       ]
@@ -278,7 +266,7 @@
   },
   "review": {
     "reviewer": "Pontotoc News supplemental desk",
-    "reviewed_at": "2026-12-19T19:54:44.224488+00:00",
+    "reviewed_at": "2026-12-19T19:57:27.827097+00:00",
     "decision": "publish",
     "checks": {
       "dates": true,
