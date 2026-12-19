@@ -1,0 +1,200 @@
+{
+  "title": "MSU gets $2 million to study weed control in organic soybeans",
+  "excerpt": "Pontotoc County farms reported more than 42,000 acres of soybeans in the 2022 farm census. Two studies will compare ways to keep weeds down and what those methods cost.",
+  "locality": "Pontotoc County, Mississippi, and Mississippi State University in Starkville",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:msu:nifa:organic-soybean-weed-management-dhakal-avila:2026-12-18"
+  ],
+  "sources": [
+    {
+      "id": "msu",
+      "title": "Mississippi State\u2019s research announcement",
+      "url": "https://www.msstate.edu/newsroom/article/2026/12/msu-researchers-receive-2m-weed-management-and-soil-health-organic-soybean",
+      "publisher": "Mississippi State University",
+      "role": "event",
+      "verified_at": "2026-12-19T01:53:15.544811+00:00",
+      "verification_url": "https://www.msstate.edu/newsroom/article/2026/12/msu-researchers-receive-2m-weed-management-and-soil-health-organic-soybean",
+      "published_at": "2026-12-18T16:15:14-06:00"
+    },
+    {
+      "id": "usda",
+      "title": "Pontotoc County farm census, page 2",
+      "url": "https://data.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/County_Profiles/Mississippi/cp28115.pdf",
+      "publisher": "USDA National Agricultural Statistics Service",
+      "role": "background",
+      "verified_at": "2026-12-19T01:53:15.544811+00:00",
+      "verification_url": "https://data.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/County_Profiles/Mississippi/cp28115.pdf",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Mississippi State University researchers will test whether a jolt of electricity can keep a cover crop from crowding out soybeans while still allowing it to suppress weeds.",
+      "source_ids": [
+        "msu"
+      ],
+      "evidence": "Avila describes using electricity on cover crops growing between soybean rows after establishment to reduce competition.",
+      "statistics": "No operating specifications or reported results.",
+      "date_context": "Mississippi State announcement on Dec. 18, 2026. County acreage from the 2022 Census of Agriculture. Research targets only.",
+      "locality": "Pontotoc County, Mississippi, and Mississippi State University in Starkville",
+      "identities": "Mississippi State University, Madhav Dhakal, Luis Avila, MSU Extension, USDA National Institute of Food and Agriculture, USDA National Agricultural Statistics Service"
+    },
+    {
+      "id": "f2",
+      "statement": "The experiment is part of a $2 million grant from the U.S. Department of Agriculture\u2019s National Institute of Food and Agriculture. Mississippi State announced Friday that the money will support two studies of weed control and soil health in organic soybeans.",
+      "source_ids": [
+        "msu"
+      ],
+      "evidence": "The university identifies the federal institute and one grant supporting both projects.",
+      "statistics": "Two projects share $2 million.",
+      "date_context": "Mississippi State announcement on Dec. 18, 2026. County acreage from the 2022 Census of Agriculture. Research targets only.",
+      "locality": "Pontotoc County, Mississippi, and Mississippi State University in Starkville",
+      "identities": "Mississippi State University, Madhav Dhakal, Luis Avila, MSU Extension, USDA National Institute of Food and Agriculture, USDA National Agricultural Statistics Service"
+    },
+    {
+      "id": "f3",
+      "statement": "Soybeans occupied 42,516 acres in Pontotoc County in the 2022 Census of Agriculture, more than any other crop in the county. That figure covers soybeans grown by all methods. MSU researcher Madhav Dhakal said conventional growers told him they would consider switching to organic production if they could manage the weeds.",
+      "source_ids": [
+        "usda",
+        "msu"
+      ],
+      "evidence": "Page 2 ranks soybeans first on the county profile\u2019s list of crops by acreage. Dhakal describes conversations with conventional producers considering organic methods. County acreage is not an estimate of organic production.",
+      "statistics": "42,516 acres of soybeans, 10,478 of forage and 7,705 of cotton in 2022.",
+      "date_context": "Mississippi State announcement on Dec. 18, 2026. County acreage from the 2022 Census of Agriculture. Research targets only.",
+      "locality": "Pontotoc County, Mississippi, and Mississippi State University in Starkville",
+      "identities": "Mississippi State University, Madhav Dhakal, Luis Avila, MSU Extension, USDA National Institute of Food and Agriculture, USDA National Agricultural Statistics Service"
+    },
+    {
+      "id": "f4",
+      "statement": "In one study, MSU professor Luis Avila will grow cover crops alongside soybeans. The extra plants can suppress weeds, but they also compete with the beans. Once the soybeans are established, his team will use electricity to slow the growth of the cover crop between rows.",
+      "source_ids": [
+        "msu"
+      ],
+      "evidence": "Avila describes living mulch grown during the soybean season, the tradeoff in plant competition and when his team will treat the rows.",
+      "statistics": "One of the two studies.",
+      "date_context": "Mississippi State announcement on Dec. 18, 2026. County acreage from the 2022 Census of Agriculture. Research targets only.",
+      "locality": "Pontotoc County, Mississippi, and Mississippi State University in Starkville",
+      "identities": "Mississippi State University, Madhav Dhakal, Luis Avila, MSU Extension, USDA National Institute of Food and Agriculture, USDA National Agricultural Statistics Service"
+    },
+    {
+      "id": "f5",
+      "statement": "Assistant research professor Madhav Dhakal\u2019s team will pair a soybean variety that competes well against weeds with naturally derived herbicides such as clove oil and caffeic acid. The team will also study cover crops in a no-till system.",
+      "source_ids": [
+        "msu"
+      ],
+      "evidence": "Dhakal\u2019s project description identifies the two examples of bioherbicides, cultivar selection and no-till research.",
+      "statistics": "Two examples of naturally derived herbicides.",
+      "date_context": "Mississippi State announcement on Dec. 18, 2026. County acreage from the 2022 Census of Agriculture. Research targets only.",
+      "locality": "Pontotoc County, Mississippi, and Mississippi State University in Starkville",
+      "identities": "Mississippi State University, Madhav Dhakal, Luis Avila, MSU Extension, USDA National Institute of Food and Agriculture, USDA National Agricultural Statistics Service"
+    },
+    {
+      "id": "f6",
+      "statement": "Dhakal said his goals include cutting weed pressure by up to 80% and increasing the amount of organic carbon stored in soil by up to 1% a year.",
+      "source_ids": [
+        "msu"
+      ],
+      "evidence": "Dhakal frames the percentage changes as targets.",
+      "statistics": "Up to 80% less weed pressure and up to 1% more soil organic carbon per year.",
+      "date_context": "Mississippi State announcement on Dec. 18, 2026. County acreage from the 2022 Census of Agriculture. Research targets only.",
+      "locality": "Pontotoc County, Mississippi, and Mississippi State University in Starkville",
+      "identities": "Mississippi State University, Madhav Dhakal, Luis Avila, MSU Extension, USDA National Institute of Food and Agriculture, USDA National Agricultural Statistics Service"
+    },
+    {
+      "id": "f7",
+      "statement": "For growers weighing a switch, both teams plan to work with MSU Extension to compare costs, potential returns and risks and assess how practical each approach would be on a farm.",
+      "source_ids": [
+        "msu"
+      ],
+      "evidence": "Both teams will assess feasibility, economics, profitability and risk with Extension.",
+      "statistics": "Both projects.",
+      "date_context": "Mississippi State announcement on Dec. 18, 2026. County acreage from the 2022 Census of Agriculture. Research targets only.",
+      "locality": "Pontotoc County, Mississippi, and Mississippi State University in Starkville",
+      "identities": "Mississippi State University, Madhav Dhakal, Luis Avila, MSU Extension, USDA National Institute of Food and Agriculture, USDA National Agricultural Statistics Service"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Mississippi State University researchers will test whether a jolt of electricity can keep a cover crop from crowding out soybeans while still allowing it to suppress weeds.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The experiment is part of a $2 million grant from the U.S. Department of Agriculture\u2019s National Institute of Food and Agriculture. Mississippi State announced Friday that the money will support two studies of weed control and soil health in organic soybeans.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Soybeans occupied 42,516 acres in Pontotoc County in the 2022 Census of Agriculture, more than any other crop in the county. That figure covers soybeans grown by all methods. MSU researcher Madhav Dhakal said conventional growers told him they would consider switching to organic production if they could manage the weeds.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "In one study, MSU professor Luis Avila will grow cover crops alongside soybeans. The extra plants can suppress weeds, but they also compete with the beans. Once the soybeans are established, his team will use electricity to slow the growth of the cover crop between rows.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Assistant research professor Madhav Dhakal\u2019s team will pair a soybean variety that competes well against weeds with naturally derived herbicides such as clove oil and caffeic acid. The team will also study cover crops in a no-till system.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Dhakal said his goals include cutting weed pressure by up to 80% and increasing the amount of organic carbon stored in soil by up to 1% a year.",
+      "fact_ids": [
+        "f6"
+      ]
+    },
+    {
+      "text": "For growers weighing a switch, both teams plan to work with MSU Extension to compare costs, potential returns and risks and assess how practical each approach would be on a farm.",
+      "fact_ids": [
+        "f7"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-soybean-growers-msu-organic-weed-control-research.png",
+    "sha256": "99ed33059225328cd8486207bc173c701651a8e236d42e1fd323320d3b082cd4",
+    "alt_text": "In the 2022 farm census, soybeans led Pontotoc County crops by area at 42,516 acres, followed by forage at 10,478 and cotton at 7,705.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental evening desk",
+    "reviewed_at": "2026-12-19T01:53:15.544811+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f3",
+      "f7"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental evening shift on December 18, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
