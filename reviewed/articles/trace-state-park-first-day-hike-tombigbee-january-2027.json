@@ -1,0 +1,169 @@
+{
+  "title": "Trace and Tombigbee state parks offer two ways to hike on New Year\u2019s Day",
+  "excerpt": "Choose your own pace at Trace State Park from 8 a.m. to 5 p.m. Jan. 1, or join a free guided hike on the Tree Trunk Trail at Tombigbee State Park.",
+  "locality": "Trace State Park, 2139 Faulkner Road, Belden, Mississippi, and Tombigbee State Park, 264 Cabin Drive, Tupelo, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:trace-state-park:first-day-hike:2027-01-01",
+    "ms:tombigbee-state-park:first-day-hike:2027-01-01"
+  ],
+  "sources": [
+    {
+      "id": "trace0",
+      "title": "Trace State Park First Day Hike",
+      "url": "https://www.mdwfp.com/events/trace-state-park-first-day-hike-2027",
+      "publisher": "Mississippi Department of Wildlife, Fisheries, and Parks",
+      "role": "event",
+      "verified_at": "2026-12-19T15:16:13.296371+00:00",
+      "verification_url": "https://www.mdwfp.com/events/trace-state-park-first-day-hike-2027",
+      "published_at": null
+    },
+    {
+      "id": "parks",
+      "title": "Trace admission, directions and trails",
+      "url": "https://www.mdwfp.com/parks-destinations/park/trace-state-park",
+      "publisher": "Mississippi Department of Wildlife, Fisheries, and Parks",
+      "role": "background",
+      "verified_at": "2026-12-19T15:16:13.296371+00:00",
+      "verification_url": "https://www.mdwfp.com/parks-destinations/park/trace-state-park",
+      "published_at": null
+    },
+    {
+      "id": "tombigbee0",
+      "title": "Tombigbee State Park First Day Hike",
+      "url": "https://www.mdwfp.com/events/tombigbee-state-park-first-day-hike-2027",
+      "publisher": "Mississippi Department of Wildlife, Fisheries, and Parks",
+      "role": "event",
+      "verified_at": "2026-12-19T15:16:13.296371+00:00",
+      "verification_url": "https://www.mdwfp.com/events/tombigbee-state-park-first-day-hike-2027",
+      "published_at": null
+    },
+    {
+      "id": "tombipark",
+      "title": "Tombigbee address and visitor information",
+      "url": "https://www.mdwfp.com/parks-destinations/park/tombigbee-state-park",
+      "publisher": "Mississippi Department of Wildlife, Fisheries, and Parks",
+      "role": "background",
+      "verified_at": "2026-12-19T15:16:13.296371+00:00",
+      "verification_url": "https://www.mdwfp.com/parks-destinations/park/tombigbee-state-park",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc families can start the new year with a walk in the woods at Trace State Park any time from 8 a.m. to 5 p.m. Friday, Jan. 1. The park\u2019s First Day Hike is self-guided. For a walk with a guide, Tombigbee State Park has a 9 a.m. meeting time.",
+      "source_ids": [
+        "trace0",
+        "tombigbee0"
+      ],
+      "evidence": "Compared the two calendar listings for each park. Each pair has matching dates, hours and instructions for the same outing.",
+      "statistics": "Jan. 1, 2027. Trace hours 8 a.m.\u20135 p.m. Tombigbee meets at 9 a.m.",
+      "date_context": "Friday, Jan. 1, 2027. Central time. Trace 8 a.m. to 5 p.m., Tombigbee 9\u201311 a.m. Checked Saturday, Dec. 19, 2026.",
+      "locality": "Trace State Park, 2139 Faulkner Road, Belden, Mississippi, and Tombigbee State Park, 264 Cabin Drive, Tupelo, Mississippi.",
+      "identities": "Mississippi Department of Wildlife, Fisheries, and Parks. Trace State Park and Tombigbee State Park. Tree Trunk Trail is at Tombigbee."
+    },
+    {
+      "id": "f2",
+      "statement": "At Trace, the hike is included in the $2 admission charge for each visitor age 6 or older. Children 5 and younger get in free. The park has more than 17 miles of trails for hikers and mountain bikers through pine, hardwood and wetland forests.",
+      "source_ids": [
+        "parks",
+        "trace0"
+      ],
+      "evidence": "The admission block specifies the age exemption. The trail description refers to the full network. The event offers a self-guided walk.",
+      "statistics": "Over 17 miles in the network. $2 each, free through age 5.",
+      "date_context": "Friday, Jan. 1, 2027. Central time. Trace 8 a.m. to 5 p.m., Tombigbee 9\u201311 a.m. Checked Saturday, Dec. 19, 2026.",
+      "locality": "Trace State Park, 2139 Faulkner Road, Belden, Mississippi, and Tombigbee State Park, 264 Cabin Drive, Tupelo, Mississippi.",
+      "identities": "Mississippi Department of Wildlife, Fisheries, and Parks. Trace State Park and Tombigbee State Park. Tree Trunk Trail is at Tombigbee."
+    },
+    {
+      "id": "f3",
+      "statement": "Trace is at 2139 Faulkner Road in Belden. The park recommends using Highway 6/U.S. 278 to reach Faulkner Road, also known as County Road 65. A navigation app set to the shortest route may send drivers down narrow dirt roads. For directions, call 662-489-2958.",
+      "source_ids": [
+        "parks",
+        "trace0"
+      ],
+      "evidence": "The park provides the street address, route from the highway, navigation warning and phone number. The event lists the same number.",
+      "statistics": "2139 Faulkner Road. Highway 6, U.S. 278 and County Road 65. Phone 662-489-2958.",
+      "date_context": "Friday, Jan. 1, 2027. Central time. Trace 8 a.m. to 5 p.m., Tombigbee 9\u201311 a.m. Checked Saturday, Dec. 19, 2026.",
+      "locality": "Trace State Park, 2139 Faulkner Road, Belden, Mississippi, and Tombigbee State Park, 264 Cabin Drive, Tupelo, Mississippi.",
+      "identities": "Mississippi Department of Wildlife, Fisheries, and Parks. Trace State Park and Tombigbee State Park. Tree Trunk Trail is at Tombigbee."
+    },
+    {
+      "id": "f4",
+      "statement": "Tombigbee will waive admission for participants in its guided hike from 9 to 11 a.m. Hikers should meet at the entrance to the Tree Trunk Trail at 9. The park is at 264 Cabin Drive in Tupelo. For details, call 662-842-7669.",
+      "source_ids": [
+        "tombigbee0",
+        "tombipark"
+      ],
+      "evidence": "Event notice gives the admission waiver specifically for participants, the meeting place and time. Park page confirms address and phone.",
+      "statistics": "9\u201311 a.m., 264 Cabin Drive, 662-842-7669.",
+      "date_context": "Friday, Jan. 1, 2027. Central time. Trace 8 a.m. to 5 p.m., Tombigbee 9\u201311 a.m. Checked Saturday, Dec. 19, 2026.",
+      "locality": "Trace State Park, 2139 Faulkner Road, Belden, Mississippi, and Tombigbee State Park, 264 Cabin Drive, Tupelo, Mississippi.",
+      "identities": "Mississippi Department of Wildlife, Fisheries, and Parks. Trace State Park and Tombigbee State Park. Tree Trunk Trail is at Tombigbee."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc families can start the new year with a walk in the woods at Trace State Park any time from 8 a.m. to 5 p.m. Friday, Jan. 1. The park\u2019s First Day Hike is self-guided. For a walk with a guide, Tombigbee State Park has a 9 a.m. meeting time.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "At Trace, the hike is included in the $2 admission charge for each visitor age 6 or older. Children 5 and younger get in free. The park has more than 17 miles of trails for hikers and mountain bikers through pine, hardwood and wetland forests.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Trace is at 2139 Faulkner Road in Belden. The park recommends using Highway 6/U.S. 278 to reach Faulkner Road, also known as County Road 65. A navigation app set to the shortest route may send drivers down narrow dirt roads. For directions, call 662-489-2958.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Tombigbee will waive admission for participants in its guided hike from 9 to 11 a.m. Hikers should meet at the entrance to the Tree Trunk Trail at 9. The park is at 264 Cabin Drive in Tupelo. For details, call 662-842-7669.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/trace-state-park-first-day-hike-tombigbee-january-2027.png",
+    "sha256": "7901caa3edf51bcc8f2a76a97cccf00379a458685aaae98f24e65a016a1c6ad6",
+    "alt_text": "Trace State Park offers a self-guided hike from 8 a.m. to 5 p.m. Jan. 1. Tombigbee\u2019s free guided hike runs from 9 to 11 a.m.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-19T15:16:13.296371+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning shift on December 19, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
