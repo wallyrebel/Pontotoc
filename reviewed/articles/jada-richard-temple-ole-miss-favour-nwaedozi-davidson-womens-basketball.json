@@ -1,0 +1,251 @@
+{
+  "title": "Richard scores 32 as Ole Miss beats Temple, Nwaedozi leads Mississippi State past Davidson",
+  "excerpt": "Jada Richard scored 14 in the fourth quarter. Favour Nwaedozi had eight offensive rebounds at Davidson, one fewer than the Wildcats combined.",
+  "locality": "Mississippi college roundup for Pontotoc readers. Former Ingomar player Macie Phifer started for Mississippi State. Teams played in West Palm Beach, Florida, and Davidson, North Carolina.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ole-miss:womens-basketball:2026-12-20:temple-final",
+    "ms:mississippi-state:womens-basketball:2026-12-20:davidson-final"
+  ],
+  "sources": [
+    {
+      "id": "ole",
+      "title": "Ole Miss box score and play-by-play",
+      "url": "https://olemisssports.com/sports/womens-basketball/stats/2026-27/temple/boxscore/16577",
+      "publisher": "Ole Miss Athletics",
+      "role": "event",
+      "verified_at": "2026-12-20T22:02:17.468583+00:00",
+      "verification_url": "https://olemisssports.com/sports/womens-basketball/stats/2026-27/temple/boxscore/16577",
+      "published_at": null
+    },
+    {
+      "id": "owls",
+      "title": "Temple game statistics",
+      "url": "https://owlsports.com/sports/womens-basketball/stats/2026-27/university-of-mississippi/boxscore/16101",
+      "publisher": "Temple Athletics",
+      "role": "event",
+      "verified_at": "2026-12-20T22:02:17.468583+00:00",
+      "verification_url": "https://owlsports.com/sports/womens-basketball/stats/2026-27/university-of-mississippi/boxscore/16101",
+      "published_at": null
+    },
+    {
+      "id": "state",
+      "title": "Mississippi State box score",
+      "url": "https://hailstate.com/sports/womens-basketball/stats/2026-27/davidson/boxscore/28009",
+      "publisher": "Mississippi State Athletics",
+      "role": "event",
+      "verified_at": "2026-12-20T22:02:17.468583+00:00",
+      "verification_url": "https://hailstate.com/sports/womens-basketball/stats/2026-27/davidson/boxscore/28009",
+      "published_at": null
+    },
+    {
+      "id": "cats",
+      "title": "Davidson game statistics",
+      "url": "https://davidsonwildcats.com/sports/womens-basketball/stats/2026-27/mississippi-state/boxscore/11446",
+      "publisher": "Davidson Athletics",
+      "role": "event",
+      "verified_at": "2026-12-20T22:02:17.468583+00:00",
+      "verification_url": "https://davidsonwildcats.com/sports/womens-basketball/stats/2026-27/mississippi-state/boxscore/11446",
+      "published_at": null
+    },
+    {
+      "id": "bulldogs",
+      "title": "Mississippi State game report",
+      "url": "https://hailstate.com/news/2026/12/20/womens-basketball-bulldogs-enter-holiday-break-with-win-over-davidson",
+      "publisher": "Mississippi State Athletics",
+      "role": "event",
+      "verified_at": "2026-12-20T22:02:17.468583+00:00",
+      "verification_url": "https://hailstate.com/news/2026/12/20/womens-basketball-bulldogs-enter-holiday-break-with-win-over-davidson",
+      "published_at": null
+    },
+    {
+      "id": "bio",
+      "title": "Macie Phifer\u2019s player profile",
+      "url": "https://hailstate.com/sports/womens-basketball/roster/macie-phifer/13050",
+      "publisher": "Mississippi State Athletics",
+      "role": "background",
+      "verified_at": "2026-12-20T22:02:17.468583+00:00",
+      "verification_url": "https://hailstate.com/sports/womens-basketball/roster/macie-phifer/13050",
+      "published_at": null
+    },
+    {
+      "id": "jackrabbits",
+      "title": "South Dakota State schedule",
+      "url": "https://gojacks.com/sports/womens-basketball/schedule",
+      "publisher": "South Dakota State Athletics",
+      "role": "background",
+      "verified_at": "2026-12-20T22:02:17.468583+00:00",
+      "verification_url": "https://gojacks.com/sports/womens-basketball/schedule",
+      "published_at": null
+    },
+    {
+      "id": "tigers",
+      "title": "Jackson State schedule",
+      "url": "https://gojsutigers.com/sports/womens-basketball/schedule",
+      "publisher": "Jackson State Athletics",
+      "role": "background",
+      "verified_at": "2026-12-20T22:02:17.468583+00:00",
+      "verification_url": "https://gojsutigers.com/sports/womens-basketball/schedule",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Jada Richard scored 14 of the Rebels\u2019 21 points in the fourth quarter Sunday as Ole Miss beat Temple 69\u201359 at Rubin Arena in West Palm Beach, Florida. Richard finished with 32 points, 10 more than Temple\u2019s leading scorer, Shayla Smith.",
+      "source_ids": [
+        "ole",
+        "owls"
+      ],
+      "evidence": "Both schools list the 69\u201359 final, Richard with 32 and Smith with 22. Fourth-quarter play-by-play shows a three, a jumper and nine made free throws by Richard.",
+      "statistics": "3 + 2 + 9 = 14. 32 \u2212 22 = 10. Ole Miss scored 21 in the fourth.",
+      "date_context": "Sunday, December 20, 2026. Next games December 21 and December 28, 2026. Times Central.",
+      "locality": "Mississippi college roundup for Pontotoc readers. Former Ingomar player Macie Phifer started for Mississippi State. Teams played in West Palm Beach, Florida, and Davidson, North Carolina.",
+      "identities": "Ole Miss Rebels, Temple Owls, Mississippi State Bulldogs, Davidson Wildcats, Jada Richard, Shayla Smith, Favour Nwaedozi, Madison Francis, Macie Phifer, South Dakota State and Jackson State"
+    },
+    {
+      "id": "f2",
+      "statement": "Temple led 25\u201322 at halftime. Ole Miss made seven shots from the floor in the first half, then hit 10 of 16 in the third quarter to take a 48\u201342 lead.",
+      "source_ids": [
+        "ole",
+        "owls"
+      ],
+      "evidence": "First two quarters were 12 and 10 for Ole Miss, 10 and 15 for Temple. Third quarter was 26\u201317. Ole Miss field goals by quarter were 3, 4, 10 and 3.",
+      "statistics": "22 + 26 = 48. 25 + 17 = 42.",
+      "date_context": "Sunday, December 20, 2026. Next games December 21 and December 28, 2026. Times Central.",
+      "locality": "Mississippi college roundup for Pontotoc readers. Former Ingomar player Macie Phifer started for Mississippi State. Teams played in West Palm Beach, Florida, and Davidson, North Carolina.",
+      "identities": "Ole Miss Rebels, Temple Owls, Mississippi State Bulldogs, Davidson Wildcats, Jada Richard, Shayla Smith, Favour Nwaedozi, Madison Francis, Macie Phifer, South Dakota State and Jackson State"
+    },
+    {
+      "id": "f3",
+      "statement": "Richard hit a 3-pointer with 9:09 left and a jumper 51 seconds later. She scored her final nine points at the free throw line. The Rebels (11\u20131) and the Owls each made 20 field goals. Ole Miss made three more 3-pointers and seven more free throws, accounting for the entire margin.",
+      "source_ids": [
+        "ole",
+        "owls"
+      ],
+      "evidence": "Fourth-quarter baskets at 9:09 and 8:18, followed by nine successful free throws. Both teams made 20 field goals. Ole Miss made five threes and 24 free throws to Temple\u2019s two and 17.",
+      "statistics": "51 seconds. Three extra points from threes and seven at the line make ten.",
+      "date_context": "Sunday, December 20, 2026. Next games December 21 and December 28, 2026. Times Central.",
+      "locality": "Mississippi college roundup for Pontotoc readers. Former Ingomar player Macie Phifer started for Mississippi State. Teams played in West Palm Beach, Florida, and Davidson, North Carolina.",
+      "identities": "Ole Miss Rebels, Temple Owls, Mississippi State Bulldogs, Davidson Wildcats, Jada Richard, Shayla Smith, Favour Nwaedozi, Madison Francis, Macie Phifer, South Dakota State and Jackson State"
+    },
+    {
+      "id": "f4",
+      "statement": "In Davidson, North Carolina, Mississippi State beat Davidson 72\u201360 behind 23 points and 18 rebounds from Favour Nwaedozi. She had eight offensive rebounds, one fewer than the entire Davidson team. The Bulldogs outscored the Wildcats 21\u20135 on second chances.",
+      "source_ids": [
+        "state",
+        "cats",
+        "bulldogs"
+      ],
+      "evidence": "Nwaedozi\u2019s line lists eight offensive and 10 defensive rebounds, with 23 points. Davidson had nine offensive boards. The second-chance table agrees across both schools.",
+      "statistics": "72\u201360. Eight plus 10 is 18. Nine minus eight is one.",
+      "date_context": "Sunday, December 20, 2026. Next games December 21 and December 28, 2026. Times Central.",
+      "locality": "Mississippi college roundup for Pontotoc readers. Former Ingomar player Macie Phifer started for Mississippi State. Teams played in West Palm Beach, Florida, and Davidson, North Carolina.",
+      "identities": "Ole Miss Rebels, Temple Owls, Mississippi State Bulldogs, Davidson Wildcats, Jada Richard, Shayla Smith, Favour Nwaedozi, Madison Francis, Macie Phifer, South Dakota State and Jackson State"
+    },
+    {
+      "id": "f5",
+      "statement": "Madison Francis added 19 points, eight rebounds and four assists for Mississippi State (12\u20131). Former Ingomar player Macie Phifer started and had two points, three rebounds and a steal in 22 minutes.",
+      "source_ids": [
+        "state",
+        "cats",
+        "bio"
+      ],
+      "evidence": "The starting lineup includes Phifer. Her official player profile lists Ingomar High School. Both schools report the same lines for Francis and Phifer.",
+      "statistics": "Francis 19 points, 8 rebounds and 4 assists. Phifer 22 minutes, 2 points, 3 rebounds and 1 steal.",
+      "date_context": "Sunday, December 20, 2026. Next games December 21 and December 28, 2026. Times Central.",
+      "locality": "Mississippi college roundup for Pontotoc readers. Former Ingomar player Macie Phifer started for Mississippi State. Teams played in West Palm Beach, Florida, and Davidson, North Carolina.",
+      "identities": "Ole Miss Rebels, Temple Owls, Mississippi State Bulldogs, Davidson Wildcats, Jada Richard, Shayla Smith, Favour Nwaedozi, Madison Francis, Macie Phifer, South Dakota State and Jackson State"
+    },
+    {
+      "id": "f6",
+      "statement": "Ole Miss plays South Dakota State in West Palm Beach at 12:15 p.m. Central on Monday, Dec. 21. Mississippi State hosts Jackson State in Starkville at 3 p.m. Central on Monday, Dec. 28.",
+      "source_ids": [
+        "jackrabbits",
+        "bulldogs",
+        "tigers"
+      ],
+      "evidence": "South Dakota State lists the time in both Central and Eastern. The Bulldogs\u2019 recap and the Jackson State schedule agree on the Starkville game.",
+      "statistics": "12:15 p.m. Central on Dec. 21 and 3 p.m. Central on Dec. 28.",
+      "date_context": "Sunday, December 20, 2026. Next games December 21 and December 28, 2026. Times Central.",
+      "locality": "Mississippi college roundup for Pontotoc readers. Former Ingomar player Macie Phifer started for Mississippi State. Teams played in West Palm Beach, Florida, and Davidson, North Carolina.",
+      "identities": "Ole Miss Rebels, Temple Owls, Mississippi State Bulldogs, Davidson Wildcats, Jada Richard, Shayla Smith, Favour Nwaedozi, Madison Francis, Macie Phifer, South Dakota State and Jackson State"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Jada Richard scored 14 of the Rebels\u2019 21 points in the fourth quarter Sunday as Ole Miss beat Temple 69\u201359 at Rubin Arena in West Palm Beach, Florida. Richard finished with 32 points, 10 more than Temple\u2019s leading scorer, Shayla Smith.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Temple led 25\u201322 at halftime. Ole Miss made seven shots from the floor in the first half, then hit 10 of 16 in the third quarter to take a 48\u201342 lead.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Richard hit a 3-pointer with 9:09 left and a jumper 51 seconds later. She scored her final nine points at the free throw line. The Rebels (11\u20131) and the Owls each made 20 field goals. Ole Miss made three more 3-pointers and seven more free throws, accounting for the entire margin.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "In Davidson, North Carolina, Mississippi State beat Davidson 72\u201360 behind 23 points and 18 rebounds from Favour Nwaedozi. She had eight offensive rebounds, one fewer than the entire Davidson team. The Bulldogs outscored the Wildcats 21\u20135 on second chances.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Madison Francis added 19 points, eight rebounds and four assists for Mississippi State (12\u20131). Former Ingomar player Macie Phifer started and had two points, three rebounds and a steal in 22 minutes.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Ole Miss plays South Dakota State in West Palm Beach at 12:15 p.m. Central on Monday, Dec. 21. Mississippi State hosts Jackson State in Starkville at 3 p.m. Central on Monday, Dec. 28.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/jada-richard-temple-ole-miss-favour-nwaedozi-davidson-womens-basketball.png",
+    "sha256": "8703994d8b19dc5ed9061480ebdf1f1bc6a707eaf84ad9daed1a9923dcd012e1",
+    "alt_text": "Ole Miss beat Temple 69\u201359 and Mississippi State beat Davidson 72\u201360 on Dec. 20.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-20T22:02:17.468583+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f4"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon shift on December 20, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
