@@ -1,0 +1,228 @@
+{
+  "title": "Pontotoc\u2019s December supermoon rises 25 minutes before sunset Wednesday",
+  "excerpt": "The moon reaches its full phase at 7:28 p.m. in Pontotoc on Dec. 23. Moonrise moves to 5:40 p.m. on Christmas Eve and 6:57 p.m. on Christmas Day.",
+  "locality": "Pontotoc, Mississippi. U.S. Naval Observatory times are for 34.247 N, 88.999 W. The National Weather Service point lookup places these coordinates in Pontotoc on grid MEG 82,28.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:2026-12-23:december-full-moon-christmas-moonrise"
+  ],
+  "sources": [
+    {
+      "id": "d23",
+      "title": "Wednesday in Pontotoc",
+      "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2026-12-23&coords=34.247%2C-88.999&tz=-6",
+      "publisher": "U.S. Naval Observatory",
+      "role": "event",
+      "verified_at": "2026-12-20T22:08:24.303437+00:00",
+      "verification_url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2026-12-23&coords=34.247%2C-88.999&tz=-6",
+      "published_at": null
+    },
+    {
+      "id": "d24",
+      "title": "Christmas Eve in Pontotoc",
+      "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2026-12-24&coords=34.247%2C-88.999&tz=-6",
+      "publisher": "U.S. Naval Observatory",
+      "role": "event",
+      "verified_at": "2026-12-20T22:08:24.303437+00:00",
+      "verification_url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2026-12-24&coords=34.247%2C-88.999&tz=-6",
+      "published_at": null
+    },
+    {
+      "id": "d25",
+      "title": "Christmas Day in Pontotoc",
+      "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2026-12-25&coords=34.247%2C-88.999&tz=-6",
+      "publisher": "U.S. Naval Observatory",
+      "role": "event",
+      "verified_at": "2026-12-20T22:08:24.303437+00:00",
+      "verification_url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2026-12-25&coords=34.247%2C-88.999&tz=-6",
+      "published_at": null
+    },
+    {
+      "id": "table",
+      "title": "December lunar phases in Universal Time",
+      "url": "https://aa.usno.navy.mil/calculated/moon/phases?date=2026-12-01&format=p&nump=8&submit=Get+Data",
+      "publisher": "U.S. Naval Observatory",
+      "role": "event",
+      "verified_at": "2026-12-20T22:08:24.303437+00:00",
+      "verification_url": "https://aa.usno.navy.mil/calculated/moon/phases?date=2026-12-01&format=p&nump=8&submit=Get+Data",
+      "published_at": null
+    },
+    {
+      "id": "guide",
+      "title": "NASA\u2019s December sky guide",
+      "url": "https://science.nasa.gov/solar-system/skywatching/whats-up-december-2026-skywatching-tips-from-nasa/",
+      "publisher": "NASA",
+      "role": "background",
+      "verified_at": "2026-12-20T22:08:24.303437+00:00",
+      "verification_url": "https://science.nasa.gov/solar-system/skywatching/whats-up-december-2026-skywatching-tips-from-nasa/",
+      "published_at": null
+    },
+    {
+      "id": "weather",
+      "title": "Pontotoc hourly forecast",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-20T22:08:24.303437+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Look east around sunset Wednesday, Dec. 23, for the last full moon of the year. In Pontotoc, the moon will rise at 4:26 p.m., 25 minutes before the sun sets at 4:51 p.m.",
+      "source_ids": [
+        "d23",
+        "table",
+        "guide"
+      ],
+      "evidence": "Local solar and lunar tables give the rise and set times. The phase table shows the next full moon in January. NASA\u2019s monthly guide gives the viewing direction.",
+      "statistics": "16:51 minus 16:26 is 25 minutes.",
+      "date_context": "Wednesday through Friday, Dec. 23\u201325, 2026. Central standard time, UTC minus six hours. Weather outlook as of Sunday afternoon, Dec. 20.",
+      "locality": "Pontotoc, Mississippi. U.S. Naval Observatory times are for 34.247 N, 88.999 W. The National Weather Service point lookup places these coordinates in Pontotoc on grid MEG 82,28.",
+      "identities": "U.S. Naval Observatory, NASA and National Weather Service Memphis forecast office"
+    },
+    {
+      "id": "f2",
+      "statement": "The moon will reach its full phase at 7:28 p.m. Central. That\u2019s the same moment the U.S. Naval Observatory lists as 1:28 a.m. Dec. 24 in Universal Time, six hours ahead of Pontotoc.",
+      "source_ids": [
+        "d23",
+        "table"
+      ],
+      "evidence": "The Universal Time table and the local calculation for Pontotoc agree after the six-hour adjustment.",
+      "statistics": "01:28 Dec. 24 UTC equals 19:28 Dec. 23 CST.",
+      "date_context": "Wednesday through Friday, Dec. 23\u201325, 2026. Central standard time, UTC minus six hours. Weather outlook as of Sunday afternoon, Dec. 20.",
+      "locality": "Pontotoc, Mississippi. U.S. Naval Observatory times are for 34.247 N, 88.999 W. The National Weather Service point lookup places these coordinates in Pontotoc on grid MEG 82,28.",
+      "identities": "U.S. Naval Observatory, NASA and National Weather Service Memphis forecast office"
+    },
+    {
+      "id": "f3",
+      "statement": "NASA calls this one a supermoon because the moon will be near the point in its orbit closest to Earth when it turns full. The difference in apparent size and brightness from an average full moon can be hard to spot.",
+      "source_ids": [
+        "guide"
+      ],
+      "evidence": "The agency explains the orbital timing and the modest visual difference in its December observing guide.",
+      "statistics": "None asserted.",
+      "date_context": "Wednesday through Friday, Dec. 23\u201325, 2026. Central standard time, UTC minus six hours. Weather outlook as of Sunday afternoon, Dec. 20.",
+      "locality": "Pontotoc, Mississippi. U.S. Naval Observatory times are for 34.247 N, 88.999 W. The National Weather Service point lookup places these coordinates in Pontotoc on grid MEG 82,28.",
+      "identities": "U.S. Naval Observatory, NASA and National Weather Service Memphis forecast office"
+    },
+    {
+      "id": "f4",
+      "statement": "Clouds could obscure the first look. The National Weather Service\u2019s Sunday afternoon forecast for Pontotoc put the chance of precipitation at 84% at 4 p.m. Wednesday. By 7 p.m., it called for partly cloudy skies and a 4% chance of precipitation.",
+      "source_ids": [
+        "weather",
+        "d23"
+      ],
+      "evidence": "Hourly grid MEG 82,28, updated 2026-12-20T21:05:40+00:00. Showers and thunderstorms at 16:00 and partly cloudy at 19:00. The local moonrise and full phase fall in those two hours.",
+      "statistics": "84% at 4 p.m. and 4% at 7 p.m. on Dec. 23.",
+      "date_context": "Wednesday through Friday, Dec. 23\u201325, 2026. Central standard time, UTC minus six hours. Weather outlook as of Sunday afternoon, Dec. 20.",
+      "locality": "Pontotoc, Mississippi. U.S. Naval Observatory times are for 34.247 N, 88.999 W. The National Weather Service point lookup places these coordinates in Pontotoc on grid MEG 82,28.",
+      "identities": "U.S. Naval Observatory, NASA and National Weather Service Memphis forecast office"
+    },
+    {
+      "id": "f5",
+      "statement": "Early risers on Christmas Eve will have another chance. The moon will set at 7:47 a.m., 47 minutes after sunrise. It will rise again at 5:40 p.m., nearly an hour and a quarter later than on Wednesday.",
+      "source_ids": [
+        "d23",
+        "d24"
+      ],
+      "evidence": "Thursday sunrise 07:00, moonset 07:47 and moonrise 17:40. Wednesday moonrise 16:26.",
+      "statistics": "47 minutes after sunrise. The evening rise moves back 74 minutes.",
+      "date_context": "Wednesday through Friday, Dec. 23\u201325, 2026. Central standard time, UTC minus six hours. Weather outlook as of Sunday afternoon, Dec. 20.",
+      "locality": "Pontotoc, Mississippi. U.S. Naval Observatory times are for 34.247 N, 88.999 W. The National Weather Service point lookup places these coordinates in Pontotoc on grid MEG 82,28.",
+      "identities": "U.S. Naval Observatory, NASA and National Weather Service Memphis forecast office"
+    },
+    {
+      "id": "f6",
+      "statement": "On Christmas Day, sunset in Pontotoc will come at 4:52 p.m. The moon won\u2019t rise until 6:57 p.m., more than two hours later. The weather service forecast mostly clear skies at 6 p.m. Christmas Eve and 7 p.m. Christmas Day.",
+      "source_ids": [
+        "d25",
+        "weather"
+      ],
+      "evidence": "Friday sunset 16:52, moonrise 18:57. The Sunday afternoon hourly forecast is mostly clear at 18:00 Thursday and 19:00 Friday.",
+      "statistics": "125 minutes from sunset to moonrise on Christmas Day.",
+      "date_context": "Wednesday through Friday, Dec. 23\u201325, 2026. Central standard time, UTC minus six hours. Weather outlook as of Sunday afternoon, Dec. 20.",
+      "locality": "Pontotoc, Mississippi. U.S. Naval Observatory times are for 34.247 N, 88.999 W. The National Weather Service point lookup places these coordinates in Pontotoc on grid MEG 82,28.",
+      "identities": "U.S. Naval Observatory, NASA and National Weather Service Memphis forecast office"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Look east around sunset Wednesday, Dec. 23, for the last full moon of the year. In Pontotoc, the moon will rise at 4:26 p.m., 25 minutes before the sun sets at 4:51 p.m.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The moon will reach its full phase at 7:28 p.m. Central. That\u2019s the same moment the U.S. Naval Observatory lists as 1:28 a.m. Dec. 24 in Universal Time, six hours ahead of Pontotoc.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "NASA calls this one a supermoon because the moon will be near the point in its orbit closest to Earth when it turns full. The difference in apparent size and brightness from an average full moon can be hard to spot.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Clouds could obscure the first look. The National Weather Service\u2019s Sunday afternoon forecast for Pontotoc put the chance of precipitation at 84% at 4 p.m. Wednesday. By 7 p.m., it called for partly cloudy skies and a 4% chance of precipitation.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Early risers on Christmas Eve will have another chance. The moon will set at 7:47 a.m., 47 minutes after sunrise. It will rise again at 5:40 p.m., nearly an hour and a quarter later than on Wednesday.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "On Christmas Day, sunset in Pontotoc will come at 4:52 p.m. The moon won\u2019t rise until 6:57 p.m., more than two hours later. The weather service forecast mostly clear skies at 6 p.m. Christmas Eve and 7 p.m. Christmas Day.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-december-supermoon-christmas-eve-moonrise-times.png",
+    "sha256": "ba8cbb1e418f9e1b2f261e15645349c98b3f141ac14f5e0fdf42eaf2bca4faed",
+    "alt_text": "Moonrise in Pontotoc is 4:26 p.m. Dec. 23, 5:40 p.m. Christmas Eve and 6:57 p.m. Christmas Day.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-20T22:08:24.303437+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f5",
+      "f6"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon shift on December 20, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
