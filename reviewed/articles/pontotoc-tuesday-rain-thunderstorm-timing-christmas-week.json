@@ -1,0 +1,187 @@
+{
+  "title": "Pontotoc rain chances jump from 22% Tuesday morning to 90% at noon",
+  "excerpt": "The National Weather Service expects rain to pick up Tuesday afternoon in Pontotoc, with thunderstorms possible overnight and a cold front Wednesday.",
+  "locality": "Pontotoc, Mississippi. Forecast point 34.247\u00b0 N, 88.999\u00b0 W. Storm outlook covers the Mid-South.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:nws:2026-12-20:tuesday-hourly-rain-window"
+  ],
+  "sources": [
+    {
+      "id": "hour",
+      "title": "Pontotoc hourly rain chances",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "publisher": "National Weather Service in Memphis",
+      "role": "background",
+      "verified_at": "2026-12-20T15:03:49.828367+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "published_at": null
+    },
+    {
+      "id": "period",
+      "title": "Pontotoc day and night forecast",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "publisher": "National Weather Service in Memphis",
+      "role": "background",
+      "verified_at": "2026-12-20T15:03:49.828367+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "published_at": null
+    },
+    {
+      "id": "discussion",
+      "title": "Sunday morning forecast discussion",
+      "url": "https://api.weather.gov/products/1ff0e7b8-4b3f-4a6a-87cc-80d353644b8a",
+      "publisher": "National Weather Service in Memphis",
+      "role": "event",
+      "verified_at": "2026-12-20T15:03:49.828367+00:00",
+      "verification_url": "https://api.weather.gov/products/1ff0e7b8-4b3f-4a6a-87cc-80d353644b8a",
+      "published_at": "2026-12-20T11:25:00+00:00"
+    },
+    {
+      "id": "notice",
+      "title": "Sunday regional temperature outlook",
+      "url": "https://www.facebook.com/373092268193391/posts/1605261574976448",
+      "publisher": "National Weather Service in Memphis",
+      "role": "event",
+      "verified_at": "2026-12-20T15:03:49.828367+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vdUpJ5VAA1j.rss",
+      "published_at": "2026-12-20T12:00:15+00:00"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "For people planning a Tuesday trip out of Pontotoc, the morning looks drier than the afternoon. The National Weather Service\u2019s Sunday forecast puts the chance of rain at 22% at 9 a.m. Tuesday, Dec. 22, and 90% at noon.",
+      "source_ids": [
+        "hour",
+        "period"
+      ],
+      "evidence": "Same local grid location, different Tuesday hours. Hour starting at 9 a.m. shows a slight chance of showers. Noon shows showers.",
+      "statistics": "22% at 9 a.m. and 90% at noon, Central.",
+      "date_context": "Forecast checked Sunday morning, Dec. 20, 2026. Local times Central. Tuesday is Dec. 22, Wednesday Dec. 23, Christmas Eve Dec. 24 and Christmas Day Dec. 25. Local grid update 5:15 a.m. Central.",
+      "locality": "Pontotoc, Mississippi. Forecast point 34.247\u00b0 N, 88.999\u00b0 W. Storm outlook covers the Mid-South.",
+      "identities": "National Weather Service Memphis forecast office. No individuals named."
+    },
+    {
+      "id": "f2",
+      "statement": "A quarter to a half inch of rain is possible during the day and another quarter to a half inch Tuesday night. Winds could gust to 30 mph in both periods. Thunderstorms could accompany the rain Tuesday night and Wednesday.",
+      "source_ids": [
+        "period",
+        "discussion"
+      ],
+      "evidence": "Tuesday and Tuesday night each specify the same possible rainfall range and peak gust. Tuesday night and Wednesday include thunderstorms.",
+      "statistics": "0.25 to 0.5 inch possible in each period. Gusts up to 30 mph.",
+      "date_context": "Forecast checked Sunday morning, Dec. 20, 2026. Local times Central. Tuesday is Dec. 22, Wednesday Dec. 23, Christmas Eve Dec. 24 and Christmas Day Dec. 25. Local grid update 5:15 a.m. Central.",
+      "locality": "Pontotoc, Mississippi. Forecast point 34.247\u00b0 N, 88.999\u00b0 W. Storm outlook covers the Mid-South.",
+      "identities": "National Weather Service Memphis forecast office. No individuals named."
+    },
+    {
+      "id": "f3",
+      "statement": "In its Sunday morning outlook, the Memphis forecast office said the chance of severe storms across the Mid-South was low. It expects a cold front to cross northern Mississippi Wednesday afternoon.",
+      "source_ids": [
+        "discussion",
+        "notice"
+      ],
+      "evidence": "Sunday 5:25 a.m. key messages put the regional severe storm chance at low. The discussion gives the frontal timing. Sunday\u2019s temperature chart shows the regional drop.",
+      "statistics": "None asserted.",
+      "date_context": "Forecast checked Sunday morning, Dec. 20, 2026. Local times Central. Tuesday is Dec. 22, Wednesday Dec. 23, Christmas Eve Dec. 24 and Christmas Day Dec. 25. Local grid update 5:15 a.m. Central.",
+      "locality": "Pontotoc, Mississippi. Forecast point 34.247\u00b0 N, 88.999\u00b0 W. Storm outlook covers the Mid-South.",
+      "identities": "National Weather Service Memphis forecast office. No individuals named."
+    },
+    {
+      "id": "f4",
+      "statement": "In Pontotoc, the hourly forecast puts the chance of rain at 95% at midnight as Tuesday turns to Wednesday. It drops to 73% at noon Wednesday and 7% at 6 p.m.",
+      "source_ids": [
+        "hour"
+      ],
+      "evidence": "Read the local precipitation fields for hours beginning at 00:00, 12:00 and 18:00 on Dec. 23. These are hourly values, not the whole-day probability.",
+      "statistics": "Dec. 23 at midnight 95%, noon 73%, 6 p.m. 7%.",
+      "date_context": "Forecast checked Sunday morning, Dec. 20, 2026. Local times Central. Tuesday is Dec. 22, Wednesday Dec. 23, Christmas Eve Dec. 24 and Christmas Day Dec. 25. Local grid update 5:15 a.m. Central.",
+      "locality": "Pontotoc, Mississippi. Forecast point 34.247\u00b0 N, 88.999\u00b0 W. Storm outlook covers the Mid-South.",
+      "identities": "National Weather Service Memphis forecast office. No individuals named."
+    },
+    {
+      "id": "f5",
+      "statement": "Wednesday\u2019s high could reach 68 degrees before temperatures fall to around 30 that night. The weather service forecasts a high near 44 on Christmas Eve, a low near 27 that night and sunshine with a high near 52 on Christmas Day.",
+      "source_ids": [
+        "period",
+        "notice"
+      ],
+      "evidence": "Pontotoc local grid highs and lows are separate from the regional graphic. The graphic shows the Mid-South cooldown for Christmas Eve.",
+      "statistics": "Wednesday 68 and 30, Thursday 44 and 27, Friday 52 degrees Fahrenheit.",
+      "date_context": "Forecast checked Sunday morning, Dec. 20, 2026. Local times Central. Tuesday is Dec. 22, Wednesday Dec. 23, Christmas Eve Dec. 24 and Christmas Day Dec. 25. Local grid update 5:15 a.m. Central.",
+      "locality": "Pontotoc, Mississippi. Forecast point 34.247\u00b0 N, 88.999\u00b0 W. Storm outlook covers the Mid-South.",
+      "identities": "National Weather Service Memphis forecast office. No individuals named."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "For people planning a Tuesday trip out of Pontotoc, the morning looks drier than the afternoon. The National Weather Service\u2019s Sunday forecast puts the chance of rain at 22% at 9 a.m. Tuesday, Dec. 22, and 90% at noon.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "A quarter to a half inch of rain is possible during the day and another quarter to a half inch Tuesday night. Winds could gust to 30 mph in both periods. Thunderstorms could accompany the rain Tuesday night and Wednesday.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "In its Sunday morning outlook, the Memphis forecast office said the chance of severe storms across the Mid-South was low. It expects a cold front to cross northern Mississippi Wednesday afternoon.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "In Pontotoc, the hourly forecast puts the chance of rain at 95% at midnight as Tuesday turns to Wednesday. It drops to 73% at noon Wednesday and 7% at 6 p.m.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Wednesday\u2019s high could reach 68 degrees before temperatures fall to around 30 that night. The weather service forecasts a high near 44 on Christmas Eve, a low near 27 that night and sunshine with a high near 52 on Christmas Day.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-tuesday-rain-thunderstorm-timing-christmas-week.png",
+    "sha256": "3bbd7e0ffb32f62832262a8651aa51d16a7e55d1ba05f92f0a261cafc9d4303a",
+    "alt_text": "Pontotoc rain chances are 22% at 9 a.m. Tuesday, 90% at noon and 7% at 6 p.m. Wednesday.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-20T15:03:49.828367+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning shift on December 20, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
