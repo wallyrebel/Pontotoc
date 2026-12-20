@@ -1,7 +1,7 @@
 {
   "title": "Pontotoc boys draw two 2:30 p.m. games at the Peggy Bain Classic",
-  "excerpt": "The Warriors face Cordova on Dec. 29 and Tishomingo County on Dec. 30. The district calendar lists broader event hours for both dates.",
-  "locality": "Pontotoc High School, Pontotoc, Mississippi. The school calendar lists away dates. The article makes no claim about a specific court.",
+  "excerpt": "The Warriors face Cordova on Dec. 29 and Tishomingo County on Dec. 30. Both opponents list the afternoon tipoffs on their schedules.",
+  "locality": "Pontotoc High School, Pontotoc, Mississippi. The article makes no claim about a specific court.",
   "schema_version": 1,
   "event_keys": [
     "ms:pontotoc:boys-basketball:2026-12-29:cordova-peggy-bain",
@@ -26,26 +26,6 @@
       "role": "event",
       "verified_at": "2026-12-20T19:59:10.557640+00:00",
       "verification_url": "https://www.maxpreps.com/ms/basketball/game/pontotoc-vs-tishomingo-county-iuka/12-30-2026/?c=0254c857-c01c-45a3-ab65-610281d971c9",
-      "published_at": null
-    },
-    {
-      "id": "tue",
-      "title": "Tuesday district calendar",
-      "url": "https://www.pontotoc.school/apps/events/2026/12/29/49985033/?id=0",
-      "publisher": "Pontotoc City School District",
-      "role": "event",
-      "verified_at": "2026-12-20T19:59:10.557640+00:00",
-      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/29/49985033/?id=0",
-      "published_at": null
-    },
-    {
-      "id": "wed",
-      "title": "Wednesday district calendar",
-      "url": "https://www.pontotoc.school/apps/events/2026/12/30/49984998/?id=0",
-      "publisher": "Pontotoc City School District",
-      "role": "event",
-      "verified_at": "2026-12-20T19:59:10.557640+00:00",
-      "verification_url": "https://www.pontotoc.school/apps/events/2026/12/30/49984998/?id=0",
       "published_at": null
     },
     {
@@ -132,7 +112,7 @@
   "facts": [
     {
       "id": "f1",
-      "statement": "Pontotoc\u2019s boys have the same tipoff time on consecutive afternoons at the Peggy Bain Classic. The Warriors are scheduled to play Cordova, Tennessee, at 2:30 p.m. Tuesday, Dec. 29, and Tishomingo County at 2:30 p.m. Wednesday, Dec. 30.",
+      "statement": "Pontotoc’s boys have the same tipoff time on consecutive afternoons at the Peggy Bain Classic. The Warriors are scheduled to play Cordova, Tennessee, at 2:30 p.m. Tuesday, Dec. 29, and Tishomingo County at 2:30 p.m. Wednesday, Dec. 30.",
       "source_ids": [
         "dayone",
         "daytwo",
@@ -144,28 +124,29 @@
       "evidence": "The dated listings and both opposing schedules agree on the two pairings and times. The network identifies the classic.",
       "statistics": "Two varsity double-checked listings at 2:30 p.m. Central.",
       "date_context": "Upcoming Dec. 29 and 30, 2026. All start times Central. Results and records checked Sunday, Dec. 20, 2026.",
-      "locality": "Pontotoc High School, Pontotoc, Mississippi. The school calendar lists away dates. The article makes no claim about a specific court.",
+      "locality": "Pontotoc High School, Pontotoc, Mississippi. The article makes no claim about a specific court.",
       "identities": "Pontotoc Warriors, Cordova Wolves of Tennessee, Tishomingo County Braves of Iuka, West Point, White Station, Germantown and McNairy Central boys basketball teams"
     },
     {
       "id": "f2",
-      "statement": "Fans checking the Pontotoc City School District calendar will see noon on both dates. The district lists an event window from noon to 11:59 p.m. for each day. The individual game listings on MaxPreps and the North Mississippi Sports Network give the 2:30 p.m. starts.",
+      "statement": "The North Mississippi Sports Network schedule has two entries for each day of the classic, one with an opponent to be determined and one with a named opponent. The MaxPreps schedules for all three teams show one game for Pontotoc each day and agree with the network’s named matchups.",
       "source_ids": [
-        "tue",
-        "wed",
+        "network",
+        "team",
+        "wolves",
+        "braves",
         "dayone",
-        "daytwo",
-        "network"
+        "daytwo"
       ],
-      "evidence": "Both school calendar entries run from noon to 11:59 p.m. The named game records specify separate start times.",
-      "statistics": "Calendar window and game times are distinct.",
+      "evidence": "The network displays two lines on each date. Each named matchup and tipoff matches the dated game sheet and both team schedules.",
+      "statistics": "One scheduled Pontotoc game on each of two afternoons in the MaxPreps listings.",
       "date_context": "Upcoming Dec. 29 and 30, 2026. All start times Central. Results and records checked Sunday, Dec. 20, 2026.",
-      "locality": "Pontotoc High School, Pontotoc, Mississippi. The school calendar lists away dates. The article makes no claim about a specific court.",
+      "locality": "Pontotoc High School, Pontotoc, Mississippi. The article makes no claim about a specific court.",
       "identities": "Pontotoc Warriors, Cordova Wolves of Tennessee, Tishomingo County Braves of Iuka, West Point, White Station, Germantown and McNairy Central boys basketball teams"
     },
     {
       "id": "f3",
-      "statement": "Pontotoc and Cordova each had 11 wins through Sunday. The Warriors are 11\u20133 after beating West Point 54\u201351 in their district opener Dec. 17. The Wolves are 11\u20135 after a 49\u201347 loss to Germantown the same night.",
+      "statement": "Pontotoc and Cordova each had 11 wins through Sunday. The Warriors are 11–3 after beating West Point 54–51 in their district opener Dec. 17. The Wolves are 11–5 after a 49–47 loss to Germantown the same night.",
       "source_ids": [
         "team",
         "opener",
@@ -173,14 +154,14 @@
         "germantown"
       ],
       "evidence": "Team records and the Dec. 17 game sheets match the four team schedules. West Point is the first district result for Pontotoc.",
-      "statistics": "Pontotoc 11\u20133 and Cordova 11\u20135. Finals 54\u201351 and 49\u201347.",
+      "statistics": "Pontotoc 11–3 and Cordova 11–5. Finals 54–51 and 49–47.",
       "date_context": "Upcoming Dec. 29 and 30, 2026. All start times Central. Results and records checked Sunday, Dec. 20, 2026.",
-      "locality": "Pontotoc High School, Pontotoc, Mississippi. The school calendar lists away dates. The article makes no claim about a specific court.",
+      "locality": "Pontotoc High School, Pontotoc, Mississippi. The article makes no claim about a specific court.",
       "identities": "Pontotoc Warriors, Cordova Wolves of Tennessee, Tishomingo County Braves of Iuka, West Point, White Station, Germantown and McNairy Central boys basketball teams"
     },
     {
       "id": "f4",
-      "statement": "Cordova built its entire 16-point winning margin against White Station in the middle two quarters on Dec. 14. The teams were tied at 11 after the first quarter. Cordova outscored White Station 33\u201317 over the next two periods, then each team scored 20 in the fourth for a 64\u201348 final.",
+      "statement": "Cordova built its entire 16-point winning margin against White Station in the middle two quarters on Dec. 14. The teams were tied at 11 after the first quarter. Cordova outscored White Station 33–17 over the next two periods, then each team scored 20 in the fourth for a 64–48 final.",
       "source_ids": [
         "white",
         "wolves"
@@ -188,50 +169,50 @@
       "evidence": "The game sheet shows Cordova 11, 14, 19 and 20 against White Station 11, 10, 7 and 20. Both team schedules confirm the final.",
       "statistics": "14 plus 19 equals 33. 10 plus 7 equals 17. Final margin 16.",
       "date_context": "Upcoming Dec. 29 and 30, 2026. All start times Central. Results and records checked Sunday, Dec. 20, 2026.",
-      "locality": "Pontotoc High School, Pontotoc, Mississippi. The school calendar lists away dates. The article makes no claim about a specific court.",
+      "locality": "Pontotoc High School, Pontotoc, Mississippi. The article makes no claim about a specific court.",
       "identities": "Pontotoc Warriors, Cordova Wolves of Tennessee, Tishomingo County Braves of Iuka, West Point, White Station, Germantown and McNairy Central boys basketball teams"
     },
     {
       "id": "f5",
-      "statement": "Tishomingo County trailed McNairy Central by just three points at halftime Dec. 15. McNairy Central scored 48 points in the second half to win 78\u201359. The Braves are 1\u201312.",
+      "statement": "Tishomingo County trailed McNairy Central by just three points at halftime Dec. 15. McNairy Central scored 48 points in the second half to win 78–59. The Braves are 1–12.",
       "source_ids": [
         "braves",
         "mcnairy"
       ],
       "evidence": "First half 30 to 27. McNairy scored 23 and 25 in the last two periods. Both schedules and game sheet match.",
-      "statistics": "McNairy Central 78, Tishomingo County 59. Braves 1\u201312.",
+      "statistics": "McNairy Central 78, Tishomingo County 59. Braves 1–12.",
       "date_context": "Upcoming Dec. 29 and 30, 2026. All start times Central. Results and records checked Sunday, Dec. 20, 2026.",
-      "locality": "Pontotoc High School, Pontotoc, Mississippi. The school calendar lists away dates. The article makes no claim about a specific court.",
+      "locality": "Pontotoc High School, Pontotoc, Mississippi. The article makes no claim about a specific court.",
       "identities": "Pontotoc Warriors, Cordova Wolves of Tennessee, Tishomingo County Braves of Iuka, West Point, White Station, Germantown and McNairy Central boys basketball teams"
     }
   ],
   "paragraphs": [
     {
-      "text": "Pontotoc\u2019s boys have the same tipoff time on consecutive afternoons at the Peggy Bain Classic. The Warriors are scheduled to play Cordova, Tennessee, at 2:30 p.m. Tuesday, Dec. 29, and Tishomingo County at 2:30 p.m. Wednesday, Dec. 30.",
+      "text": "Pontotoc’s boys have the same tipoff time on consecutive afternoons at the Peggy Bain Classic. The Warriors are scheduled to play Cordova, Tennessee, at 2:30 p.m. Tuesday, Dec. 29, and Tishomingo County at 2:30 p.m. Wednesday, Dec. 30.",
       "fact_ids": [
         "f1"
       ]
     },
     {
-      "text": "Fans checking the Pontotoc City School District calendar will see noon on both dates. The district lists an event window from noon to 11:59 p.m. for each day. The individual game listings on MaxPreps and the North Mississippi Sports Network give the 2:30 p.m. starts.",
+      "text": "The North Mississippi Sports Network schedule has two entries for each day of the classic, one with an opponent to be determined and one with a named opponent. The MaxPreps schedules for all three teams show one game for Pontotoc each day and agree with the network’s named matchups.",
       "fact_ids": [
         "f2"
       ]
     },
     {
-      "text": "Pontotoc and Cordova each had 11 wins through Sunday. The Warriors are 11\u20133 after beating West Point 54\u201351 in their district opener Dec. 17. The Wolves are 11\u20135 after a 49\u201347 loss to Germantown the same night.",
+      "text": "Pontotoc and Cordova each had 11 wins through Sunday. The Warriors are 11–3 after beating West Point 54–51 in their district opener Dec. 17. The Wolves are 11–5 after a 49–47 loss to Germantown the same night.",
       "fact_ids": [
         "f3"
       ]
     },
     {
-      "text": "Cordova built its entire 16-point winning margin against White Station in the middle two quarters on Dec. 14. The teams were tied at 11 after the first quarter. Cordova outscored White Station 33\u201317 over the next two periods, then each team scored 20 in the fourth for a 64\u201348 final.",
+      "text": "Cordova built its entire 16-point winning margin against White Station in the middle two quarters on Dec. 14. The teams were tied at 11 after the first quarter. Cordova outscored White Station 33–17 over the next two periods, then each team scored 20 in the fourth for a 64–48 final.",
       "fact_ids": [
         "f4"
       ]
     },
     {
-      "text": "Tishomingo County trailed McNairy Central by just three points at halftime Dec. 15. McNairy Central scored 48 points in the second half to win 78\u201359. The Braves are 1\u201312.",
+      "text": "Tishomingo County trailed McNairy Central by just three points at halftime Dec. 15. McNairy Central scored 48 points in the second half to win 78–59. The Braves are 1–12.",
       "fact_ids": [
         "f5"
       ]
@@ -247,7 +228,7 @@
   },
   "review": {
     "reviewer": "Pontotoc News supplemental desk",
-    "reviewed_at": "2026-12-20T19:59:10.557640+00:00",
+    "reviewed_at": "2026-12-20T20:03:56.409226+00:00",
     "decision": "publish",
     "checks": {
       "dates": true,
