@@ -1,0 +1,242 @@
+{
+  "title": "South Pontotoc teams share a court for Winter Classic openers in Gatlinburg",
+  "excerpt": "The boys face Crescent and the unbeaten girls play Father Ryan on Dec. 28. A $15 cash admission covers both games at Rocky Top Sports World.",
+  "locality": "South Pontotoc High School, Pontotoc County, Mississippi. Tournament in Gatlinburg, Tennessee.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:south-pontotoc:boys-basketball:2026-12-28:crescent-winter-classic-draw",
+    "ms:pontotoc:south-pontotoc:girls-basketball:2026-12-28:father-ryan-winter-classic-draw"
+  ],
+  "sources": [
+    {
+      "id": "tour",
+      "title": "Winter Classic dates and team lists",
+      "url": "https://www.smokymountainsports.org/program/smoky-mountain-winter-classic/20128",
+      "publisher": "Smoky Mountain Sports",
+      "role": "event",
+      "verified_at": "2026-12-20T15:09:29.417247+00:00",
+      "verification_url": "https://www.smokymountainsports.org/program/smoky-mountain-winter-classic/20128",
+      "published_at": null
+    },
+    {
+      "id": "boys",
+      "title": "Boys White bracket (PDF)",
+      "url": "https://crossbar.s3.amazonaws.com/organizations/1115/uploads/73d14df8-6b0a-4a20-8c0c-5193d693b56e.pdf",
+      "publisher": "Smoky Mountain Sports",
+      "role": "event",
+      "verified_at": "2026-12-20T15:09:29.417247+00:00",
+      "verification_url": "https://crossbar.s3.amazonaws.com/organizations/1115/uploads/73d14df8-6b0a-4a20-8c0c-5193d693b56e.pdf",
+      "published_at": null
+    },
+    {
+      "id": "girls",
+      "title": "Girls Blue bracket (PDF)",
+      "url": "https://crossbar.s3.amazonaws.com/organizations/1115/uploads/359272bb-bfcc-495b-8d88-788f61d91d63.pdf",
+      "publisher": "Smoky Mountain Sports",
+      "role": "event",
+      "verified_at": "2026-12-20T15:09:29.417247+00:00",
+      "verification_url": "https://crossbar.s3.amazonaws.com/organizations/1115/uploads/359272bb-bfcc-495b-8d88-788f61d91d63.pdf",
+      "published_at": null
+    },
+    {
+      "id": "venue",
+      "title": "Court key and addresses",
+      "url": "https://www.smokymountainsports.org/about/event-locations/28446",
+      "publisher": "Smoky Mountain Sports",
+      "role": "background",
+      "verified_at": "2026-12-20T15:09:29.417247+00:00",
+      "verification_url": "https://www.smokymountainsports.org/about/event-locations/28446",
+      "published_at": null
+    },
+    {
+      "id": "parents",
+      "title": "Daily admission and armbands",
+      "url": "https://www.smokymountainsports.org/parent-resources/parents/48760",
+      "publisher": "Smoky Mountain Sports",
+      "role": "background",
+      "verified_at": "2026-12-20T15:09:29.417247+00:00",
+      "verification_url": "https://www.smokymountainsports.org/parent-resources/parents/48760",
+      "published_at": null
+    },
+    {
+      "id": "spgb",
+      "title": "South Pontotoc girls\u2019 schedule",
+      "url": "https://www.maxpreps.com/ms/pontotoc/south-pontotoc-cougars/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-20T15:09:29.417247+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/south-pontotoc-cougars/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "spbb",
+      "title": "South Pontotoc boys\u2019 schedule",
+      "url": "https://www.maxpreps.com/ms/pontotoc/south-pontotoc-cougars/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-20T15:09:29.417247+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/south-pontotoc-cougars/basketball/schedule/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "South Pontotoc fans can watch both basketball teams open the Smoky Mountain Winter Classic without changing courts. Both games are Monday, Dec. 28, on Court 5 at Rocky Top Sports World in Gatlinburg, Tennessee.",
+      "source_ids": [
+        "tour",
+        "boys",
+        "girls",
+        "venue"
+      ],
+      "evidence": "Both opening games are marked RT5 in the organizer\u2019s 2026 draw. The venue key identifies RT1 through RT6 as Rocky Top Sports World.",
+      "statistics": "Dec. 28 on Court 5. Openers are 90 minutes apart.",
+      "date_context": "2026 Smoky Mountain Winter Classic, Dec. 28\u201330. Team records checked Dec. 20. Bracket times transcribed as printed without assuming a time zone.",
+      "locality": "South Pontotoc High School, Pontotoc County, Mississippi. Tournament in Gatlinburg, Tennessee.",
+      "identities": "South Pontotoc Cougars boys and girls, Crescent, Father Ryan, Powell County, Brewer, Obion Central and Fairview. Smoky Mountain Sports."
+    },
+    {
+      "id": "f2",
+      "statement": "The boys, 6\u201310, face Crescent of South Carolina in the White bracket. The girls, 16\u20130, open against Tennessee\u2019s Father Ryan in the Blue bracket. Both matchups are the next games on South Pontotoc\u2019s MaxPreps schedules.",
+      "source_ids": [
+        "spgb",
+        "spbb",
+        "boys",
+        "girls"
+      ],
+      "evidence": "The two team schedules show the Dec. 28 pairings immediately after the Dec. 17 games against Bruce. Brackets identify the opposing schools\u2019 states.",
+      "statistics": "Boys 6\u201310, girls 16\u20130.",
+      "date_context": "2026 Smoky Mountain Winter Classic, Dec. 28\u201330. Team records checked Dec. 20. Bracket times transcribed as printed without assuming a time zone.",
+      "locality": "South Pontotoc High School, Pontotoc County, Mississippi. Tournament in Gatlinburg, Tennessee.",
+      "identities": "South Pontotoc Cougars boys and girls, Crescent, Father Ryan, Powell County, Brewer, Obion Central and Fairview. Smoky Mountain Sports."
+    },
+    {
+      "id": "f3",
+      "statement": "The brackets list the boys at 2:30 p.m. and the girls at 4 p.m. Neither sheet specifies a time zone. Families traveling from Mississippi should confirm local tipoff times with their teams before leaving.",
+      "source_ids": [
+        "boys",
+        "girls"
+      ],
+      "evidence": "Visually checked the times for Game 3 in Boys White and Game 1 in Girls Blue, including each sheet\u2019s venue legend. Neither sheet identifies a time zone.",
+      "statistics": "2:30 p.m. and 4 p.m. as printed.",
+      "date_context": "2026 Smoky Mountain Winter Classic, Dec. 28\u201330. Team records checked Dec. 20. Bracket times transcribed as printed without assuming a time zone.",
+      "locality": "South Pontotoc High School, Pontotoc County, Mississippi. Tournament in Gatlinburg, Tennessee.",
+      "identities": "South Pontotoc Cougars boys and girls, Crescent, Father Ryan, Powell County, Brewer, Obion Central and Fairview. Smoky Mountain Sports."
+    },
+    {
+      "id": "f4",
+      "statement": "Rocky Top Sports World is at 1870 Sports World Blvd. Admission is $15 per day, cash only. Smoky Mountain Sports says one armband covers every game at every tournament venue that day.",
+      "source_ids": [
+        "venue",
+        "parents"
+      ],
+      "evidence": "Checked the event directory and the organizer\u2019s instructions for spectators. The daily armband applies at all locations.",
+      "statistics": "1870 Sports World Blvd. Daily admission $15.",
+      "date_context": "2026 Smoky Mountain Winter Classic, Dec. 28\u201330. Team records checked Dec. 20. Bracket times transcribed as printed without assuming a time zone.",
+      "locality": "South Pontotoc High School, Pontotoc County, Mississippi. Tournament in Gatlinburg, Tennessee.",
+      "identities": "South Pontotoc Cougars boys and girls, Crescent, Father Ryan, Powell County, Brewer, Obion Central and Fairview. Smoky Mountain Sports."
+    },
+    {
+      "id": "f5",
+      "statement": "The girls\u2019 first result will determine where they play Tuesday, Dec. 29. A win sends them to the Gatlinburg-Pittman High School gym at 150 Proffitt Road. A loss puts them on Court 1 at Rocky Top. They\u2019ll face either Obion Central of Tennessee or Fairview of Alabama.",
+      "source_ids": [
+        "girls",
+        "venue"
+      ],
+      "evidence": "Followed Game 1 into Games 5 and 9, against the winner or loser of Game 2. GP1 is the high school gym and RT1 is at Rocky Top.",
+      "statistics": "Dec. 29. 150 Proffitt Road or Court 1.",
+      "date_context": "2026 Smoky Mountain Winter Classic, Dec. 28\u201330. Team records checked Dec. 20. Bracket times transcribed as printed without assuming a time zone.",
+      "locality": "South Pontotoc High School, Pontotoc County, Mississippi. Tournament in Gatlinburg, Tennessee.",
+      "identities": "South Pontotoc Cougars boys and girls, Crescent, Father Ryan, Powell County, Brewer, Obion Central and Fairview. Smoky Mountain Sports."
+    },
+    {
+      "id": "f6",
+      "statement": "The boys will be on Court 6 at Rocky Top on Tuesday either way. They\u2019ll play Powell County of Kentucky or Brewer of Alabama. The tournament wraps up Wednesday, Dec. 30.",
+      "source_ids": [
+        "boys",
+        "tour"
+      ],
+      "evidence": "Both paths from Game 3 lead to RT6 against a team from Game 4. Organizer lists Dec. 30 as the closing day.",
+      "statistics": "Court 6 on Dec. 29. Final day Dec. 30.",
+      "date_context": "2026 Smoky Mountain Winter Classic, Dec. 28\u201330. Team records checked Dec. 20. Bracket times transcribed as printed without assuming a time zone.",
+      "locality": "South Pontotoc High School, Pontotoc County, Mississippi. Tournament in Gatlinburg, Tennessee.",
+      "identities": "South Pontotoc Cougars boys and girls, Crescent, Father Ryan, Powell County, Brewer, Obion Central and Fairview. Smoky Mountain Sports."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "South Pontotoc fans can watch both basketball teams open the Smoky Mountain Winter Classic without changing courts. Both games are Monday, Dec. 28, on Court 5 at Rocky Top Sports World in Gatlinburg, Tennessee.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The boys, 6\u201310, face Crescent of South Carolina in the White bracket. The girls, 16\u20130, open against Tennessee\u2019s Father Ryan in the Blue bracket. Both matchups are the next games on South Pontotoc\u2019s MaxPreps schedules.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The brackets list the boys at 2:30 p.m. and the girls at 4 p.m. Neither sheet specifies a time zone. Families traveling from Mississippi should confirm local tipoff times with their teams before leaving.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Rocky Top Sports World is at 1870 Sports World Blvd. Admission is $15 per day, cash only. Smoky Mountain Sports says one armband covers every game at every tournament venue that day.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The girls\u2019 first result will determine where they play Tuesday, Dec. 29. A win sends them to the Gatlinburg-Pittman High School gym at 150 Proffitt Road. A loss puts them on Court 1 at Rocky Top. They\u2019ll face either Obion Central of Tennessee or Fairview of Alabama.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "The boys will be on Court 6 at Rocky Top on Tuesday either way. They\u2019ll play Powell County of Kentucky or Brewer of Alabama. The tournament wraps up Wednesday, Dec. 30.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/south-pontotoc-basketball-smoky-mountain-winter-classic-gatlinburg.png",
+    "sha256": "61629446bfc9fda04791fce75d1da7394e10448c78539fb89fedcb0d1e6d693a",
+    "alt_text": "South Pontotoc boys face Crescent and the girls play Father Ryan on Court 5 in Gatlinburg on Dec. 28. Admission is $15 cash per day.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-20T15:09:29.417247+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning shift on December 20, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
