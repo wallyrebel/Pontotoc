@@ -1,0 +1,261 @@
+{
+  "title": "Oxford donor center adds Monday hours as blood drives head to Houston and New Albany",
+  "excerpt": "The Oxford center will also open the Saturday after Christmas. Mobile drives are set for Dec. 21 in Houston and Dec. 23 in New Albany.",
+  "locality": "Regional service information for Pontotoc County readers. All locations in Mississippi. None of these events is advertised as being in Pontotoc.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:oxford:mbs:2026-12-21:holiday-donor-hours",
+    "ms:houston:mbs:2026-12-21:nabors",
+    "ms:new-albany:mbs:2026-12-23:walgreens",
+    "ms:baldwyn:mbs:2026-12-28:food-giant",
+    "ms:saltillo:mbs:2026-12-31:city-hall"
+  ],
+  "sources": [
+    {
+      "id": "special",
+      "title": "Oxford holiday schedule and appointment number",
+      "url": "https://msblood.com/holiday-blood-donations-20-visa/",
+      "publisher": "Mississippi Blood Services",
+      "role": "event",
+      "verified_at": "2026-12-20T22:09:24.965229+00:00",
+      "verification_url": "https://msblood.com/holiday-blood-donations-20-visa/",
+      "published_at": null
+    },
+    {
+      "id": "mobile",
+      "title": "December mobile blood drive calendar",
+      "url": "https://msblood.com/ms-blood-services-mobile-blood-drives-december-19-31-2026/",
+      "publisher": "Mississippi Blood Services",
+      "role": "event",
+      "verified_at": "2026-12-20T22:09:24.965229+00:00",
+      "verification_url": "https://msblood.com/ms-blood-services-mobile-blood-drives-december-19-31-2026/",
+      "published_at": null
+    },
+    {
+      "id": "regular",
+      "title": "Regular center hours and phone numbers",
+      "url": "https://msblood.com/about/locations/",
+      "publisher": "Mississippi Blood Services",
+      "role": "background",
+      "verified_at": "2026-12-20T22:09:24.965229+00:00",
+      "verification_url": "https://msblood.com/about/locations/",
+      "published_at": null
+    },
+    {
+      "id": "houston",
+      "title": "Nabors Home Center in Houston",
+      "url": "https://www.doitbest.com/naborshomecenter/about-nabors/houston/",
+      "publisher": "Nabors Home Centers",
+      "role": "background",
+      "verified_at": "2026-12-20T22:09:24.965229+00:00",
+      "verification_url": "https://www.doitbest.com/naborshomecenter/about-nabors/houston/",
+      "published_at": null
+    },
+    {
+      "id": "walgreens",
+      "title": "New Albany store location",
+      "url": "https://www.walgreens.com/locator/walgreens-225%2Bstate%2Bhighway%2B30%2Bw-new%2Balbany-ms-38652/id%3D12436",
+      "publisher": "Walgreens",
+      "role": "background",
+      "verified_at": "2026-12-20T22:09:24.965229+00:00",
+      "verification_url": "https://www.walgreens.com/locator/walgreens-225%2Bstate%2Bhighway%2B30%2Bw-new%2Balbany-ms-38652/id%3D12436",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County residents planning to give blood Monday, Dec. 21, have two options in north Mississippi. Mississippi Blood Services will open its Oxford center from 9 a.m. to 5 p.m. and hold a mobile drive in Houston from 11 a.m. to 3 p.m.",
+      "source_ids": [
+        "special",
+        "mobile",
+        "regular"
+      ],
+      "evidence": "The Oxford section of the dated notice and the Houston entry in the Monday mobile list each specify these hours.",
+      "statistics": "Oxford 9 a.m. to 5 p.m. Houston 11 a.m. to 3 p.m.",
+      "date_context": "Dec. 21 through 31, 2026 and Jan. 1, 2027. Central time. Checked Dec. 20.",
+      "locality": "Regional service information for Pontotoc County readers. All locations in Mississippi. None of these events is advertised as being in Pontotoc.",
+      "identities": "Mississippi Blood Services, Oxford Donor Center, Nabors Home Center in Houston, Walgreens in New Albany, Food Giant in Baldwyn and Saltillo City Hall"
+    },
+    {
+      "id": "f2",
+      "statement": "The Oxford center usually opens Tuesday through Friday. Its holiday schedule adds Monday and a Saturday session from 9 a.m. to 2:30 p.m. Dec. 26. The center is at 2627 West Oxford Loop, Suite C.",
+      "source_ids": [
+        "regular",
+        "special"
+      ],
+      "evidence": "The regular Oxford listing is Tuesday through Friday. The holiday notice adds Dec. 21 and Dec. 26. Both sources agree on the street and suite.",
+      "statistics": "Dec. 26 from 9 a.m. to 2:30 p.m.",
+      "date_context": "Dec. 21 through 31, 2026 and Jan. 1, 2027. Central time. Checked Dec. 20.",
+      "locality": "Regional service information for Pontotoc County readers. All locations in Mississippi. None of these events is advertised as being in Pontotoc.",
+      "identities": "Mississippi Blood Services, Oxford Donor Center, Nabors Home Center in Houston, Walgreens in New Albany, Food Giant in Baldwyn and Saltillo City Hall"
+    },
+    {
+      "id": "f3",
+      "statement": "Monday\u2019s mobile drive will be at Nabors Home Center, 636 W. Madison in Houston. On Wednesday, Dec. 23, a mobile drive will run from 10 a.m. to 2 p.m. at Walgreens, 225 State Highway 30 W. in New Albany.",
+      "source_ids": [
+        "mobile",
+        "houston",
+        "walgreens"
+      ],
+      "evidence": "The service names the sites and hours. The two host stores list the street addresses.",
+      "statistics": "Houston 636 W. Madison. New Albany 225 State Highway 30 W., 10 a.m. to 2 p.m.",
+      "date_context": "Dec. 21 through 31, 2026 and Jan. 1, 2027. Central time. Checked Dec. 20.",
+      "locality": "Regional service information for Pontotoc County readers. All locations in Mississippi. None of these events is advertised as being in Pontotoc.",
+      "identities": "Mississippi Blood Services, Oxford Donor Center, Nabors Home Center in Houston, Walgreens in New Albany, Food Giant in Baldwyn and Saltillo City Hall"
+    },
+    {
+      "id": "f4",
+      "statement": "In Oxford, the center will keep its 9 a.m. to 5 p.m. hours Tuesday and Wednesday, Dec. 22 and 23. It will open from 7:30 a.m. to 3:30 p.m. on Christmas Eve and close Christmas Day. After the Saturday session, it will close again Dec. 27 and 28.",
+      "source_ids": [
+        "special"
+      ],
+      "evidence": "Read from the Oxford block of the notice, which has different hours from Flowood.",
+      "statistics": "Dec. 22\u201323 from 9 to 5. Dec. 24 from 7:30 to 3:30. Closed Dec. 25, 27 and 28.",
+      "date_context": "Dec. 21 through 31, 2026 and Jan. 1, 2027. Central time. Checked Dec. 20.",
+      "locality": "Regional service information for Pontotoc County readers. All locations in Mississippi. None of these events is advertised as being in Pontotoc.",
+      "identities": "Mississippi Blood Services, Oxford Donor Center, Nabors Home Center in Houston, Walgreens in New Albany, Food Giant in Baldwyn and Saltillo City Hall"
+    },
+    {
+      "id": "f5",
+      "statement": "A mobile drive is scheduled for noon to 4 p.m. Monday, Dec. 28, at Food Giant in Baldwyn. Saltillo City Hall will host one from 9 a.m. to 1 p.m. on New Year\u2019s Eve.",
+      "source_ids": [
+        "mobile"
+      ],
+      "evidence": "The mobile calendar has separate listings for the Monday after Christmas and Dec. 31.",
+      "statistics": "Baldwyn noon to 4. Saltillo 9 to 1.",
+      "date_context": "Dec. 21 through 31, 2026 and Jan. 1, 2027. Central time. Checked Dec. 20.",
+      "locality": "Regional service information for Pontotoc County readers. All locations in Mississippi. None of these events is advertised as being in Pontotoc.",
+      "identities": "Mississippi Blood Services, Oxford Donor Center, Nabors Home Center in Houston, Walgreens in New Albany, Food Giant in Baldwyn and Saltillo City Hall"
+    },
+    {
+      "id": "f6",
+      "statement": "Oxford will reopen from 9 a.m. to 5 p.m. Dec. 29 and 30. Its New Year\u2019s Eve hours are 7:30 a.m. to 3:30 p.m. On New Year\u2019s Day, it will open at 10 a.m. and close at 3:30 p.m.",
+      "source_ids": [
+        "special"
+      ],
+      "evidence": "Final three Oxford entries on the holiday schedule.",
+      "statistics": "Dec. 29\u201330, Dec. 31 and Jan. 1.",
+      "date_context": "Dec. 21 through 31, 2026 and Jan. 1, 2027. Central time. Checked Dec. 20.",
+      "locality": "Regional service information for Pontotoc County readers. All locations in Mississippi. None of these events is advertised as being in Pontotoc.",
+      "identities": "Mississippi Blood Services, Oxford Donor Center, Nabors Home Center in Houston, Walgreens in New Albany, Food Giant in Baldwyn and Saltillo City Hall"
+    },
+    {
+      "id": "f7",
+      "statement": "Mississippi Blood Services says it especially needs donors with A, B and O blood types. Its Dec. 21\u201331 notice for Oxford and Flowood lists a $20 Visa gift card for whole blood donors and a $50 card for platelet donors and eligible double red cell donors. The mobile drive announcement lists a separate thank-you gift without specifying a value.",
+      "source_ids": [
+        "special",
+        "mobile"
+      ],
+      "evidence": "The center notice and flyer specify Oxford and Flowood. The mobile flyer promises a thank-you gift at mobile drives and does not give a dollar amount. No individual eligibility is asserted.",
+      "statistics": "Dec. 21\u201331 center program. The $20 and $50 offers depend on donation type.",
+      "date_context": "Dec. 21 through 31, 2026 and Jan. 1, 2027. Central time. Checked Dec. 20.",
+      "locality": "Regional service information for Pontotoc County readers. All locations in Mississippi. None of these events is advertised as being in Pontotoc.",
+      "identities": "Mississippi Blood Services, Oxford Donor Center, Nabors Home Center in Houston, Walgreens in New Albany, Food Giant in Baldwyn and Saltillo City Hall"
+    },
+    {
+      "id": "f8",
+      "statement": "To schedule a center appointment, call 601-368-2673. The mobile drives accept walk-ins. Mississippi Blood Services says mobile stops and hours can change. Call 888-902-5663 to check before leaving.",
+      "source_ids": [
+        "mobile",
+        "special",
+        "regular"
+      ],
+      "evidence": "The donor center scheduling line is listed in the location directory and the holiday notice. The mobile listing welcomes walk-ins and gives 888-90-BLOOD, also printed in digits in the directory.",
+      "statistics": "601-368-2673 for scheduling. 888-902-5663 for mobile drives.",
+      "date_context": "Dec. 21 through 31, 2026 and Jan. 1, 2027. Central time. Checked Dec. 20.",
+      "locality": "Regional service information for Pontotoc County readers. All locations in Mississippi. None of these events is advertised as being in Pontotoc.",
+      "identities": "Mississippi Blood Services, Oxford Donor Center, Nabors Home Center in Houston, Walgreens in New Albany, Food Giant in Baldwyn and Saltillo City Hall"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County residents planning to give blood Monday, Dec. 21, have two options in north Mississippi. Mississippi Blood Services will open its Oxford center from 9 a.m. to 5 p.m. and hold a mobile drive in Houston from 11 a.m. to 3 p.m.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Oxford center usually opens Tuesday through Friday. Its holiday schedule adds Monday and a Saturday session from 9 a.m. to 2:30 p.m. Dec. 26. The center is at 2627 West Oxford Loop, Suite C.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Monday\u2019s mobile drive will be at Nabors Home Center, 636 W. Madison in Houston. On Wednesday, Dec. 23, a mobile drive will run from 10 a.m. to 2 p.m. at Walgreens, 225 State Highway 30 W. in New Albany.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "In Oxford, the center will keep its 9 a.m. to 5 p.m. hours Tuesday and Wednesday, Dec. 22 and 23. It will open from 7:30 a.m. to 3:30 p.m. on Christmas Eve and close Christmas Day. After the Saturday session, it will close again Dec. 27 and 28.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "A mobile drive is scheduled for noon to 4 p.m. Monday, Dec. 28, at Food Giant in Baldwyn. Saltillo City Hall will host one from 9 a.m. to 1 p.m. on New Year\u2019s Eve.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Oxford will reopen from 9 a.m. to 5 p.m. Dec. 29 and 30. Its New Year\u2019s Eve hours are 7:30 a.m. to 3:30 p.m. On New Year\u2019s Day, it will open at 10 a.m. and close at 3:30 p.m.",
+      "fact_ids": [
+        "f6"
+      ]
+    },
+    {
+      "text": "Mississippi Blood Services says it especially needs donors with A, B and O blood types. Its Dec. 21\u201331 notice for Oxford and Flowood lists a $20 Visa gift card for whole blood donors and a $50 card for platelet donors and eligible double red cell donors. The mobile drive announcement lists a separate thank-you gift without specifying a value.",
+      "fact_ids": [
+        "f7"
+      ]
+    },
+    {
+      "text": "To schedule a center appointment, call 601-368-2673. The mobile drives accept walk-ins. Mississippi Blood Services says mobile stops and hours can change. Call 888-902-5663 to check before leaving.",
+      "fact_ids": [
+        "f8"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/oxford-donor-center-holiday-hours-houston-new-albany-blood-drives.png",
+    "sha256": "7d1ebde738241fb2f0db3fc76c6a39b995247761eebe5da7a36a67804d45a08f",
+    "alt_text": "Dec. 21 donor hours are 9 a.m. to 5 p.m. in Oxford and 11 a.m. to 3 p.m. in Houston. New Albany\u2019s drive is Dec. 23 from 10 a.m. to 2 p.m.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-20T22:09:24.965229+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon shift on December 20, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
