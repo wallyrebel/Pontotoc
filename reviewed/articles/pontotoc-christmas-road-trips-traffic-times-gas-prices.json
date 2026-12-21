@@ -1,0 +1,173 @@
+{
+  "title": "Christmas travel forecast points to a shorter rush on Thursday than Wednesday",
+  "excerpt": "For Pontotoc drivers, AAA\u2019s traffic forecast shows a three-hour peak on Christmas Eve. A 15-gallon fill-up at Monday\u2019s county average costs $47.73.",
+  "locality": "Pontotoc County, Mississippi, with neighboring county costs. National traffic outlook in local times, not a forecast for a particular highway.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:aaa:2026-12-23:christmas-departures-and-return-traffic"
+  ],
+  "sources": [
+    {
+      "id": "drive",
+      "title": "AAA year-end travel forecast and INRIX traffic table",
+      "url": "https://newsroom.aaa.com/2026/12/aaa-year-end-holiday-travel-forecast-2/",
+      "publisher": "AAA",
+      "role": "event",
+      "verified_at": "2026-12-21T15:10:16.591070+00:00",
+      "verification_url": "https://newsroom.aaa.com/2026/12/aaa-year-end-holiday-travel-forecast-2/",
+      "published_at": "2026-12-09T00:01:35-05:00"
+    },
+    {
+      "id": "map",
+      "title": "Daily Mississippi gas prices and county map",
+      "url": "https://gasprices.aaa.com/?state=MS",
+      "publisher": "AAA",
+      "role": "background",
+      "verified_at": "2026-12-21T15:10:16.591070+00:00",
+      "verification_url": "https://gasprices.aaa.com/?state=MS",
+      "published_at": null
+    },
+    {
+      "id": "roads",
+      "title": "Mississippi road conditions, cameras and alerts",
+      "url": "https://www.mdottraffic.com/landing.aspx",
+      "publisher": "Mississippi Department of Transportation",
+      "role": "background",
+      "verified_at": "2026-12-21T15:10:16.591070+00:00",
+      "verification_url": "https://www.mdottraffic.com/landing.aspx",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc families choosing between Wednesday and Thursday for a Christmas road trip face a much shorter stretch of heavy traffic on Christmas Eve. The national forecast from INRIX puts the busiest hours at 2 to 5 p.m. Thursday, compared with 11 a.m. to 8 p.m. Wednesday, Dec. 23.",
+      "source_ids": [
+        "drive"
+      ],
+      "evidence": "AAA published the INRIX table for Dec. 23 and 24. The windows span nine hours Wednesday and three hours Thursday.",
+      "statistics": "Dec. 23 from 11 a.m. to 8 p.m. Dec. 24 from 2 to 5 p.m.",
+      "date_context": "Reviewed Monday, Dec. 21, 2026. Christmas Day is Friday, Dec. 25. The holiday forecast covers Dec. 23 through Jan. 3, 2027. Times are local to the trip. Gasoline figures are Monday snapshots.",
+      "locality": "Pontotoc County, Mississippi, with neighboring county costs. National traffic outlook in local times, not a forecast for a particular highway.",
+      "identities": "AAA, transportation data provider INRIX and the Mississippi Department of Transportation. No individuals named."
+    },
+    {
+      "id": "f2",
+      "statement": "INRIX expects lighter traffic before 10 a.m. Wednesday and before noon Thursday. Christmas Day itself should bring little extra congestion. AAA projects 108.4 million people will travel by car nationwide from Dec. 23 through Jan. 3.",
+      "source_ids": [
+        "drive"
+      ],
+      "evidence": "The table gives local times for each route and minimal Christmas Day impact. The forecast by mode counts people taking road trips across the full year-end period.",
+      "statistics": "Before 10 a.m. Dec. 23 and noon Dec. 24. 108.4 million people by car.",
+      "date_context": "Reviewed Monday, Dec. 21, 2026. Christmas Day is Friday, Dec. 25. The holiday forecast covers Dec. 23 through Jan. 3, 2027. Times are local to the trip. Gasoline figures are Monday snapshots.",
+      "locality": "Pontotoc County, Mississippi, with neighboring county costs. National traffic outlook in local times, not a forecast for a particular highway.",
+      "identities": "AAA, transportation data provider INRIX and the Mississippi Department of Transportation. No individuals named."
+    },
+    {
+      "id": "f3",
+      "statement": "For drivers budgeting for the trip, 15 gallons of regular gasoline would cost $47.73 at Monday\u2019s Pontotoc County average, about $1.85 more than at the Mississippi average. AAA put the county at $3.18 a gallon and the state at $3.06.",
+      "source_ids": [
+        "map"
+      ],
+      "evidence": "Used unrounded AAA regular gasoline figures for the fill-up calculation. Prices per gallon rounded to cents after calculation.",
+      "statistics": "15 \u00d7 $3.182 = $47.73. State $3.0587. Difference on 15 gallons is $1.8495.",
+      "date_context": "Reviewed Monday, Dec. 21, 2026. Christmas Day is Friday, Dec. 25. The holiday forecast covers Dec. 23 through Jan. 3, 2027. Times are local to the trip. Gasoline figures are Monday snapshots.",
+      "locality": "Pontotoc County, Mississippi, with neighboring county costs. National traffic outlook in local times, not a forecast for a particular highway.",
+      "identities": "AAA, transportation data provider INRIX and the Mississippi Department of Transportation. No individuals named."
+    },
+    {
+      "id": "f4",
+      "statement": "The same fill-up would cost about $1.92 less in Union County than in Pontotoc County at Monday\u2019s averages. Union averaged $3.05 a gallon, Lee $3.15 and Lafayette $3.26. Prices at individual stations vary.",
+      "source_ids": [
+        "map"
+      ],
+      "evidence": "Checked the same daily map for all four Mississippi counties. The calculation uses the unrounded prices.",
+      "statistics": "Union $3.054, Lee $3.152, Lafayette $3.255. 15 \u00d7 ($3.182 \u2212 $3.054) = $1.92.",
+      "date_context": "Reviewed Monday, Dec. 21, 2026. Christmas Day is Friday, Dec. 25. The holiday forecast covers Dec. 23 through Jan. 3, 2027. Times are local to the trip. Gasoline figures are Monday snapshots.",
+      "locality": "Pontotoc County, Mississippi, with neighboring county costs. National traffic outlook in local times, not a forecast for a particular highway.",
+      "identities": "AAA, transportation data provider INRIX and the Mississippi Department of Transportation. No individuals named."
+    },
+    {
+      "id": "f5",
+      "statement": "For the trip home, INRIX favors leaving before 10 a.m. Saturday or before 11 a.m. Sunday. Conditions on a particular highway can differ from the national outlook. Drivers can check the Mississippi Department of Transportation\u2019s traffic cameras and sign up for alerts along their route.",
+      "source_ids": [
+        "drive",
+        "roads"
+      ],
+      "evidence": "Dec. 26 and 27 return travel windows in the INRIX table and live camera and route alert options on MDOTtraffic.",
+      "statistics": "Before 10 a.m. Dec. 26 or 11 a.m. Dec. 27.",
+      "date_context": "Reviewed Monday, Dec. 21, 2026. Christmas Day is Friday, Dec. 25. The holiday forecast covers Dec. 23 through Jan. 3, 2027. Times are local to the trip. Gasoline figures are Monday snapshots.",
+      "locality": "Pontotoc County, Mississippi, with neighboring county costs. National traffic outlook in local times, not a forecast for a particular highway.",
+      "identities": "AAA, transportation data provider INRIX and the Mississippi Department of Transportation. No individuals named."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc families choosing between Wednesday and Thursday for a Christmas road trip face a much shorter stretch of heavy traffic on Christmas Eve. The national forecast from INRIX puts the busiest hours at 2 to 5 p.m. Thursday, compared with 11 a.m. to 8 p.m. Wednesday, Dec. 23.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "INRIX expects lighter traffic before 10 a.m. Wednesday and before noon Thursday. Christmas Day itself should bring little extra congestion. AAA projects 108.4 million people will travel by car nationwide from Dec. 23 through Jan. 3.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For drivers budgeting for the trip, 15 gallons of regular gasoline would cost $47.73 at Monday\u2019s Pontotoc County average, about $1.85 more than at the Mississippi average. AAA put the county at $3.18 a gallon and the state at $3.06.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The same fill-up would cost about $1.92 less in Union County than in Pontotoc County at Monday\u2019s averages. Union averaged $3.05 a gallon, Lee $3.15 and Lafayette $3.26. Prices at individual stations vary.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "For the trip home, INRIX favors leaving before 10 a.m. Saturday or before 11 a.m. Sunday. Conditions on a particular highway can differ from the national outlook. Drivers can check the Mississippi Department of Transportation\u2019s traffic cameras and sign up for alerts along their route.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-christmas-road-trips-traffic-times-gas-prices.png",
+    "sha256": "38895410a5ea8cec11dd4397d5bec1a122856e0438b8b5597a1f7b45793f5f1e",
+    "alt_text": "INRIX expects lighter traffic before 10 a.m. Wednesday and noon Thursday, with little extra traffic on Christmas Day.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-21T15:10:16.591070+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning shift on December 21, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
