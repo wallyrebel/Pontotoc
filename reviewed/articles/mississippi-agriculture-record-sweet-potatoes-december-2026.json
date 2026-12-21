@@ -1,0 +1,232 @@
+{
+  "title": "Mississippi agriculture tops $10 billion for first time as MSU values sweet potatoes at $117 million",
+  "excerpt": "Mississippi State puts 2026 agricultural production at $10.4 billion. In a separate USDA tally, sweet potato shipments fell to 680,000 pounds last week.",
+  "locality": "Pontotoc County and Mississippi. The local experiment station supplies sweet potato growers. The production and truck figures cover Mississippi statewide.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:msu-extension:2026-12-21:agriculture-year-end-value",
+    "us:usda:ams:2026-12-19:mississippi-sweet-potato-truck-shipments"
+  ],
+  "sources": [
+    {
+      "id": "msu",
+      "title": "Mississippi State\u2019s 2026 agriculture estimate",
+      "url": "https://extension.msstate.edu/news/feature-story/2026/mississippi-ag-tops-10b-for-first-time",
+      "publisher": "Mississippi State University Extension Service",
+      "role": "event",
+      "verified_at": "2026-12-21T22:08:06.825752+00:00",
+      "verification_url": "https://extension.msstate.edu/news/feature-story/2026/mississippi-ag-tops-10b-for-first-time",
+      "published_at": null
+    },
+    {
+      "id": "birds",
+      "title": "Mississippi poultry and egg values",
+      "url": "https://extension.msstate.edu/news/feature-story/2026/lower-egg-prices-decrease-poultry-value",
+      "publisher": "Mississippi State University Extension Service",
+      "role": "event",
+      "verified_at": "2026-12-21T22:08:06.825752+00:00",
+      "verification_url": "https://extension.msstate.edu/news/feature-story/2026/lower-egg-prices-decrease-poultry-value",
+      "published_at": null
+    },
+    {
+      "id": "local",
+      "title": "Sweet potato research and planting material in Pontotoc",
+      "url": "https://www.msstate.edu/newsroom/article/2026/11/keeping-thanksgiving-sweet-msus-mafes-pontotoc-experiment-station-receives",
+      "publisher": "Mississippi State University",
+      "role": "background",
+      "verified_at": "2026-12-21T22:08:06.825752+00:00",
+      "verification_url": "https://www.msstate.edu/newsroom/article/2026/11/keeping-thanksgiving-sweet-msus-mafes-pontotoc-experiment-station-receives",
+      "published_at": null
+    },
+    {
+      "id": "trucks",
+      "title": "USDA movement tables, Dec. 21 edition, page 618 (rolling PDF)",
+      "url": "https://www.ams.usda.gov/mnreports/fvddaily_move.pdf",
+      "publisher": "USDA Agricultural Marketing Service",
+      "role": "background",
+      "verified_at": "2026-12-21T22:08:06.825752+00:00",
+      "verification_url": "https://www.ams.usda.gov/mnreports/fvddaily_move.pdf",
+      "published_at": null
+    },
+    {
+      "id": "week",
+      "title": "Dec. 14 coverage of the preceding week\u2019s truck shipments",
+      "url": "https://pontotocnews.com/pontotoc-news/mississippi-sweet-potato-shipments-hold-demand-december-twelve/",
+      "publisher": "Pontotoc News",
+      "role": "background",
+      "verified_at": "2026-12-21T22:08:06.825752+00:00",
+      "verification_url": "https://pontotocnews.com/pontotoc-news/mississippi-sweet-potato-shipments-hold-demand-december-twelve/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Mississippi State University economists put the value of the state\u2019s sweet potato crop at $117 million Monday as they estimated Mississippi agricultural production topped $10 billion for the first time.",
+      "source_ids": [
+        "msu"
+      ],
+      "evidence": "Dec. 21 MSU Extension year-end release identifies sweet potatoes as the tenth listed commodity and the statewide total as a new record. All 2026 values are estimates.",
+      "statistics": "$117 million statewide. First year over $10 billion.",
+      "date_context": "Monday, Dec. 21, 2026 reports. Annual statewide production estimates and sweet potato shipment entries dated Dec. 12 and 19. Central time.",
+      "locality": "Pontotoc County and Mississippi. The local experiment station supplies sweet potato growers. The production and truck figures cover Mississippi statewide.",
+      "identities": "Mississippi State University Extension Service, the Pontotoc Ridge-Flatwoods Branch, agricultural economist Josh Maples and USDA Agricultural Marketing Service"
+    },
+    {
+      "id": "f2",
+      "statement": "The $10.4 billion estimate for 2026 is up 12% from last year. It includes nearly $851.7 million in government payments, up 81% from 2025. Those payments include crop insurance and relief efforts.",
+      "source_ids": [
+        "msu"
+      ],
+      "evidence": "MSU explicitly includes safety net payments in the statewide total and gives both changes. The statewide figure is not net farm income.",
+      "statistics": "$10.4 billion, up 12%. Nearly $851.7 million, up 81%.",
+      "date_context": "Monday, Dec. 21, 2026 reports. Annual statewide production estimates and sweet potato shipment entries dated Dec. 12 and 19. Central time.",
+      "locality": "Pontotoc County and Mississippi. The local experiment station supplies sweet potato growers. The production and truck figures cover Mississippi statewide.",
+      "identities": "Mississippi State University Extension Service, the Pontotoc Ridge-Flatwoods Branch, agricultural economist Josh Maples and USDA Agricultural Marketing Service"
+    },
+    {
+      "id": "f3",
+      "statement": "Pontotoc plays a role at the start of the sweet potato growing season. Mississippi State\u2019s Pontotoc Ridge-Flatwoods Branch supplies farmers across the Southeast with virus-free tissue cultures and young plants known as slips.",
+      "source_ids": [
+        "local"
+      ],
+      "evidence": "University reporting identifies the station, planting materials and service region. No county-level production value was given.",
+      "statistics": "None asserted.",
+      "date_context": "Monday, Dec. 21, 2026 reports. Annual statewide production estimates and sweet potato shipment entries dated Dec. 12 and 19. Central time.",
+      "locality": "Pontotoc County and Mississippi. The local experiment station supplies sweet potato growers. The production and truck figures cover Mississippi statewide.",
+      "identities": "Mississippi State University Extension Service, the Pontotoc Ridge-Flatwoods Branch, agricultural economist Josh Maples and USDA Agricultural Marketing Service"
+    },
+    {
+      "id": "f4",
+      "statement": "At the shipping end, the U.S. Department of Agriculture recorded 680,000 pounds of Mississippi sweet potatoes moving by truck in the week ending Dec. 19. That was down 800,000 pounds from the previous week\u2019s 1.48 million.",
+      "source_ids": [
+        "trucks",
+        "week"
+      ],
+      "evidence": "Reviewed the Dec. 21 USDA movement table on page 618 and unit legend on page 1. The state row under sweet potatoes lists 17 units on Saturday. Checked the prior Dec. 12 volume against the published report and USDA agricultural transport data.",
+      "statistics": "17 times 40,000 pounds equals 680,000. Subtracting that from 1,480,000 gives 800,000.",
+      "date_context": "Monday, Dec. 21, 2026 reports. Annual statewide production estimates and sweet potato shipment entries dated Dec. 12 and 19. Central time.",
+      "locality": "Pontotoc County and Mississippi. The local experiment station supplies sweet potato growers. The production and truck figures cover Mississippi statewide.",
+      "identities": "Mississippi State University Extension Service, the Pontotoc Ridge-Flatwoods Branch, agricultural economist Josh Maples and USDA Agricultural Marketing Service"
+    },
+    {
+      "id": "f5",
+      "statement": "Even with that drop, Mississippi\u2019s truck shipments for the season reached 20.4 million pounds, about 54% ahead of the 13.28 million pounds recorded at the same point last season. USDA\u2019s figures cover shipments from across Mississippi and give no separate total for Pontotoc County.",
+      "source_ids": [
+        "trucks"
+      ],
+      "evidence": "The same row has 510 units in this season\u2019s total and 332 at this point last season. The final prior-season column is separate. The seasonal volume is distinct from the university\u2019s dollar estimate.",
+      "statistics": "510 and 332 units of 40,000 pounds. The difference divided by 332 is 53.6%.",
+      "date_context": "Monday, Dec. 21, 2026 reports. Annual statewide production estimates and sweet potato shipment entries dated Dec. 12 and 19. Central time.",
+      "locality": "Pontotoc County and Mississippi. The local experiment station supplies sweet potato growers. The production and truck figures cover Mississippi statewide.",
+      "identities": "Mississippi State University Extension Service, the Pontotoc Ridge-Flatwoods Branch, agricultural economist Josh Maples and USDA Agricultural Marketing Service"
+    },
+    {
+      "id": "f6",
+      "statement": "Poultry remained Mississippi\u2019s most valuable agricultural commodity at an estimated $3.62 billion, down about 3%. Extension economist Josh Maples attributed most of the decline to eggs, whose value fell from $376 million to $264 million. Broilers held near $3.36 billion.",
+      "source_ids": [
+        "msu",
+        "birds"
+      ],
+      "evidence": "Cross-checked the statewide ranking and total with the separate poultry report and the economist\u2019s breakdown.",
+      "statistics": "$3.62 billion down about 3%. Egg value declined $112 million.",
+      "date_context": "Monday, Dec. 21, 2026 reports. Annual statewide production estimates and sweet potato shipment entries dated Dec. 12 and 19. Central time.",
+      "locality": "Pontotoc County and Mississippi. The local experiment station supplies sweet potato growers. The production and truck figures cover Mississippi statewide.",
+      "identities": "Mississippi State University Extension Service, the Pontotoc Ridge-Flatwoods Branch, agricultural economist Josh Maples and USDA Agricultural Marketing Service"
+    },
+    {
+      "id": "f7",
+      "statement": "Soybeans led the state\u2019s row crops. Mississippi State put their value at $1.65 billion, up nearly 54% from last year.",
+      "source_ids": [
+        "msu"
+      ],
+      "evidence": "MSU ranks soybeans first among row crops and third among all agricultural commodities.",
+      "statistics": "$1.65 billion, up nearly 54%.",
+      "date_context": "Monday, Dec. 21, 2026 reports. Annual statewide production estimates and sweet potato shipment entries dated Dec. 12 and 19. Central time.",
+      "locality": "Pontotoc County and Mississippi. The local experiment station supplies sweet potato growers. The production and truck figures cover Mississippi statewide.",
+      "identities": "Mississippi State University Extension Service, the Pontotoc Ridge-Flatwoods Branch, agricultural economist Josh Maples and USDA Agricultural Marketing Service"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Mississippi State University economists put the value of the state\u2019s sweet potato crop at $117 million Monday as they estimated Mississippi agricultural production topped $10 billion for the first time.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The $10.4 billion estimate for 2026 is up 12% from last year. It includes nearly $851.7 million in government payments, up 81% from 2025. Those payments include crop insurance and relief efforts.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Pontotoc plays a role at the start of the sweet potato growing season. Mississippi State\u2019s Pontotoc Ridge-Flatwoods Branch supplies farmers across the Southeast with virus-free tissue cultures and young plants known as slips.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "At the shipping end, the U.S. Department of Agriculture recorded 680,000 pounds of Mississippi sweet potatoes moving by truck in the week ending Dec. 19. That was down 800,000 pounds from the previous week\u2019s 1.48 million.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Even with that drop, Mississippi\u2019s truck shipments for the season reached 20.4 million pounds, about 54% ahead of the 13.28 million pounds recorded at the same point last season. USDA\u2019s figures cover shipments from across Mississippi and give no separate total for Pontotoc County.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Poultry remained Mississippi\u2019s most valuable agricultural commodity at an estimated $3.62 billion, down about 3%. Extension economist Josh Maples attributed most of the decline to eggs, whose value fell from $376 million to $264 million. Broilers held near $3.36 billion.",
+      "fact_ids": [
+        "f6"
+      ]
+    },
+    {
+      "text": "Soybeans led the state\u2019s row crops. Mississippi State put their value at $1.65 billion, up nearly 54% from last year.",
+      "fact_ids": [
+        "f7"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-agriculture-record-sweet-potatoes-december-2026.png",
+    "sha256": "a454d0fb7ca33adfaeafb50dd752e970437afb75ddce12caec0cb0dd5f3bcb6b",
+    "alt_text": "Mississippi State estimates 2026 poultry at $3.62 billion, soybeans at $1.65 billion and sweet potatoes at $117 million.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-21T22:08:06.825752+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 21, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
