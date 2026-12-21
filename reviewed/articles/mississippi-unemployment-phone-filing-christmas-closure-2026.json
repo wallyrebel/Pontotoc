@@ -1,0 +1,194 @@
+{
+  "title": "Mississippi takes unemployment claims by phone ahead of Dec. 24\u201325 closure",
+  "excerpt": "Pontotoc County workers can call 601-493-9427 to file a claim or submit a weekly certification. The state support line will close Thursday and Friday.",
+  "locality": "Pontotoc County, Mississippi, and other counties served by the statewide unemployment insurance phone line. The appeals mailing address is in Jackson.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:mdes:2026-12-24:christmas-phone-filing-service-closure"
+  ],
+  "sources": [
+    {
+      "id": "agency",
+      "title": "State filing instructions and holiday phone hours",
+      "url": "https://mdes.ms.gov/news/",
+      "publisher": "Mississippi Department of Employment Security",
+      "role": "event",
+      "verified_at": "2026-12-21T22:17:02.005005+00:00",
+      "verification_url": "https://mdes.ms.gov/news/",
+      "published_at": null
+    },
+    {
+      "id": "holiday",
+      "title": "Mississippi holiday proclamation (PDF)",
+      "url": "https://www.sos.ms.gov/content/documents/ed_pubs/2026.thanksgiving.christmas.newyears.pdf",
+      "publisher": "Mississippi Secretary of State",
+      "role": "background",
+      "verified_at": "2026-12-21T22:17:02.005005+00:00",
+      "verification_url": "https://www.sos.ms.gov/content/documents/ed_pubs/2026.thanksgiving.christmas.newyears.pdf",
+      "published_at": null
+    },
+    {
+      "id": "previous",
+      "title": "Dec. 14 coverage of the online outage",
+      "url": "https://pontotocnews.com/pontotoc-news/mississippi-unemployment-system-offline-pontotoc-claim-questions/",
+      "publisher": "Pontotoc News",
+      "role": "background",
+      "verified_at": "2026-12-21T22:17:02.005005+00:00",
+      "verification_url": "https://pontotocnews.com/pontotoc-news/mississippi-unemployment-system-offline-pontotoc-claim-questions/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County workers can call 601-493-9427 to file an unemployment claim or submit a weekly certification while Mississippi\u2019s online system is down. The phone line will close Thursday, Dec. 24, and Friday, Dec. 25.",
+      "source_ids": [
+        "agency",
+        "holiday"
+      ],
+      "evidence": "Checked 601-493-9427 in the filing answers. The agency FAQ specifically announces both closure dates for the support line. The state proclamation confirms the days of the week. A statewide service includes callers in Pontotoc County.",
+      "statistics": "Two closed weekdays, Dec. 24 and 25.",
+      "date_context": "Verified Monday, Dec. 21, 2026, Central time. The support line closes Thursday, Dec. 24 and Friday, Dec. 25. The agency FAQ is undated. The state holiday proclamation was signed Oct. 6.",
+      "locality": "Pontotoc County, Mississippi, and other counties served by the statewide unemployment insurance phone line. The appeals mailing address is in Jackson.",
+      "identities": "Mississippi Department of Employment Security, its Unemployment Insurance Support line and Appeals Department, and Gov. Tate Reeves"
+    },
+    {
+      "id": "f2",
+      "statement": "Wednesday is the last day to reach the line before Christmas. The Mississippi Department of Employment Security says staff can take both types of filings during regular business hours and says callers may face longer waits.",
+      "source_ids": [
+        "agency"
+      ],
+      "evidence": "Wednesday, Dec. 23 precedes both closure days. The filing FAQ explicitly covers initial claims and weekly certifications. Checked the number in both answers and the agency\u2019s separate holiday notice in the same advisory.",
+      "statistics": "601-493-9427. No specific wait time or special opening hour is promised.",
+      "date_context": "Verified Monday, Dec. 21, 2026, Central time. The support line closes Thursday, Dec. 24 and Friday, Dec. 25. The agency FAQ is undated. The state holiday proclamation was signed Oct. 6.",
+      "locality": "Pontotoc County, Mississippi, and other counties served by the statewide unemployment insurance phone line. The appeals mailing address is in Jackson.",
+      "identities": "Mississippi Department of Employment Security, its Unemployment Insurance Support line and Appeals Department, and Gov. Tate Reeves"
+    },
+    {
+      "id": "f3",
+      "statement": "When Pontotoc News reported on the outage Dec. 14, the state had listed a number for questions but had yet to spell out an alternative way to file. The agency now says people who need to backdate a claim can also call that number.",
+      "source_ids": [
+        "agency",
+        "previous"
+      ],
+      "evidence": "Compared the dated local coverage of last week\u2019s outage with the current agency FAQ on filing and backdating. This update covers the holiday service change and newly described filing options. No filing deadline or automatic extension is inferred.",
+      "statistics": "Dec. 14 coverage preceded the holiday week.",
+      "date_context": "Verified Monday, Dec. 21, 2026, Central time. The support line closes Thursday, Dec. 24 and Friday, Dec. 25. The agency FAQ is undated. The state holiday proclamation was signed Oct. 6.",
+      "locality": "Pontotoc County, Mississippi, and other counties served by the statewide unemployment insurance phone line. The appeals mailing address is in Jackson.",
+      "identities": "Mississippi Department of Employment Security, its Unemployment Insurance Support line and Appeals Department, and Gov. Tate Reeves"
+    },
+    {
+      "id": "f4",
+      "statement": "Previously scheduled appeal hearings will go ahead, the agency said. It continues to accept appeals by email or mail. The mailing address is Appeals Department, 1235 Echelon Parkway, Jackson, MS 39213.",
+      "source_ids": [
+        "agency"
+      ],
+      "evidence": "The appeals answer says scheduled hearings will take place. Checked department, street, city, state and ZIP against the posted mailing address.",
+      "statistics": "Street number 1235. ZIP code 39213.",
+      "date_context": "Verified Monday, Dec. 21, 2026, Central time. The support line closes Thursday, Dec. 24 and Friday, Dec. 25. The agency FAQ is undated. The state holiday proclamation was signed Oct. 6.",
+      "locality": "Pontotoc County, Mississippi, and other counties served by the statewide unemployment insurance phone line. The appeals mailing address is in Jackson.",
+      "identities": "Mississippi Department of Employment Security, its Unemployment Insurance Support line and Appeals Department, and Gov. Tate Reeves"
+    },
+    {
+      "id": "f5",
+      "statement": "The department warned that benefit payments could be late and that final decisions on appeals would be delayed. As of Monday afternoon, the agency had given no date for restoring online service.",
+      "source_ids": [
+        "agency"
+      ],
+      "evidence": "Separate FAQ answers address possible delays in payments, delays in appeal decisions and the absence of an online restoration timetable.",
+      "statistics": "None asserted.",
+      "date_context": "Verified Monday, Dec. 21, 2026, Central time. The support line closes Thursday, Dec. 24 and Friday, Dec. 25. The agency FAQ is undated. The state holiday proclamation was signed Oct. 6.",
+      "locality": "Pontotoc County, Mississippi, and other counties served by the statewide unemployment insurance phone line. The appeals mailing address is in Jackson.",
+      "identities": "Mississippi Department of Employment Security, its Unemployment Insurance Support line and Appeals Department, and Gov. Tate Reeves"
+    },
+    {
+      "id": "f6",
+      "statement": "Gov. Tate Reeves\u2019 holiday proclamation authorized state offices to close on Christmas Day and left Christmas Eve hours to individual agencies. The department opted to close the line for all of Christmas Eve.",
+      "source_ids": [
+        "agency",
+        "holiday"
+      ],
+      "evidence": "Read the signed Oct. 6 proclamation, including the agency discretion for part or all of Dec. 24. MDES separately confirms its support line closes for both dates.",
+      "statistics": "Christmas Eve is Dec. 24 and Christmas Day is Dec. 25.",
+      "date_context": "Verified Monday, Dec. 21, 2026, Central time. The support line closes Thursday, Dec. 24 and Friday, Dec. 25. The agency FAQ is undated. The state holiday proclamation was signed Oct. 6.",
+      "locality": "Pontotoc County, Mississippi, and other counties served by the statewide unemployment insurance phone line. The appeals mailing address is in Jackson.",
+      "identities": "Mississippi Department of Employment Security, its Unemployment Insurance Support line and Appeals Department, and Gov. Tate Reeves"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County workers can call 601-493-9427 to file an unemployment claim or submit a weekly certification while Mississippi\u2019s online system is down. The phone line will close Thursday, Dec. 24, and Friday, Dec. 25.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Wednesday is the last day to reach the line before Christmas. The Mississippi Department of Employment Security says staff can take both types of filings during regular business hours and says callers may face longer waits.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "When Pontotoc News reported on the outage Dec. 14, the state had listed a number for questions but had yet to spell out an alternative way to file. The agency now says people who need to backdate a claim can also call that number.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Previously scheduled appeal hearings will go ahead, the agency said. It continues to accept appeals by email or mail. The mailing address is Appeals Department, 1235 Echelon Parkway, Jackson, MS 39213.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The department warned that benefit payments could be late and that final decisions on appeals would be delayed. As of Monday afternoon, the agency had given no date for restoring online service.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Gov. Tate Reeves\u2019 holiday proclamation authorized state offices to close on Christmas Day and left Christmas Eve hours to individual agencies. The department opted to close the line for all of Christmas Eve.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-unemployment-phone-filing-christmas-closure-2026.png",
+    "sha256": "ee3366a212b8cf853a5f954230c0e001a2e633eb95e4748f01daf1bd33ca4fdb",
+    "alt_text": "Mississippi unemployment claimants can call 601-493-9427 during business hours. The line will be closed Dec. 24 and 25.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-21T22:17:02.005005+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 21, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
