@@ -1,0 +1,207 @@
+{
+  "title": "Pontotoc\u2019s severe storm risk rises to Level 2 Wednesday",
+  "excerpt": "Forecasters say damaging winds are the main concern for Pontotoc. Tuesday looks dry through noon, with rain chances climbing to 82% by 5 p.m.",
+  "locality": "Pontotoc, Mississippi. City forecast point 34.247 N, 88.999 W. Timing guidance covers the Mid-South.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:spc:2026-12-21:december-23-slight-risk"
+  ],
+  "sources": [
+    {
+      "id": "day2",
+      "title": "Tuesday severe weather map",
+      "url": "https://www.spc.noaa.gov/products/outlook/archive/2026/day2otlk_20261221_0700.html",
+      "publisher": "NOAA Storm Prediction Center",
+      "role": "event",
+      "verified_at": "2026-12-21T15:05:55.536188+00:00",
+      "verification_url": "https://www.spc.noaa.gov/products/outlook/archive/2026/day2otlk_20261221_0700.html",
+      "published_at": "2026-12-21T06:32:00+00:00"
+    },
+    {
+      "id": "day3",
+      "title": "Wednesday severe weather map",
+      "url": "https://www.spc.noaa.gov/products/outlook/archive/2026/day3otlk_20261221_0830.html",
+      "publisher": "NOAA Storm Prediction Center",
+      "role": "event",
+      "verified_at": "2026-12-21T15:05:55.536188+00:00",
+      "verification_url": "https://www.spc.noaa.gov/products/outlook/archive/2026/day3otlk_20261221_0830.html",
+      "published_at": "2026-12-21T08:12:00+00:00"
+    },
+    {
+      "id": "timing",
+      "title": "Memphis forecast office travel outlook",
+      "url": "https://www.facebook.com/373092268193391/posts/1606382341531038",
+      "publisher": "National Weather Service in Memphis",
+      "role": "event",
+      "verified_at": "2026-12-21T15:05:55.536188+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vdUpJ5VAA1j.rss",
+      "published_at": "2026-12-21T12:30:17+00:00"
+    },
+    {
+      "id": "grid",
+      "title": "Pontotoc hourly precipitation forecast",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "publisher": "National Weather Service in Memphis",
+      "role": "background",
+      "verified_at": "2026-12-21T15:05:55.536188+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "published_at": null
+    },
+    {
+      "id": "local",
+      "title": "Local rainfall forecast",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "publisher": "National Weather Service in Memphis",
+      "role": "background",
+      "verified_at": "2026-12-21T15:05:55.536188+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "published_at": null
+    },
+    {
+      "id": "safety",
+      "title": "Severe thunderstorm safety",
+      "url": "https://www.weather.gov/safety/thunderstorm-during",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-21T15:05:55.536188+00:00",
+      "verification_url": "https://www.weather.gov/safety/thunderstorm-during",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc faces a higher risk of severe storms Wednesday than Tuesday night. The Storm Prediction Center\u2019s Monday morning outlook puts the city at Level 1 of 5 Tuesday night and Level 2 of 5 Wednesday, Dec. 23.",
+      "source_ids": [
+        "day2",
+        "day3",
+        "timing"
+      ],
+      "evidence": "Checked both archived categorical maps and their GeoJSON polygons. The Pontotoc forecast point and city reference point fall inside marginal risk Tuesday and slight risk Wednesday. The change in outlook periods is at 6 a.m. Wednesday.",
+      "statistics": "Marginal is 1 of 5. Slight is 2 of 5.",
+      "date_context": "Issued Monday morning, Dec. 21, 2026. Tuesday is Dec. 22 and Wednesday is Dec. 23. Times Central. Day 2 and Day 3 outlooks begin at 6 a.m. local time each day.",
+      "locality": "Pontotoc, Mississippi. City forecast point 34.247 N, 88.999 W. Timing guidance covers the Mid-South.",
+      "identities": "NOAA Storm Prediction Center and the National Weather Service in Memphis. No individuals named."
+    },
+    {
+      "id": "f2",
+      "statement": "Damaging winds are the main concern for holiday travelers, the National Weather Service in Memphis said. Its regional outlook shows isolated severe storms possible Tuesday night into Wednesday morning, then scattered severe storms through late Wednesday afternoon.",
+      "source_ids": [
+        "timing",
+        "day3"
+      ],
+      "evidence": "Read both Monday graphics. Tuesday night into Wednesday morning is the first window. Wednesday morning to late afternoon is the second. Both list damaging wind first. Timing is regional.",
+      "statistics": "None asserted.",
+      "date_context": "Issued Monday morning, Dec. 21, 2026. Tuesday is Dec. 22 and Wednesday is Dec. 23. Times Central. Day 2 and Day 3 outlooks begin at 6 a.m. local time each day.",
+      "locality": "Pontotoc, Mississippi. City forecast point 34.247 N, 88.999 W. Timing guidance covers the Mid-South.",
+      "identities": "NOAA Storm Prediction Center and the National Weather Service in Memphis. No individuals named."
+    },
+    {
+      "id": "f3",
+      "statement": "For anyone leaving Pontotoc on Tuesday, the morning forecast shows a dry stretch through noon. The chance of rain climbs to 18% at 1 p.m., 82% at 5 p.m. and 97% at 6 p.m.",
+      "source_ids": [
+        "grid"
+      ],
+      "evidence": "Hourly precipitation probabilities in the 5:15 a.m. Central update for the Pontotoc grid point. No precipitation in the morning or noon hours.",
+      "statistics": "Tuesday morning through noon 0%, 1 p.m. 18%, 5 p.m. 82%, 6 p.m. 97%.",
+      "date_context": "Issued Monday morning, Dec. 21, 2026. Tuesday is Dec. 22 and Wednesday is Dec. 23. Times Central. Day 2 and Day 3 outlooks begin at 6 a.m. local time each day.",
+      "locality": "Pontotoc, Mississippi. City forecast point 34.247 N, 88.999 W. Timing guidance covers the Mid-South.",
+      "identities": "NOAA Storm Prediction Center and the National Weather Service in Memphis. No individuals named."
+    },
+    {
+      "id": "f4",
+      "statement": "Those percentages describe the chance of rain. The risk of a severe storm is much lower. A half to three-quarters of an inch of rain could fall Tuesday night in Pontotoc.",
+      "source_ids": [
+        "grid",
+        "local",
+        "timing"
+      ],
+      "evidence": "The local forecast lists possible Tuesday night amounts. The Memphis office separately describes a low chance of severe storms.",
+      "statistics": "Tuesday night 0.50 to 0.75 inch possible.",
+      "date_context": "Issued Monday morning, Dec. 21, 2026. Tuesday is Dec. 22 and Wednesday is Dec. 23. Times Central. Day 2 and Day 3 outlooks begin at 6 a.m. local time each day.",
+      "locality": "Pontotoc, Mississippi. City forecast point 34.247 N, 88.999 W. Timing guidance covers the Mid-South.",
+      "identities": "NOAA Storm Prediction Center and the National Weather Service in Memphis. No individuals named."
+    },
+    {
+      "id": "f5",
+      "statement": "The weather service advises drivers who encounter a severe thunderstorm to head for the nearest secure shelter if there\u2019s time to reach it. Anyone caught outdoors should get inside a sturdy building and avoid sheltering under trees.",
+      "source_ids": [
+        "safety"
+      ],
+      "evidence": "Guidance for a vehicle and for people outdoors addresses driving only if there is time and the risk of falling trees.",
+      "statistics": "None asserted.",
+      "date_context": "Issued Monday morning, Dec. 21, 2026. Tuesday is Dec. 22 and Wednesday is Dec. 23. Times Central. Day 2 and Day 3 outlooks begin at 6 a.m. local time each day.",
+      "locality": "Pontotoc, Mississippi. City forecast point 34.247 N, 88.999 W. Timing guidance covers the Mid-South.",
+      "identities": "NOAA Storm Prediction Center and the National Weather Service in Memphis. No individuals named."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc faces a higher risk of severe storms Wednesday than Tuesday night. The Storm Prediction Center\u2019s Monday morning outlook puts the city at Level 1 of 5 Tuesday night and Level 2 of 5 Wednesday, Dec. 23.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Damaging winds are the main concern for holiday travelers, the National Weather Service in Memphis said. Its regional outlook shows isolated severe storms possible Tuesday night into Wednesday morning, then scattered severe storms through late Wednesday afternoon.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For anyone leaving Pontotoc on Tuesday, the morning forecast shows a dry stretch through noon. The chance of rain climbs to 18% at 1 p.m., 82% at 5 p.m. and 97% at 6 p.m.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Those percentages describe the chance of rain. The risk of a severe storm is much lower. A half to three-quarters of an inch of rain could fall Tuesday night in Pontotoc.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The weather service advises drivers who encounter a severe thunderstorm to head for the nearest secure shelter if there\u2019s time to reach it. Anyone caught outdoors should get inside a sturdy building and avoid sheltering under trees.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-severe-storm-risk-wednesday-damaging-winds-december-23.png",
+    "sha256": "04cde4d65a302d970672288815818e86f4ccd4ccaa42180f084ebc91e54a8dc1",
+    "alt_text": "Pontotoc faces a marginal risk Tuesday night and a slight risk Wednesday. Damaging winds are the primary threat.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-21T15:05:55.536188+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning shift on December 21, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
