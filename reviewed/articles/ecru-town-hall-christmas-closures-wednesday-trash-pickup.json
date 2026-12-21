@@ -1,0 +1,139 @@
+{
+  "title": "Ecru Town Hall will close for two days after Wednesday\u2019s trash pickup",
+  "excerpt": "Ecru sets trash collection for Dec. 23. Town Hall on Main Street will be closed Christmas Eve and Christmas Day.",
+  "locality": "Town of Ecru in Pontotoc County, Mississippi. Municipal office closure and service notice. The earlier county route announcement is background.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ecru:town-hall:2026-12-24:christmas-closures"
+  ],
+  "sources": [
+    {
+      "id": "town",
+      "title": "Ecru\u2019s Christmas week notice",
+      "url": "https://www.facebook.com/1204361708550928/posts/1502655435388219",
+      "publisher": "Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-12-21T01:32:52.752767+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-12-20T22:06:45+00:00"
+    },
+    {
+      "id": "directory",
+      "title": "Town Hall hours and contact information",
+      "url": "https://www.mmlonline.com/members/municipalities/Ecru/",
+      "publisher": "Mississippi Municipal League",
+      "role": "background",
+      "verified_at": "2026-12-21T01:32:52.752767+00:00",
+      "verification_url": "https://www.mmlonline.com/members/municipalities/Ecru/",
+      "published_at": null
+    },
+    {
+      "id": "county",
+      "title": "Earlier coverage of the county\u2019s Friday routes",
+      "url": "https://pontotocnews.com/pontotoc-news/pontotoc-county-friday-trash-pickup-christmas-december-23/",
+      "publisher": "Pontotoc News",
+      "role": "background",
+      "verified_at": "2026-12-21T01:32:52.752767+00:00",
+      "verification_url": "https://pontotocnews.com/pontotoc-news/pontotoc-county-friday-trash-pickup-christmas-december-23/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Ecru Town Hall will close Thursday, Dec. 24, and Friday, Dec. 25, for Christmas. The town announced Sunday that trash pickup will be Wednesday, Dec. 23.",
+      "source_ids": [
+        "town"
+      ],
+      "evidence": "Visually reviewed the Town of Ecru holiday graphic in the saved feed. Both image references led to the same 960 by 607 notice. It names Dec. 24 and 25 as closure dates and Wednesday the 23rd for trash.",
+      "statistics": "Two closure dates. One collection date.",
+      "date_context": "Sunday, Dec. 20 notice for Wednesday through Friday, Dec. 23\u201325, 2026. Central time.",
+      "locality": "Town of Ecru in Pontotoc County, Mississippi. Municipal office closure and service notice. The earlier county route announcement is background.",
+      "identities": "Town of Ecru, Ecru Town Hall, Mississippi Municipal League and Pontotoc County Solid Waste"
+    },
+    {
+      "id": "f2",
+      "statement": "Wednesday is the last regular business day before the two-day closure. The Mississippi Municipal League lists Town Hall at 176 Main St., with regular hours of 8 a.m. to 5 p.m. Monday through Friday. The phone number is 662-489-3881.",
+      "source_ids": [
+        "directory",
+        "town"
+      ],
+      "evidence": "The current municipal directory supplies the street address, weekday office hours and phone. These are regular hours. The town did not announce a special Wednesday closing time.",
+      "statistics": "176 Main St. Weekdays 8 a.m. to 5 p.m. Phone 662-489-3881.",
+      "date_context": "Sunday, Dec. 20 notice for Wednesday through Friday, Dec. 23\u201325, 2026. Central time.",
+      "locality": "Town of Ecru in Pontotoc County, Mississippi. Municipal office closure and service notice. The earlier county route announcement is background.",
+      "identities": "Town of Ecru, Ecru Town Hall, Mississippi Municipal League and Pontotoc County Solid Waste"
+    },
+    {
+      "id": "f3",
+      "statement": "The Wednesday pickup date matches the one Pontotoc County Solid Waste gave customers whose trash is normally collected on Fridays. Ecru\u2019s notice gives no collection time or deadline for putting trash out.",
+      "source_ids": [
+        "town",
+        "county"
+      ],
+      "evidence": "The earlier county notice covers its Friday customers. The new town graphic states only the day of collection. No changes to other county routes are inferred.",
+      "statistics": "Dec. 23 for the affected Friday routes.",
+      "date_context": "Sunday, Dec. 20 notice for Wednesday through Friday, Dec. 23\u201325, 2026. Central time.",
+      "locality": "Town of Ecru in Pontotoc County, Mississippi. Municipal office closure and service notice. The earlier county route announcement is background.",
+      "identities": "Town of Ecru, Ecru Town Hall, Mississippi Municipal League and Pontotoc County Solid Waste"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Ecru Town Hall will close Thursday, Dec. 24, and Friday, Dec. 25, for Christmas. The town announced Sunday that trash pickup will be Wednesday, Dec. 23.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Wednesday is the last regular business day before the two-day closure. The Mississippi Municipal League lists Town Hall at 176 Main St., with regular hours of 8 a.m. to 5 p.m. Monday through Friday. The phone number is 662-489-3881.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The Wednesday pickup date matches the one Pontotoc County Solid Waste gave customers whose trash is normally collected on Fridays. Ecru\u2019s notice gives no collection time or deadline for putting trash out.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ecru-town-hall-christmas-closures-wednesday-trash-pickup.png",
+    "sha256": "e4f3dc333ed292790d9a7ee36a5d2e10af54fd2aa33812ac562ed6e799ecbc49",
+    "alt_text": "Ecru trash pickup is Wednesday, Dec. 23. Town Hall will close Thursday and Friday, Dec. 24 and 25.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-21T01:32:52.752767+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental shift on December 20, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
