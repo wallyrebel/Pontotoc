@@ -1,0 +1,210 @@
+{
+  "title": "Mississippi forestry value rises 14% as payments for logging and hauling grow",
+  "excerpt": "Loggers, truckers and wood dealers accounted for $950 million of the $1.68 billion statewide estimate. Wood furniture accounted for 94% of Pontotoc County\u2019s direct forest industry jobs in 2022.",
+  "locality": "Mississippi\u2019s timber harvest and services, with a separate employment breakdown for Pontotoc County, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:msu-extension:2026-12-21:forest-harvest-and-services-value"
+  ],
+  "sources": [
+    {
+      "id": "year",
+      "title": "Mississippi forestry estimates for 2026",
+      "url": "https://extension.msstate.edu/news/feature-story/2026/forestry-value-state-grows-168-billion",
+      "publisher": "Mississippi State University Extension Service",
+      "role": "event",
+      "verified_at": "2026-12-21T22:14:47.420865+00:00",
+      "verification_url": "https://extension.msstate.edu/news/feature-story/2026/forestry-value-state-grows-168-billion",
+      "published_at": "2026-12-21T09:51:00-06:00"
+    },
+    {
+      "id": "county",
+      "title": "Pontotoc County forest industry jobs, Table 1",
+      "url": "https://extension.msstate.edu/publications/the-economic-contributions-forestry-and-forest-products-pontotoc-county",
+      "publisher": "Mississippi State University Extension Service",
+      "role": "background",
+      "verified_at": "2026-12-21T22:14:47.420865+00:00",
+      "verification_url": "https://extension.msstate.edu/publications/the-economic-contributions-forestry-and-forest-products-pontotoc-county",
+      "published_at": null
+    },
+    {
+      "id": "prices",
+      "title": "Mississippi Timber Price Report, third quarter 2026 (PDF)",
+      "url": "https://extension.msstate.edu/media/31524/download?inline=",
+      "publisher": "Mississippi State University Extension Service",
+      "role": "background",
+      "verified_at": "2026-12-21T22:14:47.420865+00:00",
+      "verification_url": "https://extension.msstate.edu/media/31524/download?inline=",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Loggers, truckers and wood dealers earned an estimated $950 million for their services in Mississippi this year, up 18% from 2025. Those payments helped lift the value of Mississippi forestry 14% to $1.68 billion, Mississippi State University reported Monday.",
+      "source_ids": [
+        "year"
+      ],
+      "evidence": "The Dec. 21 Extension report gives year-over-year growth in gross payments for the three services and total estimated value. These figures cover Mississippi.",
+      "statistics": "$950 million, up 18%. Statewide total of $1.68 billion, up 14%.",
+      "date_context": "The Dec. 21, 2026 statewide estimate compares 2026 with 2025. The October price report compares Q3 and Q2 of 2026. The Pontotoc County jobs study uses 2022 data. Central time.",
+      "locality": "Mississippi\u2019s timber harvest and services, with a separate employment breakdown for Pontotoc County, Mississippi.",
+      "identities": "Mississippi State University Extension Service, forest business professor Eric McConnell, Extension forest economist Sabhyata Lamichhane and Pontotoc County woodworkers and landowners"
+    },
+    {
+      "id": "f2",
+      "statement": "In Pontotoc County, wood furniture manufacturing accounted for 94% of jobs directly tied to forestry and forest products in 2022. A separate MSU study put the figure at 4,426 of the county\u2019s 4,703 jobs in those industries.",
+      "source_ids": [
+        "county"
+      ],
+      "evidence": "MSU publication M1735, Table 1, separates direct jobs from indirect and induced effects. These are historical estimates, with no inference about 2026 employment.",
+      "statistics": "4,426 divided by 4,703 equals 94.1% of direct industry jobs in 2022.",
+      "date_context": "The Dec. 21, 2026 statewide estimate compares 2026 with 2025. The October price report compares Q3 and Q2 of 2026. The Pontotoc County jobs study uses 2022 data. Central time.",
+      "locality": "Mississippi\u2019s timber harvest and services, with a separate employment breakdown for Pontotoc County, Mississippi.",
+      "identities": "Mississippi State University Extension Service, forest business professor Eric McConnell, Extension forest economist Sabhyata Lamichhane and Pontotoc County woodworkers and landowners"
+    },
+    {
+      "id": "f3",
+      "statement": "Wood furniture alone accounted for about one in four jobs across the county that year. The study counted both full-time and part-time work. It attributed another 150 jobs to solid wood products and 59 to logging.",
+      "source_ids": [
+        "county"
+      ],
+      "evidence": "Table 1 gives wood furniture\u2019s share of all county jobs, a different denominator from direct industry jobs. The methodology counts full- and part-time jobs.",
+      "statistics": "25.20% of all county jobs in 2022. Solid wood products 150. Logging 59, pulp and paper 41 and support 27 sum to 127 other jobs.",
+      "date_context": "The Dec. 21, 2026 statewide estimate compares 2026 with 2025. The October price report compares Q3 and Q2 of 2026. The Pontotoc County jobs study uses 2022 data. Central time.",
+      "locality": "Mississippi\u2019s timber harvest and services, with a separate employment breakdown for Pontotoc County, Mississippi.",
+      "identities": "Mississippi State University Extension Service, forest business professor Eric McConnell, Extension forest economist Sabhyata Lamichhane and Pontotoc County woodworkers and landowners"
+    },
+    {
+      "id": "f4",
+      "statement": "The new statewide estimate measures the value of standing timber and the services needed to get it to market. Landowners received an estimated $730 million for standing timber, up 10.6%, according to MSU forest business associate professor Eric McConnell. Payments for services accounted for about 57% of the total.",
+      "source_ids": [
+        "year"
+      ],
+      "evidence": "Checked that both components sum to the statewide estimate. McConnell describes the payments for standing trees and services separately.",
+      "statistics": "$730 million plus $950 million equals $1.68 billion. The latter is 56.55% of that total, rounded to 57%.",
+      "date_context": "The Dec. 21, 2026 statewide estimate compares 2026 with 2025. The October price report compares Q3 and Q2 of 2026. The Pontotoc County jobs study uses 2022 data. Central time.",
+      "locality": "Mississippi\u2019s timber harvest and services, with a separate employment breakdown for Pontotoc County, Mississippi.",
+      "identities": "Mississippi State University Extension Service, forest business professor Eric McConnell, Extension forest economist Sabhyata Lamichhane and Pontotoc County woodworkers and landowners"
+    },
+    {
+      "id": "f5",
+      "statement": "The amount of timber harvested rose just 3%. Crews cut more hardwood sawtimber and hardwood pulpwood than a year earlier, while the pine harvest dipped slightly, McConnell said.",
+      "source_ids": [
+        "year"
+      ],
+      "evidence": "MSU compares tonnage with 2025 by product group. Annual harvest volume and its dollar value grew at different rates.",
+      "statistics": "Harvest volume increased 3% statewide.",
+      "date_context": "The Dec. 21, 2026 statewide estimate compares 2026 with 2025. The October price report compares Q3 and Q2 of 2026. The Pontotoc County jobs study uses 2022 data. Central time.",
+      "locality": "Mississippi\u2019s timber harvest and services, with a separate employment breakdown for Pontotoc County, Mississippi.",
+      "identities": "Mississippi State University Extension Service, forest business professor Eric McConnell, Extension forest economist Sabhyata Lamichhane and Pontotoc County woodworkers and landowners"
+    },
+    {
+      "id": "f6",
+      "statement": "Per-ton prices took a different course over the summer. From the second quarter to the third, the average price Mississippi landowners received fell for all six products MSU tracked. Pine pulpwood had the largest percentage drop, down 20.1% from $4.77 to $3.81 a ton.",
+      "source_ids": [
+        "prices",
+        "year"
+      ],
+      "evidence": "The October report\u2019s first two pages give per-ton stumpage averages for six products. Every third-quarter price was lower. The year-end release confirms the trend.",
+      "statistics": "The decline of 96 cents divided by $4.77 gives 20.1%.",
+      "date_context": "The Dec. 21, 2026 statewide estimate compares 2026 with 2025. The October price report compares Q3 and Q2 of 2026. The Pontotoc County jobs study uses 2022 data. Central time.",
+      "locality": "Mississippi\u2019s timber harvest and services, with a separate employment breakdown for Pontotoc County, Mississippi.",
+      "identities": "Mississippi State University Extension Service, forest business professor Eric McConnell, Extension forest economist Sabhyata Lamichhane and Pontotoc County woodworkers and landowners"
+    },
+    {
+      "id": "f7",
+      "statement": "Oak sawtimber fell $5.40 a ton to $51.95, while pine sawtimber slipped 34 cents to $21.69. How much a particular tract brings depends on the distance to a mill, the quality of the timber, the cost of cutting it and how many buyers compete for it, MSU Extension forest economist Sabhyata Lamichhane said.",
+      "source_ids": [
+        "prices",
+        "year"
+      ],
+      "evidence": "Table 1 compares the two quarters. The report warns against using a state average to value a tract. Lamichhane lists four local influences in the Monday update.",
+      "statistics": "Oak fell from $57.35 to $51.95 per ton. Pine fell from $22.03 to $21.69 per ton.",
+      "date_context": "The Dec. 21, 2026 statewide estimate compares 2026 with 2025. The October price report compares Q3 and Q2 of 2026. The Pontotoc County jobs study uses 2022 data. Central time.",
+      "locality": "Mississippi\u2019s timber harvest and services, with a separate employment breakdown for Pontotoc County, Mississippi.",
+      "identities": "Mississippi State University Extension Service, forest business professor Eric McConnell, Extension forest economist Sabhyata Lamichhane and Pontotoc County woodworkers and landowners"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Loggers, truckers and wood dealers earned an estimated $950 million for their services in Mississippi this year, up 18% from 2025. Those payments helped lift the value of Mississippi forestry 14% to $1.68 billion, Mississippi State University reported Monday.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "In Pontotoc County, wood furniture manufacturing accounted for 94% of jobs directly tied to forestry and forest products in 2022. A separate MSU study put the figure at 4,426 of the county\u2019s 4,703 jobs in those industries.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Wood furniture alone accounted for about one in four jobs across the county that year. The study counted both full-time and part-time work. It attributed another 150 jobs to solid wood products and 59 to logging.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The new statewide estimate measures the value of standing timber and the services needed to get it to market. Landowners received an estimated $730 million for standing timber, up 10.6%, according to MSU forest business associate professor Eric McConnell. Payments for services accounted for about 57% of the total.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The amount of timber harvested rose just 3%. Crews cut more hardwood sawtimber and hardwood pulpwood than a year earlier, while the pine harvest dipped slightly, McConnell said.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Per-ton prices took a different course over the summer. From the second quarter to the third, the average price Mississippi landowners received fell for all six products MSU tracked. Pine pulpwood had the largest percentage drop, down 20.1% from $4.77 to $3.81 a ton.",
+      "fact_ids": [
+        "f6"
+      ]
+    },
+    {
+      "text": "Oak sawtimber fell $5.40 a ton to $51.95, while pine sawtimber slipped 34 cents to $21.69. How much a particular tract brings depends on the distance to a mill, the quality of the timber, the cost of cutting it and how many buyers compete for it, MSU Extension forest economist Sabhyata Lamichhane said.",
+      "fact_ids": [
+        "f7"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-forestry-value-timber-prices-pontotoc-furniture-2026.png",
+    "sha256": "5b04debef4963d4efa9f9c66adbdac99237eae7ab6354dbadda5282d5f3c5f71",
+    "alt_text": "Of 4,703 direct forest industry jobs in Pontotoc County in 2022, wood furniture accounted for 4,426, solid wood products for 150 and other forest sectors for 127.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-21T22:14:47.420865+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 21, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
