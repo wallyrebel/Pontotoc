@@ -1,0 +1,198 @@
+{
+  "title": "Pontotoc County Library closes Wednesday for Christmas and reopens Dec. 28",
+  "excerpt": "Tuesday is the last regular day to visit before Christmas. The Pontotoc branch reopens at 9 a.m. Dec. 28. Cardholders can borrow online through Hoopla.",
+  "locality": "Pontotoc County Library at 111 North Main Street, Pontotoc, Mississippi. Local branch holiday hours and digital library access.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:county-library:christmas-closure:2026-12-23"
+  ],
+  "sources": [
+    {
+      "id": "notice",
+      "title": "Library Christmas notice shared Monday by Ecru",
+      "url": "https://www.facebook.com/1204361708550928/posts/1503255308661565",
+      "publisher": "Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-12-21T19:41:55.877091+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-12-21T12:32:46+00:00"
+    },
+    {
+      "id": "hours",
+      "title": "Pontotoc branch hours and contact information",
+      "url": "https://www.dixie.lib.ms.us/locations/pontotoc-county-library/",
+      "publisher": "Dixie Regional Library System",
+      "role": "background",
+      "verified_at": "2026-12-21T19:41:55.877091+00:00",
+      "verification_url": "https://www.dixie.lib.ms.us/locations/pontotoc-county-library/",
+      "published_at": null
+    },
+    {
+      "id": "card",
+      "title": "Library card requirements",
+      "url": "https://www.dixie.lib.ms.us/library-card-registration/",
+      "publisher": "Dixie Regional Library System",
+      "role": "background",
+      "verified_at": "2026-12-21T19:41:55.877091+00:00",
+      "verification_url": "https://www.dixie.lib.ms.us/library-card-registration/",
+      "published_at": null
+    },
+    {
+      "id": "digital",
+      "title": "Hoopla instructions and borrowing limits (PDF)",
+      "url": "https://www.dixie.lib.ms.us/wp-content/uploads/2026/01/Hoopla_Web_Instructions.pdf",
+      "publisher": "Dixie Regional Library System",
+      "role": "background",
+      "verified_at": "2026-12-21T19:41:55.877091+00:00",
+      "verification_url": "https://www.dixie.lib.ms.us/wp-content/uploads/2026/01/Hoopla_Web_Instructions.pdf",
+      "published_at": null
+    },
+    {
+      "id": "hoopla",
+      "title": "Online collection",
+      "url": "https://www.hoopladigital.com/",
+      "publisher": "Hoopla",
+      "role": "background",
+      "verified_at": "2026-12-21T19:41:55.877091+00:00",
+      "verification_url": "https://www.hoopladigital.com/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Tuesday, Dec. 22, is the last regular day to visit the Pontotoc County Library before Christmas. The branch at 111 North Main St. normally opens at 9 a.m. and closes at 6 p.m. on Tuesdays.",
+      "source_ids": [
+        "notice",
+        "hours"
+      ],
+      "evidence": "Matched the local notice with the branch listing for Monday through Thursday and checked the December 2026 calendar. No special Tuesday hours assumed.",
+      "statistics": "Dec. 22, 9 a.m. to 6 p.m. regular hours.",
+      "date_context": "Dec. 21, 2026 notice. Regular hours Dec. 22, closure Dec. 23\u201326, regular Sunday closing Dec. 27. Reopening Dec. 28, 2026, Central time.",
+      "locality": "Pontotoc County Library at 111 North Main Street, Pontotoc, Mississippi. Local branch holiday hours and digital library access.",
+      "identities": "Pontotoc County Library, Dixie Regional Library System, Hoopla and the Town of Ecru"
+    },
+    {
+      "id": "f2",
+      "statement": "The library will close Wednesday, Dec. 23, through Saturday, Dec. 26, according to a holiday notice the Town of Ecru shared Monday. The branch is normally closed on Sundays and will reopen at 9 a.m. Monday, Dec. 28.",
+      "source_ids": [
+        "notice",
+        "hours"
+      ],
+      "evidence": "The original graphic names the branch, Wednesday through Saturday closure and Monday reopening. Sunday is a separate standing closure. Dates and weekdays match the year of the Dec. 21 post.",
+      "statistics": "Dec. 23 through 26. Closed Sundays. Dec. 28 at 9 a.m.",
+      "date_context": "Dec. 21, 2026 notice. Regular hours Dec. 22, closure Dec. 23\u201326, regular Sunday closing Dec. 27. Reopening Dec. 28, 2026, Central time.",
+      "locality": "Pontotoc County Library at 111 North Main Street, Pontotoc, Mississippi. Local branch holiday hours and digital library access.",
+      "identities": "Pontotoc County Library, Dixie Regional Library System, Hoopla and the Town of Ecru"
+    },
+    {
+      "id": "f3",
+      "statement": "Pontotoc County residents who need a card before the break can bring identification showing their name and address to the branch. The Dixie Regional Library System requires a card to borrow e-books. The branch phone number is 662-489-3960.",
+      "source_ids": [
+        "card",
+        "hours"
+      ],
+      "evidence": "County residents are in the service area. Checked the branch phone separately from headquarters and confirmed card identification requirements.",
+      "statistics": "Branch phone 662-489-3960.",
+      "date_context": "Dec. 21, 2026 notice. Regular hours Dec. 22, closure Dec. 23\u201326, regular Sunday closing Dec. 27. Reopening Dec. 28, 2026, Central time.",
+      "locality": "Pontotoc County Library at 111 North Main Street, Pontotoc, Mississippi. Local branch holiday hours and digital library access.",
+      "identities": "Pontotoc County Library, Dixie Regional Library System, Hoopla and the Town of Ecru"
+    },
+    {
+      "id": "f4",
+      "statement": "Cardholders can use the Hoopla website or app to borrow e-books and audiobooks while the building is closed. When setting up an account, choose Dixie Regional Library System in Pontotoc and enter the full library card number, including any zeros at the beginning. Registration also requires an email address and a password.",
+      "source_ids": [
+        "digital",
+        "hoopla"
+      ],
+      "evidence": "Read all three pages of the library\u2019s linked Hoopla instructions. Confirmed the branch selection and leading zeros on page two and email registration on page three. Checked the service homepage for formats.",
+      "statistics": "No specific lending title or availability claimed.",
+      "date_context": "Dec. 21, 2026 notice. Regular hours Dec. 22, closure Dec. 23\u201326, regular Sunday closing Dec. 27. Reopening Dec. 28, 2026, Central time.",
+      "locality": "Pontotoc County Library at 111 North Main Street, Pontotoc, Mississippi. Local branch holiday hours and digital library access.",
+      "identities": "Pontotoc County Library, Dixie Regional Library System, Hoopla and the Town of Ecru"
+    },
+    {
+      "id": "f5",
+      "statement": "Dixie\u2019s guide lists three instant checkouts per card each month. That allowance resets on the first of the month. Readers can also borrow up to two titles marked Flex at a time without using any of the three instant checkouts.",
+      "source_ids": [
+        "digital"
+      ],
+      "evidence": "Dixie\u2019s three-page guide distinguishes a monthly limit from a simultaneous loan limit on page three.",
+      "statistics": "Three instant loans a month and two Flex loans at a time.",
+      "date_context": "Dec. 21, 2026 notice. Regular hours Dec. 22, closure Dec. 23\u201326, regular Sunday closing Dec. 27. Reopening Dec. 28, 2026, Central time.",
+      "locality": "Pontotoc County Library at 111 North Main Street, Pontotoc, Mississippi. Local branch holiday hours and digital library access.",
+      "identities": "Pontotoc County Library, Dixie Regional Library System, Hoopla and the Town of Ecru"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Tuesday, Dec. 22, is the last regular day to visit the Pontotoc County Library before Christmas. The branch at 111 North Main St. normally opens at 9 a.m. and closes at 6 p.m. on Tuesdays.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The library will close Wednesday, Dec. 23, through Saturday, Dec. 26, according to a holiday notice the Town of Ecru shared Monday. The branch is normally closed on Sundays and will reopen at 9 a.m. Monday, Dec. 28.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Pontotoc County residents who need a card before the break can bring identification showing their name and address to the branch. The Dixie Regional Library System requires a card to borrow e-books. The branch phone number is 662-489-3960.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Cardholders can use the Hoopla website or app to borrow e-books and audiobooks while the building is closed. When setting up an account, choose Dixie Regional Library System in Pontotoc and enter the full library card number, including any zeros at the beginning. Registration also requires an email address and a password.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Dixie\u2019s guide lists three instant checkouts per card each month. That allowance resets on the first of the month. Readers can also borrow up to two titles marked Flex at a time without using any of the three instant checkouts.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-county-library-christmas-closure-hoopla.png",
+    "sha256": "b032220dfad0479198a49389e0eb6f6707b4a681c74ec88533ae15b59b74d5f1",
+    "alt_text": "Pontotoc County Library closes Dec. 23\u201326, is normally closed Sundays and reopens Monday, Dec. 28, at 9 a.m.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-21T19:41:55.877091+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental shift on December 21, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
