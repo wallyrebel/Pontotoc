@@ -1,0 +1,228 @@
+{
+  "title": "Two 11\u20130 runs sink Ole Miss women in 69\u201361 loss to South Dakota State",
+  "excerpt": "Jada Richard scored 22 for the Rebels, who led by three with 3:10 left in Florida. Ole Miss hosts Mississippi Valley State on Dec. 27 in Oxford.",
+  "locality": "West Palm Beach, Florida, and Oxford, Mississippi. The Rebels finished their Florida trip Monday and play at home Sunday.",
+  "schema_version": 1,
+  "event_keys": [
+    "us:ncaa:wbb:2026-12-21:ole-miss-south-dakota-state"
+  ],
+  "sources": [
+    {
+      "id": "box",
+      "title": "Official box score and play-by-play",
+      "url": "https://olemisssports.com/sports/womens-basketball/stats/2026-27/south-dakota-state/boxscore/16576",
+      "publisher": "Ole Miss Athletics",
+      "role": "event",
+      "verified_at": "2026-12-21T22:13:19.217727+00:00",
+      "verification_url": "https://olemisssports.com/sports/womens-basketball/stats/2026-27/south-dakota-state/boxscore/16576",
+      "published_at": null
+    },
+    {
+      "id": "olemiss",
+      "title": "Ole Miss game report and next home date",
+      "url": "https://olemisssports.com/news/2026/12/21/womens-basketball-drops-final-contest-of-west-palm-beach-classic",
+      "publisher": "Ole Miss Athletics",
+      "role": "event",
+      "verified_at": "2026-12-21T22:13:19.217727+00:00",
+      "verification_url": "https://olemisssports.com/news/2026/12/21/womens-basketball-drops-final-contest-of-west-palm-beach-classic",
+      "published_at": null
+    },
+    {
+      "id": "jacks",
+      "title": "South Dakota State game report",
+      "url": "https://gojacks.com/news/2026/12/21/womens-basketball-jackrabbits-knock-off-no-21-ole-miss-in-florida",
+      "publisher": "South Dakota State Athletics",
+      "role": "event",
+      "verified_at": "2026-12-21T22:13:19.217727+00:00",
+      "verification_url": "https://gojacks.com/news/2026/12/21/womens-basketball-jackrabbits-knock-off-no-21-ole-miss-in-florida",
+      "published_at": null
+    },
+    {
+      "id": "schedule",
+      "title": "Ole Miss women\u2019s schedule",
+      "url": "https://olemisssports.com/sports/womens-basketball/schedule",
+      "publisher": "Ole Miss Athletics",
+      "role": "background",
+      "verified_at": "2026-12-21T22:13:19.217727+00:00",
+      "verification_url": "https://olemisssports.com/sports/womens-basketball/schedule",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The Ole Miss women led by nine with 3:17 left in the first half and by three with 3:10 left in the second. South Dakota State scored the final 11 points of each half to beat the Rebels 69\u201361 Monday at the West Palm Beach Classic in Florida.",
+      "source_ids": [
+        "box",
+        "olemiss",
+        "jacks"
+      ],
+      "evidence": "Checked the last Ole Miss score in each half in both schools\u2019 official play logs. The score went from 33\u201324 to 33\u201335 and from 61\u201358 to 61\u201369. Both school accounts identify the tournament and site.",
+      "statistics": "35 minus 24 and 69 minus 58 each equal 11. Ole Miss led by nine and three at its last two scoring stops.",
+      "date_context": "Monday, Dec. 21, 2026 at the West Palm Beach Classic. Game clock times show time remaining in the quarter. Sunday, Dec. 27 in Oxford is Central time.",
+      "locality": "West Palm Beach, Florida, and Oxford, Mississippi. The Rebels finished their Florida trip Monday and play at home Sunday.",
+      "identities": "Ole Miss and South Dakota State women\u2019s basketball teams, Jada Richard, Jade Tillman, Talaysia Cooper, Hadley Thul, Emilee Fox and Brooklyn Meyer"
+    },
+    {
+      "id": "f2",
+      "statement": "Jade Tillman tipped in a miss to give Ole Miss that 61\u201358 lead. After two free throws cut the margin to one, Hadley Thul put the Jackrabbits ahead 62\u201361 on a layup with 1:49 to play.",
+      "source_ids": [
+        "box",
+        "jacks"
+      ],
+      "evidence": "Tillman\u2019s offensive rebound and tip-in came at 3:10. Brooklyn Meyer and Mahli Abdouch made one foul shot each before Thul\u2019s go-ahead basket.",
+      "statistics": "61\u201358 to 61\u201360 to 62\u201361 in South Dakota State\u2019s favor.",
+      "date_context": "Monday, Dec. 21, 2026 at the West Palm Beach Classic. Game clock times show time remaining in the quarter. Sunday, Dec. 27 in Oxford is Central time.",
+      "locality": "West Palm Beach, Florida, and Oxford, Mississippi. The Rebels finished their Florida trip Monday and play at home Sunday.",
+      "identities": "Ole Miss and South Dakota State women\u2019s basketball teams, Jada Richard, Jade Tillman, Talaysia Cooper, Hadley Thul, Emilee Fox and Brooklyn Meyer"
+    },
+    {
+      "id": "f3",
+      "statement": "Emilee Fox hit a jumper with 49 seconds left. South Dakota State made five more free throws in the last 23 seconds, bringing its total at the line in the fourth quarter to 11. That matched the Rebels\u2019 entire scoring output for the period.",
+      "source_ids": [
+        "box",
+        "jacks"
+      ],
+      "evidence": "The final five points came at the line from Fox and Abdouch. Checked the South Dakota State quarter shooting line against the Ole Miss quarter score.",
+      "statistics": "Fourth quarter free throws 11 of 14 for South Dakota State. Ole Miss scored 11 in the quarter.",
+      "date_context": "Monday, Dec. 21, 2026 at the West Palm Beach Classic. Game clock times show time remaining in the quarter. Sunday, Dec. 27 in Oxford is Central time.",
+      "locality": "West Palm Beach, Florida, and Oxford, Mississippi. The Rebels finished their Florida trip Monday and play at home Sunday.",
+      "identities": "Ole Miss and South Dakota State women\u2019s basketball teams, Jada Richard, Jade Tillman, Talaysia Cooper, Hadley Thul, Emilee Fox and Brooklyn Meyer"
+    },
+    {
+      "id": "f4",
+      "statement": "Ole Miss had built a 33\u201324 lead before the first of those runs sent the Rebels into halftime down 35\u201333. Jada Richard\u2019s layup at the third-quarter buzzer put Ole Miss back in front 50\u201348.",
+      "source_ids": [
+        "olemiss",
+        "box"
+      ],
+      "evidence": "Checked the last Ole Miss free throw before halftime and the end of the third in both play logs.",
+      "statistics": "Ole Miss scored 22, 11 and 17 in the first three quarters. South Dakota State scored 12, 23 and 13.",
+      "date_context": "Monday, Dec. 21, 2026 at the West Palm Beach Classic. Game clock times show time remaining in the quarter. Sunday, Dec. 27 in Oxford is Central time.",
+      "locality": "West Palm Beach, Florida, and Oxford, Mississippi. The Rebels finished their Florida trip Monday and play at home Sunday.",
+      "identities": "Ole Miss and South Dakota State women\u2019s basketball teams, Jada Richard, Jade Tillman, Talaysia Cooper, Hadley Thul, Emilee Fox and Brooklyn Meyer"
+    },
+    {
+      "id": "f5",
+      "statement": "The Rebels went 4 for 17 from the floor in the fourth quarter and missed all eight of their 3-point tries. The Jackrabbits won without making a 3-pointer all afternoon.",
+      "source_ids": [
+        "box"
+      ],
+      "evidence": "Both box scores list fourth-quarter splits and full-game perimeter shooting.",
+      "statistics": "Ole Miss shot 4 of 17 and 0 of 8 from deep in the fourth. South Dakota State went 0 of 11 from three in the game.",
+      "date_context": "Monday, Dec. 21, 2026 at the West Palm Beach Classic. Game clock times show time remaining in the quarter. Sunday, Dec. 27 in Oxford is Central time.",
+      "locality": "West Palm Beach, Florida, and Oxford, Mississippi. The Rebels finished their Florida trip Monday and play at home Sunday.",
+      "identities": "Ole Miss and South Dakota State women\u2019s basketball teams, Jada Richard, Jade Tillman, Talaysia Cooper, Hadley Thul, Emilee Fox and Brooklyn Meyer"
+    },
+    {
+      "id": "f6",
+      "statement": "Richard finished with 22 points, seven rebounds and five steals. Talaysia Cooper added 15 points for Ole Miss. Brooklyn Meyer made eight of nine shots from the field to lead South Dakota State with 20 points.",
+      "source_ids": [
+        "box",
+        "olemiss",
+        "jacks"
+      ],
+      "evidence": "Cross-checked individual lines and name spellings on the two athletics sites.",
+      "statistics": "Richard 22 points, seven rebounds, five steals. Cooper 15 points. Meyer 20 on 8-of-9 shooting and four made free throws.",
+      "date_context": "Monday, Dec. 21, 2026 at the West Palm Beach Classic. Game clock times show time remaining in the quarter. Sunday, Dec. 27 in Oxford is Central time.",
+      "locality": "West Palm Beach, Florida, and Oxford, Mississippi. The Rebels finished their Florida trip Monday and play at home Sunday.",
+      "identities": "Ole Miss and South Dakota State women\u2019s basketball teams, Jada Richard, Jade Tillman, Talaysia Cooper, Hadley Thul, Emilee Fox and Brooklyn Meyer"
+    },
+    {
+      "id": "f7",
+      "statement": "Ole Miss (11\u20132) hosts Mississippi Valley State at 2 p.m. Central on Sunday, Dec. 27, at the SJB Pavilion in Oxford.",
+      "source_ids": [
+        "olemiss",
+        "schedule",
+        "jacks"
+      ],
+      "evidence": "Both schools give the Rebels\u2019 updated record. Ole Miss lists the site, start time, time zone and opponent.",
+      "statistics": "11 wins and two losses. Dec. 27 at 2 p.m. Central.",
+      "date_context": "Monday, Dec. 21, 2026 at the West Palm Beach Classic. Game clock times show time remaining in the quarter. Sunday, Dec. 27 in Oxford is Central time.",
+      "locality": "West Palm Beach, Florida, and Oxford, Mississippi. The Rebels finished their Florida trip Monday and play at home Sunday.",
+      "identities": "Ole Miss and South Dakota State women\u2019s basketball teams, Jada Richard, Jade Tillman, Talaysia Cooper, Hadley Thul, Emilee Fox and Brooklyn Meyer"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The Ole Miss women led by nine with 3:17 left in the first half and by three with 3:10 left in the second. South Dakota State scored the final 11 points of each half to beat the Rebels 69\u201361 Monday at the West Palm Beach Classic in Florida.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Jade Tillman tipped in a miss to give Ole Miss that 61\u201358 lead. After two free throws cut the margin to one, Hadley Thul put the Jackrabbits ahead 62\u201361 on a layup with 1:49 to play.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Emilee Fox hit a jumper with 49 seconds left. South Dakota State made five more free throws in the last 23 seconds, bringing its total at the line in the fourth quarter to 11. That matched the Rebels\u2019 entire scoring output for the period.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Ole Miss had built a 33\u201324 lead before the first of those runs sent the Rebels into halftime down 35\u201333. Jada Richard\u2019s layup at the third-quarter buzzer put Ole Miss back in front 50\u201348.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The Rebels went 4 for 17 from the floor in the fourth quarter and missed all eight of their 3-point tries. The Jackrabbits won without making a 3-pointer all afternoon.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Richard finished with 22 points, seven rebounds and five steals. Talaysia Cooper added 15 points for Ole Miss. Brooklyn Meyer made eight of nine shots from the field to lead South Dakota State with 20 points.",
+      "fact_ids": [
+        "f6"
+      ]
+    },
+    {
+      "text": "Ole Miss (11\u20132) hosts Mississippi Valley State at 2 p.m. Central on Sunday, Dec. 27, at the SJB Pavilion in Oxford.",
+      "fact_ids": [
+        "f7"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ole-miss-women-south-dakota-state-west-palm-beach-2026.png",
+    "sha256": "c0e82b08d7fb8cb49129abdc4a12b3d7d201cc47182564d7dfd95daa95c71d49",
+    "alt_text": "South Dakota State led 35\u201333 at the half, Ole Miss led 50\u201348 after three quarters and South Dakota State won 69\u201361.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-21T22:13:19.217727+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f6",
+      "f7"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 21, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
