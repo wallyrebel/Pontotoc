@@ -1,0 +1,232 @@
+{
+  "title": "USPS noon cutoff on Christmas Eve comes before Algoma\u2019s usual opening time",
+  "excerpt": "Postal counters close by noon Dec. 24 and 31. Here\u2019s how to check with Algoma, Pontotoc and Ecru, and when regular delivery resumes after each holiday.",
+  "locality": "Algoma, Ecru and Pontotoc post offices, Pontotoc County, Mississippi. National retail policy applies to both holiday eves.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:usps:2026-12-24:holiday-eve-retail-window-cutoffs"
+  ],
+  "sources": [
+    {
+      "id": "order",
+      "title": "USPS holiday operations letter, pages 5 and 7 (PDF)",
+      "url": "https://about.usps.com/who/legal/foia/documents/delivery-operations/christmas-new-years-letter-2026-2027.pdf",
+      "publisher": "U.S. Postal Service",
+      "role": "event",
+      "verified_at": "2026-12-21T15:13:47.425248+00:00",
+      "verification_url": "https://about.usps.com/who/legal/foia/documents/delivery-operations/christmas-new-years-letter-2026-2027.pdf",
+      "published_at": null
+    },
+    {
+      "id": "holiday",
+      "title": "Christmas Eve and New Year\u2019s Eve service schedule",
+      "url": "https://www.usps.com/holiday/holiday-schedule.htm",
+      "publisher": "U.S. Postal Service",
+      "role": "event",
+      "verified_at": "2026-12-21T15:13:47.425248+00:00",
+      "verification_url": "https://www.usps.com/holiday/holiday-schedule.htm",
+      "published_at": null
+    },
+    {
+      "id": "algoma",
+      "title": "Algoma post office",
+      "url": "https://tools.usps.com/locations/details/1352682",
+      "publisher": "U.S. Postal Service",
+      "role": "background",
+      "verified_at": "2026-12-21T15:13:47.425248+00:00",
+      "verification_url": "https://tools.usps.com/locations/details/1352682",
+      "published_at": null
+    },
+    {
+      "id": "pont",
+      "title": "Pontotoc post office",
+      "url": "https://tools.usps.com/locations/home.htm?location=1378018",
+      "publisher": "U.S. Postal Service",
+      "role": "background",
+      "verified_at": "2026-12-21T15:13:47.425248+00:00",
+      "verification_url": "https://tools.usps.com/locations/home.htm?location=1378018",
+      "published_at": null
+    },
+    {
+      "id": "ecru",
+      "title": "Ecru post office",
+      "url": "https://tools.usps.com/locations/details/1362019",
+      "publisher": "U.S. Postal Service",
+      "role": "background",
+      "verified_at": "2026-12-21T15:13:47.425248+00:00",
+      "verification_url": "https://tools.usps.com/locations/details/1362019",
+      "published_at": null
+    },
+    {
+      "id": "notice",
+      "title": "Holiday delivery and Saturday reopening dates",
+      "url": "https://about.usps.com/newsroom/national-releases/2026/1216-usps-announces-holiday-operating-schedule.htm",
+      "publisher": "U.S. Postal Service",
+      "role": "background",
+      "verified_at": "2026-12-21T15:13:47.425248+00:00",
+      "verification_url": "https://about.usps.com/newsroom/national-releases/2026/1216-usps-announces-holiday-operating-schedule.htm",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Algoma\u2019s post office usually opens at 1:30 p.m. on Thursdays. By then, postal counters will already be closed on Christmas Eve and New Year\u2019s Eve. The U.S. Postal Service has directed offices to finish retail service by noon both days.",
+      "source_ids": [
+        "algoma",
+        "order",
+        "holiday"
+      ],
+      "evidence": "USPS public locator for Algoma branch 1352682, rendered Dec. 21, shows a regular Thursday afternoon window. The Dec. 4 memo specifies retail windows on pages 5 and 7. Both dates match the separate public schedule.",
+      "statistics": "Regular opening 1:30 p.m., 90 minutes after the latest holiday closing.",
+      "date_context": "Verified Dec. 21, 2026. Dec. 4 USPS operations letter, Dec. 16 notice and current holiday table. Thursdays Dec. 24 and Dec. 31, 2026, and Fridays Dec. 25 and Jan. 1, 2027. Local time. Weekly schedules are ordinary hours only.",
+      "locality": "Algoma, Ecru and Pontotoc post offices, Pontotoc County, Mississippi. National retail policy applies to both holiday eves.",
+      "identities": "U.S. Postal Service. Only public business contact numbers are included."
+    },
+    {
+      "id": "f2",
+      "statement": "The Algoma listing gives no special morning hours for Dec. 24 or Dec. 31. Customers can call the office at 5 Main Ave. at 662-489-1637 before making a trip. Its usual Wednesday hours are 1:30 to 3:30 p.m.",
+      "source_ids": [
+        "algoma",
+        "holiday"
+      ],
+      "evidence": "Loaded Algoma branch page in Edge on Dec. 21. Confirmed the street, branch phone, Wednesday listing and absence of a date-specific morning opening. USPS says hours vary by location.",
+      "statistics": "5 Main Ave., 662-489-1637. Wednesday 1:30 to 3:30 p.m.",
+      "date_context": "Verified Dec. 21, 2026. Dec. 4 USPS operations letter, Dec. 16 notice and current holiday table. Thursdays Dec. 24 and Dec. 31, 2026, and Fridays Dec. 25 and Jan. 1, 2027. Local time. Weekly schedules are ordinary hours only.",
+      "locality": "Algoma, Ecru and Pontotoc post offices, Pontotoc County, Mississippi. National retail policy applies to both holiday eves.",
+      "identities": "U.S. Postal Service. Only public business contact numbers are included."
+    },
+    {
+      "id": "f3",
+      "statement": "In Pontotoc, the counter at 305 Highway 15 North normally stays open until 4:30 p.m. on Thursdays. The Ecru office at 239 Main St. normally reopens after lunch at 1:30 p.m. and closes at 4 p.m. Neither will have those afternoon hours on the holiday eves.",
+      "source_ids": [
+        "pont",
+        "ecru",
+        "order"
+      ],
+      "evidence": "Rendered USPS branch listings 1378018 and 1362019 in Edge. Verified the two addresses and weekly retail windows. Early closing policy rules out the normal afternoon hours.",
+      "statistics": "Pontotoc Thursday 8:30 a.m. to 4:30 p.m. Ecru Thursday 9 a.m. to 12:30 p.m. and 1:30 to 4 p.m.",
+      "date_context": "Verified Dec. 21, 2026. Dec. 4 USPS operations letter, Dec. 16 notice and current holiday table. Thursdays Dec. 24 and Dec. 31, 2026, and Fridays Dec. 25 and Jan. 1, 2027. Local time. Weekly schedules are ordinary hours only.",
+      "locality": "Algoma, Ecru and Pontotoc post offices, Pontotoc County, Mississippi. National retail policy applies to both holiday eves.",
+      "identities": "U.S. Postal Service. Only public business contact numbers are included."
+    },
+    {
+      "id": "f4",
+      "statement": "An office can close earlier than noon. To check the hours, call Pontotoc at 662-489-4811 or Ecru at 662-489-3561.",
+      "source_ids": [
+        "pont",
+        "ecru",
+        "holiday"
+      ],
+      "evidence": "Each locator page lists the local office phone separately from the national help line. The holiday table sets a latest closing time and allows local variation.",
+      "statistics": "Pontotoc 662-489-4811. Ecru 662-489-3561.",
+      "date_context": "Verified Dec. 21, 2026. Dec. 4 USPS operations letter, Dec. 16 notice and current holiday table. Thursdays Dec. 24 and Dec. 31, 2026, and Fridays Dec. 25 and Jan. 1, 2027. Local time. Weekly schedules are ordinary hours only.",
+      "locality": "Algoma, Ecru and Pontotoc post offices, Pontotoc County, Mississippi. National retail policy applies to both holiday eves.",
+      "identities": "U.S. Postal Service. Only public business contact numbers are included."
+    },
+    {
+      "id": "f5",
+      "statement": "Regular mail delivery continues both Thursdays. For a letter going into a blue collection box, check the pickup time printed on the box. The noon cutoff applies to the counter.",
+      "source_ids": [
+        "holiday",
+        "order"
+      ],
+      "evidence": "Both eve entries on the public USPS schedule specify scheduled collection times on the box and regular mail delivery. The letter specifies closing of retail windows.",
+      "statistics": "Two Thursdays.",
+      "date_context": "Verified Dec. 21, 2026. Dec. 4 USPS operations letter, Dec. 16 notice and current holiday table. Thursdays Dec. 24 and Dec. 31, 2026, and Fridays Dec. 25 and Jan. 1, 2027. Local time. Weekly schedules are ordinary hours only.",
+      "locality": "Algoma, Ecru and Pontotoc post offices, Pontotoc County, Mississippi. National retail policy applies to both holiday eves.",
+      "identities": "U.S. Postal Service. Only public business contact numbers are included."
+    },
+    {
+      "id": "f6",
+      "statement": "USPS will suspend regular delivery and blue box pickups on Christmas Day and New Year\u2019s Day. Regular delivery and counter service resume Saturday, Dec. 26, and Saturday, Jan. 2.",
+      "source_ids": [
+        "holiday",
+        "notice"
+      ],
+      "evidence": "The public holiday entries distinguish regular mail from Express. The Dec. 16 USPS release gives both resumption dates.",
+      "statistics": "Dec. 26, 2026 and Jan. 2, 2027.",
+      "date_context": "Verified Dec. 21, 2026. Dec. 4 USPS operations letter, Dec. 16 notice and current holiday table. Thursdays Dec. 24 and Dec. 31, 2026, and Fridays Dec. 25 and Jan. 1, 2027. Local time. Weekly schedules are ordinary hours only.",
+      "locality": "Algoma, Ecru and Pontotoc post offices, Pontotoc County, Mississippi. National retail policy applies to both holiday eves.",
+      "identities": "U.S. Postal Service. Only public business contact numbers are included."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Algoma\u2019s post office usually opens at 1:30 p.m. on Thursdays. By then, postal counters will already be closed on Christmas Eve and New Year\u2019s Eve. The U.S. Postal Service has directed offices to finish retail service by noon both days.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Algoma listing gives no special morning hours for Dec. 24 or Dec. 31. Customers can call the office at 5 Main Ave. at 662-489-1637 before making a trip. Its usual Wednesday hours are 1:30 to 3:30 p.m.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "In Pontotoc, the counter at 305 Highway 15 North normally stays open until 4:30 p.m. on Thursdays. The Ecru office at 239 Main St. normally reopens after lunch at 1:30 p.m. and closes at 4 p.m. Neither will have those afternoon hours on the holiday eves.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "An office can close earlier than noon. To check the hours, call Pontotoc at 662-489-4811 or Ecru at 662-489-3561.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Regular mail delivery continues both Thursdays. For a letter going into a blue collection box, check the pickup time printed on the box. The noon cutoff applies to the counter.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "USPS will suspend regular delivery and blue box pickups on Christmas Day and New Year\u2019s Day. Regular delivery and counter service resume Saturday, Dec. 26, and Saturday, Jan. 2.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/algoma-pontotoc-ecru-post-office-noon-christmas-new-years-eve.png",
+    "sha256": "fa9b1f5dd1e27502566565494548648297aeb3d59d55a66c448f2e42e055174c",
+    "alt_text": "Postal counters close by noon Dec. 24 and 31. Regular delivery continues and blue boxes follow posted pickup times.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-21T15:13:47.425248+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3",
+      "f4",
+      "f6"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning shift on December 21, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
