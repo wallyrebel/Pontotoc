@@ -1,0 +1,147 @@
+{
+  "title": "Pontotoc city bills will come in black and white without a return envelope",
+  "excerpt": "The city says a software problem will affect the next few bills. Customers can call to check their balance or pay in person at City Hall.",
+  "locality": "City of Pontotoc, Mississippi. The notice concerns customers billed by the city.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:city:2026-12-21:temporary-bill-format"
+  ],
+  "sources": [
+    {
+      "id": "notice",
+      "title": "City billing notice shared by Pontotoc County Chamber Main Street",
+      "url": "https://www.facebook.com/1162843435852264/posts/1829517892518145",
+      "publisher": "Pontotoc County Chamber Main Street",
+      "role": "event",
+      "verified_at": "2026-12-22T01:33:49.213500+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7lo1260by.rss",
+      "published_at": "2026-12-21T22:51:52+00:00"
+    },
+    {
+      "id": "city",
+      "title": "Pontotoc City Hall contact information",
+      "url": "https://www.mmlonline.com/members/municipalities/Pontotoc/",
+      "publisher": "Mississippi Municipal League",
+      "role": "background",
+      "verified_at": "2026-12-22T01:33:49.213500+00:00",
+      "verification_url": "https://www.mmlonline.com/members/municipalities/Pontotoc/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc will print its next few city bills in black and white and leave out the return envelope. Customers who mail a payment will need an envelope of their own.",
+      "source_ids": [
+        "notice"
+      ],
+      "evidence": "Visually read the city notice on the Chamber\u2019s image-only post. It identifies the city and lists the print change for the next few bills and absence of a return envelope. The consequence for customers mailing payment follows from that omission.",
+      "statistics": "None asserted.",
+      "date_context": "Monday, Dec. 21, 2026. The Chamber shared the graphic at 4:51 p.m. Central. The city refers to the next few bills without a specific end date.",
+      "locality": "City of Pontotoc, Mississippi. The notice concerns customers billed by the city.",
+      "identities": "City of Pontotoc, Pontotoc County Chamber Main Street and Mississippi Municipal League"
+    },
+    {
+      "id": "f2",
+      "statement": "A software problem prompted the change, the city said in a notice Pontotoc County Chamber Main Street shared Monday. The envelope that arrives in the mail will bear the City of Pontotoc name.",
+      "source_ids": [
+        "notice"
+      ],
+      "evidence": "The flyer describes a software problem, an outer envelope identifying the city and a temporary format for the next few bills. The feed gives the day of the Chamber post.",
+      "statistics": "No exact number of billing cycles is specified.",
+      "date_context": "Monday, Dec. 21, 2026. The Chamber shared the graphic at 4:51 p.m. Central. The city refers to the next few bills without a specific end date.",
+      "locality": "City of Pontotoc, Mississippi. The notice concerns customers billed by the city.",
+      "identities": "City of Pontotoc, Pontotoc County Chamber Main Street and Mississippi Municipal League"
+    },
+    {
+      "id": "f3",
+      "statement": "Customers can call to check how much they owe or come in to pay, the city said. The notice gives no date for a return to the usual format.",
+      "source_ids": [
+        "notice"
+      ],
+      "evidence": "The last line of the graphic distinguishes balance inquiries by phone from payment in person. It gives no restoration date or change in due dates.",
+      "statistics": "None asserted.",
+      "date_context": "Monday, Dec. 21, 2026. The Chamber shared the graphic at 4:51 p.m. Central. The city refers to the next few bills without a specific end date.",
+      "locality": "City of Pontotoc, Mississippi. The notice concerns customers billed by the city.",
+      "identities": "City of Pontotoc, Pontotoc County Chamber Main Street and Mississippi Municipal League"
+    },
+    {
+      "id": "f4",
+      "statement": "The Mississippi Municipal League lists City Hall at 116 N. Main St. and the city\u2019s phone number as 662-489-4321. The address matches the one on the sample envelope in the notice.",
+      "source_ids": [
+        "city",
+        "notice"
+      ],
+      "evidence": "The municipal directory supplies the physical address and main phone number. Cross-checked both against the state water system directory and compared the address with the envelope illustration.",
+      "statistics": "116 N. Main St., Pontotoc. Main phone 662-489-4321.",
+      "date_context": "Monday, Dec. 21, 2026. The Chamber shared the graphic at 4:51 p.m. Central. The city refers to the next few bills without a specific end date.",
+      "locality": "City of Pontotoc, Mississippi. The notice concerns customers billed by the city.",
+      "identities": "City of Pontotoc, Pontotoc County Chamber Main Street and Mississippi Municipal League"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc will print its next few city bills in black and white and leave out the return envelope. Customers who mail a payment will need an envelope of their own.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "A software problem prompted the change, the city said in a notice Pontotoc County Chamber Main Street shared Monday. The envelope that arrives in the mail will bear the City of Pontotoc name.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Customers can call to check how much they owe or come in to pay, the city said. The notice gives no date for a return to the usual format.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The Mississippi Municipal League lists City Hall at 116 N. Main St. and the city\u2019s phone number as 662-489-4321. The address matches the one on the sample envelope in the notice.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-city-bills-black-white-no-return-envelope.png",
+    "sha256": "0aeb1fada247cf298ee8958893a126bbd22f3ed41464d829d968a0022fbada77",
+    "alt_text": "City bills will be printed in black and white and arrive in an envelope bearing the City of Pontotoc name. No return envelope will be included.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-22T01:33:49.213500+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News evening edition on December 21, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
