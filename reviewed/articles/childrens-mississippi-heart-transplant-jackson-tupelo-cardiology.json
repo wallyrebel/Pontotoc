@@ -1,0 +1,192 @@
+{
+  "title": "Child returns to school after heart transplant in Jackson, UMMC reports",
+  "excerpt": "The patient traveled through Tupelo to Jackson for care. Children\u2019s of Mississippi also offers pediatric cardiology visits at its Tupelo clinic on South Madison Street.",
+  "locality": "Northeast Mississippi and Jackson. The patient was transferred through Tupelo. The clinic information is for Pontotoc County families and does not identify a treatment site for the patient.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ummc:childrens:2026-12-21:heart-transplant-recovery"
+  ],
+  "sources": [
+    {
+      "id": "case",
+      "title": "Dec. 21 account of the transplant and recovery",
+      "url": "https://umc.edu/news/News_Articles/2026/12/heart-transplant.html",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "event",
+      "verified_at": "2026-12-22T22:04:26.983855+00:00",
+      "verification_url": "https://umc.edu/news/News_Articles/2026/12/heart-transplant.html",
+      "published_at": null
+    },
+    {
+      "id": "heart",
+      "title": "Pediatric heart services and outreach locations",
+      "url": "https://www.umc.edu/childrens/Childrens%20Heart/Childrens-Heart.html",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "background",
+      "verified_at": "2026-12-22T22:04:26.983855+00:00",
+      "verification_url": "https://www.umc.edu/childrens/Childrens%20Heart/Childrens-Heart.html",
+      "published_at": null
+    },
+    {
+      "id": "tupelo",
+      "title": "Tupelo Specialty Clinic services and contact information",
+      "url": "https://umc.edu/Locations/Children_s_of_Mississippi_Tupelo_Specialty_Clinic/",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "background",
+      "verified_at": "2026-12-22T22:04:26.983855+00:00",
+      "verification_url": "https://umc.edu/Locations/Children_s_of_Mississippi_Tupelo_Specialty_Clinic/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "A child who traveled through Tupelo for heart care is back in school after a Sept. 2 transplant at Children\u2019s of Mississippi in Jackson, the University of Mississippi Medical Center reported Monday.",
+      "source_ids": [
+        "case"
+      ],
+      "evidence": "UMMC\u2019s Dec. 21 report traces the transfer through Tupelo to Jackson, gives the Sept. 2 surgery date and confirms the return to school.",
+      "statistics": "One case. Sept. 2 was the date of surgery.",
+      "date_context": "University report dated Monday, Dec. 21, 2026, with no time of publication on the page. Surgery took place Sept. 2. Clinic directory read Dec. 22, 2026.",
+      "locality": "Northeast Mississippi and Jackson. The patient was transferred through Tupelo. The clinic information is for Pontotoc County families and does not identify a treatment site for the patient.",
+      "identities": "University of Mississippi Medical Center, Children\u2019s of Mississippi, Dr. Erik Frandsen and Dr. Phillip Burch. Patient and family names omitted."
+    },
+    {
+      "id": "f2",
+      "statement": "For Pontotoc County families, one part of the hospital\u2019s heart program is available closer to home. Children\u2019s of Mississippi lists pediatric cardiology at its Tupelo Specialty Clinic, 844 S. Madison St. The transplant team treated the child in Jackson.",
+      "source_ids": [
+        "case",
+        "heart",
+        "tupelo"
+      ],
+      "evidence": "The heart center lists Tupelo among its outreach locations. The clinic directory independently lists cardiology at the Tupelo address. The report places transplant care in Jackson.",
+      "statistics": "Street number 844.",
+      "date_context": "University report dated Monday, Dec. 21, 2026, with no time of publication on the page. Surgery took place Sept. 2. Clinic directory read Dec. 22, 2026.",
+      "locality": "Northeast Mississippi and Jackson. The patient was transferred through Tupelo. The clinic information is for Pontotoc County families and does not identify a treatment site for the patient.",
+      "identities": "University of Mississippi Medical Center, Children\u2019s of Mississippi, Dr. Erik Frandsen and Dr. Phillip Burch. Patient and family names omitted."
+    },
+    {
+      "id": "f3",
+      "statement": "The hospital said it is expanding its ability to perform pediatric heart transplants and support children while they wait for a donor. In this case, doctors first tried medication to see whether the child\u2019s heart could recover enough for the child to go home.",
+      "source_ids": [
+        "case"
+      ],
+      "evidence": "UMMC describes the expansion of both services. Dr. Frandsen explained the initial goal of medication.",
+      "statistics": "None asserted.",
+      "date_context": "University report dated Monday, Dec. 21, 2026, with no time of publication on the page. Surgery took place Sept. 2. Clinic directory read Dec. 22, 2026.",
+      "locality": "Northeast Mississippi and Jackson. The patient was transferred through Tupelo. The clinic information is for Pontotoc County families and does not identify a treatment site for the patient.",
+      "identities": "University of Mississippi Medical Center, Children\u2019s of Mississippi, Dr. Erik Frandsen and Dr. Phillip Burch. Patient and family names omitted."
+    },
+    {
+      "id": "f4",
+      "statement": "When the medication proved insufficient, pediatric cardiologist Dr. Erik Frandsen and heart surgeon Dr. Phillip Burch chose a temporary pump to help the heart move blood. A donor heart became available within a couple of days after surgeons placed the pump, according to the medical center.",
+      "source_ids": [
+        "case"
+      ],
+      "evidence": "Frandsen consulted Burch about mechanical support. They chose an Impella device. UMMC describes timing from device placement to donor availability.",
+      "statistics": "A couple of days from placement to donor availability in this case.",
+      "date_context": "University report dated Monday, Dec. 21, 2026, with no time of publication on the page. Surgery took place Sept. 2. Clinic directory read Dec. 22, 2026.",
+      "locality": "Northeast Mississippi and Jackson. The patient was transferred through Tupelo. The clinic information is for Pontotoc County families and does not identify a treatment site for the patient.",
+      "identities": "University of Mississippi Medical Center, Children\u2019s of Mississippi, Dr. Erik Frandsen and Dr. Phillip Burch. Patient and family names omitted."
+    },
+    {
+      "id": "f5",
+      "statement": "Burch said the child was able to get up and start physical therapy soon after the transplant. The family spent a month in a hotel after leaving the hospital, with follow-up appointments during that time. A transplant coordinator arranged weekly art classes between visits.",
+      "source_ids": [
+        "case"
+      ],
+      "evidence": "Burch described physical therapy. The hospital reported a monthlong hotel stay and weekly art classes after discharge.",
+      "statistics": "One month in a hotel. Weekly classes.",
+      "date_context": "University report dated Monday, Dec. 21, 2026, with no time of publication on the page. Surgery took place Sept. 2. Clinic directory read Dec. 22, 2026.",
+      "locality": "Northeast Mississippi and Jackson. The patient was transferred through Tupelo. The clinic information is for Pontotoc County families and does not identify a treatment site for the patient.",
+      "identities": "University of Mississippi Medical Center, Children\u2019s of Mississippi, Dr. Erik Frandsen and Dr. Phillip Burch. Patient and family names omitted."
+    },
+    {
+      "id": "f6",
+      "statement": "The Tupelo clinic lists 601-815-3575 for questions and 888-815-2005 for appointment requests.",
+      "source_ids": [
+        "tupelo"
+      ],
+      "evidence": "The clinic\u2019s contact and appointment sections list separate numbers.",
+      "statistics": "Clinic 601-815-3575. Appointment requests 888-815-2005.",
+      "date_context": "University report dated Monday, Dec. 21, 2026, with no time of publication on the page. Surgery took place Sept. 2. Clinic directory read Dec. 22, 2026.",
+      "locality": "Northeast Mississippi and Jackson. The patient was transferred through Tupelo. The clinic information is for Pontotoc County families and does not identify a treatment site for the patient.",
+      "identities": "University of Mississippi Medical Center, Children\u2019s of Mississippi, Dr. Erik Frandsen and Dr. Phillip Burch. Patient and family names omitted."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "A child who traveled through Tupelo for heart care is back in school after a Sept. 2 transplant at Children\u2019s of Mississippi in Jackson, the University of Mississippi Medical Center reported Monday.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "For Pontotoc County families, one part of the hospital\u2019s heart program is available closer to home. Children\u2019s of Mississippi lists pediatric cardiology at its Tupelo Specialty Clinic, 844 S. Madison St. The transplant team treated the child in Jackson.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The hospital said it is expanding its ability to perform pediatric heart transplants and support children while they wait for a donor. In this case, doctors first tried medication to see whether the child\u2019s heart could recover enough for the child to go home.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "When the medication proved insufficient, pediatric cardiologist Dr. Erik Frandsen and heart surgeon Dr. Phillip Burch chose a temporary pump to help the heart move blood. A donor heart became available within a couple of days after surgeons placed the pump, according to the medical center.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Burch said the child was able to get up and start physical therapy soon after the transplant. The family spent a month in a hotel after leaving the hospital, with follow-up appointments during that time. A transplant coordinator arranged weekly art classes between visits.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "The Tupelo clinic lists 601-815-3575 for questions and 888-815-2005 for appointment requests.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/childrens-mississippi-heart-transplant-jackson-tupelo-cardiology.png",
+    "sha256": "6ae82f6b626ede8273c755123ae64ec84c02431c14e946c243d256921b0b2180",
+    "alt_text": "Tupelo Specialty Clinic at 844 S. Madison St. Call 601-815-3575 for the clinic or 888-815-2005 for appointment requests.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-22T22:04:26.983855+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 22, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
