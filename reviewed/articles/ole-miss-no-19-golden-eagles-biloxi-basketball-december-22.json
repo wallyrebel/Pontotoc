@@ -1,0 +1,231 @@
+{
+  "title": "No. 19 Ole Miss takes five straight wins into Biloxi matchup with Southern Miss",
+  "excerpt": "The Rebels had 77 assists and 23 turnovers in their last three games. They face Southern Miss at 3 p.m. Tuesday in Biloxi on SEC Network+.",
+  "locality": "State sports coverage for Pontotoc readers. University of Mississippi and University of Southern Mississippi men at the Mississippi Coast Coliseum in Biloxi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ole-miss:mens-basketball:2026-12-21:ap-no-19",
+    "ms:biloxi:mens-basketball:2026-12-22:ole-miss-southern-miss-preview"
+  ],
+  "sources": [
+    {
+      "id": "omgame",
+      "title": "Ole Miss climbs in the AP poll",
+      "url": "https://olemisssports.com/news/2026/12/21/mens-basketball-ranked-19th-in-ap-poll",
+      "publisher": "Ole Miss Athletics",
+      "role": "event",
+      "verified_at": "2026-12-22T15:04:40.046350+00:00",
+      "verification_url": "https://olemisssports.com/news/2026/12/21/mens-basketball-ranked-19th-in-ap-poll",
+      "published_at": null
+    },
+    {
+      "id": "usmgame",
+      "title": "Southern Miss game information",
+      "url": "https://southernmiss.com/news/2026/12/21/mens-basketball-golden-eagles-heads-to-biloxi-for-showdown-with-rebels",
+      "publisher": "Southern Miss Athletics",
+      "role": "event",
+      "verified_at": "2026-12-22T15:04:40.046350+00:00",
+      "verification_url": "https://southernmiss.com/news/2026/12/21/mens-basketball-golden-eagles-heads-to-biloxi-for-showdown-with-rebels",
+      "published_at": null
+    },
+    {
+      "id": "ompre",
+      "title": "Rebels\u2019 series history and broadcast details",
+      "url": "https://olemisssports.com/news/2026/12/20/mens-basketball-set-to-travel-to-biloxi",
+      "publisher": "Ole Miss Athletics",
+      "role": "event",
+      "verified_at": "2026-12-22T15:04:40.046350+00:00",
+      "verification_url": "https://olemisssports.com/news/2026/12/20/mens-basketball-set-to-travel-to-biloxi",
+      "published_at": null
+    },
+    {
+      "id": "omstat",
+      "title": "Ole Miss game log",
+      "url": "https://olemisssports.com/sports/mens-basketball/stats/2026-27",
+      "publisher": "Ole Miss Athletics",
+      "role": "background",
+      "verified_at": "2026-12-22T15:04:40.046350+00:00",
+      "verification_url": "https://olemisssports.com/sports/mens-basketball/stats/2026-27",
+      "published_at": null
+    },
+    {
+      "id": "usmstat",
+      "title": "Southern Miss game log",
+      "url": "https://southernmiss.com/sports/mens-basketball/stats/2026-27",
+      "publisher": "Southern Miss Athletics",
+      "role": "background",
+      "verified_at": "2026-12-22T15:04:40.046350+00:00",
+      "verification_url": "https://southernmiss.com/sports/mens-basketball/stats/2026-27",
+      "published_at": null
+    },
+    {
+      "id": "usmbscore2",
+      "title": "James Madison box score",
+      "url": "https://southernmiss.com/sports/mens-basketball/stats/2026-27/james-madison/boxscore/12538",
+      "publisher": "Southern Miss Athletics",
+      "role": "background",
+      "verified_at": "2026-12-22T15:04:40.046350+00:00",
+      "verification_url": "https://southernmiss.com/sports/mens-basketball/stats/2026-27/james-madison/boxscore/12538",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Ole Miss moved up one spot to No. 19 in Monday\u2019s Associated Press men\u2019s basketball poll. The Rebels take a five-game winning streak into Tuesday\u2019s 3 p.m. game against Southern Miss at the Mississippi Coast Coliseum in Biloxi.",
+      "source_ids": [
+        "omgame",
+        "usmgame",
+        "omstat"
+      ],
+      "evidence": "Ole Miss lists No. 20 on Dec. 14 and No. 19 on Dec. 21. The five December wins follow the Arizona loss. Southern Miss confirms the venue and Central start.",
+      "statistics": "No. 20 to No. 19, five wins, 3 p.m. Central.",
+      "date_context": "Preview for Tuesday, Dec. 22, 2026, 3 p.m. Central. Poll released Monday, Dec. 21. Official season tables through games of Saturday, Dec. 19. The ranking and preview are distinct from prior game results.",
+      "locality": "State sports coverage for Pontotoc readers. University of Mississippi and University of Southern Mississippi men at the Mississippi Coast Coliseum in Biloxi.",
+      "identities": "Ole Miss Rebels, Southern Miss Golden Eagles, Adam Clark and Jalyke Gaines-Wyatt. Names checked in school releases and statistical tables."
+    },
+    {
+      "id": "f2",
+      "statement": "In the last three of those wins, the Rebels recorded 77 assists against 23 turnovers. They had 26 assists against Louisiana-Monroe, 31 against Youngstown State and 20 against NC State. They gave the ball away no more than eight times in any of the three.",
+      "source_ids": [
+        "omstat"
+      ],
+      "evidence": "Read AST and TO from the Ole Miss team game log for Dec. 12, 15 and 19 and checked the three box scores.",
+      "statistics": "26 + 31 + 20 = 77 assists. 8 + 7 + 8 = 23 turnovers.",
+      "date_context": "Preview for Tuesday, Dec. 22, 2026, 3 p.m. Central. Poll released Monday, Dec. 21. Official season tables through games of Saturday, Dec. 19. The ranking and preview are distinct from prior game results.",
+      "locality": "State sports coverage for Pontotoc readers. University of Mississippi and University of Southern Mississippi men at the Mississippi Coast Coliseum in Biloxi.",
+      "identities": "Ole Miss Rebels, Southern Miss Golden Eagles, Adam Clark and Jalyke Gaines-Wyatt. Names checked in school releases and statistical tables."
+    },
+    {
+      "id": "f3",
+      "statement": "Ole Miss has scored 24.7 points per game off turnovers this season. The Rebels force an average of 18.8 turnovers. Southern Miss has averaged 14.8 turnovers in 14 games.",
+      "source_ids": [
+        "omstat",
+        "usmstat"
+      ],
+      "evidence": "Used the overall tables and game logs. The Southern Miss preview lists a different turnover average. Its own game rows sum to 207 and agree with its season table.",
+      "statistics": "Ole Miss points off turnovers 24.7. Opponent turnovers 226 divided by 12 = 18.8. Southern Miss 207 divided by 14 = 14.8 rounded.",
+      "date_context": "Preview for Tuesday, Dec. 22, 2026, 3 p.m. Central. Poll released Monday, Dec. 21. Official season tables through games of Saturday, Dec. 19. The ranking and preview are distinct from prior game results.",
+      "locality": "State sports coverage for Pontotoc readers. University of Mississippi and University of Southern Mississippi men at the Mississippi Coast Coliseum in Biloxi.",
+      "identities": "Ole Miss Rebels, Southern Miss Golden Eagles, Adam Clark and Jalyke Gaines-Wyatt. Names checked in school releases and statistical tables."
+    },
+    {
+      "id": "f4",
+      "statement": "The Golden Eagles have scored 68, 70 and 55 points in their last three outings. In Saturday\u2019s 83\u201355 loss to James Madison, Southern Miss made four 3-pointers in 21 tries. James Madison hit 15, a 33-point advantage from outside the arc.",
+      "source_ids": [
+        "usmstat",
+        "usmbscore2"
+      ],
+      "evidence": "Dec. 10 at McNeese, Dec. 14 against Tuskegee and Dec. 19 against James Madison. Both teams\u2019 shooting totals match the box score.",
+      "statistics": "68, 70, 55. James Madison 83, Southern Miss 55. Three-pointers 15 of 38 and 4 of 21. (15 minus 4) times 3 = 33.",
+      "date_context": "Preview for Tuesday, Dec. 22, 2026, 3 p.m. Central. Poll released Monday, Dec. 21. Official season tables through games of Saturday, Dec. 19. The ranking and preview are distinct from prior game results.",
+      "locality": "State sports coverage for Pontotoc readers. University of Mississippi and University of Southern Mississippi men at the Mississippi Coast Coliseum in Biloxi.",
+      "identities": "Ole Miss Rebels, Southern Miss Golden Eagles, Adam Clark and Jalyke Gaines-Wyatt. Names checked in school releases and statistical tables."
+    },
+    {
+      "id": "f5",
+      "statement": "Jalyke Gaines-Wyatt leads Southern Miss (6\u20138) with 15.7 points per game. Adam Clark leads Ole Miss (11\u20131) with 14.8 points and five assists per game.",
+      "source_ids": [
+        "usmstat",
+        "omstat",
+        "usmgame"
+      ],
+      "evidence": "Compared overall scoring averages, individual assists and team records in both schools\u2019 tables.",
+      "statistics": "Gaines-Wyatt 220 points in 14 games. Clark 177 points and 60 assists in 12 games.",
+      "date_context": "Preview for Tuesday, Dec. 22, 2026, 3 p.m. Central. Poll released Monday, Dec. 21. Official season tables through games of Saturday, Dec. 19. The ranking and preview are distinct from prior game results.",
+      "locality": "State sports coverage for Pontotoc readers. University of Mississippi and University of Southern Mississippi men at the Mississippi Coast Coliseum in Biloxi.",
+      "identities": "Ole Miss Rebels, Southern Miss Golden Eagles, Adam Clark and Jalyke Gaines-Wyatt. Names checked in school releases and statistical tables."
+    },
+    {
+      "id": "f6",
+      "statement": "Ole Miss has won the last three meetings, all in Biloxi. Fans in Pontotoc can watch Tuesday\u2019s game on SEC Network+ or listen on the Ole Miss Radio Network or the Southern Miss Sports Network.",
+      "source_ids": [
+        "ompre",
+        "usmgame",
+        "omgame"
+      ],
+      "evidence": "Ole Miss series notes list three straight wins in Biloxi. The two schools identify the stream and their own radio networks.",
+      "statistics": "Three most recent meetings.",
+      "date_context": "Preview for Tuesday, Dec. 22, 2026, 3 p.m. Central. Poll released Monday, Dec. 21. Official season tables through games of Saturday, Dec. 19. The ranking and preview are distinct from prior game results.",
+      "locality": "State sports coverage for Pontotoc readers. University of Mississippi and University of Southern Mississippi men at the Mississippi Coast Coliseum in Biloxi.",
+      "identities": "Ole Miss Rebels, Southern Miss Golden Eagles, Adam Clark and Jalyke Gaines-Wyatt. Names checked in school releases and statistical tables."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Ole Miss moved up one spot to No. 19 in Monday\u2019s Associated Press men\u2019s basketball poll. The Rebels take a five-game winning streak into Tuesday\u2019s 3 p.m. game against Southern Miss at the Mississippi Coast Coliseum in Biloxi.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "In the last three of those wins, the Rebels recorded 77 assists against 23 turnovers. They had 26 assists against Louisiana-Monroe, 31 against Youngstown State and 20 against NC State. They gave the ball away no more than eight times in any of the three.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Ole Miss has scored 24.7 points per game off turnovers this season. The Rebels force an average of 18.8 turnovers. Southern Miss has averaged 14.8 turnovers in 14 games.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The Golden Eagles have scored 68, 70 and 55 points in their last three outings. In Saturday\u2019s 83\u201355 loss to James Madison, Southern Miss made four 3-pointers in 21 tries. James Madison hit 15, a 33-point advantage from outside the arc.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Jalyke Gaines-Wyatt leads Southern Miss (6\u20138) with 15.7 points per game. Adam Clark leads Ole Miss (11\u20131) with 14.8 points and five assists per game.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Ole Miss has won the last three meetings, all in Biloxi. Fans in Pontotoc can watch Tuesday\u2019s game on SEC Network+ or listen on the Ole Miss Radio Network or the Southern Miss Sports Network.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ole-miss-no-19-golden-eagles-biloxi-basketball-december-22.png",
+    "sha256": "7e70cd27b5bcaf1aa2cab18f984c24a918d50b68ecf79721727249e707c6c33c",
+    "alt_text": "No. 19 Ole Miss, 11\u20131, plays Southern Miss, 6\u20138, at 3 p.m. Central on Dec. 22 in Biloxi. SEC Network+ will stream the game.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-22T15:04:40.046350+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f6"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 22, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
