@@ -1,0 +1,214 @@
+{
+  "title": "Pontotoc City Schools lists Jan. 5 for board items, but two forms point to Jan. 8",
+  "excerpt": "The district calendar puts board items due the day students return. Donation and purchase forms refer to the Friday before the Jan. 14 meeting. Here\u2019s what each asks for.",
+  "locality": "Pontotoc City School District in Pontotoc, Mississippi. District calendars and forms, separate from Pontotoc County schools.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc-city-school-district:trustees:2027-01-05:board-items-deadline"
+  ],
+  "sources": [
+    {
+      "id": "due",
+      "title": "Jan. 5 board items calendar entry",
+      "url": "https://www.pontotoc.school/apps/events/2027/1/5/49974199/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-12-22T15:14:36.141679+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2027/1/5/49974199/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "session",
+      "title": "Jan. 14 school board meeting",
+      "url": "https://www.pontotoc.school/apps/events/2027/1/14/48551899/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-12-22T15:14:36.141679+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2027/1/14/48551899/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "back",
+      "title": "First day back for students",
+      "url": "https://www.pontotoc.school/apps/events/2027/1/5/51058410/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "background",
+      "verified_at": "2026-12-22T15:14:36.141679+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2027/1/5/51058410/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "form1",
+      "title": "District donation form",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc__AxqE4cEowt_NLS_acmTKH0qk53G5yUNM190bvAcrIfQdA/viewform",
+      "publisher": "Pontotoc City School District",
+      "role": "background",
+      "verified_at": "2026-12-22T15:14:36.141679+00:00",
+      "verification_url": "https://docs.google.com/forms/d/e/1FAIpQLSc__AxqE4cEowt_NLS_acmTKH0qk53G5yUNM190bvAcrIfQdA/viewform",
+      "published_at": null
+    },
+    {
+      "id": "form3",
+      "title": "District purchase form",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdd7Owu-9r5_vhzvBeozByOnYl1XJuMTAClnZXAQ8tR3UAi0A/viewform",
+      "publisher": "Pontotoc City School District",
+      "role": "background",
+      "verified_at": "2026-12-22T15:14:36.141679+00:00",
+      "verification_url": "https://docs.google.com/forms/d/e/1FAIpQLSdd7Owu-9r5_vhzvBeozByOnYl1XJuMTAClnZXAQ8tR3UAi0A/viewform",
+      "published_at": null
+    },
+    {
+      "id": "forms",
+      "title": "School board request directory",
+      "url": "https://www.pontotoc.school/apps/pages/index.jsp?uREC_ID=2107734&type=d&pREC_ID=2517821",
+      "publisher": "Pontotoc City School District",
+      "role": "background",
+      "verified_at": "2026-12-22T15:14:36.141679+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/pages/index.jsp?uREC_ID=2107734&type=d&pREC_ID=2517821",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc City School District lists Tuesday, Jan. 5, as the day school board items are due. That\u2019s the same day students come back from Christmas break and three days earlier than the date indicated on two of the district\u2019s request forms.",
+      "source_ids": [
+        "due",
+        "back",
+        "form1",
+        "form3",
+        "session"
+      ],
+      "evidence": "Jan. 5 appears in both the board items entry and the student return entry. Two forms say the preceding Friday. Checked the annual school calendar graphic for the end of break.",
+      "statistics": "Jan. 5 to Jan. 8 is three days. Two forms reviewed.",
+      "date_context": "Verified Dec. 22, 2026. Dates in January 2027, Central. Tuesday the 5th is the general calendar date. Friday the 8th is calculated from wording on two forms for Thursday the 14th. No extension or agenda inferred.",
+      "locality": "Pontotoc City School District in Pontotoc, Mississippi. District calendars and forms, separate from Pontotoc County schools.",
+      "identities": "Pontotoc City School District. Public calendar, main office and administrative forms only."
+    },
+    {
+      "id": "f2",
+      "statement": "The district calendar puts the board meeting at 12:30 p.m. Thursday, Jan. 14. Both the donation form and the form for purchases from $5,000 to $75,000 say requests must be submitted by the Friday before a meeting to be considered. For January, that Friday is Jan. 8.",
+      "source_ids": [
+        "session",
+        "form1",
+        "form3"
+      ],
+      "evidence": "The January meeting entry gives the start time in Central time. Both public form introductions use the same rule. January 8 is the Friday immediately preceding January 14 in 2027.",
+      "statistics": "12:30 p.m. Jan. 14. Jan. 8 is the preceding Friday. Purchase range $5,000 to $75,000.",
+      "date_context": "Verified Dec. 22, 2026. Dates in January 2027, Central. Tuesday the 5th is the general calendar date. Friday the 8th is calculated from wording on two forms for Thursday the 14th. No extension or agenda inferred.",
+      "locality": "Pontotoc City School District in Pontotoc, Mississippi. District calendars and forms, separate from Pontotoc County schools.",
+      "identities": "Pontotoc City School District. Public calendar, main office and administrative forms only."
+    },
+    {
+      "id": "f3",
+      "statement": "The calendar gives no cutoff time for Jan. 5, and the forms do not explain whether submissions after that date will make the January agenda. Anyone preparing a request can check with the district at 662-489-3336 before relying on the later date.",
+      "source_ids": [
+        "due",
+        "form1",
+        "form3",
+        "forms"
+      ],
+      "evidence": "Calendar entry shows date only. Checked both forms for any explicit January exception and confirmed the district phone in the footer. No cutoff or exception assumed.",
+      "statistics": "Public district line 662-489-3336.",
+      "date_context": "Verified Dec. 22, 2026. Dates in January 2027, Central. Tuesday the 5th is the general calendar date. Friday the 8th is calculated from wording on two forms for Thursday the 14th. No extension or agenda inferred.",
+      "locality": "Pontotoc City School District in Pontotoc, Mississippi. District calendars and forms, separate from Pontotoc County schools.",
+      "identities": "Pontotoc City School District. Public calendar, main office and administrative forms only."
+    },
+    {
+      "id": "f4",
+      "statement": "For a donation, the district asks who is giving it, what the school will receive and how it will be used. For goods, the form asks for the estimated value and where the items will be kept. For money, it asks which fund will receive the deposit.",
+      "source_ids": [
+        "form1"
+      ],
+      "evidence": "The district donation form lists donors, quantity, purpose, location and value for goods, and depository fund for money.",
+      "statistics": "None asserted.",
+      "date_context": "Verified Dec. 22, 2026. Dates in January 2027, Central. Tuesday the 5th is the general calendar date. Friday the 8th is calculated from wording on two forms for Thursday the 14th. No extension or agenda inferred.",
+      "locality": "Pontotoc City School District in Pontotoc, Mississippi. District calendars and forms, separate from Pontotoc County schools.",
+      "identities": "Pontotoc City School District. Public calendar, main office and administrative forms only."
+    },
+    {
+      "id": "f5",
+      "statement": "The purchase form asks for the vendor, cost, funding source and reason for the purchase. It also asks the school to identify the bidding process and, if it sought two quotes, to list each vendor and amount.",
+      "source_ids": [
+        "form3"
+      ],
+      "evidence": "The purchase form includes a bidding-process selection and separate fields for first and second quotes.",
+      "statistics": "Two quote fields.",
+      "date_context": "Verified Dec. 22, 2026. Dates in January 2027, Central. Tuesday the 5th is the general calendar date. Friday the 8th is calculated from wording on two forms for Thursday the 14th. No extension or agenda inferred.",
+      "locality": "Pontotoc City School District in Pontotoc, Mississippi. District calendars and forms, separate from Pontotoc County schools.",
+      "identities": "Pontotoc City School District. Public calendar, main office and administrative forms only."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc City School District lists Tuesday, Jan. 5, as the day school board items are due. That\u2019s the same day students come back from Christmas break and three days earlier than the date indicated on two of the district\u2019s request forms.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The district calendar puts the board meeting at 12:30 p.m. Thursday, Jan. 14. Both the donation form and the form for purchases from $5,000 to $75,000 say requests must be submitted by the Friday before a meeting to be considered. For January, that Friday is Jan. 8.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The calendar gives no cutoff time for Jan. 5, and the forms do not explain whether submissions after that date will make the January agenda. Anyone preparing a request can check with the district at 662-489-3336 before relying on the later date.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "For a donation, the district asks who is giving it, what the school will receive and how it will be used. For goods, the form asks for the estimated value and where the items will be kept. For money, it asks which fund will receive the deposit.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The purchase form asks for the vendor, cost, funding source and reason for the purchase. It also asks the school to identify the bidding process and, if it sought two quotes, to list each vendor and amount.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-city-school-board-january-dates-donations-purchases-2027.png",
+    "sha256": "2db8e99d1345ef5d1d3659150e5160d68a8dacb111951142d5a28c9115ce0041",
+    "alt_text": "District calendar lists Jan. 5 for board items. Two forms point to Jan. 8. The Jan. 14 meeting starts at 12:30 p.m.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-22T15:14:36.141679+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f4",
+      "f5"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 22, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
