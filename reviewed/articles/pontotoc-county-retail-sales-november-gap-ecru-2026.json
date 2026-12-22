@@ -1,0 +1,362 @@
+{
+  "title": "Pontotoc County retail sales nearly catch up to last year in November report",
+  "excerpt": "The year-over-year gap narrowed from $15.58 million in the August report to $163,130 in November. In the city of Pontotoc, retailers edged ahead.",
+  "locality": "The Mississippi Department of Revenue tables for Pontotoc County, including the separate entries for the city of Pontotoc and Ecru.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:dor:2026-11:county-gross-sales-by-industry"
+  ],
+  "sources": [
+    {
+      "id": "gross11",
+      "title": "November 2026 sales, pp. 152\u2013155",
+      "url": "https://www.dor.ms.gov/sites/default/files/statistics/stats__45D1126.pdf",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "event",
+      "verified_at": "2026-12-22T22:19:07.715086+00:00",
+      "verification_url": "https://www.dor.ms.gov/sites/default/files/statistics/stats__45D1126.pdf",
+      "published_at": null
+    },
+    {
+      "id": "grosslast",
+      "title": "November 2025 sales, pp. 152\u2013155",
+      "url": "https://www.dor.ms.gov/sites/default/files/statistics/stats__45D1125.pdf",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "background",
+      "verified_at": "2026-12-22T22:19:07.715086+00:00",
+      "verification_url": "https://www.dor.ms.gov/sites/default/files/statistics/stats__45D1125.pdf",
+      "published_at": null
+    },
+    {
+      "id": "gross10",
+      "title": "October 2026 sales, pp. 154\u2013157",
+      "url": "https://www.dor.ms.gov/sites/default/files/statistics/stats__45D1026.pdf",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "background",
+      "verified_at": "2026-12-22T22:19:07.715086+00:00",
+      "verification_url": "https://www.dor.ms.gov/sites/default/files/statistics/stats__45D1026.pdf",
+      "published_at": null
+    },
+    {
+      "id": "area1025",
+      "title": "October 2025 sales, pp. 151\u2013154",
+      "url": "https://www.dor.ms.gov/sites/default/files/statistics/stats__45D1025.pdf",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "background",
+      "verified_at": "2026-12-22T22:19:07.715086+00:00",
+      "verification_url": "https://www.dor.ms.gov/sites/default/files/statistics/stats__45D1025.pdf",
+      "published_at": null
+    },
+    {
+      "id": "gross09",
+      "title": "September 2026 sales, pp. 154\u2013157",
+      "url": "https://www.dor.ms.gov/sites/default/files/statistics/stats__45D0926_0.pdf",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "background",
+      "verified_at": "2026-12-22T22:19:07.715086+00:00",
+      "verification_url": "https://www.dor.ms.gov/sites/default/files/statistics/stats__45D0926_0.pdf",
+      "published_at": null
+    },
+    {
+      "id": "area0925",
+      "title": "September 2025 sales, pp. 151\u2013154",
+      "url": "https://www.dor.ms.gov/sites/default/files/statistics/stats_45D0925.pdf",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "background",
+      "verified_at": "2026-12-22T22:19:07.715086+00:00",
+      "verification_url": "https://www.dor.ms.gov/sites/default/files/statistics/stats_45D0925.pdf",
+      "published_at": null
+    },
+    {
+      "id": "gross08",
+      "title": "August 2026 sales, pp. 154\u2013157",
+      "url": "https://www.dor.ms.gov/sites/default/files/statistics/stats__45D0826_0.pdf",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "background",
+      "verified_at": "2026-12-22T22:19:07.715086+00:00",
+      "verification_url": "https://www.dor.ms.gov/sites/default/files/statistics/stats__45D0826_0.pdf",
+      "published_at": null
+    },
+    {
+      "id": "area0825",
+      "title": "August 2025 sales, pp. 97\u201399",
+      "url": "https://www.dor.ms.gov/sites/default/files/statistics/stats_45D0825.pdf",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "background",
+      "verified_at": "2026-12-22T22:19:07.715086+00:00",
+      "verification_url": "https://www.dor.ms.gov/sites/default/files/statistics/stats_45D0825.pdf",
+      "published_at": null
+    },
+    {
+      "id": "gross07",
+      "title": "July 2026 sales, pp. 156\u2013159",
+      "url": "https://www.dor.ms.gov/sites/default/files/statistics/stats__45D0726.pdf",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "background",
+      "verified_at": "2026-12-22T22:19:07.715086+00:00",
+      "verification_url": "https://www.dor.ms.gov/sites/default/files/statistics/stats__45D0726.pdf",
+      "published_at": null
+    },
+    {
+      "id": "area0725",
+      "title": "July 2025 sales, pp. 99\u2013101",
+      "url": "https://www.dor.ms.gov/sites/default/files/statistics/stats_45D0725.pdf",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "background",
+      "verified_at": "2026-12-22T22:19:07.715086+00:00",
+      "verification_url": "https://www.dor.ms.gov/sites/default/files/statistics/stats_45D0725.pdf",
+      "published_at": null
+    },
+    {
+      "id": "index",
+      "title": "How the state compiles monthly reports",
+      "url": "https://www.dor.ms.gov/forms-resources/statistics-publications/sales-indicated-gross-sales-tax-collections",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "background",
+      "verified_at": "2026-12-22T22:19:07.715086+00:00",
+      "verification_url": "https://www.dor.ms.gov/forms-resources/statistics-publications/sales-indicated-gross-sales-tax-collections",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County retailers came within $163,130 of matching last year\u2019s sales in the state\u2019s November report. Retailers in the city of Pontotoc edged ahead by $16,576.",
+      "source_ids": [
+        "gross11",
+        "grosslast"
+      ],
+      "evidence": "Sum the seven published Sector 44-45 gross sales amounts in each November table. The city line is 37,728,772 versus 37,712,196.",
+      "statistics": "County retail gap $163,130, city increase $16,576.",
+      "date_context": "State reports labeled July through November 2026 compared with the same report months of 2025. Inspected Dec. 22. The reports do not specify individual transaction dates.",
+      "locality": "The Mississippi Department of Revenue tables for Pontotoc County, including the separate entries for the city of Pontotoc and Ecru.",
+      "identities": "Mississippi Department of Revenue. Industry totals only. No individual businesses or owners identified."
+    },
+    {
+      "id": "f2",
+      "statement": "Retail sales across the county totaled $51.36 million, down 0.3% from $51.53 million a year earlier, according to a Pontotoc News analysis of Mississippi Department of Revenue figures. That was the smallest year-over-year gap in the five reports since July.",
+      "source_ids": [
+        "gross11",
+        "grosslast",
+        "gross10",
+        "area1025",
+        "gross09",
+        "area0925",
+        "gross08",
+        "area0825",
+        "gross07",
+        "area0725"
+      ],
+      "evidence": "The November sums were 51,364,775 and 51,527,905. Check all five differences against November in chronological order.",
+      "statistics": "The difference divided by 51,527,905 rounds to 0.3%. July through November gaps in dollars were 10,529,498, 15,577,053, 6,660,398, 777,795 and 163,130.",
+      "date_context": "State reports labeled July through November 2026 compared with the same report months of 2025. Inspected Dec. 22. The reports do not specify individual transaction dates.",
+      "locality": "The Mississippi Department of Revenue tables for Pontotoc County, including the separate entries for the city of Pontotoc and Ecru.",
+      "identities": "Mississippi Department of Revenue. Industry totals only. No individual businesses or owners identified."
+    },
+    {
+      "id": "f3",
+      "statement": "In the August report, county retailers trailed the previous year by $15.58 million. The gap shrank to $6.66 million in September and $777,795 in October. Sales in the November report were still below October\u2019s $56.07 million.",
+      "source_ids": [
+        "gross11",
+        "grosslast",
+        "gross10",
+        "area1025",
+        "gross09",
+        "area0925",
+        "gross08",
+        "area0825"
+      ],
+      "evidence": "Compare 2026 with 2025 retail lines. August 53,956,345 vs 69,533,398. September 50,294,145 vs 56,954,543. October 56,066,324 vs 56,844,119. November 51,364,775 vs 51,527,905.",
+      "statistics": "Year-over-year differences shrink each time. October to November in 2026 is a decline.",
+      "date_context": "State reports labeled July through November 2026 compared with the same report months of 2025. Inspected Dec. 22. The reports do not specify individual transaction dates.",
+      "locality": "The Mississippi Department of Revenue tables for Pontotoc County, including the separate entries for the city of Pontotoc and Ecru.",
+      "identities": "Mississippi Department of Revenue. Industry totals only. No individual businesses or owners identified."
+    },
+    {
+      "id": "f4",
+      "statement": "For the five reports combined, retailers recorded $268.83 million in sales, down $33.71 million, or 11.1%, from the same stretch of 2025.",
+      "source_ids": [
+        "gross11",
+        "grosslast",
+        "gross10",
+        "area1025",
+        "gross09",
+        "area0925",
+        "gross08",
+        "area0825",
+        "gross07",
+        "area0725"
+      ],
+      "evidence": "Add the seven retail lines in each report, then add monthly totals within each year. July was 57,152,883 in 2026 and 67,682,381 in 2025.",
+      "statistics": "268,834,472 vs 302,542,346. Difference 33,707,874 divided by the prior figure gives 11.14%.",
+      "date_context": "State reports labeled July through November 2026 compared with the same report months of 2025. Inspected Dec. 22. The reports do not specify individual transaction dates.",
+      "locality": "The Mississippi Department of Revenue tables for Pontotoc County, including the separate entries for the city of Pontotoc and Ecru.",
+      "identities": "Mississippi Department of Revenue. Industry totals only. No individual businesses or owners identified."
+    },
+    {
+      "id": "f5",
+      "statement": "Ecru accounted for nearly $21.57 million of that decline. Retail sales there totaled $54.81 million in the five reports, down from $76.38 million. By November, the difference in Ecru had narrowed to $139,033 for the month.",
+      "source_ids": [
+        "gross11",
+        "grosslast",
+        "gross10",
+        "area1025",
+        "gross09",
+        "area0925",
+        "gross08",
+        "area0825",
+        "gross07",
+        "area0725"
+      ],
+      "evidence": "Sum Ecru Sector 44-45 in each year. November 2026 lists 10,744,226 against 10,883,259 in November 2025.",
+      "statistics": "Five reports 54,814,265 vs 76,382,113. Difference 21,567,848. November difference 139,033.",
+      "date_context": "State reports labeled July through November 2026 compared with the same report months of 2025. Inspected Dec. 22. The reports do not specify individual transaction dates.",
+      "locality": "The Mississippi Department of Revenue tables for Pontotoc County, including the separate entries for the city of Pontotoc and Ecru.",
+      "identities": "Mississippi Department of Revenue. Industry totals only. No individual businesses or owners identified."
+    },
+    {
+      "id": "f6",
+      "statement": "The city of Pontotoc recorded $198.69 million in retail sales over the five reports, down from $211.58 million a year earlier. Its November figure was $37.73 million.",
+      "source_ids": [
+        "gross11",
+        "grosslast",
+        "gross10",
+        "area1025",
+        "gross09",
+        "area0925",
+        "gross08",
+        "area0825",
+        "gross07",
+        "area0725"
+      ],
+      "evidence": "Use the retail line in the city block, distinct from the county rollup and from the gross sales total for all city industries.",
+      "statistics": "City retail 198,687,894 vs 211,577,979. Latest 37,728,772.",
+      "date_context": "State reports labeled July through November 2026 compared with the same report months of 2025. Inspected Dec. 22. The reports do not specify individual transaction dates.",
+      "locality": "The Mississippi Department of Revenue tables for Pontotoc County, including the separate entries for the city of Pontotoc and Ecru.",
+      "identities": "Mississippi Department of Revenue. Industry totals only. No individual businesses or owners identified."
+    },
+    {
+      "id": "f7",
+      "statement": "When the state counted all industries in the November report, Pontotoc County\u2019s gross sales rose 4.3% from a year earlier to $85.97 million. That total includes sales by manufacturers, construction firms and other businesses as well as retailers.",
+      "source_ids": [
+        "gross11",
+        "grosslast"
+      ],
+      "evidence": "The county total for all industries on page 155 of both November reports is in the gross sales column. Construction and manufacturing appear separately from retail trade.",
+      "statistics": "85,966,256 vs 82,415,132. Increase of 3,551,124 or 4.3%.",
+      "date_context": "State reports labeled July through November 2026 compared with the same report months of 2025. Inspected Dec. 22. The reports do not specify individual transaction dates.",
+      "locality": "The Mississippi Department of Revenue tables for Pontotoc County, including the separate entries for the city of Pontotoc and Ecru.",
+      "identities": "Mississippi Department of Revenue. Industry totals only. No individual businesses or owners identified."
+    },
+    {
+      "id": "f8",
+      "statement": "Pontotoc News added the seven retail trade entries in each county table, using gross sales before deductions. The state groups the figures by reporting month and leaves out industry lines with fewer than four activities. A separate column shows the calculated tax.",
+      "source_ids": [
+        "gross11",
+        "grosslast",
+        "gross10",
+        "area1025",
+        "gross09",
+        "area0925",
+        "gross08",
+        "area0825",
+        "gross07",
+        "area0725",
+        "index"
+      ],
+      "evidence": "Each table has separate gross sales, deductions and calculated tax columns. Sector 44-45 appears in the county row group and six municipal groups. The exclusion is printed in each footer. The index describes monthly reporting.",
+      "statistics": "Seven retail rows per report. State omits lines with fewer than four activities.",
+      "date_context": "State reports labeled July through November 2026 compared with the same report months of 2025. Inspected Dec. 22. The reports do not specify individual transaction dates.",
+      "locality": "The Mississippi Department of Revenue tables for Pontotoc County, including the separate entries for the city of Pontotoc and Ecru.",
+      "identities": "Mississippi Department of Revenue. Industry totals only. No individual businesses or owners identified."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County retailers came within $163,130 of matching last year\u2019s sales in the state\u2019s November report. Retailers in the city of Pontotoc edged ahead by $16,576.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Retail sales across the county totaled $51.36 million, down 0.3% from $51.53 million a year earlier, according to a Pontotoc News analysis of Mississippi Department of Revenue figures. That was the smallest year-over-year gap in the five reports since July.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "In the August report, county retailers trailed the previous year by $15.58 million. The gap shrank to $6.66 million in September and $777,795 in October. Sales in the November report were still below October\u2019s $56.07 million.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "For the five reports combined, retailers recorded $268.83 million in sales, down $33.71 million, or 11.1%, from the same stretch of 2025.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Ecru accounted for nearly $21.57 million of that decline. Retail sales there totaled $54.81 million in the five reports, down from $76.38 million. By November, the difference in Ecru had narrowed to $139,033 for the month.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "The city of Pontotoc recorded $198.69 million in retail sales over the five reports, down from $211.58 million a year earlier. Its November figure was $37.73 million.",
+      "fact_ids": [
+        "f6"
+      ]
+    },
+    {
+      "text": "When the state counted all industries in the November report, Pontotoc County\u2019s gross sales rose 4.3% from a year earlier to $85.97 million. That total includes sales by manufacturers, construction firms and other businesses as well as retailers.",
+      "fact_ids": [
+        "f7"
+      ]
+    },
+    {
+      "text": "Pontotoc News added the seven retail trade entries in each county table, using gross sales before deductions. The state groups the figures by reporting month and leaves out industry lines with fewer than four activities. A separate column shows the calculated tax.",
+      "fact_ids": [
+        "f8"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-county-retail-sales-november-gap-ecru-2026.png",
+    "sha256": "de2ee1a200b474bf8c5e23e056bf1fc926dbf388e71e40a8dc86482f6e8186c4",
+    "alt_text": "Reported retail sales in Pontotoc County slipped from $51.53 million in the November 2025 report to $51.36 million in November 2026, down 0.3%.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-22T22:19:07.715086+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 22, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
