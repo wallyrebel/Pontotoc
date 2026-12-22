@@ -1,0 +1,216 @@
+{
+  "title": "Mississippi State sends 24 gallons of ice cream to the crew building a Rose Parade float",
+  "excerpt": "The ice cream leaves Starkville Dec. 26. On New Year\u2019s Day, Meridian\u2019s Jamal Roberts will perform on the Mississippi float. Parade coverage starts at 10 a.m. Central.",
+  "locality": "Mississippi arts and community feature. Starkville to Pasadena, California. Broadcast time converted to local time in Pontotoc, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:starkville:msu:2026-12-21:ice-cream-rose-parade-shipment",
+    "ms:visit-mississippi:2027-01-01:rose-parade-float-performance"
+  ],
+  "sources": [
+    {
+      "id": "cream",
+      "title": "The shipment from Starkville",
+      "url": "https://www.msstate.edu/newsroom/article/2026/12/msu-ice-cream-heads-starkville-2027-rose-parade",
+      "publisher": "Mississippi State University",
+      "role": "event",
+      "verified_at": "2026-12-22T15:13:51.757748+00:00",
+      "verification_url": "https://www.msstate.edu/newsroom/article/2026/12/msu-ice-cream-heads-starkville-2027-rose-parade",
+      "published_at": null
+    },
+    {
+      "id": "flavors",
+      "title": "How the campus dairy makes its ice cream",
+      "url": "https://www.msucheese.com/ice-cream/",
+      "publisher": "MAFES Sales Store",
+      "role": "background",
+      "verified_at": "2026-12-22T15:13:51.757748+00:00",
+      "verification_url": "https://www.msucheese.com/ice-cream/",
+      "published_at": null
+    },
+    {
+      "id": "roseMS",
+      "title": "Mississippi\u2019s 2027 float",
+      "url": "https://visitmississippi.org/news/where-hospitality-is-always-on-the-menu/",
+      "publisher": "Visit Mississippi",
+      "role": "event",
+      "verified_at": "2026-12-22T15:13:51.757748+00:00",
+      "verification_url": "https://visitmississippi.org/news/where-hospitality-is-always-on-the-menu/",
+      "published_at": null
+    },
+    {
+      "id": "lineup",
+      "title": "Parade lineup, entry 30",
+      "url": "https://tournamentofroses.com/about/2027-parade-lineup/",
+      "publisher": "Pasadena Tournament of Roses",
+      "role": "event",
+      "verified_at": "2026-12-22T15:13:51.757748+00:00",
+      "verification_url": "https://tournamentofroses.com/about/2027-parade-lineup/",
+      "published_at": null
+    },
+    {
+      "id": "watch",
+      "title": "Where to watch in 2027",
+      "url": "https://tournamentofroses.com/where-to-watch/",
+      "publisher": "Pasadena Tournament of Roses",
+      "role": "background",
+      "verified_at": "2026-12-22T15:13:51.757748+00:00",
+      "verification_url": "https://tournamentofroses.com/where-to-watch/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The crew building Mississippi\u2019s Rose Parade float in Pasadena, California, will get a delivery from Starkville before New Year\u2019s Day. Mississippi State University is sending 24 gallons of ice cream for a Dec. 28 social at the warehouse where the floats take shape.",
+      "source_ids": [
+        "cream"
+      ],
+      "evidence": "MSU reports a social for float builders at a Pasadena warehouse and gives the volume.",
+      "statistics": "24 gallons. Dec. 28 gathering.",
+      "date_context": "University announcement Monday, Dec. 21, 2026. Shipment Dec. 26, social Dec. 28, broadcast Friday, Jan. 1, 2027. Broadcast starts at 8 a.m. Pacific and 10 a.m. Central.",
+      "locality": "Mississippi arts and community feature. Starkville to Pasadena, California. Broadcast time converted to local time in Pontotoc, Mississippi.",
+      "identities": "Mississippi State University, Mississippi Agricultural and Forestry Experiment Station, Visit Mississippi, Pasadena Tournament of Roses, Jamal Roberts and the Staple Singers."
+    },
+    {
+      "id": "f2",
+      "statement": "The ice cream will leave Starkville on Saturday, Dec. 26, the university said Monday. The Mississippi Agricultural and Forestry Experiment Station is supplying it for the crew to make ice cream floats.",
+      "source_ids": [
+        "cream"
+      ],
+      "evidence": "The dated university account identifies the supplier, departure and ice cream float social.",
+      "statistics": "Departure Dec. 26, 2026.",
+      "date_context": "University announcement Monday, Dec. 21, 2026. Shipment Dec. 26, social Dec. 28, broadcast Friday, Jan. 1, 2027. Broadcast starts at 8 a.m. Pacific and 10 a.m. Central.",
+      "locality": "Mississippi arts and community feature. Starkville to Pasadena, California. Broadcast time converted to local time in Pontotoc, Mississippi.",
+      "identities": "Mississippi State University, Mississippi Agricultural and Forestry Experiment Station, Visit Mississippi, Pasadena Tournament of Roses, Jamal Roberts and the Staple Singers."
+    },
+    {
+      "id": "f3",
+      "statement": "The same campus dairy operation supplies the MAFES Sales Store. Milk from the Bearden Dairy Research Center goes into the ice cream, and the Custer Dairy Processing Plant makes about 25,000 gallons a year. One flavor sold by the cup in Starkville, Muscadine Ripple, uses grapes grown at the university\u2019s South Mississippi Branch Experiment Station.",
+      "source_ids": [
+        "flavors",
+        "cream"
+      ],
+      "evidence": "The store describes its milk supply and campus production, with the grape source for one retail flavor. No shipment flavor is asserted.",
+      "statistics": "Campus production of 25,000 gallons annually.",
+      "date_context": "University announcement Monday, Dec. 21, 2026. Shipment Dec. 26, social Dec. 28, broadcast Friday, Jan. 1, 2027. Broadcast starts at 8 a.m. Pacific and 10 a.m. Central.",
+      "locality": "Mississippi arts and community feature. Starkville to Pasadena, California. Broadcast time converted to local time in Pontotoc, Mississippi.",
+      "identities": "Mississippi State University, Mississippi Agricultural and Forestry Experiment Station, Visit Mississippi, Pasadena Tournament of Roses, Jamal Roberts and the Staple Singers."
+    },
+    {
+      "id": "f4",
+      "statement": "On parade day, look for an outdoor caf\u00e9 beneath a magnolia tree. The float also features the Biloxi Lighthouse and Gulf seafood. This will be Mississippi\u2019s third straight year in the parade.",
+      "source_ids": [
+        "roseMS",
+        "lineup"
+      ],
+      "evidence": "Visit Mississippi confirms third consecutive entry and describes the dining scene. The official lineup identifies the lighthouse.",
+      "statistics": "Third consecutive year.",
+      "date_context": "University announcement Monday, Dec. 21, 2026. Shipment Dec. 26, social Dec. 28, broadcast Friday, Jan. 1, 2027. Broadcast starts at 8 a.m. Pacific and 10 a.m. Central.",
+      "locality": "Mississippi arts and community feature. Starkville to Pasadena, California. Broadcast time converted to local time in Pontotoc, Mississippi.",
+      "identities": "Mississippi State University, Mississippi Agricultural and Forestry Experiment Station, Visit Mississippi, Pasadena Tournament of Roses, Jamal Roberts and the Staple Singers."
+    },
+    {
+      "id": "f5",
+      "statement": "Meridian\u2019s Jamal Roberts, who won \u201cAmerican Idol\u201d in 2025, is scheduled to sing the Staple Singers\u2019 \u201cI\u2019ll Take You There.\u201d The Tournament of Roses lists the Mississippi performance at No. 30 in the parade order.",
+      "source_ids": [
+        "lineup",
+        "roseMS"
+      ],
+      "evidence": "The official lineup describes the mid-parade act, his hometown, competition year, song and its original performers.",
+      "statistics": "2025 American Idol winner. Parade order 30.",
+      "date_context": "University announcement Monday, Dec. 21, 2026. Shipment Dec. 26, social Dec. 28, broadcast Friday, Jan. 1, 2027. Broadcast starts at 8 a.m. Pacific and 10 a.m. Central.",
+      "locality": "Mississippi arts and community feature. Starkville to Pasadena, California. Broadcast time converted to local time in Pontotoc, Mississippi.",
+      "identities": "Mississippi State University, Mississippi Agricultural and Forestry Experiment Station, Visit Mississippi, Pasadena Tournament of Roses, Jamal Roberts and the Staple Singers."
+    },
+    {
+      "id": "f6",
+      "statement": "For viewers in Pontotoc, live coverage starts at 10 a.m. Friday, Jan. 1. The parade lists ABC, NBC, Fox and CNN among the national broadcasters and Pluto TV among the streaming options. Check local listings for availability.",
+      "source_ids": [
+        "watch"
+      ],
+      "evidence": "Organizer lists start at 8 a.m. Pacific and 11 a.m. Eastern. Converted to Central with time-zone database. This is the telecast start, not a performance time.",
+      "statistics": "10 a.m. Central on Jan. 1, 2027.",
+      "date_context": "University announcement Monday, Dec. 21, 2026. Shipment Dec. 26, social Dec. 28, broadcast Friday, Jan. 1, 2027. Broadcast starts at 8 a.m. Pacific and 10 a.m. Central.",
+      "locality": "Mississippi arts and community feature. Starkville to Pasadena, California. Broadcast time converted to local time in Pontotoc, Mississippi.",
+      "identities": "Mississippi State University, Mississippi Agricultural and Forestry Experiment Station, Visit Mississippi, Pasadena Tournament of Roses, Jamal Roberts and the Staple Singers."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The crew building Mississippi\u2019s Rose Parade float in Pasadena, California, will get a delivery from Starkville before New Year\u2019s Day. Mississippi State University is sending 24 gallons of ice cream for a Dec. 28 social at the warehouse where the floats take shape.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The ice cream will leave Starkville on Saturday, Dec. 26, the university said Monday. The Mississippi Agricultural and Forestry Experiment Station is supplying it for the crew to make ice cream floats.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The same campus dairy operation supplies the MAFES Sales Store. Milk from the Bearden Dairy Research Center goes into the ice cream, and the Custer Dairy Processing Plant makes about 25,000 gallons a year. One flavor sold by the cup in Starkville, Muscadine Ripple, uses grapes grown at the university\u2019s South Mississippi Branch Experiment Station.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "On parade day, look for an outdoor caf\u00e9 beneath a magnolia tree. The float also features the Biloxi Lighthouse and Gulf seafood. This will be Mississippi\u2019s third straight year in the parade.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Meridian\u2019s Jamal Roberts, who won \u201cAmerican Idol\u201d in 2025, is scheduled to sing the Staple Singers\u2019 \u201cI\u2019ll Take You There.\u201d The Tournament of Roses lists the Mississippi performance at No. 30 in the parade order.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "For viewers in Pontotoc, live coverage starts at 10 a.m. Friday, Jan. 1. The parade lists ABC, NBC, Fox and CNN among the national broadcasters and Pluto TV among the streaming options. Check local listings for availability.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-state-ice-cream-rose-parade-jamal-roberts-2027.png",
+    "sha256": "145c966a63504fb9bad742a908a7077c6ffafc20daa178cd6c749b989482b638",
+    "alt_text": "Mississippi State will send 24 gallons of ice cream Dec. 26 for a Dec. 28 social in Pasadena. The Rose Parade starts at 10 a.m. Central Jan. 1.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-22T15:13:51.757748+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f4",
+      "f5",
+      "f6"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 22, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
