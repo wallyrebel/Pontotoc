@@ -1,0 +1,229 @@
+{
+  "title": "West Point steel expansion to add 18 jobs, Ellisville data center plans 40 full-time positions",
+  "excerpt": "Fabricators Supply plans a $6 million expansion in West Point. CoreWeave expects to spend more than $6.1 billion in Ellisville and employ about 1,100 tradespeople at peak construction.",
+  "locality": "Mississippi economic development roundup for Pontotoc readers. West Point in Clay County and Ellisville in Jones County. No Pontotoc site or hiring claimed.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:clay:west-point:2026-12-18:fabricators-supply-expansion",
+    "ms:jones:ellisville:2026-12-21:coreweave-investment"
+  ],
+  "sources": [
+    {
+      "id": "westpoint",
+      "title": "West Point steel expansion",
+      "url": "https://mississippi.org/news/fabricators-supply-expanding-operations-in-west-point-2/",
+      "publisher": "Mississippi Development Authority",
+      "role": "event",
+      "verified_at": "2026-12-22T15:13:09.099722+00:00",
+      "verification_url": "https://mississippi.org/news/fabricators-supply-expanding-operations-in-west-point-2/",
+      "published_at": null
+    },
+    {
+      "id": "ellis",
+      "title": "Ellisville investment and employment estimates",
+      "url": "https://mississippi.org/news/coreweave-plans-more-than-6-1-billion-investment-in-ellisville/",
+      "publisher": "Mississippi Development Authority",
+      "role": "event",
+      "verified_at": "2026-12-22T15:13:09.099722+00:00",
+      "verification_url": "https://mississippi.org/news/coreweave-plans-more-than-6-1-billion-investment-in-ellisville/",
+      "published_at": null
+    },
+    {
+      "id": "facility",
+      "title": "CoreWeave\u2019s project plans and community agreement",
+      "url": "https://www.coreweave.com/ai-data-center-development/ellisville-mississippi",
+      "publisher": "CoreWeave",
+      "role": "event",
+      "verified_at": "2026-12-22T15:13:09.099722+00:00",
+      "verification_url": "https://www.coreweave.com/ai-data-center-development/ellisville-mississippi",
+      "published_at": null
+    },
+    {
+      "id": "gov1",
+      "title": "Mississippi\u2019s announcement on jobs and tax incentives",
+      "url": "https://governorreeves.ms.gov/coreweave-plans-more-than-6-1-billion-multiyear-investment-in-ellisville/",
+      "publisher": "Office of Gov. Tate Reeves",
+      "role": "event",
+      "verified_at": "2026-12-22T15:13:09.099722+00:00",
+      "verification_url": "https://governorreeves.ms.gov/coreweave-plans-more-than-6-1-billion-multiyear-investment-in-ellisville/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Fabricators Supply plans to add 18 jobs at its West Point steel service center as part of a $6 million expansion. The company expects to finish the work and fill the positions by the end of 2027, the Mississippi Development Authority said Friday.",
+      "source_ids": [
+        "westpoint"
+      ],
+      "evidence": "The state lists an investment of $6 million and a target of Dec. 31, 2027 for completion and hiring.",
+      "statistics": "18 new jobs, $6 million and Dec. 31, 2027.",
+      "date_context": "State announcements Friday, Dec. 18, and Monday, Dec. 21, 2026. Employment figures are plans. The steel company gives a Dec. 31, 2027 target. The data center has a multiyear investment plan.",
+      "locality": "Mississippi economic development roundup for Pontotoc readers. West Point in Clay County and Ellisville in Jones County. No Pontotoc site or hiring claimed.",
+      "identities": "Fabricators Supply, Mississippi Development Authority, Tennessee Valley Authority, CoreWeave, W.G. Yates & Sons Construction Company and Mississippi Power."
+    },
+    {
+      "id": "f2",
+      "statement": "The company has operated in West Point since 2001 and employs more than 150 people in Clay County. It sells steel products ranging from tubing to sheet metal. The expansion will let it process and fabricate more steel for customers in construction, utilities and data centers.",
+      "source_ids": [
+        "westpoint"
+      ],
+      "evidence": "MDA describes the employer\u2019s regional product range, markets, local headcount and start year.",
+      "statistics": "More than 150 current employees in Clay County. Operations since 2001.",
+      "date_context": "State announcements Friday, Dec. 18, and Monday, Dec. 21, 2026. Employment figures are plans. The steel company gives a Dec. 31, 2027 target. The data center has a multiyear investment plan.",
+      "locality": "Mississippi economic development roundup for Pontotoc readers. West Point in Clay County and Ellisville in Jones County. No Pontotoc site or hiring claimed.",
+      "identities": "Fabricators Supply, Mississippi Development Authority, Tennessee Valley Authority, CoreWeave, W.G. Yates & Sons Construction Company and Mississippi Power."
+    },
+    {
+      "id": "f3",
+      "statement": "In a separate announcement Monday, the state said CoreWeave plans to invest more than $6.1 billion over several years in a 140-megawatt data center in Ellisville. The company plans to build at the I-59 South Industrial Site in Jones County and has picked Mississippi\u2019s W.G. Yates & Sons Construction Company as general contractor.",
+      "source_ids": [
+        "ellis",
+        "facility",
+        "gov1"
+      ],
+      "evidence": "MDA and the governor describe an investment in phases as milestones are met. The company identifies the site and general contractor. Neither announcement identifies a supply contract between the projects.",
+      "statistics": "More than $6.1 billion planned. Capacity 140 megawatts.",
+      "date_context": "State announcements Friday, Dec. 18, and Monday, Dec. 21, 2026. Employment figures are plans. The steel company gives a Dec. 31, 2027 target. The data center has a multiyear investment plan.",
+      "locality": "Mississippi economic development roundup for Pontotoc readers. West Point in Clay County and Ellisville in Jones County. No Pontotoc site or hiring claimed.",
+      "identities": "Fabricators Supply, Mississippi Development Authority, Tennessee Valley Authority, CoreWeave, W.G. Yates & Sons Construction Company and Mississippi Power."
+    },
+    {
+      "id": "f4",
+      "statement": "The largest job count in Ellisville comes during construction. CoreWeave expects about 1,100 tradespeople at the busiest point, with work in site preparation, electrical systems and cooling. The state projects 40 local full-time jobs. It also anticipates hundreds of longer-term maintenance and repair roles across the company and its suppliers.",
+      "source_ids": [
+        "ellis",
+        "gov1",
+        "facility"
+      ],
+      "evidence": "State distinguishes peak trades employment from local full-time jobs and broader supplier roles. The three figures are kept separate.",
+      "statistics": "About 1,100 at peak construction, 40 local full-time positions, hundreds of longer-term roles across companies.",
+      "date_context": "State announcements Friday, Dec. 18, and Monday, Dec. 21, 2026. Employment figures are plans. The steel company gives a Dec. 31, 2027 target. The data center has a multiyear investment plan.",
+      "locality": "Mississippi economic development roundup for Pontotoc readers. West Point in Clay County and Ellisville in Jones County. No Pontotoc site or hiring claimed.",
+      "identities": "Fabricators Supply, Mississippi Development Authority, Tennessee Valley Authority, CoreWeave, W.G. Yates & Sons Construction Company and Mississippi Power."
+    },
+    {
+      "id": "f5",
+      "statement": "Mississippi Power would serve the site. CoreWeave says it will pay for the electrical infrastructure the center needs and use a cooling system that recirculates liquid after an initial fill.",
+      "source_ids": [
+        "facility"
+      ],
+      "evidence": "Project-specific sections name the utility, payment responsibility and closed-loop cooling. These are company plans.",
+      "statistics": "None asserted.",
+      "date_context": "State announcements Friday, Dec. 18, and Monday, Dec. 21, 2026. Employment figures are plans. The steel company gives a Dec. 31, 2027 target. The data center has a multiyear investment plan.",
+      "locality": "Mississippi economic development roundup for Pontotoc readers. West Point in Clay County and Ellisville in Jones County. No Pontotoc site or hiring claimed.",
+      "identities": "Fabricators Supply, Mississippi Development Authority, Tennessee Valley Authority, CoreWeave, W.G. Yates & Sons Construction Company and Mississippi Power."
+    },
+    {
+      "id": "f6",
+      "statement": "Mississippi is offering different incentives for the two projects. The steel expansion qualifies for help through the state\u2019s flexible tax incentive program, with additional support from Clay County and the Tennessee Valley Authority. For the data center, the state cites a sales and use tax exemption on qualifying purchases.",
+      "source_ids": [
+        "westpoint",
+        "ellis",
+        "gov1"
+      ],
+      "evidence": "MDA confirms Mississippi Flexible Tax Incentive support, Clay County and TVA assistance in West Point. MDA identifies the Data Center Incentive for Ellisville. No value of exemptions asserted.",
+      "statistics": "Two projects.",
+      "date_context": "State announcements Friday, Dec. 18, and Monday, Dec. 21, 2026. Employment figures are plans. The steel company gives a Dec. 31, 2027 target. The data center has a multiyear investment plan.",
+      "locality": "Mississippi economic development roundup for Pontotoc readers. West Point in Clay County and Ellisville in Jones County. No Pontotoc site or hiring claimed.",
+      "identities": "Fabricators Supply, Mississippi Development Authority, Tennessee Valley Authority, CoreWeave, W.G. Yates & Sons Construction Company and Mississippi Power."
+    },
+    {
+      "id": "f7",
+      "statement": "CoreWeave also pledges $2 million a year for 10 years for Jones County programs, including education, job training and public safety. The company says payments would start after the project receives the required approvals and that spending reports would be published each year.",
+      "source_ids": [
+        "facility",
+        "gov1"
+      ],
+      "evidence": "Company describes five priorities, annual reporting and approvals required to start community payments. Governor gives matching ten-year amount.",
+      "statistics": "$2 million annually for 10 years, $20 million total.",
+      "date_context": "State announcements Friday, Dec. 18, and Monday, Dec. 21, 2026. Employment figures are plans. The steel company gives a Dec. 31, 2027 target. The data center has a multiyear investment plan.",
+      "locality": "Mississippi economic development roundup for Pontotoc readers. West Point in Clay County and Ellisville in Jones County. No Pontotoc site or hiring claimed.",
+      "identities": "Fabricators Supply, Mississippi Development Authority, Tennessee Valley Authority, CoreWeave, W.G. Yates & Sons Construction Company and Mississippi Power."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Fabricators Supply plans to add 18 jobs at its West Point steel service center as part of a $6 million expansion. The company expects to finish the work and fill the positions by the end of 2027, the Mississippi Development Authority said Friday.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The company has operated in West Point since 2001 and employs more than 150 people in Clay County. It sells steel products ranging from tubing to sheet metal. The expansion will let it process and fabricate more steel for customers in construction, utilities and data centers.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "In a separate announcement Monday, the state said CoreWeave plans to invest more than $6.1 billion over several years in a 140-megawatt data center in Ellisville. The company plans to build at the I-59 South Industrial Site in Jones County and has picked Mississippi\u2019s W.G. Yates & Sons Construction Company as general contractor.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The largest job count in Ellisville comes during construction. CoreWeave expects about 1,100 tradespeople at the busiest point, with work in site preparation, electrical systems and cooling. The state projects 40 local full-time jobs. It also anticipates hundreds of longer-term maintenance and repair roles across the company and its suppliers.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Mississippi Power would serve the site. CoreWeave says it will pay for the electrical infrastructure the center needs and use a cooling system that recirculates liquid after an initial fill.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Mississippi is offering different incentives for the two projects. The steel expansion qualifies for help through the state\u2019s flexible tax incentive program, with additional support from Clay County and the Tennessee Valley Authority. For the data center, the state cites a sales and use tax exemption on qualifying purchases.",
+      "fact_ids": [
+        "f6"
+      ]
+    },
+    {
+      "text": "CoreWeave also pledges $2 million a year for 10 years for Jones County programs, including education, job training and public safety. The company says payments would start after the project receives the required approvals and that spending reports would be published each year.",
+      "fact_ids": [
+        "f7"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/west-point-steel-jobs-ellisville-coreweave-data-center-mississippi.png",
+    "sha256": "aa01f8f92a5f7c02d89976aa240da1636d1a16bb532d1033c5e619d1c6c47c84",
+    "alt_text": "West Point expects 18 additional steel jobs. The Ellisville project calls for about 1,100 jobs at peak construction and 40 local full-time jobs.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-22T15:13:09.099722+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3",
+      "f4"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 22, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
