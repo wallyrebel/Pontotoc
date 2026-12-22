@@ -1,0 +1,209 @@
+{
+  "title": "Wednesday damaging wind risk near Pontotoc drops from 15% to 5%",
+  "excerpt": "The revised outlook puts Pontotoc in the lowest of five severe storm risk categories. Rain chances climb to 90% by 7 p.m. Tuesday and 98% by 11 a.m. Wednesday.",
+  "locality": "Pontotoc city forecast point and area within 25 miles of Pontotoc, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:spc:2026-12-22:1730-utc-wednesday-downgrade"
+  ],
+  "sources": [
+    {
+      "id": "revised",
+      "title": "Revised Wednesday outlook and wind map",
+      "url": "https://www.spc.noaa.gov/products/outlook/archive/2026/day2otlk_20261222_1730.html",
+      "publisher": "NOAA Storm Prediction Center",
+      "role": "event",
+      "verified_at": "2026-12-22T19:42:10.170446+00:00",
+      "verification_url": "https://www.spc.noaa.gov/products/outlook/archive/2026/day2otlk_20261222_1730.html",
+      "published_at": "2026-12-22T17:07:00+00:00"
+    },
+    {
+      "id": "earlier",
+      "title": "Earlier Wednesday outlook and wind map",
+      "url": "https://www.spc.noaa.gov/products/outlook/archive/2026/day2otlk_20261222_0700.html",
+      "publisher": "NOAA Storm Prediction Center",
+      "role": "background",
+      "verified_at": "2026-12-22T19:42:10.170446+00:00",
+      "verification_url": "https://www.spc.noaa.gov/products/outlook/archive/2026/day2otlk_20261222_0700.html",
+      "published_at": "2026-12-22T06:38:00+00:00"
+    },
+    {
+      "id": "guide",
+      "title": "How to read storm probabilities",
+      "url": "https://www.spc.noaa.gov/misc/about.html",
+      "publisher": "NOAA Storm Prediction Center",
+      "role": "background",
+      "verified_at": "2026-12-22T19:42:10.170446+00:00",
+      "verification_url": "https://www.spc.noaa.gov/misc/about.html",
+      "published_at": null
+    },
+    {
+      "id": "desk",
+      "title": "Tuesday afternoon forecast discussion",
+      "url": "https://api.weather.gov/products/5c87bc97-fdb8-4f3b-a817-62ac78e1a42a",
+      "publisher": "National Weather Service in Memphis",
+      "role": "event",
+      "verified_at": "2026-12-22T19:42:10.170446+00:00",
+      "verification_url": "https://api.weather.gov/products/5c87bc97-fdb8-4f3b-a817-62ac78e1a42a",
+      "published_at": "2026-12-22T18:29:00+00:00"
+    },
+    {
+      "id": "hour",
+      "title": "Pontotoc hourly precipitation forecast",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "publisher": "National Weather Service in Memphis",
+      "role": "background",
+      "verified_at": "2026-12-22T19:42:10.170446+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "published_at": null
+    },
+    {
+      "id": "city",
+      "title": "Pontotoc city forecast",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "publisher": "National Weather Service in Memphis",
+      "role": "background",
+      "verified_at": "2026-12-22T19:42:10.170446+00:00",
+      "verification_url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The Storm Prediction Center lowered the chance of damaging thunderstorm winds within 25 miles of Pontotoc on Wednesday from 15% to 5% in its latest outlook Tuesday.",
+      "source_ids": [
+        "revised",
+        "earlier",
+        "guide"
+      ],
+      "evidence": "The morning and updated wind maps place both city points at 15% and 5%, respectively. Archived and current maps agree. The area probability applies within 25 miles of a point.",
+      "statistics": "15% down to 5% within 25 miles.",
+      "date_context": "Tuesday, Dec. 22, 2026 update for Wednesday, Dec. 23, and early Thursday, Dec. 24. Local times are Central.",
+      "locality": "Pontotoc city forecast point and area within 25 miles of Pontotoc, Mississippi.",
+      "identities": "Storm Prediction Center and National Weather Service in Memphis. No private individuals."
+    },
+    {
+      "id": "f2",
+      "statement": "The change moves Pontotoc from slight to marginal risk, the lowest of five severe storm categories. The chance of a tornado within the same radius remains 2%. Both estimates cover the period from 6 a.m. Wednesday, Dec. 23, to 6 a.m. Christmas Eve.",
+      "source_ids": [
+        "revised",
+        "earlier",
+        "desk",
+        "guide"
+      ],
+      "evidence": "Category maps changed from SLGT to MRGL. Both tornado maps show 0.02. Valid from 12 UTC on Dec. 23 to 12 UTC on Dec. 24. Memphis confirms level 1 of 5.",
+      "statistics": "Tornado probability 2%. Outlook valid for 24 hours.",
+      "date_context": "Tuesday, Dec. 22, 2026 update for Wednesday, Dec. 23, and early Thursday, Dec. 24. Local times are Central.",
+      "locality": "Pontotoc city forecast point and area within 25 miles of Pontotoc, Mississippi.",
+      "identities": "Storm Prediction Center and National Weather Service in Memphis. No private individuals."
+    },
+    {
+      "id": "f3",
+      "statement": "Forecasters in Memphis still consider straight-line winds the main threat. They expect many storms to develop above the ground, which would limit the chances of severe winds reaching the surface or tornadoes forming.",
+      "source_ids": [
+        "desk"
+      ],
+      "evidence": "The 12:29 p.m. discussion describes elevated storms limiting surface hazards and names damaging straight-line winds as the likeliest severe hazard.",
+      "statistics": "None asserted.",
+      "date_context": "Tuesday, Dec. 22, 2026 update for Wednesday, Dec. 23, and early Thursday, Dec. 24. Local times are Central.",
+      "locality": "Pontotoc city forecast point and area within 25 miles of Pontotoc, Mississippi.",
+      "identities": "Storm Prediction Center and National Weather Service in Memphis. No private individuals."
+    },
+    {
+      "id": "f4",
+      "statement": "Rain remains likely. In its 12:26 p.m. update, the National Weather Service put the chance of rain in Pontotoc at 42% at 6 p.m. Tuesday, 90% at 7 p.m. and 95% at 8 p.m.",
+      "source_ids": [
+        "hour"
+      ],
+      "evidence": "Read the point forecast for Dec. 22 at 18, 19 and 20 CST. Update timestamp 18:26 UTC.",
+      "statistics": "Evening precipitation probabilities of 42%, 90% and 95%.",
+      "date_context": "Tuesday, Dec. 22, 2026 update for Wednesday, Dec. 23, and early Thursday, Dec. 24. Local times are Central.",
+      "locality": "Pontotoc city forecast point and area within 25 miles of Pontotoc, Mississippi.",
+      "identities": "Storm Prediction Center and National Weather Service in Memphis. No private individuals."
+    },
+    {
+      "id": "f5",
+      "statement": "Wednesday\u2019s forecast shows a 10% chance of rain at 7 a.m. That rises to 71% by 9 a.m. and 98% by 11 a.m. By 4 p.m., the rain chance falls to 3%. A quarter to a half inch of rain could fall during the day.",
+      "source_ids": [
+        "hour",
+        "city"
+      ],
+      "evidence": "The hourly forecast lists thunderstorms by midmorning and mostly sunny skies by 4 p.m. The city forecast lists a quarter to a half inch Wednesday.",
+      "statistics": "Rain chances 10%, 71%, 98% and 3%. Potential rainfall of 0.25 to 0.50 inch.",
+      "date_context": "Tuesday, Dec. 22, 2026 update for Wednesday, Dec. 23, and early Thursday, Dec. 24. Local times are Central.",
+      "locality": "Pontotoc city forecast point and area within 25 miles of Pontotoc, Mississippi.",
+      "identities": "Storm Prediction Center and National Weather Service in Memphis. No private individuals."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The Storm Prediction Center lowered the chance of damaging thunderstorm winds within 25 miles of Pontotoc on Wednesday from 15% to 5% in its latest outlook Tuesday.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The change moves Pontotoc from slight to marginal risk, the lowest of five severe storm categories. The chance of a tornado within the same radius remains 2%. Both estimates cover the period from 6 a.m. Wednesday, Dec. 23, to 6 a.m. Christmas Eve.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Forecasters in Memphis still consider straight-line winds the main threat. They expect many storms to develop above the ground, which would limit the chances of severe winds reaching the surface or tornadoes forming.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Rain remains likely. In its 12:26 p.m. update, the National Weather Service put the chance of rain in Pontotoc at 42% at 6 p.m. Tuesday, 90% at 7 p.m. and 95% at 8 p.m.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Wednesday\u2019s forecast shows a 10% chance of rain at 7 a.m. That rises to 71% by 9 a.m. and 98% by 11 a.m. By 4 p.m., the rain chance falls to 3%. A quarter to a half inch of rain could fall during the day.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-wednesday-storm-risk-lowered-wind-rain-december-23.png",
+    "sha256": "ac5248c7518f23ccafe6c25139aa8d7ad3e89a2578464cacf25534a0a859d800",
+    "alt_text": "Wednesday\u2019s damaging wind probability within 25 miles of Pontotoc fell from 15% to 5%. The outlook starts at 6 a.m. Wednesday.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-22T19:42:10.170446+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f4",
+      "f5"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 22, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
