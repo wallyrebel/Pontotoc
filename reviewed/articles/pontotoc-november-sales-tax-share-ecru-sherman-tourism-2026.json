@@ -1,0 +1,266 @@
+{
+  "title": "Pontotoc\u2019s share of November sales tax collections rises $51,079",
+  "excerpt": "November accounted for more than half of Pontotoc\u2019s sales tax gain since July. Ecru and Sherman also gained, while Thaxton received less than a year earlier.",
+  "locality": "City of Pontotoc and the towns of Ecru, Sherman, Algoma, Thaxton and Toccopola in northeast Mississippi. Figures are municipal amounts, including all of Sherman.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:dor:2026-11:municipal-sales-tax-diversions",
+    "ms:pontotoc:2026-11:municipal-special-levy-restaurant-lodging"
+  ],
+  "sources": [
+    {
+      "id": "mun",
+      "title": "November 2026 municipal shares, pages 1\u20136",
+      "url": "https://www.dor.ms.gov/sites/default/files/statistics/stats_div1126.pdf",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "event",
+      "verified_at": "2026-12-22T22:08:57.688291+00:00",
+      "verification_url": "https://www.dor.ms.gov/sites/default/files/statistics/stats_div1126.pdf",
+      "published_at": null
+    },
+    {
+      "id": "municipal10",
+      "title": "October 2026 municipal shares",
+      "url": "https://www.dor.ms.gov/sites/default/files/statistics/stats_div1026.pdf",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "background",
+      "verified_at": "2026-12-22T22:08:57.688291+00:00",
+      "verification_url": "https://www.dor.ms.gov/sites/default/files/statistics/stats_div1026.pdf",
+      "published_at": null
+    },
+    {
+      "id": "municipallast",
+      "title": "November 2025 municipal shares",
+      "url": "https://www.dor.ms.gov/sites/default/files/statistics/stats_div1125.pdf",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "background",
+      "verified_at": "2026-12-22T22:08:57.688291+00:00",
+      "verification_url": "https://www.dor.ms.gov/sites/default/files/statistics/stats_div1125.pdf",
+      "published_at": null
+    },
+    {
+      "id": "tour",
+      "title": "November 2026 special levies",
+      "url": "https://www.dor.ms.gov/sites/default/files/statistics/stats_special%20levy1126.pdf",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "event",
+      "verified_at": "2026-12-22T22:08:57.688291+00:00",
+      "verification_url": "https://www.dor.ms.gov/sites/default/files/statistics/stats_special%20levy1126.pdf",
+      "published_at": null
+    },
+    {
+      "id": "special10",
+      "title": "October 2026 special levies",
+      "url": "https://www.dor.ms.gov/sites/default/files/statistics/stats_special%20levy1026.pdf",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "background",
+      "verified_at": "2026-12-22T22:08:57.688291+00:00",
+      "verification_url": "https://www.dor.ms.gov/sites/default/files/statistics/stats_special%20levy1026.pdf",
+      "published_at": null
+    },
+    {
+      "id": "terms",
+      "title": "Pontotoc tourism tax and covered businesses",
+      "url": "https://www.dor.ms.gov/node/272",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "background",
+      "verified_at": "2026-12-22T22:08:57.688291+00:00",
+      "verification_url": "https://www.dor.ms.gov/node/272",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc\u2019s share of state sales tax collections climbed to $357,987.62 in November, up $51,078.61 from a year earlier. That one month accounted for more than half the city\u2019s gain since July 1.",
+      "source_ids": [
+        "mun",
+        "municipal10"
+      ],
+      "evidence": "Page 4 shows 357,987.62 against 306,909.01. Subtract the October cumulative gap of 37,974.55 from November\u2019s 89,053.16. Headline rounds the change to the nearest dollar.",
+      "statistics": "November increase $51,078.61, or $51,079 rounded.",
+      "date_context": "November 2026 and November 2025 compared. Year-to-date columns run from July 1 through November. Official monthly tables read Dec. 22. No precise release time listed.",
+      "locality": "City of Pontotoc and the towns of Ecru, Sherman, Algoma, Thaxton and Toccopola in northeast Mississippi. Figures are municipal amounts, including all of Sherman.",
+      "identities": "Mississippi Department of Revenue and six municipal governments. No personal information."
+    },
+    {
+      "id": "f2",
+      "statement": "The Mississippi Department of Revenue put the city\u2019s five-month total at $1,725,969.13, up $89,053.16, or 5.4%, from the same stretch last year. Through October, the city had been ahead by $37,974.55.",
+      "source_ids": [
+        "mun",
+        "municipal10",
+        "municipallast"
+      ],
+      "evidence": "November totals were 1,725,969.13 and 1,636,915.97. The latter figure matches the earlier report. October totals were 1,367,981.51 and 1,330,006.96.",
+      "statistics": "July through November gain of 5.4%, rounded to one decimal place.",
+      "date_context": "November 2026 and November 2025 compared. Year-to-date columns run from July 1 through November. Official monthly tables read Dec. 22. No precise release time listed.",
+      "locality": "City of Pontotoc and the towns of Ecru, Sherman, Algoma, Thaxton and Toccopola in northeast Mississippi. Figures are municipal amounts, including all of Sherman.",
+      "identities": "Mississippi Department of Revenue and six municipal governments. No personal information."
+    },
+    {
+      "id": "f3",
+      "statement": "November\u2019s 16.6% increase also put Pontotoc above its level of two years ago. The city\u2019s share fell from $337,677.91 in November 2024 to $306,909.01 in November 2025 before rebounding this year.",
+      "source_ids": [
+        "mun",
+        "municipallast"
+      ],
+      "evidence": "Matched November 2025 in consecutive reports. November 2024 appears alongside November 2025 on page 4 of the earlier table.",
+      "statistics": "51,078.61 divided by 306,909.01 is about 16.6%.",
+      "date_context": "November 2026 and November 2025 compared. Year-to-date columns run from July 1 through November. Official monthly tables read Dec. 22. No precise release time listed.",
+      "locality": "City of Pontotoc and the towns of Ecru, Sherman, Algoma, Thaxton and Toccopola in northeast Mississippi. Figures are municipal amounts, including all of Sherman.",
+      "identities": "Mississippi Department of Revenue and six municipal governments. No personal information."
+    },
+    {
+      "id": "f4",
+      "statement": "The November report reflects October purchases under the state\u2019s three-month schedule. Retailers collect tax at the time of sale and send it to the state the next month. The state pays cities in the third month, in this case December.",
+      "source_ids": [
+        "mun",
+        "tour"
+      ],
+      "evidence": "The timing notes on page 6 and in the special levy table identify the report month as month two. October is the first month of the cycle and December the third.",
+      "statistics": "Three months from the month of sale through the payment month.",
+      "date_context": "November 2026 and November 2025 compared. Year-to-date columns run from July 1 through November. Official monthly tables read Dec. 22. No precise release time listed.",
+      "locality": "City of Pontotoc and the towns of Ecru, Sherman, Algoma, Thaxton and Toccopola in northeast Mississippi. Figures are municipal amounts, including all of Sherman.",
+      "identities": "Mississippi Department of Revenue and six municipal governments. No personal information."
+    },
+    {
+      "id": "f5",
+      "statement": "Ecru\u2019s share of November collections came to $25,884.35, up 11.8% from the previous November. Sherman\u2019s share rose 4.2% to $75,758.68. Both towns are also ahead for the five months since July 1.",
+      "source_ids": [
+        "mun"
+      ],
+      "evidence": "The year-earlier amounts are 23,147.10 and 72,708.74. Five-month totals rose by 9,145.90 in Ecru and 20,032.28 in Sherman.",
+      "statistics": "Monthly gains of 11.8% for Ecru and 4.2% for Sherman.",
+      "date_context": "November 2026 and November 2025 compared. Year-to-date columns run from July 1 through November. Official monthly tables read Dec. 22. No precise release time listed.",
+      "locality": "City of Pontotoc and the towns of Ecru, Sherman, Algoma, Thaxton and Toccopola in northeast Mississippi. Figures are municipal amounts, including all of Sherman.",
+      "identities": "Mississippi Department of Revenue and six municipal governments. No personal information."
+    },
+    {
+      "id": "f6",
+      "statement": "Thaxton\u2019s share fell $385.58 to $3,578.14. Algoma and Toccopola each gained less than $160 in November, bringing their monthly shares to $4,930.58 and $635.38, respectively. All three towns remain below last year\u2019s five-month totals.",
+      "source_ids": [
+        "mun"
+      ],
+      "evidence": "Prior amounts were 3,963.72 in Thaxton, 4,790.07 in Algoma and 477.84 in Toccopola. July through November gaps were negative in all three rows.",
+      "statistics": "Algoma gained $140.51 and Toccopola gained $157.54. Thaxton lost $385.58.",
+      "date_context": "November 2026 and November 2025 compared. Year-to-date columns run from July 1 through November. Official monthly tables read Dec. 22. No precise release time listed.",
+      "locality": "City of Pontotoc and the towns of Ecru, Sherman, Algoma, Thaxton and Toccopola in northeast Mississippi. Figures are municipal amounts, including all of Sherman.",
+      "identities": "Mississippi Department of Revenue and six municipal governments. No personal information."
+    },
+    {
+      "id": "f7",
+      "statement": "A separate state report shows Pontotoc\u2019s 2% tax on restaurant sales and qualifying hotel and motel rooms brought in $63,397 in November. That was $5,563 more than a year earlier, following a $2,678 year-over-year decline in October.",
+      "source_ids": [
+        "tour",
+        "special10",
+        "terms"
+      ],
+      "evidence": "The tourism levy is separate from the state distribution. The Pontotoc special tax line shows 63,397 and 57,834 in November and 53,866 and 56,544 in October.",
+      "statistics": "2% city levy. November gain $5,563 after October decline of $2,678.",
+      "date_context": "November 2026 and November 2025 compared. Year-to-date columns run from July 1 through November. Official monthly tables read Dec. 22. No precise release time listed.",
+      "locality": "City of Pontotoc and the towns of Ecru, Sherman, Algoma, Thaxton and Toccopola in northeast Mississippi. Figures are municipal amounts, including all of Sherman.",
+      "identities": "Mississippi Department of Revenue and six municipal governments. No personal information."
+    },
+    {
+      "id": "f8",
+      "statement": "The tourism tax brought in $295,256 from July through November, up 5.9%. The state combines restaurant and lodging collections in a single figure, so the report cannot show how much each contributed to the increase.",
+      "source_ids": [
+        "tour",
+        "terms"
+      ],
+      "evidence": "The single Pontotoc special tax row lists 295,256 against 278,721. The state describes both revenue sources.",
+      "statistics": "Five-month increase $16,535, or 5.9%.",
+      "date_context": "November 2026 and November 2025 compared. Year-to-date columns run from July 1 through November. Official monthly tables read Dec. 22. No precise release time listed.",
+      "locality": "City of Pontotoc and the towns of Ecru, Sherman, Algoma, Thaxton and Toccopola in northeast Mississippi. Figures are municipal amounts, including all of Sherman.",
+      "identities": "Mississippi Department of Revenue and six municipal governments. No personal information."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc\u2019s share of state sales tax collections climbed to $357,987.62 in November, up $51,078.61 from a year earlier. That one month accounted for more than half the city\u2019s gain since July 1.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Mississippi Department of Revenue put the city\u2019s five-month total at $1,725,969.13, up $89,053.16, or 5.4%, from the same stretch last year. Through October, the city had been ahead by $37,974.55.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "November\u2019s 16.6% increase also put Pontotoc above its level of two years ago. The city\u2019s share fell from $337,677.91 in November 2024 to $306,909.01 in November 2025 before rebounding this year.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The November report reflects October purchases under the state\u2019s three-month schedule. Retailers collect tax at the time of sale and send it to the state the next month. The state pays cities in the third month, in this case December.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Ecru\u2019s share of November collections came to $25,884.35, up 11.8% from the previous November. Sherman\u2019s share rose 4.2% to $75,758.68. Both towns are also ahead for the five months since July 1.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Thaxton\u2019s share fell $385.58 to $3,578.14. Algoma and Toccopola each gained less than $160 in November, bringing their monthly shares to $4,930.58 and $635.38, respectively. All three towns remain below last year\u2019s five-month totals.",
+      "fact_ids": [
+        "f6"
+      ]
+    },
+    {
+      "text": "A separate state report shows Pontotoc\u2019s 2% tax on restaurant sales and qualifying hotel and motel rooms brought in $63,397 in November. That was $5,563 more than a year earlier, following a $2,678 year-over-year decline in October.",
+      "fact_ids": [
+        "f7"
+      ]
+    },
+    {
+      "text": "The tourism tax brought in $295,256 from July through November, up 5.9%. The state combines restaurant and lodging collections in a single figure, so the report cannot show how much each contributed to the increase.",
+      "fact_ids": [
+        "f8"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-november-sales-tax-share-ecru-sherman-tourism-2026.png",
+    "sha256": "d882557ea2a504894e09eef1c7ecb5292c65e4c0afe708eca22988b2a86a5e84",
+    "alt_text": "Pontotoc\u2019s November sales tax share increased $51,078.61, from $306,909.01 in 2025 to $357,987.62 in 2026.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-22T22:08:57.688291+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f5",
+      "f6"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 22, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
