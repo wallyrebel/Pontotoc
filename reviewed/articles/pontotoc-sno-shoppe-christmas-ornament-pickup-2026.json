@@ -1,0 +1,156 @@
+{
+  "title": "Pontotoc\u2019s 2026 Christmas ornament brings back the Sno Shoppe",
+  "excerpt": "The Chamber says preorders are ready for pickup. This year\u2019s ornament depicts the snow cone stand Bob and Barbara Warren ran for 27 years.",
+  "locality": "Pontotoc, Mississippi. The Chamber\u2019s office is on North Main Street. The notice does not identify a separate pickup location.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:chamber:2026-12-21:sno-shoppe-ornament-pickup"
+  ],
+  "sources": [
+    {
+      "id": "post",
+      "title": "Chamber pickup announcement and ornament design",
+      "url": "https://www.facebook.com/1162843435852264/posts/1829179049218696",
+      "publisher": "Pontotoc County Chamber Main Street",
+      "role": "event",
+      "verified_at": "2026-12-22T01:44:09.058050+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7lo1260by.rss",
+      "published_at": "2026-12-21T16:31:34+00:00"
+    },
+    {
+      "id": "history",
+      "title": "The Sno Shoppe\u2019s last day in Pontotoc",
+      "url": "https://themississippilink.com/news/around-mississippi-olive-branch-has-beaver-problem-pontotocs-beloved-sno-shoppe-closes/",
+      "publisher": "The Associated Press, published by The Mississippi Link",
+      "role": "background",
+      "verified_at": "2026-12-22T01:44:09.058050+00:00",
+      "verification_url": "https://themississippilink.com/news/around-mississippi-olive-branch-has-beaver-problem-pontotocs-beloved-sno-shoppe-closes/",
+      "published_at": null
+    },
+    {
+      "id": "desk",
+      "title": "Chamber office and contact information",
+      "url": "https://pontotocchamber.com/about-us/contact-us/",
+      "publisher": "Pontotoc Chamber of Commerce",
+      "role": "background",
+      "verified_at": "2026-12-22T01:44:09.058050+00:00",
+      "verification_url": "https://pontotocchamber.com/about-us/contact-us/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The little snow cone stand where Bob and Barbara Warren served Pontotoc for 27 years appears on Pontotoc\u2019s 2026 Christmas ornament. Pontotoc County Chamber Main Street said Monday that customers who preordered one can now pick it up.",
+      "source_ids": [
+        "post",
+        "history"
+      ],
+      "evidence": "The dated Chamber post confirms preorder pickup. Its graphic shows The Sno Shoppe with Pontotoc, Mississippi and 2026. The archived AP report names the operators and states how long they ran the stand.",
+      "statistics": "27 years. The ornament is marked 2026.",
+      "date_context": "Monday, Dec. 21, 2026 pickup update. Chamber post at 10:31 a.m. Central. Historical events on June 30, 2014 are separate from the 2026 announcement.",
+      "locality": "Pontotoc, Mississippi. The Chamber\u2019s office is on North Main Street. The notice does not identify a separate pickup location.",
+      "identities": "Pontotoc County Chamber Main Street, the Sno Shoppe and its operators Bob and Barbara Warren"
+    },
+    {
+      "id": "f2",
+      "statement": "The ornament shows children gathered at the Sno Shoppe\u2019s window under a red roof. Two large snow cones with red tops decorate the side of the stand.",
+      "source_ids": [
+        "post"
+      ],
+      "evidence": "Inspected the picture in the announcement. The illustration on the round ornament shows children, a serve-through window, a red roof and two red-topped cones on the left wall. No identities are inferred.",
+      "statistics": "None asserted.",
+      "date_context": "Monday, Dec. 21, 2026 pickup update. Chamber post at 10:31 a.m. Central. Historical events on June 30, 2014 are separate from the 2026 announcement.",
+      "locality": "Pontotoc, Mississippi. The Chamber\u2019s office is on North Main Street. The notice does not identify a separate pickup location.",
+      "identities": "Pontotoc County Chamber Main Street, the Sno Shoppe and its operators Bob and Barbara Warren"
+    },
+    {
+      "id": "f3",
+      "statement": "The real stand measured just 8 feet on each side. When the Warrens closed it on June 30, 2014, more than 60 people lined up around midday. The couple gave away snow cones that last day to thank their customers, according to an Associated Press account published by The Mississippi Link.",
+      "source_ids": [
+        "history"
+      ],
+      "evidence": "The caption dates the closing to June 30, 2014. The Pontotoc section reports the dimensions, midday line and free farewell treats.",
+      "statistics": "8 feet by 8 feet. More than 60 customers in line around midday.",
+      "date_context": "Monday, Dec. 21, 2026 pickup update. Chamber post at 10:31 a.m. Central. Historical events on June 30, 2014 are separate from the 2026 announcement.",
+      "locality": "Pontotoc, Mississippi. The Chamber\u2019s office is on North Main Street. The notice does not identify a separate pickup location.",
+      "identities": "Pontotoc County Chamber Main Street, the Sno Shoppe and its operators Bob and Barbara Warren"
+    },
+    {
+      "id": "f4",
+      "statement": "The Chamber said it had set aside preorders and had ornaments back in stock. The announcement did not list holiday pickup hours. For pickup arrangements, the Chamber\u2019s office at 109 N. Main St. can be reached at 662-489-5042.",
+      "source_ids": [
+        "post",
+        "desk"
+      ],
+      "evidence": "Chamber text and the lettering beneath the ornament indicate preorders are set aside and ready. The official contact page gives the office location and phone. No inventory guarantee, price, hours or pickup deadline is asserted.",
+      "statistics": "109 N. Main St. and 662-489-5042.",
+      "date_context": "Monday, Dec. 21, 2026 pickup update. Chamber post at 10:31 a.m. Central. Historical events on June 30, 2014 are separate from the 2026 announcement.",
+      "locality": "Pontotoc, Mississippi. The Chamber\u2019s office is on North Main Street. The notice does not identify a separate pickup location.",
+      "identities": "Pontotoc County Chamber Main Street, the Sno Shoppe and its operators Bob and Barbara Warren"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The little snow cone stand where Bob and Barbara Warren served Pontotoc for 27 years appears on Pontotoc\u2019s 2026 Christmas ornament. Pontotoc County Chamber Main Street said Monday that customers who preordered one can now pick it up.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The ornament shows children gathered at the Sno Shoppe\u2019s window under a red roof. Two large snow cones with red tops decorate the side of the stand.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The real stand measured just 8 feet on each side. When the Warrens closed it on June 30, 2014, more than 60 people lined up around midday. The couple gave away snow cones that last day to thank their customers, according to an Associated Press account published by The Mississippi Link.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The Chamber said it had set aside preorders and had ornaments back in stock. The announcement did not list holiday pickup hours. For pickup arrangements, the Chamber\u2019s office at 109 N. Main St. can be reached at 662-489-5042.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-sno-shoppe-christmas-ornament-pickup-2026.png",
+    "sha256": "e55650aa38625187372a06922d3b790318def59691fa0582615efa436e4e8802",
+    "alt_text": "Original illustration of a red snow cone inside a Christmas ornament, a tribute to Pontotoc\u2019s Sno Shoppe.",
+    "credit": "Original illustration by Pontotoc News",
+    "rights": "owned",
+    "rights_reference": "Original Pontotoc News snow cone and bauble drawn with geometric shapes. No Chamber image, ornament design, logo, historical photograph or third-party art reproduced."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-22T01:44:09.058050+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News evening edition on December 21, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
