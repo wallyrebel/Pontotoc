@@ -1,0 +1,157 @@
+{
+  "title": "Pontotoc Electric will close Dec. 24\u201325. What happens if a bill is due?",
+  "excerpt": "Pontotoc Electric allows a grace day for bills due on holidays it observes. Dispatchers will take outage calls throughout the Christmas closure.",
+  "locality": "Pontotoc Electric offices in Pontotoc and Bruce, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:pepa:2026-12-24:christmas-office-closure"
+  ],
+  "sources": [
+    {
+      "id": "closure",
+      "title": "Christmas closing dates and emergency dispatch numbers",
+      "url": "https://www.facebook.com/1527354935929168/posts/1881992647132060",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "event",
+      "verified_at": "2026-12-23T15:12:48.455230+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7nECOb1qN.rss",
+      "published_at": "2026-12-22T22:53:02+00:00"
+    },
+    {
+      "id": "payment",
+      "title": "Payment options, deadlines and holiday policy",
+      "url": "https://pepa.com/payments/",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "background",
+      "verified_at": "2026-12-23T15:12:48.455230+00:00",
+      "verification_url": "https://pepa.com/payments/",
+      "published_at": null
+    },
+    {
+      "id": "offices",
+      "title": "Office addresses and holiday phone numbers",
+      "url": "https://pepa.com/contact/",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "background",
+      "verified_at": "2026-12-23T15:12:48.455230+00:00",
+      "verification_url": "https://pepa.com/contact/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc Electric Power Association will close its offices Thursday and Friday, Dec. 24 and 25, for Christmas. A dispatcher will still take outage and emergency calls around the clock.",
+      "source_ids": [
+        "closure",
+        "offices"
+      ],
+      "evidence": "Inspected the original Dec. 22 graphic. The closing dates appear in the image, and the caption confirms continuous dispatch coverage. The contact page lists both offices.",
+      "statistics": "Dec. 24 and 25. Dispatch 24 hours daily.",
+      "date_context": "Notice issued Dec. 22, 2026. Christmas Eve falls on Thursday, Dec. 24, and Christmas Day on Friday, Dec. 25. Payment rules are standing policy.",
+      "locality": "Pontotoc Electric offices in Pontotoc and Bruce, Mississippi.",
+      "identities": "Pontotoc Electric Power Association. No individual accounts or customers identified."
+    },
+    {
+      "id": "f2",
+      "statement": "For customers with a bill due on a weekend or a holiday the co-op observes, Pontotoc Electric allows until the next working day to deliver payment. Its usual deadline is 4:30 p.m. on the due date, with a 5% charge for late payments.",
+      "source_ids": [
+        "payment"
+      ],
+      "evidence": "The billing policy gives one working day of grace for delivery when a due date falls on a weekend or an observed holiday. The ordinary cutoff is based on receipt.",
+      "statistics": "4:30 p.m. and 5%. No specific reopening date or change to a disconnect date asserted.",
+      "date_context": "Notice issued Dec. 22, 2026. Christmas Eve falls on Thursday, Dec. 24, and Christmas Day on Friday, Dec. 25. Payment rules are standing policy.",
+      "locality": "Pontotoc Electric offices in Pontotoc and Bruce, Mississippi.",
+      "identities": "Pontotoc Electric Power Association. No individual accounts or customers identified."
+    },
+    {
+      "id": "f3",
+      "statement": "Customers can pay online through the co-op\u2019s website or by phone at 866-252-5890. If a scheduled disconnection is within 24 hours, the co-op asks customers who pay either way to contact the office and let staff know they paid.",
+      "source_ids": [
+        "payment"
+      ],
+      "evidence": "Both the phone and online instructions advise notifying the co-op when a disconnect date is close. No guarantee that a disconnection will be canceled.",
+      "statistics": "866-252-5890 for payments. Notification within 24 hours of a disconnect date.",
+      "date_context": "Notice issued Dec. 22, 2026. Christmas Eve falls on Thursday, Dec. 24, and Christmas Day on Friday, Dec. 25. Payment rules are standing policy.",
+      "locality": "Pontotoc Electric offices in Pontotoc and Bruce, Mississippi.",
+      "identities": "Pontotoc Electric Power Association. No individual accounts or customers identified."
+    },
+    {
+      "id": "f4",
+      "statement": "The regular number for the Pontotoc office at 12 South Main Street is 662-489-3211. For an outage or an emergency over the holiday, call 662-489-6711 in Pontotoc or 662-983-2727 in Bruce.",
+      "source_ids": [
+        "offices",
+        "closure"
+      ],
+      "evidence": "Checked holiday numbers against both the original dispatch caption and office directory. The regular office line differs from the holiday line in Pontotoc.",
+      "statistics": "12 South Main Street. Office 662-489-3211. Dispatch 662-489-6711 or 662-983-2727.",
+      "date_context": "Notice issued Dec. 22, 2026. Christmas Eve falls on Thursday, Dec. 24, and Christmas Day on Friday, Dec. 25. Payment rules are standing policy.",
+      "locality": "Pontotoc Electric offices in Pontotoc and Bruce, Mississippi.",
+      "identities": "Pontotoc Electric Power Association. No individual accounts or customers identified."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc Electric Power Association will close its offices Thursday and Friday, Dec. 24 and 25, for Christmas. A dispatcher will still take outage and emergency calls around the clock.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "For customers with a bill due on a weekend or a holiday the co-op observes, Pontotoc Electric allows until the next working day to deliver payment. Its usual deadline is 4:30 p.m. on the due date, with a 5% charge for late payments.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Customers can pay online through the co-op\u2019s website or by phone at 866-252-5890. If a scheduled disconnection is within 24 hours, the co-op asks customers who pay either way to contact the office and let staff know they paid.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The regular number for the Pontotoc office at 12 South Main Street is 662-489-3211. For an outage or an emergency over the holiday, call 662-489-6711 in Pontotoc or 662-983-2727 in Bruce.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-electric-christmas-office-closure-bill-payments-december-2026.png",
+    "sha256": "e8af8a4a3f21d8ce0109bc588ecd8a2fb1f2f512770f3a0434f1ae5ed8584095",
+    "alt_text": "Pontotoc Electric closes Dec. 24\u201325. Report outages at 662-489-6711 in Pontotoc or 662-983-2727 in Bruce. Pay by phone at 866-252-5890.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-23T15:12:48.455230+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 23, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
