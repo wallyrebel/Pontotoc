@@ -1,0 +1,176 @@
+{
+  "title": "Starkville-area youth squirrel hunt has 20 spots and a Jan. 22 application deadline",
+  "excerpt": "Children must be 10 to 15 on Feb. 6. Mississippi asks families to apply separately for each child and list two choices of hunt location.",
+  "locality": "Mississippi statewide youth program available to Pontotoc County families. The featured refuge is in the Starkville area.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:mdwfp:2027-02-06:youth-squirrel-hunts"
+  ],
+  "sources": [
+    {
+      "id": "hunt",
+      "title": "Hunt dates, locations and family requirements",
+      "url": "https://www.mdwfp.com/wildlife-hunting/wildlife-species-program/squirrel-program/youth-squirrel-hunt",
+      "publisher": "Mississippi Department of Wildlife, Fisheries, and Parks",
+      "role": "event",
+      "verified_at": "2026-12-23T19:48:14.193582+00:00",
+      "verification_url": "https://www.mdwfp.com/wildlife-hunting/wildlife-species-program/squirrel-program/youth-squirrel-hunt",
+      "published_at": null
+    },
+    {
+      "id": "form",
+      "title": "Youth registration form",
+      "url": "https://www.mdwfp.com/wildlife-hunting/wildlife-species-program/squirrel-program/youth-squirrel-hunt/youth-squirrel-hunt-application",
+      "publisher": "Mississippi Department of Wildlife, Fisheries, and Parks",
+      "role": "event",
+      "verified_at": "2026-12-23T19:48:14.193582+00:00",
+      "verification_url": "https://www.mdwfp.com/wildlife-hunting/wildlife-species-program/squirrel-program/youth-squirrel-hunt/youth-squirrel-hunt-application",
+      "published_at": null
+    },
+    {
+      "id": "refuge",
+      "title": "Sam D. Hamilton Noxubee National Wildlife Refuge",
+      "url": "https://www.fws.gov/locations/sam-d-hamilton-noxubee-national-wildlife-refuge/hunting",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "role": "background",
+      "verified_at": "2026-12-23T19:48:14.193582+00:00",
+      "verification_url": "https://www.fws.gov/locations/sam-d-hamilton-noxubee-national-wildlife-refuge/hunting",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County families have until Friday, Jan. 22, to apply for a free youth squirrel hunt near Starkville. The Sam D. Hamilton Noxubee National Wildlife Refuge is one of five Mississippi sites hosting the program Feb. 6, with room for 20 children at each site.",
+      "source_ids": [
+        "hunt",
+        "refuge"
+      ],
+      "evidence": "The state lists the refuge by name and gives the region, capacity, event date and cutoff. The federal refuge page confirms its name and youth hunting program. Capacity is not a count of unfilled spots.",
+      "statistics": "Five sites with 20 participants each. Jan. 22 deadline and Feb. 6 event.",
+      "date_context": "State event page lists Jan. 22, 2027 for applications and Saturday, Feb. 6, 2027 for the event. Registration fields read without submission.",
+      "locality": "Mississippi statewide youth program available to Pontotoc County families. The featured refuge is in the Starkville area.",
+      "identities": "Mississippi Department of Wildlife, Fisheries, and Parks and the Sam D. Hamilton Noxubee National Wildlife Refuge. No participants identified."
+    },
+    {
+      "id": "f2",
+      "statement": "A child\u2019s age on the day of the hunt determines eligibility. Participants must be 10 to 15 on Feb. 6. An adult parent or guardian must attend with the child and sign a liability waiver, which the state will accept on the day of the event.",
+      "source_ids": [
+        "hunt"
+      ],
+      "evidence": "The agency specifies age on the event date, adult attendance and the timing of the required waiver. No claim about any particular version of the waiver form.",
+      "statistics": "Ages 10 through 15 on Feb. 6, 2027.",
+      "date_context": "State event page lists Jan. 22, 2027 for applications and Saturday, Feb. 6, 2027 for the event. Registration fields read without submission.",
+      "locality": "Mississippi statewide youth program available to Pontotoc County families. The featured refuge is in the Starkville area.",
+      "identities": "Mississippi Department of Wildlife, Fisheries, and Parks and the Sam D. Hamilton Noxubee National Wildlife Refuge. No participants identified."
+    },
+    {
+      "id": "f3",
+      "statement": "Families applying for siblings need to fill out a separate form for each child. One question is for the young applicant to answer in five sentences or fewer. It asks why the child wants to take part.",
+      "source_ids": [
+        "hunt",
+        "form"
+      ],
+      "evidence": "The program page specifies one entry per youth. The final response field in the registration form embedded on the linked state page gives a five-sentence limit.",
+      "statistics": "One application per child and a maximum of five sentences.",
+      "date_context": "State event page lists Jan. 22, 2027 for applications and Saturday, Feb. 6, 2027 for the event. Registration fields read without submission.",
+      "locality": "Mississippi statewide youth program available to Pontotoc County families. The featured refuge is in the Starkville area.",
+      "identities": "Mississippi Department of Wildlife, Fisheries, and Parks and the Sam D. Hamilton Noxubee National Wildlife Refuge. No participants identified."
+    },
+    {
+      "id": "f4",
+      "statement": "The form asks for a first and second choice of location. If the first site fills up, the Mississippi Department of Wildlife, Fisheries, and Parks says it will try to place the child at the second site if space allows. The other four options are near Hazlehurst, Vicksburg, Forest and the stretch from Vancleave to Lucedale.",
+      "source_ids": [
+        "hunt",
+        "form"
+      ],
+      "evidence": "Compared the two site preference fields with the state explanation of assignment and the list of host areas. No guarantee of selection.",
+      "statistics": "Two preferences and four other sites.",
+      "date_context": "State event page lists Jan. 22, 2027 for applications and Saturday, Feb. 6, 2027 for the event. Registration fields read without submission.",
+      "locality": "Mississippi statewide youth program available to Pontotoc County families. The featured refuge is in the Starkville area.",
+      "identities": "Mississippi Department of Wildlife, Fisheries, and Parks and the Sam D. Hamilton Noxubee National Wildlife Refuge. No participants identified."
+    },
+    {
+      "id": "f5",
+      "statement": "Families should plan to arrive by 1:30 p.m. Saturday, Feb. 6, and stay until 7 p.m. Staff will supervise the outdoor program, which includes a safety lesson and a hunt with treeing dogs. The department will send more details to families after selection. Its number for questions is 601-432-2199.",
+      "source_ids": [
+        "hunt"
+      ],
+      "evidence": "The event schedule, arrival instructions and contact number are on the state program page. The program runs mostly outdoors and staff supervise the activities.",
+      "statistics": "1:30 to 7 p.m. on Feb. 6. Contact 601-432-2199.",
+      "date_context": "State event page lists Jan. 22, 2027 for applications and Saturday, Feb. 6, 2027 for the event. Registration fields read without submission.",
+      "locality": "Mississippi statewide youth program available to Pontotoc County families. The featured refuge is in the Starkville area.",
+      "identities": "Mississippi Department of Wildlife, Fisheries, and Parks and the Sam D. Hamilton Noxubee National Wildlife Refuge. No participants identified."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County families have until Friday, Jan. 22, to apply for a free youth squirrel hunt near Starkville. The Sam D. Hamilton Noxubee National Wildlife Refuge is one of five Mississippi sites hosting the program Feb. 6, with room for 20 children at each site.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "A child\u2019s age on the day of the hunt determines eligibility. Participants must be 10 to 15 on Feb. 6. An adult parent or guardian must attend with the child and sign a liability waiver, which the state will accept on the day of the event.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Families applying for siblings need to fill out a separate form for each child. One question is for the young applicant to answer in five sentences or fewer. It asks why the child wants to take part.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The form asks for a first and second choice of location. If the first site fills up, the Mississippi Department of Wildlife, Fisheries, and Parks says it will try to place the child at the second site if space allows. The other four options are near Hazlehurst, Vicksburg, Forest and the stretch from Vancleave to Lucedale.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Families should plan to arrive by 1:30 p.m. Saturday, Feb. 6, and stay until 7 p.m. Staff will supervise the outdoor program, which includes a safety lesson and a hunt with treeing dogs. The department will send more details to families after selection. Its number for questions is 601-432-2199.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/starkville-youth-squirrel-hunt-january-application-deadline.png",
+    "sha256": "35401dc42c9775c81e7cc4b59a87bc9bce4775c179f724cae7c186d134458dbc",
+    "alt_text": "Apply by Jan. 22 for the Feb. 6 youth squirrel hunt near Starkville. Children must be 10 to 15 on the day of the hunt.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-23T19:48:14.193582+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 23, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
