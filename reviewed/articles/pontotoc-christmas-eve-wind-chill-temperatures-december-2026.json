@@ -1,0 +1,208 @@
+{
+  "title": "Pontotoc could feel like 21 degrees by 7 a.m. Christmas Eve",
+  "excerpt": "The forecast for Pontotoc calls for a 38-degree drop from Wednesday afternoon to Thursday morning. Rain chances fall to 6% by 3 p.m. Wednesday.",
+  "locality": "Pontotoc, Mississippi, at 34.247 N, 88.999 W. Regional hazards are identified separately.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:nws:2026-12-23:christmas-eve-cold-front"
+  ],
+  "sources": [
+    {
+      "id": "discussion",
+      "title": "Wednesday morning forecast discussion",
+      "url": "https://api.weather.gov/products/43abff44-19b3-441b-8547-9808a664a384",
+      "publisher": "National Weather Service in Memphis",
+      "role": "event",
+      "verified_at": "2026-12-23T15:07:55.489142+00:00",
+      "verification_url": "https://api.weather.gov/products/43abff44-19b3-441b-8547-9808a664a384",
+      "published_at": "2026-12-23T13:26:00+00:00"
+    },
+    {
+      "id": "outlook",
+      "title": "Wednesday storm outlook and probability maps",
+      "url": "https://www.spc.noaa.gov/products/outlook/archive/2026/day1otlk_20261223_1300.html",
+      "publisher": "NOAA Storm Prediction Center",
+      "role": "event",
+      "verified_at": "2026-12-23T15:07:55.489142+00:00",
+      "verification_url": "https://www.spc.noaa.gov/products/outlook/archive/2026/day1otlk_20261223_1300.html",
+      "published_at": "2026-12-23T12:56:00+00:00"
+    },
+    {
+      "id": "city",
+      "title": "Pontotoc forecast through Christmas",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "publisher": "National Weather Service in Memphis",
+      "role": "background",
+      "verified_at": "2026-12-23T15:07:55.489142+00:00",
+      "verification_url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "published_at": null
+    },
+    {
+      "id": "hours",
+      "title": "Pontotoc hourly forecast",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "publisher": "National Weather Service in Memphis",
+      "role": "background",
+      "verified_at": "2026-12-23T15:07:55.489142+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "published_at": null
+    },
+    {
+      "id": "grid",
+      "title": "Local wind chill forecast data",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28",
+      "publisher": "National Weather Service in Memphis",
+      "role": "background",
+      "verified_at": "2026-12-23T15:07:55.489142+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28",
+      "published_at": null
+    },
+    {
+      "id": "guide",
+      "title": "How to read the outlook probabilities",
+      "url": "https://www.spc.noaa.gov/misc/about.html",
+      "publisher": "NOAA Storm Prediction Center",
+      "role": "background",
+      "verified_at": "2026-12-23T15:07:55.489142+00:00",
+      "verification_url": "https://www.spc.noaa.gov/misc/about.html",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc could go from 67 degrees at 1 p.m. Wednesday to 29 degrees at 7 a.m. Christmas Eve, a drop of 38 degrees in 18 hours. The National Weather Service expects it to feel like 21 degrees Thursday morning.",
+      "source_ids": [
+        "hours",
+        "grid",
+        "discussion"
+      ],
+      "evidence": "Grid MEG 82,28. Dec. 23 13 CST to Dec. 24 07 CST spans 18 hours. The Dec. 24 13 UTC wind chill value converts from Celsius to 21 F. Memphis forecasts colder air behind the front.",
+      "statistics": "67 minus 29 is 38 F. At 7 a.m. the forecast wind chill is 21 F.",
+      "date_context": "Central Standard Time. Local grid issued 5:15 a.m. Dec. 23, 2026. Christmas Eve is Thursday, Dec. 24. Christmas is Friday, Dec. 25.",
+      "locality": "Pontotoc, Mississippi, at 34.247 N, 88.999 W. Regional hazards are identified separately.",
+      "identities": "National Weather Service Memphis and NOAA Storm Prediction Center. No private individuals."
+    },
+    {
+      "id": "f2",
+      "statement": "The rain should taper off before the sharpest drop in temperature. Wednesday morning\u2019s hourly forecast put the chance of rain at 73% at 1 p.m., 33% at 2 p.m. and 6% at 3 p.m.",
+      "source_ids": [
+        "hours",
+        "city"
+      ],
+      "evidence": "Local hourly precipitation series for 13, 14 and 15 CST. The public forecast places showers and possible storms before 3 p.m.",
+      "statistics": "73%, 33% and 6%, respectively.",
+      "date_context": "Central Standard Time. Local grid issued 5:15 a.m. Dec. 23, 2026. Christmas Eve is Thursday, Dec. 24. Christmas is Friday, Dec. 25.",
+      "locality": "Pontotoc, Mississippi, at 34.247 N, 88.999 W. Regional hazards are identified separately.",
+      "identities": "National Weather Service Memphis and NOAA Storm Prediction Center. No private individuals."
+    },
+    {
+      "id": "f3",
+      "statement": "Damaging winds are the main concern with Wednesday\u2019s storms, forecasters in Memphis said. The Storm Prediction Center\u2019s morning outlook put the chance of damaging thunderstorm winds within 25 miles of Pontotoc at 5%.",
+      "source_ids": [
+        "discussion",
+        "outlook",
+        "guide"
+      ],
+      "evidence": "Memphis 7:26 a.m. discussion identifies damaging winds as the main hazard. Checked the archived 1300 UTC wind contour and matching operational file at two points in Pontotoc. Both fall in 0.05.",
+      "statistics": "5% probability within 25 miles.",
+      "date_context": "Central Standard Time. Local grid issued 5:15 a.m. Dec. 23, 2026. Christmas Eve is Thursday, Dec. 24. Christmas is Friday, Dec. 25.",
+      "locality": "Pontotoc, Mississippi, at 34.247 N, 88.999 W. Regional hazards are identified separately.",
+      "identities": "National Weather Service Memphis and NOAA Storm Prediction Center. No private individuals."
+    },
+    {
+      "id": "f4",
+      "statement": "By 8 p.m., the forecast temperature is 49 degrees. It falls to 37 at midnight, when the wind chill could already be below freezing at 29 degrees. The air temperature drops to 31 by 4 a.m. Thursday.",
+      "source_ids": [
+        "hours",
+        "grid"
+      ],
+      "evidence": "Hourly temperatures at 20, 00 and 04 local time. Midnight Thursday is Dec. 24 at 06 UTC in the gridded wind chill series.",
+      "statistics": "49, 37 and 31 F. Midnight wind chill 29 F.",
+      "date_context": "Central Standard Time. Local grid issued 5:15 a.m. Dec. 23, 2026. Christmas Eve is Thursday, Dec. 24. Christmas is Friday, Dec. 25.",
+      "locality": "Pontotoc, Mississippi, at 34.247 N, 88.999 W. Regional hazards are identified separately.",
+      "identities": "National Weather Service Memphis and NOAA Storm Prediction Center. No private individuals."
+    },
+    {
+      "id": "f5",
+      "statement": "The weather service expects mostly sunny skies and a high near 41 on Christmas Eve. After a low near 26 Thursday night, Pontotoc could see sunshine and a high near 50 on Christmas Day.",
+      "source_ids": [
+        "city"
+      ],
+      "evidence": "Point forecast for Thursday, Thursday night and Christmas Day.",
+      "statistics": "High 41, low 26, high 50 F.",
+      "date_context": "Central Standard Time. Local grid issued 5:15 a.m. Dec. 23, 2026. Christmas Eve is Thursday, Dec. 24. Christmas is Friday, Dec. 25.",
+      "locality": "Pontotoc, Mississippi, at 34.247 N, 88.999 W. Regional hazards are identified separately.",
+      "identities": "National Weather Service Memphis and NOAA Storm Prediction Center. No private individuals."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc could go from 67 degrees at 1 p.m. Wednesday to 29 degrees at 7 a.m. Christmas Eve, a drop of 38 degrees in 18 hours. The National Weather Service expects it to feel like 21 degrees Thursday morning.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The rain should taper off before the sharpest drop in temperature. Wednesday morning\u2019s hourly forecast put the chance of rain at 73% at 1 p.m., 33% at 2 p.m. and 6% at 3 p.m.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Damaging winds are the main concern with Wednesday\u2019s storms, forecasters in Memphis said. The Storm Prediction Center\u2019s morning outlook put the chance of damaging thunderstorm winds within 25 miles of Pontotoc at 5%.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "By 8 p.m., the forecast temperature is 49 degrees. It falls to 37 at midnight, when the wind chill could already be below freezing at 29 degrees. The air temperature drops to 31 by 4 a.m. Thursday.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The weather service expects mostly sunny skies and a high near 41 on Christmas Eve. After a low near 26 Thursday night, Pontotoc could see sunshine and a high near 50 on Christmas Day.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-christmas-eve-wind-chill-temperatures-december-2026.png",
+    "sha256": "079b8167825a699fb902cd4cfdc75668d56abbbc7c1fff60de950a92aac5efe0",
+    "alt_text": "Pontotoc forecast falls from 67 degrees Wednesday afternoon to 29 at 7 a.m. Christmas Eve, with a wind chill of 21.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-23T15:07:55.489142+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 23, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
