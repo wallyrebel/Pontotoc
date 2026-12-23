@@ -1,0 +1,186 @@
+{
+  "title": "Flu-like illness rises to 8.2% of clinic visits in Pontotoc\u2019s health district",
+  "excerpt": "The share of visits for flu-like symptoms rose to 8.2% in Northeast Mississippi as the statewide figure fell to 4.1% for the week ending Dec. 12.",
+  "locality": "District II in Northeast Mississippi includes Pontotoc, Lee, Union and Tippah counties among others. District figures are not county totals.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:msdh:district-ii:influenza-like-illness:2026-12-12"
+  ],
+  "sources": [
+    {
+      "id": "data",
+      "title": "Dec. 6\u201312 respiratory surveillance report, page 3 (PDF)",
+      "url": "https://www.msdh.ms.gov/resources/media/Respiratory%20Report%202026%20Week%2049.pdf",
+      "publisher": "Mississippi State Department of Health",
+      "role": "event",
+      "verified_at": "2026-12-23T15:25:30.140880+00:00",
+      "verification_url": "https://www.msdh.ms.gov/resources/media/Respiratory%20Report%202026%20Week%2049.pdf",
+      "published_at": null
+    },
+    {
+      "id": "map",
+      "title": "Mississippi public health district map (PDF)",
+      "url": "https://mchbtvis.hrsa.gov/Narratives/FileView/ShowFile?AppFormUniqueId=9ab25daf-40e6-43cb-9308-eb25e4ea2d0e&dataId=803533",
+      "publisher": "Mississippi State Department of Health",
+      "role": "background",
+      "verified_at": "2026-12-23T15:25:30.140880+00:00",
+      "verification_url": "https://mchbtvis.hrsa.gov/Narratives/FileView/ShowFile?AppFormUniqueId=9ab25daf-40e6-43cb-9308-eb25e4ea2d0e&dataId=803533",
+      "published_at": null
+    },
+    {
+      "id": "services",
+      "title": "Dec. 17 notice on seasonal vaccinations and appointments",
+      "url": "https://msdh.ms.gov/news-events-alerts/add-seasonal-vaccinations-to-your-holiday-shopping-list",
+      "publisher": "Mississippi State Department of Health",
+      "role": "background",
+      "verified_at": "2026-12-23T15:25:30.140880+00:00",
+      "verification_url": "https://msdh.ms.gov/news-events-alerts/add-seasonal-vaccinations-to-your-holiday-shopping-list",
+      "published_at": null
+    },
+    {
+      "id": "directory",
+      "title": "County health department directory",
+      "url": "https://msdh.ms.gov/resources/facility-locator/county-health-department-locator",
+      "publisher": "Mississippi State Department of Health",
+      "role": "background",
+      "verified_at": "2026-12-23T15:25:30.140880+00:00",
+      "verification_url": "https://msdh.ms.gov/resources/facility-locator/county-health-department-locator",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Flu-like symptoms accounted for 8.2% of visits to reporting clinics in the Northeast Mississippi health district that includes Pontotoc County during the week ending Dec. 12. That was twice the statewide share of 4.1%, according to the Mississippi State Department of Health.",
+      "source_ids": [
+        "data",
+        "map"
+      ],
+      "evidence": "Page 3, Table 2, District II and State rows for Week 49. Inspected the state district map and confirmed Pontotoc is in District II.",
+      "statistics": "8.2 divided by 4.1 is 2. Figures are percentages of visits.",
+      "date_context": "Provisional surveillance for Dec. 6\u201312, 2026, compared with the week ending Dec. 5 in the same report. State appointment guidance issued Dec. 17.",
+      "locality": "District II in Northeast Mississippi includes Pontotoc, Lee, Union and Tippah counties among others. District figures are not county totals.",
+      "identities": "Mississippi State Department of Health sentinel provider network and Pontotoc County Health Department. No patients identified."
+    },
+    {
+      "id": "f2",
+      "statement": "A week earlier, those shares were 7.4% in the district and 4.4% statewide. The gap between the two widened from 3 percentage points to 4.1 points in a week.",
+      "source_ids": [
+        "data"
+      ],
+      "evidence": "Week 48 and Week 49 columns of Table 2 in the Dec. 6\u201312 report. The two weeks are compared using the same release.",
+      "statistics": "7.4 minus 4.4 equals 3.0 points. 8.2 minus 4.1 equals 4.1 points.",
+      "date_context": "Provisional surveillance for Dec. 6\u201312, 2026, compared with the week ending Dec. 5 in the same report. State appointment guidance issued Dec. 17.",
+      "locality": "District II in Northeast Mississippi includes Pontotoc, Lee, Union and Tippah counties among others. District figures are not county totals.",
+      "identities": "Mississippi State Department of Health sentinel provider network and Pontotoc County Health Department. No patients identified."
+    },
+    {
+      "id": "f3",
+      "statement": "Only one of Mississippi\u2019s nine health districts reported a higher share than District II. In District III, which includes Bolivar and Washington counties in the Delta, the figure reached 21.1%.",
+      "source_ids": [
+        "data",
+        "map"
+      ],
+      "evidence": "Read all nine rows of Table 2. District III includes both listed Delta counties on the state map. District II had the second-highest share.",
+      "statistics": "District III 21.1%. All seven districts outside II and III were at 7% or lower.",
+      "date_context": "Provisional surveillance for Dec. 6\u201312, 2026, compared with the week ending Dec. 5 in the same report. State appointment guidance issued Dec. 17.",
+      "locality": "District II in Northeast Mississippi includes Pontotoc, Lee, Union and Tippah counties among others. District figures are not county totals.",
+      "identities": "Mississippi State Department of Health sentinel provider network and Pontotoc County Health Department. No patients identified."
+    },
+    {
+      "id": "f4",
+      "statement": "Statewide, participating providers recorded 685 visits for flu-like symptoms out of 16,699 visits. The figures track symptoms, so they cannot tell readers how many people in Pontotoc County tested positive for flu. The department says the numbers can change as more reports come in.",
+      "source_ids": [
+        "data"
+      ],
+      "evidence": "Pages 1 and 3. The sentinel table is based on patients seen for influenza-like illness. The state notes provisional reporting. No local case count inferred.",
+      "statistics": "685 divided by 16,699 rounds to 4.1%.",
+      "date_context": "Provisional surveillance for Dec. 6\u201312, 2026, compared with the week ending Dec. 5 in the same report. State appointment guidance issued Dec. 17.",
+      "locality": "District II in Northeast Mississippi includes Pontotoc, Lee, Union and Tippah counties among others. District figures are not county totals.",
+      "identities": "Mississippi State Department of Health sentinel provider network and Pontotoc County Health Department. No patients identified."
+    },
+    {
+      "id": "f5",
+      "statement": "In a Dec. 17 notice, the department said residents can check availability of seasonal vaccines or make an appointment by calling 855-767-0170. The Pontotoc County Health Department is at 396 C.J. Hardin Junior Drive in Pontotoc. Its local number is 662-489-1241.",
+      "source_ids": [
+        "services",
+        "directory"
+      ],
+      "evidence": "Checked current directory record for Pontotoc County against the state provider list, page 8. The Dec. 17 notice and directory give the same appointment number. No specific holiday hours or supply assumed.",
+      "statistics": "396 C.J. Hardin Junior Drive. Appointments 855-767-0170 and local calls 662-489-1241.",
+      "date_context": "Provisional surveillance for Dec. 6\u201312, 2026, compared with the week ending Dec. 5 in the same report. State appointment guidance issued Dec. 17.",
+      "locality": "District II in Northeast Mississippi includes Pontotoc, Lee, Union and Tippah counties among others. District figures are not county totals.",
+      "identities": "Mississippi State Department of Health sentinel provider network and Pontotoc County Health Department. No patients identified."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Flu-like symptoms accounted for 8.2% of visits to reporting clinics in the Northeast Mississippi health district that includes Pontotoc County during the week ending Dec. 12. That was twice the statewide share of 4.1%, according to the Mississippi State Department of Health.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "A week earlier, those shares were 7.4% in the district and 4.4% statewide. The gap between the two widened from 3 percentage points to 4.1 points in a week.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Only one of Mississippi\u2019s nine health districts reported a higher share than District II. In District III, which includes Bolivar and Washington counties in the Delta, the figure reached 21.1%.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Statewide, participating providers recorded 685 visits for flu-like symptoms out of 16,699 visits. The figures track symptoms, so they cannot tell readers how many people in Pontotoc County tested positive for flu. The department says the numbers can change as more reports come in.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "In a Dec. 17 notice, the department said residents can check availability of seasonal vaccines or make an appointment by calling 855-767-0170. The Pontotoc County Health Department is at 396 C.J. Hardin Junior Drive in Pontotoc. Its local number is 662-489-1241.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-health-district-flu-like-clinic-visits-december-12-2026.png",
+    "sha256": "f360b7344893191eec2519dad12120e8af7d60fba7deb60e9f672926bb8222b0",
+    "alt_text": "Flu-like symptoms accounted for 8.2% of clinic visits in District II, which includes Pontotoc County, and 4.1% statewide for Dec. 6\u201312.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-23T15:25:30.140880+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 23, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
