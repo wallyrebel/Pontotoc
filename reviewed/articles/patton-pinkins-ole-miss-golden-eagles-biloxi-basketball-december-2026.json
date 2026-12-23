@@ -1,0 +1,222 @@
+{
+  "title": "Pinkins scores eight points in 43 seconds as No. 19 Ole Miss beats Southern Miss 85\u201356",
+  "excerpt": "Patton Pinkins scored 11 of the Rebels\u2019 last 15 points before halftime in Biloxi. Ole Miss heads into Christmas at 12\u20131 after its sixth straight win.",
+  "locality": "Two Mississippi universities met at the Mississippi Coast Coliseum in Biloxi. The next games are in Oxford and Atlanta.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:biloxi:ole-miss:southern-miss:mens-basketball:2026-12-22:final"
+  ],
+  "sources": [
+    {
+      "id": "omstory",
+      "title": "Ole Miss game report from Biloxi",
+      "url": "https://olemisssports.com/news/2026/12/22/no-19-mens-basketball-handles-southern-miss-in-biloxi-85-56",
+      "publisher": "Ole Miss Athletics",
+      "role": "event",
+      "verified_at": "2026-12-23T15:18:43.266531+00:00",
+      "verification_url": "https://olemisssports.com/news/2026/12/22/no-19-mens-basketball-handles-southern-miss-in-biloxi-85-56",
+      "published_at": null
+    },
+    {
+      "id": "usmstory",
+      "title": "Southern Miss game report",
+      "url": "https://southernmiss.com/news/2026/12/22/mens-basketball-mens-basketball-drops-contest-to-no-19-ole-miss-in-biloxi",
+      "publisher": "Southern Miss Athletics",
+      "role": "event",
+      "verified_at": "2026-12-23T15:18:43.266531+00:00",
+      "verification_url": "https://southernmiss.com/news/2026/12/22/mens-basketball-mens-basketball-drops-contest-to-no-19-ole-miss-in-biloxi",
+      "published_at": null
+    },
+    {
+      "id": "ombox",
+      "title": "Official box score and team comparisons",
+      "url": "https://olemisssports.com/sports/mens-basketball/stats/2026/southern-miss-/boxscore/16590",
+      "publisher": "Ole Miss Athletics",
+      "role": "event",
+      "verified_at": "2026-12-23T15:18:43.266531+00:00",
+      "verification_url": "https://olemisssports.com/sports/mens-basketball/stats/2026/southern-miss-/boxscore/16590",
+      "published_at": null
+    },
+    {
+      "id": "boxpdf",
+      "title": "Scoring sequence and play-by-play (PDF)",
+      "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/olemisssports.com/stats/mbball/2026/pdf/20261222050753-2917090.pdf",
+      "publisher": "Ole Miss Athletics",
+      "role": "event",
+      "verified_at": "2026-12-23T15:18:43.266531+00:00",
+      "verification_url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/olemisssports.com/stats/mbball/2026/pdf/20261222050753-2917090.pdf",
+      "published_at": null
+    },
+    {
+      "id": "omstat",
+      "title": "Ole Miss season results",
+      "url": "https://olemisssports.com/sports/mens-basketball/stats/2026-27",
+      "publisher": "Ole Miss Athletics",
+      "role": "background",
+      "verified_at": "2026-12-23T15:18:43.266531+00:00",
+      "verification_url": "https://olemisssports.com/sports/mens-basketball/stats/2026-27",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Patton Pinkins scored eight points in 43 seconds to turn a nine-point Ole Miss lead into a 17-point advantage Tuesday in Biloxi. The 19th-ranked Rebels beat Southern Miss 85\u201356 at the Mississippi Coast Coliseum for their sixth straight win.",
+      "source_ids": [
+        "boxpdf",
+        "omstory",
+        "usmstory",
+        "omstat"
+      ],
+      "evidence": "Official game book, page 6. Score went from 30\u201321 to 38\u201321. Six consecutive wins since the loss at Arizona. Both schools confirm the ranking, final and city.",
+      "statistics": "First basket at 3:56, last at 3:13, a span of 43 seconds. Eight points. Final 85\u201356.",
+      "date_context": "Tuesday, Dec. 22, 2026. Scheduled starts on Monday, Dec. 28, and Thursday, Dec. 31, are Central time.",
+      "locality": "Two Mississippi universities met at the Mississippi Coast Coliseum in Biloxi. The next games are in Oxford and Atlanta.",
+      "identities": "Men\u2019s basketball. Cross-checked Patton Pinkins, Ben Henshall, Corey Stephenson, Micah Handlogten, Anthony Igiede and Cameron Wallace against both schools\u2019 box scores."
+    },
+    {
+      "id": "f2",
+      "statement": "The sophomore came off the bench and hit a 3-pointer with 3:56 left in the first half. He made a jumper and the ensuing free throw at 3:20. Seven seconds later, he turned a steal by Ben Henshall into a layup.",
+      "source_ids": [
+        "boxpdf",
+        "omstory"
+      ],
+      "evidence": "First-half play-by-play lists Pinkins at 3:56, 3:20 twice and 3:13. Henshall stole the ball at 3:17 and assisted on the layup. Ole Miss identifies Pinkins as a sophomore reserve.",
+      "statistics": "Three points, two, one and two. Seven seconds elapsed between free throw and layup.",
+      "date_context": "Tuesday, Dec. 22, 2026. Scheduled starts on Monday, Dec. 28, and Thursday, Dec. 31, are Central time.",
+      "locality": "Two Mississippi universities met at the Mississippi Coast Coliseum in Biloxi. The next games are in Oxford and Atlanta.",
+      "identities": "Men\u2019s basketball. Cross-checked Patton Pinkins, Ben Henshall, Corey Stephenson, Micah Handlogten, Anthony Igiede and Cameron Wallace against both schools\u2019 box scores."
+    },
+    {
+      "id": "f3",
+      "statement": "Pinkins added another 3 with 2:14 left, giving him 11 of the Rebels\u2019 final 15 points of the half. Southern Miss managed four free throws and no field goals after the 4:11 mark and trailed 45\u201325 at the break.",
+      "source_ids": [
+        "boxpdf",
+        "usmstory",
+        "ombox"
+      ],
+      "evidence": "Game book pages 6 and 7. After a Southern Miss dunk at 4:11, Pinkins scored 11 and Clark four. The Golden Eagles added free throws at 2:21, 1:50 twice and 0:53.",
+      "statistics": "Ole Miss closed 15\u20134. Halftime 45\u201325.",
+      "date_context": "Tuesday, Dec. 22, 2026. Scheduled starts on Monday, Dec. 28, and Thursday, Dec. 31, are Central time.",
+      "locality": "Two Mississippi universities met at the Mississippi Coast Coliseum in Biloxi. The next games are in Oxford and Atlanta.",
+      "identities": "Men\u2019s basketball. Cross-checked Patton Pinkins, Ben Henshall, Corey Stephenson, Micah Handlogten, Anthony Igiede and Cameron Wallace against both schools\u2019 box scores."
+    },
+    {
+      "id": "f4",
+      "statement": "Corey Stephenson led Ole Miss with 19 points. Pinkins made seven of eight shots from the field and finished with 17. Micah Handlogten went 5-for-5 and had 11 points and 10 rebounds as the Rebels outscored the Golden Eagles 42\u201322 in the paint.",
+      "source_ids": [
+        "ombox",
+        "boxpdf"
+      ],
+      "evidence": "Individual totals on page 1 and the official points in the paint table, checked against the opposing box score.",
+      "statistics": "19 and 17 points. Handlogten 11 points and 10 rebounds. Paint scoring margin 20.",
+      "date_context": "Tuesday, Dec. 22, 2026. Scheduled starts on Monday, Dec. 28, and Thursday, Dec. 31, are Central time.",
+      "locality": "Two Mississippi universities met at the Mississippi Coast Coliseum in Biloxi. The next games are in Oxford and Atlanta.",
+      "identities": "Men\u2019s basketball. Cross-checked Patton Pinkins, Ben Henshall, Corey Stephenson, Micah Handlogten, Anthony Igiede and Cameron Wallace against both schools\u2019 box scores."
+    },
+    {
+      "id": "f5",
+      "statement": "Anthony Igiede and Cameron Wallace scored 14 points each for Southern Miss. They combined for half of the Golden Eagles\u2019 points on a day when the team made 17 of 51 shots from the floor.",
+      "source_ids": [
+        "usmstory",
+        "ombox"
+      ],
+      "evidence": "The two leading Southern Miss scorers totaled 28 of 56 points. Team field goal totals agree in both school box scores.",
+      "statistics": "14 plus 14 is 28. Team shot 17 of 51.",
+      "date_context": "Tuesday, Dec. 22, 2026. Scheduled starts on Monday, Dec. 28, and Thursday, Dec. 31, are Central time.",
+      "locality": "Two Mississippi universities met at the Mississippi Coast Coliseum in Biloxi. The next games are in Oxford and Atlanta.",
+      "identities": "Men\u2019s basketball. Cross-checked Patton Pinkins, Ben Henshall, Corey Stephenson, Micah Handlogten, Anthony Igiede and Cameron Wallace against both schools\u2019 box scores."
+    },
+    {
+      "id": "f6",
+      "statement": "Ole Miss (12\u20131) hosts Jackson State in Oxford at 6 p.m. Monday, Dec. 28. Southern Miss (6\u20139) visits Georgia State in Atlanta at noon Central on Thursday, Dec. 31.",
+      "source_ids": [
+        "omstory",
+        "usmstory",
+        "ombox"
+      ],
+      "evidence": "Both game reports give the next opponent and time. Checked the venues, dates and Central starts against each school\u2019s current schedule.",
+      "statistics": "12\u20131 and 6\u20139. Dec. 28 at 6 p.m. and Dec. 31 at noon.",
+      "date_context": "Tuesday, Dec. 22, 2026. Scheduled starts on Monday, Dec. 28, and Thursday, Dec. 31, are Central time.",
+      "locality": "Two Mississippi universities met at the Mississippi Coast Coliseum in Biloxi. The next games are in Oxford and Atlanta.",
+      "identities": "Men\u2019s basketball. Cross-checked Patton Pinkins, Ben Henshall, Corey Stephenson, Micah Handlogten, Anthony Igiede and Cameron Wallace against both schools\u2019 box scores."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Patton Pinkins scored eight points in 43 seconds to turn a nine-point Ole Miss lead into a 17-point advantage Tuesday in Biloxi. The 19th-ranked Rebels beat Southern Miss 85\u201356 at the Mississippi Coast Coliseum for their sixth straight win.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The sophomore came off the bench and hit a 3-pointer with 3:56 left in the first half. He made a jumper and the ensuing free throw at 3:20. Seven seconds later, he turned a steal by Ben Henshall into a layup.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Pinkins added another 3 with 2:14 left, giving him 11 of the Rebels\u2019 final 15 points of the half. Southern Miss managed four free throws and no field goals after the 4:11 mark and trailed 45\u201325 at the break.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Corey Stephenson led Ole Miss with 19 points. Pinkins made seven of eight shots from the field and finished with 17. Micah Handlogten went 5-for-5 and had 11 points and 10 rebounds as the Rebels outscored the Golden Eagles 42\u201322 in the paint.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Anthony Igiede and Cameron Wallace scored 14 points each for Southern Miss. They combined for half of the Golden Eagles\u2019 points on a day when the team made 17 of 51 shots from the floor.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Ole Miss (12\u20131) hosts Jackson State in Oxford at 6 p.m. Monday, Dec. 28. Southern Miss (6\u20139) visits Georgia State in Atlanta at noon Central on Thursday, Dec. 31.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/patton-pinkins-ole-miss-golden-eagles-biloxi-basketball-december-2026.png",
+    "sha256": "b0d1025eef876dab3d39e1c129ef46f14cfa447402a2c6533ba70a545695e1d8",
+    "alt_text": "Ole Miss led Southern Miss 45\u201325 at halftime and won 85\u201356. Patton Pinkins scored 17 as the Rebels improved to 12\u20131.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-23T15:18:43.266531+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3",
+      "f6"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 23, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
