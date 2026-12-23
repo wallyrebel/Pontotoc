@@ -1,0 +1,191 @@
+{
+  "title": "Weather Service postpones Wednesday\u2019s NOAA radio test for Pontotoc County listeners",
+  "excerpt": "Storms are possible during the usual test window. The Memphis office has not announced a new date for the weekly NOAA Weather Radio test.",
+  "locality": "Memphis forecast area includes the Booneville, Aberdeen and Oxford transmitters covering Pontotoc County, Mississippi. The storm window is regional.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:nws-memphis:2026-12-23:weekly-radio-test-postponed"
+  ],
+  "sources": [
+    {
+      "id": "delay",
+      "title": "Dec. 23 test postponement",
+      "url": "https://www.facebook.com/373092268193391/posts/1608871687948770",
+      "publisher": "National Weather Service in Memphis",
+      "role": "event",
+      "verified_at": "2026-12-23T15:51:21.927131+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vdUpJ5VAA1j.rss",
+      "published_at": "2026-12-23T13:45:32+00:00"
+    },
+    {
+      "id": "weather",
+      "title": "Wednesday morning storm timing map",
+      "url": "https://www.facebook.com/373092268193391/posts/1608799367956002",
+      "publisher": "National Weather Service in Memphis",
+      "role": "event",
+      "verified_at": "2026-12-23T15:51:21.927131+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vdUpJ5VAA1j.rss",
+      "published_at": "2026-12-23T12:23:25+00:00"
+    },
+    {
+      "id": "test",
+      "title": "Weekly radio test procedures",
+      "url": "https://www.weather.gov/nwr/nwrtest",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-23T15:51:21.927131+00:00",
+      "verification_url": "https://www.weather.gov/nwr/nwrtest",
+      "published_at": null
+    },
+    {
+      "id": "boone",
+      "title": "Booneville coverage",
+      "url": "https://www.weather.gov/meg/boonevillenwr",
+      "publisher": "National Weather Service in Memphis",
+      "role": "background",
+      "verified_at": "2026-12-23T15:51:21.927131+00:00",
+      "verification_url": "https://www.weather.gov/meg/boonevillenwr",
+      "published_at": null
+    },
+    {
+      "id": "aberdeen",
+      "title": "Aberdeen coverage",
+      "url": "https://www.weather.gov/meg/aberdeennwr",
+      "publisher": "National Weather Service in Memphis",
+      "role": "background",
+      "verified_at": "2026-12-23T15:51:21.927131+00:00",
+      "verification_url": "https://www.weather.gov/meg/aberdeennwr",
+      "published_at": null
+    },
+    {
+      "id": "oxford",
+      "title": "Oxford coverage",
+      "url": "https://www.weather.gov/meg/oxfordnwr",
+      "publisher": "National Weather Service in Memphis",
+      "role": "background",
+      "verified_at": "2026-12-23T15:51:21.927131+00:00",
+      "verification_url": "https://www.weather.gov/meg/oxfordnwr",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County listeners expecting a NOAA Weather Radio test Wednesday morning will have to wait. The National Weather Service in Memphis postponed the weekly test because of active weather. Its Dec. 23 notice gave no new date.",
+      "source_ids": [
+        "delay",
+        "boone",
+        "aberdeen",
+        "oxford"
+      ],
+      "evidence": "The Memphis caption and attached graphic both say the test is postponed to a later date. The Memphis office lists Pontotoc on each of the three transmitter pages. No outage inferred.",
+      "statistics": "Dec. 23 notice. No replacement date.",
+      "date_context": "Wednesday, Dec. 23, 2026. The Memphis notice was posted at 7:45 a.m. Central. The regional outlook graphic was updated at 4:51 a.m. Central. No new test date given.",
+      "locality": "Memphis forecast area includes the Booneville, Aberdeen and Oxford transmitters covering Pontotoc County, Mississippi. The storm window is regional.",
+      "identities": "National Weather Service in Memphis and NOAA Weather Radio. No individual sources."
+    },
+    {
+      "id": "f2",
+      "statement": "The usual test window runs from 10 a.m. to noon on Wednesdays. That overlaps the 10 a.m. to 4 p.m. period the Memphis office identified for possible severe storms across the Mid-South in its morning outlook. Forecasters listed damaging winds as the main threat.",
+      "source_ids": [
+        "weather",
+        "test"
+      ],
+      "evidence": "Inspected the timing panel on the Dec. 23 weather graphic. The text names damaging winds. The national weekly test procedure gives the ordinary local window. No precise arrival time implied for Pontotoc.",
+      "statistics": "Routine window 10 a.m. to noon. Regional storm outlook 10 a.m. to 4 p.m. Central.",
+      "date_context": "Wednesday, Dec. 23, 2026. The Memphis notice was posted at 7:45 a.m. Central. The regional outlook graphic was updated at 4:51 a.m. Central. No new test date given.",
+      "locality": "Memphis forecast area includes the Booneville, Aberdeen and Oxford transmitters covering Pontotoc County, Mississippi. The storm window is regional.",
+      "identities": "National Weather Service in Memphis and NOAA Weather Radio. No individual sources."
+    },
+    {
+      "id": "f3",
+      "statement": "The weather service normally makes up a missed test between 10 a.m. and noon on the next day with suitable weather. The agency says listeners can check with the office that programs their station to find out whether a test took place.",
+      "source_ids": [
+        "test",
+        "delay"
+      ],
+      "evidence": "The last two sentences of the test procedure explain the usual timing of a makeup test and which office can verify one. The Memphis notice leaves the date open.",
+      "statistics": "The 10 a.m. to noon window is customary.",
+      "date_context": "Wednesday, Dec. 23, 2026. The Memphis notice was posted at 7:45 a.m. Central. The regional outlook graphic was updated at 4:51 a.m. Central. No new test date given.",
+      "locality": "Memphis forecast area includes the Booneville, Aberdeen and Oxford transmitters covering Pontotoc County, Mississippi. The storm window is regional.",
+      "identities": "National Weather Service in Memphis and NOAA Weather Radio. No individual sources."
+    },
+    {
+      "id": "f4",
+      "statement": "Three transmitters on the Memphis office\u2019s coverage list serve Pontotoc County. Booneville\u2019s KIH53 broadcasts on 162.400 MHz, Aberdeen\u2019s KUT404 on 162.450 MHz and Oxford\u2019s KIH52 on 162.550 MHz. All three list 028115 as the county alert code.",
+      "source_ids": [
+        "boone",
+        "aberdeen",
+        "oxford"
+      ],
+      "evidence": "Checked call sign, frequency and county coverage on the three station pages. The zero at the start of the six-digit code is significant.",
+      "statistics": "162.400, 162.450 and 162.550 MHz. Pontotoc County code 028115.",
+      "date_context": "Wednesday, Dec. 23, 2026. The Memphis notice was posted at 7:45 a.m. Central. The regional outlook graphic was updated at 4:51 a.m. Central. No new test date given.",
+      "locality": "Memphis forecast area includes the Booneville, Aberdeen and Oxford transmitters covering Pontotoc County, Mississippi. The storm window is regional.",
+      "identities": "National Weather Service in Memphis and NOAA Weather Radio. No individual sources."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County listeners expecting a NOAA Weather Radio test Wednesday morning will have to wait. The National Weather Service in Memphis postponed the weekly test because of active weather. Its Dec. 23 notice gave no new date.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The usual test window runs from 10 a.m. to noon on Wednesdays. That overlaps the 10 a.m. to 4 p.m. period the Memphis office identified for possible severe storms across the Mid-South in its morning outlook. Forecasters listed damaging winds as the main threat.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The weather service normally makes up a missed test between 10 a.m. and noon on the next day with suitable weather. The agency says listeners can check with the office that programs their station to find out whether a test took place.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Three transmitters on the Memphis office\u2019s coverage list serve Pontotoc County. Booneville\u2019s KIH53 broadcasts on 162.400 MHz, Aberdeen\u2019s KUT404 on 162.450 MHz and Oxford\u2019s KIH52 on 162.550 MHz. All three list 028115 as the county alert code.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-county-noaa-weather-radio-test-postponed-december-23-2026.png",
+    "sha256": "baad815f19a3380b9c80e6d892f1366523dc42496da869e8a90c1f7d9336f52c",
+    "alt_text": "NOAA Weather Radio\u2019s Dec. 23 test is postponed. The usual window is 10 a.m. to noon. Pontotoc County\u2019s alert code is 028115.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-23T15:51:21.927131+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 23, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
