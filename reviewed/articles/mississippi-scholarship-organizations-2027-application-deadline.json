@@ -1,0 +1,177 @@
+{
+  "title": "Mississippi opens applications for nonprofits to award scholarships in 2027",
+  "excerpt": "Pontotoc County nonprofits have until Jan. 31 to apply for the state list. The application calls for proof of a separate bank account.",
+  "locality": "Statewide application process open to eligible Mississippi organizations, including those in Pontotoc County. No local applicant or approval claimed.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:dor:2027:scholarship-granting-organization-list"
+  ],
+  "sources": [
+    {
+      "id": "notice",
+      "title": "Dec. 23 application notice",
+      "url": "https://www.dor.ms.gov/news/mississippi-opens-applications-2027-scholarship-granting-organizations",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "event",
+      "verified_at": "2026-12-23T19:45:05.668813+00:00",
+      "verification_url": "https://www.dor.ms.gov/news/mississippi-opens-applications-2027-scholarship-granting-organizations",
+      "published_at": null
+    },
+    {
+      "id": "apply",
+      "title": "Required records and online application link",
+      "url": "https://www.dor.ms.gov/forms-resources/incentives-credits/scholarship-granting-organizations",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "event",
+      "verified_at": "2026-12-23T19:45:05.668813+00:00",
+      "verification_url": "https://www.dor.ms.gov/forms-resources/incentives-credits/scholarship-granting-organizations",
+      "published_at": null
+    },
+    {
+      "id": "irs",
+      "title": "States participating in 2027",
+      "url": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+      "publisher": "Internal Revenue Service",
+      "role": "background",
+      "verified_at": "2026-12-23T19:45:05.668813+00:00",
+      "verification_url": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County nonprofits that want to award scholarships through the federal Education Freedom Tax Credit program can now apply for a place on Mississippi\u2019s 2027 list. The state Department of Revenue opened applications Wednesday, Dec. 23, and set a deadline of 11:59 p.m. Central time Sunday, Jan. 31.",
+      "source_ids": [
+        "notice",
+        "apply"
+      ],
+      "evidence": "The dated announcement gives the final minute and time zone. The state application instructions separately confirm the opening and closing dates for organizations statewide.",
+      "statistics": "Dec. 23, 2026 through Jan. 31, 2027 at 11:59 p.m. Central.",
+      "date_context": "The department announcement displays Dec. 23, 2026. Its application page separately confirms the opening and Jan. 31, 2027 deadline. The IRS list is current through Dec. 22, 2026. No time of publication shown. No dates taken from the linked PDF.",
+      "locality": "Statewide application process open to eligible Mississippi organizations, including those in Pontotoc County. No local applicant or approval claimed.",
+      "identities": "Mississippi Department of Revenue, Internal Revenue Service and eligible nonprofit organizations."
+    },
+    {
+      "id": "f2",
+      "statement": "The deadline is for the groups that will award the money. Families seeking help with elementary or secondary school expenses do not apply for a scholarship through this form.",
+      "source_ids": [
+        "notice",
+        "apply"
+      ],
+      "evidence": "The designated applicant is the nonprofit that collects contributions and awards scholarships to eligible students. The state form is for designation of the organization.",
+      "statistics": "None asserted.",
+      "date_context": "The department announcement displays Dec. 23, 2026. Its application page separately confirms the opening and Jan. 31, 2027 deadline. The IRS list is current through Dec. 22, 2026. No time of publication shown. No dates taken from the linked PDF.",
+      "locality": "Statewide application process open to eligible Mississippi organizations, including those in Pontotoc County. No local applicant or approval claimed.",
+      "identities": "Mississippi Department of Revenue, Internal Revenue Service and eligible nonprofit organizations."
+    },
+    {
+      "id": "f3",
+      "statement": "One item on the state checklist comes from the bank. The department wants a letter or a page from a bank statement showing that the nonprofit has a separate account in its own name for qualifying Mississippi contributions.",
+      "source_ids": [
+        "apply"
+      ],
+      "evidence": "The bank documentation item specifies the name on the account, its separate status and the two acceptable forms of evidence.",
+      "statistics": "One bank letter or statement page.",
+      "date_context": "The department announcement displays Dec. 23, 2026. Its application page separately confirms the opening and Jan. 31, 2027 deadline. The IRS list is current through Dec. 22, 2026. No time of publication shown. No dates taken from the linked PDF.",
+      "locality": "Statewide application process open to eligible Mississippi organizations, including those in Pontotoc County. No local applicant or approval claimed.",
+      "identities": "Mississippi Department of Revenue, Internal Revenue Service and eligible nonprofit organizations."
+    },
+    {
+      "id": "f4",
+      "statement": "Other records on the list include the IRS letter confirming the group\u2019s status as a 501(c)(3) public charity, its bylaws or other governing document, and state certificates covering good standing and charitable registration or exemption.",
+      "source_ids": [
+        "apply"
+      ],
+      "evidence": "Selected documents from the state checklist. The full list also covers federal registration, Form 1023, filing confirmation and written policies.",
+      "statistics": "501(c)(3) is the status specified in the checklist.",
+      "date_context": "The department announcement displays Dec. 23, 2026. Its application page separately confirms the opening and Jan. 31, 2027 deadline. The IRS list is current through Dec. 22, 2026. No time of publication shown. No dates taken from the linked PDF.",
+      "locality": "Statewide application process open to eligible Mississippi organizations, including those in Pontotoc County. No local applicant or approval claimed.",
+      "identities": "Mississippi Department of Revenue, Internal Revenue Service and eligible nonprofit organizations."
+    },
+    {
+      "id": "f5",
+      "statement": "The IRS lists Mississippi among the states taking part in 2027. The Department of Revenue will review applications and decide which groups qualify. Its online checklist links to Taxpayer Access Point, where organizations submit their applications.",
+      "source_ids": [
+        "apply",
+        "irs",
+        "notice"
+      ],
+      "evidence": "Mississippi appears in the IRS list for 2027. The revenue department explains its review role and links directly to its TAP portal.",
+      "statistics": "2027 participation year.",
+      "date_context": "The department announcement displays Dec. 23, 2026. Its application page separately confirms the opening and Jan. 31, 2027 deadline. The IRS list is current through Dec. 22, 2026. No time of publication shown. No dates taken from the linked PDF.",
+      "locality": "Statewide application process open to eligible Mississippi organizations, including those in Pontotoc County. No local applicant or approval claimed.",
+      "identities": "Mississippi Department of Revenue, Internal Revenue Service and eligible nonprofit organizations."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County nonprofits that want to award scholarships through the federal Education Freedom Tax Credit program can now apply for a place on Mississippi\u2019s 2027 list. The state Department of Revenue opened applications Wednesday, Dec. 23, and set a deadline of 11:59 p.m. Central time Sunday, Jan. 31.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The deadline is for the groups that will award the money. Families seeking help with elementary or secondary school expenses do not apply for a scholarship through this form.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "One item on the state checklist comes from the bank. The department wants a letter or a page from a bank statement showing that the nonprofit has a separate account in its own name for qualifying Mississippi contributions.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Other records on the list include the IRS letter confirming the group\u2019s status as a 501(c)(3) public charity, its bylaws or other governing document, and state certificates covering good standing and charitable registration or exemption.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The IRS lists Mississippi among the states taking part in 2027. The Department of Revenue will review applications and decide which groups qualify. Its online checklist links to Taxpayer Access Point, where organizations submit their applications.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-scholarship-organizations-2027-application-deadline.png",
+    "sha256": "0fe26d0ec99e0ac50bb80c979a730bbab56d55b11ed9357dcb5fbd79d357a2e4",
+    "alt_text": "Nonprofits can apply through Taxpayer Access Point from Dec. 23 until 11:59 p.m. Central on Jan. 31, 2027.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-23T19:45:05.668813+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 23, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
