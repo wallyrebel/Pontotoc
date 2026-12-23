@@ -1,0 +1,188 @@
+{
+  "title": "UMMC Specialty Pharmacy\u2019s noon refill cutoff falls just ahead of Christmas closures",
+  "excerpt": "UMMC pharmacies close Dec. 24 and 25. Specialty refill requests made after noon Wednesday must wait until at least the next business day for pickup or shipment.",
+  "locality": "Mississippi readers who receive UMMC specialty prescriptions by delivery or pick them up at Jackson Medical Mall in Jackson. No local branch or guaranteed coverage asserted.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ummc:specialty-pharmacy:2026-12-24:christmas-closure"
+  ],
+  "sources": [
+    {
+      "id": "holiday",
+      "title": "UMMC pharmacy holiday schedule and pickup location",
+      "url": "https://www.umc.edu/Healthcare/Patients-and-Visitors/Refill_Prescription/Specialty-Pharmacy/pharmacy-hours-and-location.html",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "event",
+      "verified_at": "2026-12-23T15:20:20.519061+00:00",
+      "verification_url": "https://www.umc.edu/Healthcare/Patients-and-Visitors/Refill_Prescription/Specialty-Pharmacy/pharmacy-hours-and-location.html",
+      "published_at": null
+    },
+    {
+      "id": "refills",
+      "title": "Specialty prescription and refill timing",
+      "url": "https://www.umc.edu/Healthcare/Patients-and-Visitors/Refill_Prescription/Specialty-Pharmacy/getting-your-medicine.html",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "background",
+      "verified_at": "2026-12-23T15:20:20.519061+00:00",
+      "verification_url": "https://www.umc.edu/Healthcare/Patients-and-Visitors/Refill_Prescription/Specialty-Pharmacy/getting-your-medicine.html",
+      "published_at": null
+    },
+    {
+      "id": "calls",
+      "title": "Program hours and urgent calls",
+      "url": "https://www.umc.edu/Healthcare/Patients-and-Visitors/Refill_Prescription/Specialty-Pharmacy/contact-us.html",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "background",
+      "verified_at": "2026-12-23T15:20:20.519061+00:00",
+      "verification_url": "https://www.umc.edu/Healthcare/Patients-and-Visitors/Refill_Prescription/Specialty-Pharmacy/contact-us.html",
+      "published_at": null
+    },
+    {
+      "id": "delivery",
+      "title": "Home shipments, delays and missed deliveries",
+      "url": "https://www.umc.edu/Healthcare/Patients-and-Visitors/Refill_Prescription/Specialty-Pharmacy/frequently-asked-questions.html",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "background",
+      "verified_at": "2026-12-23T15:20:20.519061+00:00",
+      "verification_url": "https://www.umc.edu/Healthcare/Patients-and-Visitors/Refill_Prescription/Specialty-Pharmacy/frequently-asked-questions.html",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Patients who request a refill from the University of Mississippi Medical Center\u2019s Specialty Pharmacy after noon Wednesday, Dec. 23, will have to wait until after Christmas for pickup or shipment.",
+      "source_ids": [
+        "holiday",
+        "refills"
+      ],
+      "evidence": "UMMC\u2019s posted next-business-day rule for requests after noon, read with its Christmas Eve and Christmas Day pharmacy closures. This applies to specialty refills only.",
+      "statistics": "Wednesday, Dec. 23, noon Central.",
+      "date_context": "Wednesday is Dec. 23, 2026. The posted annual closures fall on Thursday and Friday, Dec. 24 and 25. Weekday hours are Central. No assumed reopening date.",
+      "locality": "Mississippi readers who receive UMMC specialty prescriptions by delivery or pick them up at Jackson Medical Mall in Jackson. No local branch or guaranteed coverage asserted.",
+      "identities": "University of Mississippi Medical Center Specialty Pharmacy Program and Jackson Medical Mall Pharmacy. No individual patients."
+    },
+    {
+      "id": "f2",
+      "statement": "UMMC says its pharmacies close on Christmas Eve and Christmas Day, which fall on Thursday and Friday this year. The specialty program can have a refill ready the same day in some cases. Requests that come in after noon cannot be ready until the next business day at the earliest.",
+      "source_ids": [
+        "holiday",
+        "refills"
+      ],
+      "evidence": "The pharmacy lists both holidays. Staff aim for same-day processing but explicitly exclude afternoon requests. No guarantee for earlier requests.",
+      "statistics": "Dec. 24 and 25. Noon cutoff for possible same-day service.",
+      "date_context": "Wednesday is Dec. 23, 2026. The posted annual closures fall on Thursday and Friday, Dec. 24 and 25. Weekday hours are Central. No assumed reopening date.",
+      "locality": "Mississippi readers who receive UMMC specialty prescriptions by delivery or pick them up at Jackson Medical Mall in Jackson. No local branch or guaranteed coverage asserted.",
+      "identities": "University of Mississippi Medical Center Specialty Pharmacy Program and Jackson Medical Mall Pharmacy. No individual patients."
+    },
+    {
+      "id": "f3",
+      "statement": "The program takes questions about refills and deliveries at 601-815-9250. Regular hours are 8 a.m. to 4:30 p.m. on weekdays. UMMC says a pharmacist answers urgent clinical calls at that number around the clock, including on holidays.",
+      "source_ids": [
+        "calls",
+        "refills"
+      ],
+      "evidence": "Call center listing distinguishes ordinary program hours from continuous coverage for clinically urgent calls. Number also appears on the prescription guide.",
+      "statistics": "601-815-9250. Weekdays 8 a.m. to 4:30 p.m. Urgent clinical calls 24 hours a day, 365 days a year.",
+      "date_context": "Wednesday is Dec. 23, 2026. The posted annual closures fall on Thursday and Friday, Dec. 24 and 25. Weekday hours are Central. No assumed reopening date.",
+      "locality": "Mississippi readers who receive UMMC specialty prescriptions by delivery or pick them up at Jackson Medical Mall in Jackson. No local branch or guaranteed coverage asserted.",
+      "identities": "University of Mississippi Medical Center Specialty Pharmacy Program and Jackson Medical Mall Pharmacy. No individual patients."
+    },
+    {
+      "id": "f4",
+      "statement": "For patients who get prescriptions at home, the program offers free delivery through UPS. If a shipment runs late, staff will call or send a MyChart message. UMMC asks patients who miss a delivery to call the program right away.",
+      "source_ids": [
+        "delivery",
+        "calls"
+      ],
+      "evidence": "The specialty pharmacy FAQ distinguishes a shipment delay from a missed delivery. Staff initiate contact about delays. A missed delivery requires a call from the patient.",
+      "statistics": "No shipping date or arrival time promised.",
+      "date_context": "Wednesday is Dec. 23, 2026. The posted annual closures fall on Thursday and Friday, Dec. 24 and 25. Weekday hours are Central. No assumed reopening date.",
+      "locality": "Mississippi readers who receive UMMC specialty prescriptions by delivery or pick them up at Jackson Medical Mall in Jackson. No local branch or guaranteed coverage asserted.",
+      "identities": "University of Mississippi Medical Center Specialty Pharmacy Program and Jackson Medical Mall Pharmacy. No individual patients."
+    },
+    {
+      "id": "f5",
+      "statement": "Patients who pick up prescriptions in person use the Jackson Medical Mall Pharmacy at 350 W. Woodrow Wilson Ave. in Jackson. Its usual weekday hours are 8:30 a.m. to 5 p.m.",
+      "source_ids": [
+        "holiday",
+        "refills"
+      ],
+      "evidence": "The location page identifies Jackson Medical Mall as the dispensing pharmacy for the specialty program. Pickup hours differ from program phone hours.",
+      "statistics": "350 W. Woodrow Wilson Ave. Regular hours 8:30 a.m. to 5 p.m.",
+      "date_context": "Wednesday is Dec. 23, 2026. The posted annual closures fall on Thursday and Friday, Dec. 24 and 25. Weekday hours are Central. No assumed reopening date.",
+      "locality": "Mississippi readers who receive UMMC specialty prescriptions by delivery or pick them up at Jackson Medical Mall in Jackson. No local branch or guaranteed coverage asserted.",
+      "identities": "University of Mississippi Medical Center Specialty Pharmacy Program and Jackson Medical Mall Pharmacy. No individual patients."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Patients who request a refill from the University of Mississippi Medical Center\u2019s Specialty Pharmacy after noon Wednesday, Dec. 23, will have to wait until after Christmas for pickup or shipment.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "UMMC says its pharmacies close on Christmas Eve and Christmas Day, which fall on Thursday and Friday this year. The specialty program can have a refill ready the same day in some cases. Requests that come in after noon cannot be ready until the next business day at the earliest.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The program takes questions about refills and deliveries at 601-815-9250. Regular hours are 8 a.m. to 4:30 p.m. on weekdays. UMMC says a pharmacist answers urgent clinical calls at that number around the clock, including on holidays.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "For patients who get prescriptions at home, the program offers free delivery through UPS. If a shipment runs late, staff will call or send a MyChart message. UMMC asks patients who miss a delivery to call the program right away.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Patients who pick up prescriptions in person use the Jackson Medical Mall Pharmacy at 350 W. Woodrow Wilson Ave. in Jackson. Its usual weekday hours are 8:30 a.m. to 5 p.m.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ummc-specialty-pharmacy-refills-christmas-hours-december-2026.png",
+    "sha256": "d4e3302a398aa9389660cbdb286f0d7ea4fa90ae94fef4c6a6b19d46784dbb99",
+    "alt_text": "UMMC Specialty Pharmacy lists noon as the cutoff for possible same-day refills. Pharmacies close Dec. 24\u201325. Call 601-815-9250.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-23T15:20:20.519061+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 23, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
