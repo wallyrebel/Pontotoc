@@ -1,0 +1,157 @@
+{
+  "title": "MDOT pauses new nonemergency lane closures from Christmas Eve through Jan. 4",
+  "excerpt": "Some work zones will keep lanes closed. Pontotoc drivers can check the MDOT map for roadwork and sign up for alerts along their route.",
+  "locality": "Mississippi state highway work including trips from Pontotoc County. Map shortcuts for Oxford and I-22 are regional views. No individual lane status asserted.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:mdot:2026-12-24:holiday-lane-closure-pause"
+  ],
+  "sources": [
+    {
+      "id": "notice",
+      "title": "Dec. 21 holiday construction notice",
+      "url": "https://mdot.ms.gov/portal/news_release_view/2915",
+      "publisher": "Mississippi Department of Transportation",
+      "role": "event",
+      "verified_at": "2026-12-23T22:09:19.647846+00:00",
+      "verification_url": "https://mdot.ms.gov/portal/news_release_view/2915",
+      "published_at": null
+    },
+    {
+      "id": "map",
+      "title": "Mississippi road conditions and camera map",
+      "url": "https://www.mdottraffic.com/?showMain=true",
+      "publisher": "Mississippi Department of Transportation",
+      "role": "background",
+      "verified_at": "2026-12-23T22:09:19.647846+00:00",
+      "verification_url": "https://www.mdottraffic.com/?showMain=true",
+      "published_at": null
+    },
+    {
+      "id": "alerts",
+      "title": "Traffic alerts and mobile app",
+      "url": "https://www.mdottraffic.com/landing.aspx",
+      "publisher": "Mississippi Department of Transportation",
+      "role": "background",
+      "verified_at": "2026-12-23T22:09:19.647846+00:00",
+      "verification_url": "https://www.mdottraffic.com/landing.aspx",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc drivers heading out for Christmas will see a 12-day pause in new nonemergency lane closures on Mississippi Department of Transportation projects. The break starts Thursday, Dec. 24, and runs through Monday, Jan. 4.",
+      "source_ids": [
+        "notice"
+      ],
+      "evidence": "MDOT\u2019s Dec. 21 release names both dates and limits the pause to nonemergency closures by agency crews and contractors. The next paragraph of that release distinguishes closures already in place.",
+      "statistics": "Eight days in December plus four in January equals 12 calendar days.",
+      "date_context": "Dec. 21, 2026 release shows an updated date without a publication time zone. Holiday period from Thursday Dec. 24, 2026 through Monday Jan. 4, 2027. No specific reopening hour announced.",
+      "locality": "Mississippi state highway work including trips from Pontotoc County. Map shortcuts for Oxford and I-22 are regional views. No individual lane status asserted.",
+      "identities": "Mississippi Department of Transportation crews and contractors. Brad White identified in the Dec. 21 state release as MDOT executive director."
+    },
+    {
+      "id": "f2",
+      "statement": "Some lanes will stay closed even when the crews are gone. MDOT Executive Director Brad White said those restrictions protect travelers and urged drivers to slow down as they would in an active work zone.",
+      "source_ids": [
+        "notice"
+      ],
+      "evidence": "Read the full executive director statement in the public Dec. 21 announcement. Paraphrase preserves the distinction between work suspended and existing restrictions.",
+      "statistics": "None asserted.",
+      "date_context": "Dec. 21, 2026 release shows an updated date without a publication time zone. Holiday period from Thursday Dec. 24, 2026 through Monday Jan. 4, 2027. No specific reopening hour announced.",
+      "locality": "Mississippi state highway work including trips from Pontotoc County. Map shortcuts for Oxford and I-22 are regional views. No individual lane status asserted.",
+      "identities": "Mississippi Department of Transportation crews and contractors. Brad White identified in the Dec. 21 state release as MDOT executive director."
+    },
+    {
+      "id": "f3",
+      "statement": "For a trip from Pontotoc to Oxford, the MDOT Traffic map has an Oxford shortcut under Mississippi 6. The map also has a separate shortcut for Interstate 22. Drivers can turn on the road work and road closed layers in the map legend, then check the camera list for a view along the way.",
+      "source_ids": [
+        "map",
+        "alerts"
+      ],
+      "evidence": "Map shortcuts group Oxford under MS 6 and list I-22 separately. Verified the two legend labels and camera list. No promise of a camera on any specific segment.",
+      "statistics": "Mississippi 6 and Interstate 22 are map labels.",
+      "date_context": "Dec. 21, 2026 release shows an updated date without a publication time zone. Holiday period from Thursday Dec. 24, 2026 through Monday Jan. 4, 2027. No specific reopening hour announced.",
+      "locality": "Mississippi state highway work including trips from Pontotoc County. Map shortcuts for Oxford and I-22 are regional views. No individual lane status asserted.",
+      "identities": "Mississippi Department of Transportation crews and contractors. Brad White identified in the Dec. 21 state release as MDOT executive director."
+    },
+    {
+      "id": "f4",
+      "statement": "Drivers who regularly travel the same stretch can draw an alert area on the map and choose which kinds of updates to receive. MDOT offers email and text notifications as well as location-based alerts in its free app.",
+      "source_ids": [
+        "map",
+        "alerts"
+      ],
+      "evidence": "The map describes drawing an alert area and filtering alert types. The state traffic service lists email and text options and mobile location alerts.",
+      "statistics": "None asserted.",
+      "date_context": "Dec. 21, 2026 release shows an updated date without a publication time zone. Holiday period from Thursday Dec. 24, 2026 through Monday Jan. 4, 2027. No specific reopening hour announced.",
+      "locality": "Mississippi state highway work including trips from Pontotoc County. Map shortcuts for Oxford and I-22 are regional views. No individual lane status asserted.",
+      "identities": "Mississippi Department of Transportation crews and contractors. Brad White identified in the Dec. 21 state release as MDOT executive director."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc drivers heading out for Christmas will see a 12-day pause in new nonemergency lane closures on Mississippi Department of Transportation projects. The break starts Thursday, Dec. 24, and runs through Monday, Jan. 4.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Some lanes will stay closed even when the crews are gone. MDOT Executive Director Brad White said those restrictions protect travelers and urged drivers to slow down as they would in an active work zone.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For a trip from Pontotoc to Oxford, the MDOT Traffic map has an Oxford shortcut under Mississippi 6. The map also has a separate shortcut for Interstate 22. Drivers can turn on the road work and road closed layers in the map legend, then check the camera list for a view along the way.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Drivers who regularly travel the same stretch can draw an alert area on the map and choose which kinds of updates to receive. MDOT offers email and text notifications as well as location-based alerts in its free app.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mdot-holiday-lane-closures-mississippi-christmas-eve-january-4.png",
+    "sha256": "9e820e2fbb18706df8c2d447c18531b52133506db9e87c51a6da010d16d0e154",
+    "alt_text": "MDOT pauses new nonemergency lane closures Dec. 24 through Jan. 4. Some existing lane closures remain.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-23T22:09:19.647846+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 23, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
