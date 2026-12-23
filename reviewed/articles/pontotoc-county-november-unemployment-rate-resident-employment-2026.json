@@ -1,0 +1,175 @@
+{
+  "title": "Pontotoc County unemployment falls to 3.6% with 140 more residents working",
+  "excerpt": "November brought the first increase in employed Pontotoc County residents since May. The number working was still 449 below a year earlier.",
+  "locality": "Pontotoc County, Mississippi. The state series counts residents age 16 and older, including people who work outside the county. All area rates are on the same unadjusted basis.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:mdes:2026-11:resident-labor-force"
+  ],
+  "sources": [
+    {
+      "id": "monthly",
+      "title": "November labor market data, pages 4 and 12\u201313",
+      "url": "https://www.mdes.ms.gov/sites/mdes2026/files/files/LMI%20PDFs/labormarketdata.pdf",
+      "publisher": "Mississippi Department of Employment Security",
+      "role": "event",
+      "verified_at": "2026-12-23T22:12:23.595154+00:00",
+      "verification_url": "https://www.mdes.ms.gov/sites/mdes2026/files/files/LMI%20PDFs/labormarketdata.pdf",
+      "published_at": null
+    },
+    {
+      "id": "annual",
+      "title": "2026 county labor force estimates, page 15",
+      "url": "https://www.mdes.ms.gov/sites/mdes2026/files/files/LMI%20PDFs/prinalf2026.pdf",
+      "publisher": "Mississippi Department of Employment Security",
+      "role": "event",
+      "verified_at": "2026-12-23T22:12:23.595154+00:00",
+      "verification_url": "https://www.mdes.ms.gov/sites/mdes2026/files/files/LMI%20PDFs/prinalf2026.pdf",
+      "published_at": null
+    },
+    {
+      "id": "index",
+      "title": "Mississippi labor reports and updates",
+      "url": "https://www.mdes.ms.gov/labor-market-information-publications",
+      "publisher": "Mississippi Department of Employment Security",
+      "role": "background",
+      "verified_at": "2026-12-23T22:12:23.595154+00:00",
+      "verification_url": "https://www.mdes.ms.gov/labor-market-information-publications",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "An estimated 11,521 Pontotoc County residents were working in November, up 140 from October. The county\u2019s unemployment rate fell from 3.8% to 3.6%, according to preliminary figures from the Mississippi Department of Employment Security.",
+      "source_ids": [
+        "monthly",
+        "annual"
+      ],
+      "evidence": "Visually checked the Pontotoc rows on printed pages 12 and 13 and the October and November columns in the annual table on page 15. Preliminary November employment exceeds the revised October estimate.",
+      "statistics": "11,521 minus 11,381 equals 140. The rate fell 0.2 percentage points from 3.8% to 3.6%.",
+      "date_context": "Preliminary November 2026, revised October 2026 and revised November 2025. The annual report runs through November 2026. November release index verified Dec. 23. No time of release supplied on these tables.",
+      "locality": "Pontotoc County, Mississippi. The state series counts residents age 16 and older, including people who work outside the county. All area rates are on the same unadjusted basis.",
+      "identities": "Mississippi Department of Employment Security, monthly labor market publication and annual labor force tables. No employer or individual is identified."
+    },
+    {
+      "id": "f2",
+      "statement": "The increase ended five straight months of declines. The number of people working had fallen each month from 11,880 in May to 11,381 in October. The state counts workers by where they live, so a Pontotoc County resident who commutes to a job in Tupelo counts toward the Pontotoc total.",
+      "source_ids": [
+        "annual",
+        "monthly"
+      ],
+      "evidence": "The employment row for May through November was read separately from the annual average column. The monthly table specifies place of residence and age 16 or older. The commute illustrates the rule.",
+      "statistics": "May through October employment was 11,880, 11,718, 11,649, 11,498, 11,460 and 11,381. November was the first increase since May.",
+      "date_context": "Preliminary November 2026, revised October 2026 and revised November 2025. The annual report runs through November 2026. November release index verified Dec. 23. No time of release supplied on these tables.",
+      "locality": "Pontotoc County, Mississippi. The state series counts residents age 16 and older, including people who work outside the county. All area rates are on the same unadjusted basis.",
+      "identities": "Mississippi Department of Employment Security, monthly labor market publication and annual labor force tables. No employer or individual is identified."
+    },
+    {
+      "id": "f3",
+      "statement": "The county\u2019s labor force grew by 121 people in November to 11,951. That total includes people working and those counted as unemployed. The number unemployed fell by 19, from 449 to 430.",
+      "source_ids": [
+        "monthly",
+        "annual"
+      ],
+      "evidence": "Verified the accounting identity in each month and checked that the month-to-month increase in employment equals labor force growth plus the decrease in unemployment.",
+      "statistics": "11,951 minus 11,830 equals 121. 449 minus 430 equals 19. 11,521 plus 430 equals 11,951.",
+      "date_context": "Preliminary November 2026, revised October 2026 and revised November 2025. The annual report runs through November 2026. November release index verified Dec. 23. No time of release supplied on these tables.",
+      "locality": "Pontotoc County, Mississippi. The state series counts residents age 16 and older, including people who work outside the county. All area rates are on the same unadjusted basis.",
+      "identities": "Mississippi Department of Employment Security, monthly labor market publication and annual labor force tables. No employer or individual is identified."
+    },
+    {
+      "id": "f4",
+      "statement": "A year earlier, 11,970 residents were working, 449 more than this November. Only one more person was unemployed then, but the labor force was larger by 450 people. That put the November 2025 unemployment rate slightly lower at 3.5%.",
+      "source_ids": [
+        "monthly"
+      ],
+      "evidence": "Used the revised November 2025 columns rather than October or the annual average. The change in rate reflects the size of the denominator. No cause is assigned to changes in the labor force.",
+      "statistics": "12,401 in the labor force, 11,970 employed and 431 unemployed in November 2025. Differences are 450, 449 and one. 431 divided by 12,401 rounds to 3.5%.",
+      "date_context": "Preliminary November 2026, revised October 2026 and revised November 2025. The annual report runs through November 2026. November release index verified Dec. 23. No time of release supplied on these tables.",
+      "locality": "Pontotoc County, Mississippi. The state series counts residents age 16 and older, including people who work outside the county. All area rates are on the same unadjusted basis.",
+      "identities": "Mississippi Department of Employment Security, monthly labor market publication and annual labor force tables. No employer or individual is identified."
+    },
+    {
+      "id": "f5",
+      "statement": "Mississippi\u2019s November rate was 3.4% on the same basis. Among nearby counties, Lee was at 3.2%, Union at 2.8% and Lafayette at 2.6%. The state makes no seasonal adjustments to the figures in this comparison.",
+      "source_ids": [
+        "monthly"
+      ],
+      "evidence": "Read the printed page 4 table and footnote. State and county rates shown there share the same seasonal treatment.",
+      "statistics": "Mississippi 3.4%, Lee 3.2%, Union 2.8% and Lafayette 2.6%.",
+      "date_context": "Preliminary November 2026, revised October 2026 and revised November 2025. The annual report runs through November 2026. November release index verified Dec. 23. No time of release supplied on these tables.",
+      "locality": "Pontotoc County, Mississippi. The state series counts residents age 16 and older, including people who work outside the county. All area rates are on the same unadjusted basis.",
+      "identities": "Mississippi Department of Employment Security, monthly labor market publication and annual labor force tables. No employer or individual is identified."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "An estimated 11,521 Pontotoc County residents were working in November, up 140 from October. The county\u2019s unemployment rate fell from 3.8% to 3.6%, according to preliminary figures from the Mississippi Department of Employment Security.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The increase ended five straight months of declines. The number of people working had fallen each month from 11,880 in May to 11,381 in October. The state counts workers by where they live, so a Pontotoc County resident who commutes to a job in Tupelo counts toward the Pontotoc total.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The county\u2019s labor force grew by 121 people in November to 11,951. That total includes people working and those counted as unemployed. The number unemployed fell by 19, from 449 to 430.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "A year earlier, 11,970 residents were working, 449 more than this November. Only one more person was unemployed then, but the labor force was larger by 450 people. That put the November 2025 unemployment rate slightly lower at 3.5%.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Mississippi\u2019s November rate was 3.4% on the same basis. Among nearby counties, Lee was at 3.2%, Union at 2.8% and Lafayette at 2.6%. The state makes no seasonal adjustments to the figures in this comparison.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-county-november-unemployment-rate-resident-employment-2026.png",
+    "sha256": "3fe85b5da162a20b5486d1cbbee9fbc6b96a2170d0def0a09992fa9ca57f24fd",
+    "alt_text": "Pontotoc County had 11,521 employed residents in November, up 140 from October. Unemployment fell from 3.8% to 3.6%.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-23T22:12:23.595154+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 23, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
