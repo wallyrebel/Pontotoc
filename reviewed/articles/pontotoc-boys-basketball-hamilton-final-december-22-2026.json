@@ -1,0 +1,200 @@
+{
+  "title": "Pontotoc boys beat Hamilton 69\u201361 for second straight win",
+  "excerpt": "The Warriors improved to 12\u20133 despite a 22-point game from Hamilton\u2019s Chris Willis. Pontotoc faces Cordova and Tishomingo County after Christmas.",
+  "locality": "Pontotoc High School and Hamilton High School in Mississippi. South Pontotoc is a separate team. No venue asserted.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:hamilton-ms:boys-basketball:2026-12-22:final"
+  ],
+  "sources": [
+    {
+      "id": "msboys",
+      "title": "Mississippi boys basketball finals for Dec. 22",
+      "url": "https://www.maxpreps.com/ms/basketball/scores/?date=12/22/2026",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-23T15:14:19.905303+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/scores/?date=12/22/2026",
+      "published_at": null
+    },
+    {
+      "id": "stats",
+      "title": "Hamilton\u2019s shooting and individual totals against Pontotoc",
+      "url": "https://www.maxpreps.com/ms/basketball/game/hamilton-vs-pontotoc/12-22-2026/?c=ba472335-59a7-4c60-9a77-21ecc9981b5d&tab=Stats",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-23T15:14:19.905303+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/game/hamilton-vs-pontotoc/12-22-2026/?c=ba472335-59a7-4c60-9a77-21ecc9981b5d&tab=Stats",
+      "published_at": null
+    },
+    {
+      "id": "pbb",
+      "title": "Pontotoc results and upcoming games",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-23T15:14:19.905303+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "pbbopp",
+      "title": "Hamilton results",
+      "url": "https://www.maxpreps.com/ms/hamilton/hamilton-lions/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-23T15:14:19.905303+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/hamilton/hamilton-lions/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "hrecord",
+      "title": "Hamilton boys roster",
+      "url": "https://www.maxpreps.com/ms/hamilton/hamilton-lions/basketball/roster/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-23T15:14:19.905303+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/hamilton/hamilton-lions/basketball/roster/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc beat Hamilton 69\u201361 in boys basketball Tuesday, giving the Warriors back-to-back wins heading into Christmas. Pontotoc improved to 12\u20133 and Hamilton fell to 6\u20134, according to the final posted by MaxPreps.",
+      "source_ids": [
+        "msboys",
+        "stats",
+        "pbb",
+        "pbbopp"
+      ],
+      "evidence": "Dec. 22 statewide results, final sheet and both team records agree. The last two completed entries on the Pontotoc schedule are wins over West Point and Hamilton.",
+      "statistics": "69\u201361 final. Records 12\u20133 and 6\u20134.",
+      "date_context": "Tuesday, Dec. 22, 2026, final. Previous games Dec. 11\u201317. Upcoming games Dec. 29 and 30 are scheduled, Central time.",
+      "locality": "Pontotoc High School and Hamilton High School in Mississippi. South Pontotoc is a separate team. No venue asserted.",
+      "identities": "Pontotoc Warriors and Hamilton Lions boys varsity. Hamilton numbers 5, 1 and 3 match Chris Willis, Jayden Troupe and Seth Burnett on the current roster."
+    },
+    {
+      "id": "f2",
+      "statement": "The Warriors had scored 57 points in each of two road losses, at Muscle Shoals and Lake Cormorant. They broke that skid with a 54\u201351 district win over West Point on Dec. 17, then scored 15 more points against Hamilton.",
+      "source_ids": [
+        "pbb",
+        "msboys"
+      ],
+      "evidence": "Schedule shows 74\u201357 and 63\u201357 road losses Dec. 11 and 15 and the district marker for West Point. Checked the opposing schedules against all three results.",
+      "statistics": "69 minus 54 equals 15 points.",
+      "date_context": "Tuesday, Dec. 22, 2026, final. Previous games Dec. 11\u201317. Upcoming games Dec. 29 and 30 are scheduled, Central time.",
+      "locality": "Pontotoc High School and Hamilton High School in Mississippi. South Pontotoc is a separate team. No venue asserted.",
+      "identities": "Pontotoc Warriors and Hamilton Lions boys varsity. Hamilton numbers 5, 1 and 3 match Chris Willis, Jayden Troupe and Seth Burnett on the current roster."
+    },
+    {
+      "id": "f3",
+      "statement": "Hamilton senior guard Chris Willis made nine of 17 shots from the field and led the Lions with 22 points and eight assists. Jayden Troupe and Seth Burnett added 13 points apiece. Together, the three seniors scored 48 of Hamilton\u2019s 61 points.",
+      "source_ids": [
+        "stats",
+        "hrecord"
+      ],
+      "evidence": "Matched shooting and assist rows to the varsity roster by number and surname. The posted individual totals are for Hamilton. No Pontotoc player totals inferred.",
+      "statistics": "Willis 9 of 17, 22 points, eight assists. 22 plus 13 plus 13 equals 48.",
+      "date_context": "Tuesday, Dec. 22, 2026, final. Previous games Dec. 11\u201317. Upcoming games Dec. 29 and 30 are scheduled, Central time.",
+      "locality": "Pontotoc High School and Hamilton High School in Mississippi. South Pontotoc is a separate team. No venue asserted.",
+      "identities": "Pontotoc Warriors and Hamilton Lions boys varsity. Hamilton numbers 5, 1 and 3 match Chris Willis, Jayden Troupe and Seth Burnett on the current roster."
+    },
+    {
+      "id": "f4",
+      "statement": "The Lions also scored 61 in their previous game against a Pontotoc County team. That was enough for a 23-point win at South Pontotoc on Dec. 14, when the Cougars scored 38.",
+      "source_ids": [
+        "pbbopp",
+        "msboys"
+      ],
+      "evidence": "Hamilton played East Webster between its Dec. 14 and Dec. 22 games against county teams. South Pontotoc independently lists a 61\u201338 loss.",
+      "statistics": "61 minus 38 equals 23.",
+      "date_context": "Tuesday, Dec. 22, 2026, final. Previous games Dec. 11\u201317. Upcoming games Dec. 29 and 30 are scheduled, Central time.",
+      "locality": "Pontotoc High School and Hamilton High School in Mississippi. South Pontotoc is a separate team. No venue asserted.",
+      "identities": "Pontotoc Warriors and Hamilton Lions boys varsity. Hamilton numbers 5, 1 and 3 match Chris Willis, Jayden Troupe and Seth Burnett on the current roster."
+    },
+    {
+      "id": "f5",
+      "statement": "Pontotoc is scheduled to play on consecutive afternoons at the Peggy Bain Classic. The Warriors face Cordova of Tennessee on Tuesday, Dec. 29, and Tishomingo County on Wednesday, Dec. 30. Both games are set for 2:30 p.m.",
+      "source_ids": [
+        "pbb"
+      ],
+      "evidence": "Checked both opponents\u2019 schedules and the two dated game records linked from the Warriors schedule. Both identify the Peggy Bain event and Central time.",
+      "statistics": "Two 2:30 p.m. starts, Dec. 29 and 30.",
+      "date_context": "Tuesday, Dec. 22, 2026, final. Previous games Dec. 11\u201317. Upcoming games Dec. 29 and 30 are scheduled, Central time.",
+      "locality": "Pontotoc High School and Hamilton High School in Mississippi. South Pontotoc is a separate team. No venue asserted.",
+      "identities": "Pontotoc Warriors and Hamilton Lions boys varsity. Hamilton numbers 5, 1 and 3 match Chris Willis, Jayden Troupe and Seth Burnett on the current roster."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc beat Hamilton 69\u201361 in boys basketball Tuesday, giving the Warriors back-to-back wins heading into Christmas. Pontotoc improved to 12\u20133 and Hamilton fell to 6\u20134, according to the final posted by MaxPreps.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Warriors had scored 57 points in each of two road losses, at Muscle Shoals and Lake Cormorant. They broke that skid with a 54\u201351 district win over West Point on Dec. 17, then scored 15 more points against Hamilton.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Hamilton senior guard Chris Willis made nine of 17 shots from the field and led the Lions with 22 points and eight assists. Jayden Troupe and Seth Burnett added 13 points apiece. Together, the three seniors scored 48 of Hamilton\u2019s 61 points.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The Lions also scored 61 in their previous game against a Pontotoc County team. That was enough for a 23-point win at South Pontotoc on Dec. 14, when the Cougars scored 38.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Pontotoc is scheduled to play on consecutive afternoons at the Peggy Bain Classic. The Warriors face Cordova of Tennessee on Tuesday, Dec. 29, and Tishomingo County on Wednesday, Dec. 30. Both games are set for 2:30 p.m.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-boys-basketball-hamilton-final-december-22-2026.png",
+    "sha256": "f6ca96a42ce84c85e7db462bdb5326974d21b682fd875a12854e7f29d2641a43",
+    "alt_text": "Pontotoc beat Hamilton 69\u201361 to improve to 12\u20133. The Warriors play Cordova on Dec. 29 at 2:30 p.m.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-23T15:14:19.905303+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3",
+      "f5"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 23, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
