@@ -1,0 +1,202 @@
+{
+  "title": "David Tovar scored 28 of North Pontotoc\u2019s 42 goals in its first seven soccer games",
+  "excerpt": "The senior striker passed his junior season total with a hat trick at Booneville. North Pontotoc returns Jan. 5 at Saltillo.",
+  "locality": "Ecru, Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:north-pontotoc:boys-soccer:2026-27:david-tovar-first-seven-games"
+  ],
+  "sources": [
+    {
+      "id": "stats",
+      "title": "David Tovar\u2019s coach-entered season totals",
+      "url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/athletes/david-tovar/soccer/stats/?careerid=frs66s66d6nue",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-24T15:18:56.250991+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/athletes/david-tovar/soccer/stats/?careerid=frs66s66d6nue",
+      "published_at": null
+    },
+    {
+      "id": "log",
+      "title": "David Tovar\u2019s match-by-match scoring log",
+      "url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/athletes/david-tovar/?careerid=frs66s66d6nue",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-24T15:18:56.250991+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/athletes/david-tovar/?careerid=frs66s66d6nue",
+      "published_at": null
+    },
+    {
+      "id": "leaders",
+      "title": "North Pontotoc boys soccer leaders",
+      "url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/soccer/winter/stats/",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-24T15:18:56.250991+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/soccer/winter/stats/",
+      "published_at": null
+    },
+    {
+      "id": "scores",
+      "title": "Vikings\u2019 results and remaining schedule",
+      "url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/soccer/winter/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-24T15:18:56.250991+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/soccer/winter/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "return",
+      "title": "Jan. 5 match at Saltillo",
+      "url": "https://www.maxpreps.com/ms/soccer/match/north-pontotoc-ecru-vs-saltillo/1-5-2027/?c=b34714dd-dc4a-483f-848a-8cf939f50bf8",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-24T15:18:56.250991+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/soccer/match/north-pontotoc-ecru-vs-saltillo/1-5-2027/?c=b34714dd-dc4a-483f-848a-8cf939f50bf8",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "North Pontotoc senior David Tovar scored at least three goals in six of the Vikings\u2019 first seven boys soccer games. The striker scored 28 of the team\u2019s 42 goals over that stretch, according to coach-entered statistics and results on MaxPreps.",
+      "source_ids": [
+        "log",
+        "stats",
+        "scores",
+        "leaders"
+      ],
+      "evidence": "The player log matches the first seven fixtures. Team scores were 8, 9, 8, 3, 7, 4 and 3. Individual scores were 4, 5, 6, 1, 6, 3 and 3.",
+      "statistics": "28 of 42 goals equals two-thirds across seven games. Six of seven entries show at least three goals.",
+      "date_context": "2026\u201327 first seven matches Oct. 27 through Dec. 8, 2026. Coach-entered player totals updated Dec. 11, checked Dec. 24. Team record through Dec. 15. Next scheduled match Jan. 5, 2027, Central time.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "North Pontotoc Vikings boys varsity soccer and senior striker David Tovar of North Pontotoc High School in Ecru"
+    },
+    {
+      "id": "f2",
+      "statement": "Tovar scored six in an 8\u20130 win over Houston on Nov. 9 and six more in a 7\u20130 win over Mooreville on Nov. 17. In between, he scored one goal and assisted on another as the Vikings beat Pontotoc 3\u20131.",
+      "source_ids": [
+        "log",
+        "scores"
+      ],
+      "evidence": "The Nov. 9 and Nov. 17 entries show six apiece. The Nov. 12 Pontotoc line gives one goal and one assist. The results match each opposing schedule.",
+      "statistics": "Six goals each in the 8\u20130 and 7\u20130 wins. One goal and one assist in a 3\u20131 win.",
+      "date_context": "2026\u201327 first seven matches Oct. 27 through Dec. 8, 2026. Coach-entered player totals updated Dec. 11, checked Dec. 24. Team record through Dec. 15. Next scheduled match Jan. 5, 2027, Central time.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "North Pontotoc Vikings boys varsity soccer and senior striker David Tovar of North Pontotoc High School in Ecru"
+    },
+    {
+      "id": "f3",
+      "statement": "A three-goal game at Booneville on Dec. 1 brought Tovar to 25, one more than the 24 he had in 10 games as a junior. A week later he scored all three North Pontotoc goals in a 4\u20133 double-overtime loss at New Albany.",
+      "source_ids": [
+        "stats",
+        "log",
+        "scores"
+      ],
+      "evidence": "He scored 22 across the first five matches. The next two entries show three each, and the schedule marks the Dec. 8 result as 2OT.",
+      "statistics": "25 through six games, then 28 through seven. The 2025\u201326 line lists 24 goals in 10 matches.",
+      "date_context": "2026\u201327 first seven matches Oct. 27 through Dec. 8, 2026. Coach-entered player totals updated Dec. 11, checked Dec. 24. Team record through Dec. 15. Next scheduled match Jan. 5, 2027, Central time.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "North Pontotoc Vikings boys varsity soccer and senior striker David Tovar of North Pontotoc High School in Ecru"
+    },
+    {
+      "id": "f4",
+      "statement": "Tovar averaged four goals a game and added three assists in those seven matches. That gives him 52 goals in 17 recorded games over two seasons. His scoring log ends Dec. 8, so those figures exclude the Vikings\u2019 last three games before the break, including a 7\u20130 win at Tishomingo County on Dec. 15.",
+      "source_ids": [
+        "stats",
+        "log",
+        "scores"
+      ],
+      "evidence": "The player log lists no scoring entries after New Albany. The team then played Corinth, Ripley and Tishomingo County. The last result matches both schools and their match sheet.",
+      "statistics": "Four goals per game and three assists this season. 24 plus 28 equals 52 in 10 plus seven games. Team finished the stretch with a 7\u20130 win.",
+      "date_context": "2026\u201327 first seven matches Oct. 27 through Dec. 8, 2026. Coach-entered player totals updated Dec. 11, checked Dec. 24. Team record through Dec. 15. Next scheduled match Jan. 5, 2027, Central time.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "North Pontotoc Vikings boys varsity soccer and senior striker David Tovar of North Pontotoc High School in Ecru"
+    },
+    {
+      "id": "f5",
+      "statement": "North Pontotoc takes a 7\u20133 record into the break. The Vikings are scheduled to play at Saltillo at 5 p.m. Tuesday, Jan. 5.",
+      "source_ids": [
+        "scores",
+        "return"
+      ],
+      "evidence": "The home and visiting schedules and game listing agree on location, date and time. Team has seven wins in ten matches.",
+      "statistics": "7\u20133 through Dec. 15, next scheduled kickoff 5 p.m. CST Jan. 5, 2027.",
+      "date_context": "2026\u201327 first seven matches Oct. 27 through Dec. 8, 2026. Coach-entered player totals updated Dec. 11, checked Dec. 24. Team record through Dec. 15. Next scheduled match Jan. 5, 2027, Central time.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "North Pontotoc Vikings boys varsity soccer and senior striker David Tovar of North Pontotoc High School in Ecru"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "North Pontotoc senior David Tovar scored at least three goals in six of the Vikings\u2019 first seven boys soccer games. The striker scored 28 of the team\u2019s 42 goals over that stretch, according to coach-entered statistics and results on MaxPreps.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Tovar scored six in an 8\u20130 win over Houston on Nov. 9 and six more in a 7\u20130 win over Mooreville on Nov. 17. In between, he scored one goal and assisted on another as the Vikings beat Pontotoc 3\u20131.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "A three-goal game at Booneville on Dec. 1 brought Tovar to 25, one more than the 24 he had in 10 games as a junior. A week later he scored all three North Pontotoc goals in a 4\u20133 double-overtime loss at New Albany.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Tovar averaged four goals a game and added three assists in those seven matches. That gives him 52 goals in 17 recorded games over two seasons. His scoring log ends Dec. 8, so those figures exclude the Vikings\u2019 last three games before the break, including a 7\u20130 win at Tishomingo County on Dec. 15.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "North Pontotoc takes a 7\u20133 record into the break. The Vikings are scheduled to play at Saltillo at 5 p.m. Tuesday, Jan. 5.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/north-pontotoc-david-tovar-soccer-28-goals-seven-games.png",
+    "sha256": "766150a64a3310ede6ce89707f36a403d9511d5d3e671b9420d44e90cc2052aa",
+    "alt_text": "North Pontotoc striker David Tovar recorded 28 goals and three assists in seven matches, averaging four goals per game.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-24T15:18:56.250991+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3",
+      "f5"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 24, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
