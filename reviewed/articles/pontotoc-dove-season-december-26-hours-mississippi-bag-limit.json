@@ -1,0 +1,210 @@
+{
+  "title": "Dove season reopens Saturday with a 4:53 p.m. sunset in Pontotoc",
+  "excerpt": "Mississippi\u2019s final dove season runs from Dec. 26 through Jan. 24. Mourning doves and white-winged doves count toward the same daily limit of 15.",
+  "locality": "Pontotoc, Mississippi. The state season applies statewide, subject to individual area restrictions.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:mdwfp:2026-12-26:dove-season-final-segment"
+  ],
+  "sources": [
+    {
+      "id": "dove",
+      "title": "Mississippi dove season dates",
+      "url": "https://www.mdwfp.com/wildlife-hunting/wildlife-species-program/dove-program",
+      "publisher": "Mississippi Department of Wildlife, Fisheries, and Parks",
+      "role": "event",
+      "verified_at": "2026-12-24T22:07:17.669867+00:00",
+      "verification_url": "https://www.mdwfp.com/wildlife-hunting/wildlife-species-program/dove-program",
+      "published_at": null
+    },
+    {
+      "id": "birdbook",
+      "title": "2026\u201327 migratory game bird regulations, pages 2\u20134",
+      "url": "https://www.mdwfp.com/sites/default/files/2026-05/Migratory%20Gamebird%20Digest%2026-27_3.pdf",
+      "publisher": "Mississippi Department of Wildlife, Fisheries, and Parks",
+      "role": "event",
+      "verified_at": "2026-12-24T22:07:17.669867+00:00",
+      "verification_url": "https://www.mdwfp.com/sites/default/files/2026-05/Migratory%20Gamebird%20Digest%2026-27_3.pdf",
+      "published_at": null
+    },
+    {
+      "id": "sunopen",
+      "title": "Pontotoc sunrise and sunset for Dec. 26",
+      "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2026-12-26&coords=34.247%2C-88.999&tz=-6",
+      "publisher": "U.S. Naval Observatory",
+      "role": "background",
+      "verified_at": "2026-12-24T22:07:17.669867+00:00",
+      "verification_url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2026-12-26&coords=34.247%2C-88.999&tz=-6",
+      "published_at": null
+    },
+    {
+      "id": "sunend",
+      "title": "Pontotoc sunrise and sunset for Jan. 24",
+      "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-01-24&coords=34.247%2C-88.999&tz=-6",
+      "publisher": "U.S. Naval Observatory",
+      "role": "background",
+      "verified_at": "2026-12-24T22:07:17.669867+00:00",
+      "verification_url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-01-24&coords=34.247%2C-88.999&tz=-6",
+      "published_at": null
+    },
+    {
+      "id": "huntingrules",
+      "title": "Private land permission and public area rules",
+      "url": "https://www.mdwfp.com/wildlife-hunting/general-hunting-rules-regulations",
+      "publisher": "Mississippi Department of Wildlife, Fisheries, and Parks",
+      "role": "background",
+      "verified_at": "2026-12-24T22:07:17.669867+00:00",
+      "verification_url": "https://www.mdwfp.com/wildlife-hunting/general-hunting-rules-regulations",
+      "published_at": null
+    },
+    {
+      "id": "birdrules",
+      "title": "Migratory bird survey requirements",
+      "url": "https://www.mdwfp.com/wildlife-hunting/general-hunting-rules-regulations/migratory-birds-regulations",
+      "publisher": "Mississippi Department of Wildlife, Fisheries, and Parks",
+      "role": "background",
+      "verified_at": "2026-12-24T22:07:17.669867+00:00",
+      "verification_url": "https://www.mdwfp.com/wildlife-hunting/general-hunting-rules-regulations/migratory-birds-regulations",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Mississippi\u2019s final stretch of dove season opens Saturday, Dec. 26, and runs through Sunday, Jan. 24. In Pontotoc, the statewide shooting hours work out to about 6:30 a.m. to 4:53 p.m. on opening day.",
+      "source_ids": [
+        "dove",
+        "birdbook",
+        "sunopen"
+      ],
+      "evidence": "The last of the three statewide periods begins Saturday. At the representative city point, 30 minutes before the 7 a.m. sunrise is 6:30 a.m. The closing time is sunset.",
+      "statistics": "Dec. 26, 2026, through Jan. 24, 2027. Opening day sunset is 16:53 CST.",
+      "date_context": "Dec. 26, 2026, through Jan. 24, 2027. Pontotoc sun data use Central Standard Time.",
+      "locality": "Pontotoc, Mississippi. The state season applies statewide, subject to individual area restrictions.",
+      "identities": "Mississippi Department of Wildlife, Fisheries, and Parks and U.S. Naval Observatory. Mourning doves and white-winged doves."
+    },
+    {
+      "id": "f2",
+      "statement": "The Mississippi Department of Wildlife, Fisheries, and Parks sets dove hunting hours from half an hour before sunrise until sunset. The U.S. Naval Observatory puts Saturday\u2019s sunrise in Pontotoc at 7 a.m. By the last day of the season, sunset in town will be 25 minutes later, at 5:18 p.m.",
+      "source_ids": [
+        "dove",
+        "birdbook",
+        "sunopen",
+        "sunend"
+      ],
+      "evidence": "The state dove page and migratory digest agree. Observatory data for 34.247 north, 88.999 west, UTC minus six. Times are local estimates.",
+      "statistics": "16:53 on Dec. 26 and 17:18 on Jan. 24 differ by 25 minutes.",
+      "date_context": "Dec. 26, 2026, through Jan. 24, 2027. Pontotoc sun data use Central Standard Time.",
+      "locality": "Pontotoc, Mississippi. The state season applies statewide, subject to individual area restrictions.",
+      "identities": "Mississippi Department of Wildlife, Fisheries, and Parks and U.S. Naval Observatory. Mourning doves and white-winged doves."
+    },
+    {
+      "id": "f3",
+      "statement": "The daily limit is 15 birds, whether a hunter takes mourning doves, white-winged doves or a combination of the two. The possession limit is 45 birds across both species.",
+      "source_ids": [
+        "birdbook"
+      ],
+      "evidence": "The statewide table on the second page of the 2026\u201327 digest specifies one combined allowance for both species. The agency season table independently matches both figures.",
+      "statistics": "15 per day and 45 in possession.",
+      "date_context": "Dec. 26, 2026, through Jan. 24, 2027. Pontotoc sun data use Central Standard Time.",
+      "locality": "Pontotoc, Mississippi. The state season applies statewide, subject to individual area restrictions.",
+      "identities": "Mississippi Department of Wildlife, Fisheries, and Parks and U.S. Naval Observatory. Mourning doves and white-winged doves."
+    },
+    {
+      "id": "f4",
+      "statement": "Licensed dove hunters must complete the Harvest Information Program survey for Mississippi each year. Hunters can take the survey when buying a license or complete it separately. It asks about the types and numbers of migratory birds taken the previous season.",
+      "source_ids": [
+        "dove",
+        "birdrules"
+      ],
+      "evidence": "The agency\u2019s dove program and migratory bird rules describe annual certification in each state, the survey and when to complete it.",
+      "statistics": "Annual survey.",
+      "date_context": "Dec. 26, 2026, through Jan. 24, 2027. Pontotoc sun data use Central Standard Time.",
+      "locality": "Pontotoc, Mississippi. The state season applies statewide, subject to individual area restrictions.",
+      "identities": "Mississippi Department of Wildlife, Fisheries, and Parks and U.S. Naval Observatory. Mourning doves and white-winged doves."
+    },
+    {
+      "id": "f5",
+      "statement": "Hunters need the landowner\u2019s permission on private property. On public land, check the rules for the specific area before heading out. Open dates and hours can differ from the statewide calendar.",
+      "source_ids": [
+        "huntingrules",
+        "birdbook"
+      ],
+      "evidence": "The state requires permission to hunt on someone else\u2019s land. The digest warns of different area dates, closures and hours.",
+      "statistics": "No individual property opening is asserted.",
+      "date_context": "Dec. 26, 2026, through Jan. 24, 2027. Pontotoc sun data use Central Standard Time.",
+      "locality": "Pontotoc, Mississippi. The state season applies statewide, subject to individual area restrictions.",
+      "identities": "Mississippi Department of Wildlife, Fisheries, and Parks and U.S. Naval Observatory. Mourning doves and white-winged doves."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Mississippi\u2019s final stretch of dove season opens Saturday, Dec. 26, and runs through Sunday, Jan. 24. In Pontotoc, the statewide shooting hours work out to about 6:30 a.m. to 4:53 p.m. on opening day.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Mississippi Department of Wildlife, Fisheries, and Parks sets dove hunting hours from half an hour before sunrise until sunset. The U.S. Naval Observatory puts Saturday\u2019s sunrise in Pontotoc at 7 a.m. By the last day of the season, sunset in town will be 25 minutes later, at 5:18 p.m.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The daily limit is 15 birds, whether a hunter takes mourning doves, white-winged doves or a combination of the two. The possession limit is 45 birds across both species.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Licensed dove hunters must complete the Harvest Information Program survey for Mississippi each year. Hunters can take the survey when buying a license or complete it separately. It asks about the types and numbers of migratory birds taken the previous season.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Hunters need the landowner\u2019s permission on private property. On public land, check the rules for the specific area before heading out. Open dates and hours can differ from the statewide calendar.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-dove-season-december-26-hours-mississippi-bag-limit.png",
+    "sha256": "f54507f7d20f51d8a917f8d84e3348650777a07a0c1409454a869452f47d9386",
+    "alt_text": "Pontotoc sunrise is 7 a.m. and sunset is 4:53 p.m. on Dec. 26. Mississippi\u2019s combined dove limits are 15 daily and 45 in possession.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-24T22:07:17.669867+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 24, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
