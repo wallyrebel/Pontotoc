@@ -1,0 +1,176 @@
+{
+  "title": "Pontotoc could drop below freezing by 8 p.m. and reach 23 degrees Christmas morning",
+  "excerpt": "Christmas Day should be sunny with a high near 49 in Pontotoc. The chance of rain rises to 90% Saturday night.",
+  "locality": "Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:weather:2026-12-24:christmas-freeze-weekend-rain"
+  ],
+  "sources": [
+    {
+      "id": "winter",
+      "title": "Dec. 24 morning forecast discussion",
+      "url": "https://api.weather.gov/products/0466898e-308f-48a2-bb6e-f52ce69959dd",
+      "publisher": "National Weather Service in Memphis",
+      "role": "event",
+      "verified_at": "2026-12-24T15:03:30.858875+00:00",
+      "verification_url": "https://api.weather.gov/products/0466898e-308f-48a2-bb6e-f52ce69959dd",
+      "published_at": "2026-12-24T11:55:00+00:00"
+    },
+    {
+      "id": "hourly",
+      "title": "Hour-by-hour temperatures for Pontotoc",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "publisher": "National Weather Service in Memphis",
+      "role": "background",
+      "verified_at": "2026-12-24T15:03:30.858875+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "published_at": null
+    },
+    {
+      "id": "local",
+      "title": "Pontotoc daily and overnight forecast",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "publisher": "National Weather Service in Memphis",
+      "role": "background",
+      "verified_at": "2026-12-24T15:03:30.858875+00:00",
+      "verification_url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc could be just above freezing at 7 p.m. Christmas Eve and below it an hour later. The National Weather Service\u2019s Thursday morning forecast puts the temperature at 33 degrees at 7 p.m., 31 at 8 p.m. and 27 by midnight.",
+      "source_ids": [
+        "hourly",
+        "winter"
+      ],
+      "evidence": "The Dec. 24 local grid forecast gives 33, 31 and 27 degrees at the three hours. The Memphis discussion covers the overnight cooling.",
+      "statistics": "33\u00b0F at 7 p.m. and 31\u00b0F at 8 p.m. Dec. 24. 27\u00b0F at midnight Dec. 25.",
+      "date_context": "Thursday morning forecast issued Dec. 24, 2026, for Dec. 24\u201327. All hours are Central standard time and temperatures are Fahrenheit. These are predictions, not observations.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service Memphis forecast office and its forecast point in Pontotoc"
+    },
+    {
+      "id": "f2",
+      "statement": "The hourly forecast stays below 32 through 8 a.m. Christmas Day. It shows a low of 23 at 7 a.m., followed by 26 at 8 a.m. and 34 at 9 a.m.",
+      "source_ids": [
+        "hourly"
+      ],
+      "evidence": "All 13 hourly readings from 8 p.m. through 8 a.m. are below freezing. The next hour is above it.",
+      "statistics": "23\u00b0F at 7 a.m., 26\u00b0F at 8 a.m. and 34\u00b0F at 9 a.m. Dec. 25.",
+      "date_context": "Thursday morning forecast issued Dec. 24, 2026, for Dec. 24\u201327. All hours are Central standard time and temperatures are Fahrenheit. These are predictions, not observations.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service Memphis forecast office and its forecast point in Pontotoc"
+    },
+    {
+      "id": "f3",
+      "statement": "Forecasters in Memphis expect clear skies and light winds to help the ground lose heat overnight. Sunshine should bring Pontotoc back to about 49 degrees Friday afternoon, up from a projected high of 41 on Christmas Eve.",
+      "source_ids": [
+        "winter",
+        "local",
+        "hourly"
+      ],
+      "evidence": "The forecast discussion describes radiational cooling under clear skies with light winds. Both local forecast products show the daytime warmup.",
+      "statistics": "Forecast highs of 41\u00b0F Thursday and 49\u00b0F Friday.",
+      "date_context": "Thursday morning forecast issued Dec. 24, 2026, for Dec. 24\u201327. All hours are Central standard time and temperatures are Fahrenheit. These are predictions, not observations.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service Memphis forecast office and its forecast point in Pontotoc"
+    },
+    {
+      "id": "f4",
+      "statement": "For people making the trip home over the weekend, the forecast changes Saturday evening. After a mostly sunny day with a high near 57, Pontotoc has a 90% chance of rain Saturday night. Showers are likely before midnight, with a thunderstorm possible after midnight.",
+      "source_ids": [
+        "local"
+      ],
+      "evidence": "The point forecast lists mostly sunny Saturday and separates showers from possible overnight thunder.",
+      "statistics": "Saturday high near 57\u00b0F and 90% precipitation probability Saturday night.",
+      "date_context": "Thursday morning forecast issued Dec. 24, 2026, for Dec. 24\u201327. All hours are Central standard time and temperatures are Fahrenheit. These are predictions, not observations.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service Memphis forecast office and its forecast point in Pontotoc"
+    },
+    {
+      "id": "f5",
+      "statement": "By Sunday morning, the chance of showers drops to 20%. The weather service expects a mostly sunny day with a high near 54.",
+      "source_ids": [
+        "local"
+      ],
+      "evidence": "The Sunday forecast gives a slight chance of showers before noon and mostly sunny conditions.",
+      "statistics": "20% before noon and high near 54\u00b0F.",
+      "date_context": "Thursday morning forecast issued Dec. 24, 2026, for Dec. 24\u201327. All hours are Central standard time and temperatures are Fahrenheit. These are predictions, not observations.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service Memphis forecast office and its forecast point in Pontotoc"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc could be just above freezing at 7 p.m. Christmas Eve and below it an hour later. The National Weather Service\u2019s Thursday morning forecast puts the temperature at 33 degrees at 7 p.m., 31 at 8 p.m. and 27 by midnight.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The hourly forecast stays below 32 through 8 a.m. Christmas Day. It shows a low of 23 at 7 a.m., followed by 26 at 8 a.m. and 34 at 9 a.m.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Forecasters in Memphis expect clear skies and light winds to help the ground lose heat overnight. Sunshine should bring Pontotoc back to about 49 degrees Friday afternoon, up from a projected high of 41 on Christmas Eve.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "For people making the trip home over the weekend, the forecast changes Saturday evening. After a mostly sunny day with a high near 57, Pontotoc has a 90% chance of rain Saturday night. Showers are likely before midnight, with a thunderstorm possible after midnight.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "By Sunday morning, the chance of showers drops to 20%. The weather service expects a mostly sunny day with a high near 54.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-christmas-morning-freeze-saturday-night-rain-2026.png",
+    "sha256": "24a31e7afc2513eb9479adde7142bc5ea096db1b9fbc38c2e126d506f459cd9d",
+    "alt_text": "Pontotoc Christmas Day forecast of 23 degrees at 7 a.m., 26 at 8 a.m. and 34 at 9 a.m. Central time.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-24T15:03:30.858875+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 24, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
