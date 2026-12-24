@@ -1,0 +1,174 @@
+{
+  "title": "Crews finish paving 14 miles of I-22 travel lanes up to the Pontotoc County line",
+  "excerpt": "Work continues on ramps and shoulders in Union County. The $27 million project includes lighting upgrades at the Sherman and Blue Springs interchanges.",
+  "locality": "Interstate 22 in Union County to the Pontotoc County line and the U.S. 278 interchange at U.S. 45 in Lee County, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:mdot:union-county:2026-12-17:i22-mainline-paving-sr30-pontotoc-line",
+    "ms:mdot:lee-county:2026-12-17:us45-us278-interchange-update"
+  ],
+  "sources": [
+    {
+      "id": "projects",
+      "title": "Dec. 17 Northeast Mississippi project update",
+      "url": "https://mdot.ms.gov/portal/news_release_view/2913",
+      "publisher": "Mississippi Department of Transportation",
+      "role": "event",
+      "verified_at": "2026-12-24T22:20:47.948636+00:00",
+      "verification_url": "https://mdot.ms.gov/portal/news_release_view/2913",
+      "published_at": "2026-12-17T13:36:00-06:00"
+    },
+    {
+      "id": "holiday",
+      "title": "Dec. 21 holiday construction notice",
+      "url": "https://mdot.ms.gov/portal/news_release_view/2915",
+      "publisher": "Mississippi Department of Transportation",
+      "role": "background",
+      "verified_at": "2026-12-24T22:20:47.948636+00:00",
+      "verification_url": "https://mdot.ms.gov/portal/news_release_view/2915",
+      "published_at": "2026-12-21T19:11:00-06:00"
+    },
+    {
+      "id": "map",
+      "title": "MDOT Traffic map and cameras",
+      "url": "https://www.mdottraffic.com/?showMain=true",
+      "publisher": "Mississippi Department of Transportation",
+      "role": "background",
+      "verified_at": "2026-12-24T22:20:47.948636+00:00",
+      "verification_url": "https://www.mdottraffic.com/?showMain=true",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Crews have finished paving the main travel lanes on 14 miles of Interstate 22 between Mississippi 30 and the Pontotoc County line. Shoulder and ramp work continued along that stretch in Union County, the Mississippi Department of Transportation reported Dec. 17.",
+      "source_ids": [
+        "projects"
+      ],
+      "evidence": "Read the rendered MDOT release in Chrome and checked the I-22 section against the agency\u2019s indexed release. It specifies Union County, both endpoints, mainline completion and remaining tasks.",
+      "statistics": "14 miles from Mississippi 30 to the Pontotoc County line.",
+      "date_context": "Project status as of Dec. 17, 2026. Holiday notice Dec. 21, 2026. Dec. 24, 2026, through Jan. 4, 2027, Central time.",
+      "locality": "Interstate 22 in Union County to the Pontotoc County line and the U.S. 278 interchange at U.S. 45 in Lee County, Mississippi.",
+      "identities": "Mississippi Department of Transportation, APAC Mississippi Inc. of Jackson and Cook & Son Construction of Smithville."
+    },
+    {
+      "id": "f2",
+      "statement": "The work includes replacing bulbs on the tall light poles at the Sherman and Blue Springs interchanges with LEDs. MDOT expects APAC Mississippi Inc. of Jackson to finish the $27 million project in spring 2027.",
+      "source_ids": [
+        "projects"
+      ],
+      "evidence": "The Union County section identifies both lighting locations, the contractor, contract amount and target season.",
+      "statistics": "Two interchanges. $27 million.",
+      "date_context": "Project status as of Dec. 17, 2026. Holiday notice Dec. 21, 2026. Dec. 24, 2026, through Jan. 4, 2027, Central time.",
+      "locality": "Interstate 22 in Union County to the Pontotoc County line and the U.S. 278 interchange at U.S. 45 in Lee County, Mississippi.",
+      "identities": "Mississippi Department of Transportation, APAC Mississippi Inc. of Jackson and Cook & Son Construction of Smithville."
+    },
+    {
+      "id": "f3",
+      "statement": "A second project due to finish that spring will change how drivers turn at U.S. 278 and U.S. 45 in Lee County. Plans call for two left-turn lanes and a new traffic signal on the southwest ramp, along with new signs and pavement markings on U.S. 278.",
+      "source_ids": [
+        "projects"
+      ],
+      "evidence": "The Lee County interchange section describes dual left-turn lanes and a signal to address ramp congestion. The report also specifies signing and striping.",
+      "statistics": "Two left-turn lanes. Spring 2027 is a target.",
+      "date_context": "Project status as of Dec. 17, 2026. Holiday notice Dec. 21, 2026. Dec. 24, 2026, through Jan. 4, 2027, Central time.",
+      "locality": "Interstate 22 in Union County to the Pontotoc County line and the U.S. 278 interchange at U.S. 45 in Lee County, Mississippi.",
+      "identities": "Mississippi Department of Transportation, APAC Mississippi Inc. of Jackson and Cook & Son Construction of Smithville."
+    },
+    {
+      "id": "f4",
+      "statement": "MDOT awarded the $1.5 million interchange project to Cook & Son Construction of Smithville. The agency said Dec. 17 that work would begin soon but gave no start date.",
+      "source_ids": [
+        "projects"
+      ],
+      "evidence": "Checked the specific U.S. 45 and U.S. 278 entry rather than the separately listed U.S. 45A project. The announcement gives a spring 2027 completion target.",
+      "statistics": "$1.5 million.",
+      "date_context": "Project status as of Dec. 17, 2026. Holiday notice Dec. 21, 2026. Dec. 24, 2026, through Jan. 4, 2027, Central time.",
+      "locality": "Interstate 22 in Union County to the Pontotoc County line and the U.S. 278 interchange at U.S. 45 in Lee County, Mississippi.",
+      "identities": "Mississippi Department of Transportation, APAC Mississippi Inc. of Jackson and Cook & Son Construction of Smithville."
+    },
+    {
+      "id": "f5",
+      "statement": "For holiday travelers, MDOT\u2019s pause on new nonemergency lane closures runs from Dec. 24 through Jan. 4. Some existing closures will stay in place. Drivers can select I-22 on the MDOT Traffic map and check the Road Work and Road Closed layers before leaving.",
+      "source_ids": [
+        "holiday",
+        "map"
+      ],
+      "evidence": "The separate Dec. 21 notice distinguishes the holiday break from restrictions that stay in place. The public map includes I-22 and both labeled layers. No individual ramp closure is asserted.",
+      "statistics": "Dec. 24, 2026, through Jan. 4, 2027.",
+      "date_context": "Project status as of Dec. 17, 2026. Holiday notice Dec. 21, 2026. Dec. 24, 2026, through Jan. 4, 2027, Central time.",
+      "locality": "Interstate 22 in Union County to the Pontotoc County line and the U.S. 278 interchange at U.S. 45 in Lee County, Mississippi.",
+      "identities": "Mississippi Department of Transportation, APAC Mississippi Inc. of Jackson and Cook & Son Construction of Smithville."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Crews have finished paving the main travel lanes on 14 miles of Interstate 22 between Mississippi 30 and the Pontotoc County line. Shoulder and ramp work continued along that stretch in Union County, the Mississippi Department of Transportation reported Dec. 17.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The work includes replacing bulbs on the tall light poles at the Sherman and Blue Springs interchanges with LEDs. MDOT expects APAC Mississippi Inc. of Jackson to finish the $27 million project in spring 2027.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "A second project due to finish that spring will change how drivers turn at U.S. 278 and U.S. 45 in Lee County. Plans call for two left-turn lanes and a new traffic signal on the southwest ramp, along with new signs and pavement markings on U.S. 278.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "MDOT awarded the $1.5 million interchange project to Cook & Son Construction of Smithville. The agency said Dec. 17 that work would begin soon but gave no start date.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "For holiday travelers, MDOT\u2019s pause on new nonemergency lane closures runs from Dec. 24 through Jan. 4. Some existing closures will stay in place. Drivers can select I-22 on the MDOT Traffic map and check the Road Work and Road Closed layers before leaving.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/i-22-mainline-paving-pontotoc-county-line-sherman-blue-springs.png",
+    "sha256": "cf5f8014676429f7b474afc69037a76f67a015f706496eeb71e5602980c46ac8",
+    "alt_text": "Main paving is complete on 14 miles of I-22 in Union County to the Pontotoc County line. Shoulder and ramp work remains.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-24T22:20:47.948636+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 24, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
