@@ -1,0 +1,279 @@
+{
+  "title": "Mississippi State teams take a combined 13\u20130 home record into Monday\u2019s doubleheader",
+  "excerpt": "The Bulldogs have won 12 of those 13 games by double digits. The women host Jackson State at 3 p.m. and the men face Campbell at 6:30 p.m. in Starkville.",
+  "locality": "Starkville, Mississippi. Statewide basketball coverage for Pontotoc News readers.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:starkville:2026-12-28:mississippi-state-jackson-state-womens-basketball",
+    "ms:starkville:2026-12-28:mississippi-state-campbell-mens-basketball"
+  ],
+  "sources": [
+    {
+      "id": "wgame",
+      "title": "Jackson State at Mississippi State, Dec. 28",
+      "url": "https://hailstate.com/game-center/28010",
+      "publisher": "Mississippi State Athletics",
+      "role": "event",
+      "verified_at": "2026-12-24T22:04:15.839439+00:00",
+      "verification_url": "https://hailstate.com/game-center/28010",
+      "published_at": null
+    },
+    {
+      "id": "mgame",
+      "title": "Campbell at Mississippi State, Dec. 28",
+      "url": "https://hailstate.com/game-center/27813",
+      "publisher": "Mississippi State Athletics",
+      "role": "event",
+      "verified_at": "2026-12-24T22:04:15.839439+00:00",
+      "verification_url": "https://hailstate.com/game-center/27813",
+      "published_at": null
+    },
+    {
+      "id": "msw",
+      "title": "Mississippi State women\u2019s results",
+      "url": "https://hailstate.com/sports/womens-basketball/schedule",
+      "publisher": "Mississippi State Athletics",
+      "role": "background",
+      "verified_at": "2026-12-24T22:04:15.839439+00:00",
+      "verification_url": "https://hailstate.com/sports/womens-basketball/schedule",
+      "published_at": null
+    },
+    {
+      "id": "msb",
+      "title": "Mississippi State men\u2019s results",
+      "url": "https://hailstate.com/sports/mens-basketball/schedule",
+      "publisher": "Mississippi State Athletics",
+      "role": "background",
+      "verified_at": "2026-12-24T22:04:15.839439+00:00",
+      "verification_url": "https://hailstate.com/sports/mens-basketball/schedule",
+      "published_at": null
+    },
+    {
+      "id": "wbwin",
+      "title": "Women\u2019s tipoff and broadcast",
+      "url": "https://hailstate.com/news/2026/12/20/womens-basketball-bulldogs-enter-holiday-break-with-win-over-davidson",
+      "publisher": "Mississippi State Athletics",
+      "role": "background",
+      "verified_at": "2026-12-24T22:04:15.839439+00:00",
+      "verification_url": "https://hailstate.com/news/2026/12/20/womens-basketball-bulldogs-enter-holiday-break-with-win-over-davidson",
+      "published_at": null
+    },
+    {
+      "id": "mbwin",
+      "title": "Men\u2019s tipoff and broadcast",
+      "url": "https://hailstate.com/news/2026/12/19/mens-basketball-hubbard-and-reed-lead-state-past-vcu",
+      "publisher": "Mississippi State Athletics",
+      "role": "background",
+      "verified_at": "2026-12-24T22:04:15.839439+00:00",
+      "verification_url": "https://hailstate.com/news/2026/12/19/mens-basketball-hubbard-and-reed-lead-state-past-vcu",
+      "published_at": null
+    },
+    {
+      "id": "jsu",
+      "title": "Jackson State schedule",
+      "url": "https://gojsutigers.com/sports/womens-basketball/schedule/2026-27",
+      "publisher": "Jackson State Athletics",
+      "role": "background",
+      "verified_at": "2026-12-24T22:04:15.839439+00:00",
+      "verification_url": "https://gojsutigers.com/sports/womens-basketball/schedule/2026-27",
+      "published_at": null
+    },
+    {
+      "id": "uab",
+      "title": "Jackson State at UAB",
+      "url": "https://gojsutigers.com/news/2026/12/19/womens-basketball-three-tigers-score-in-double-figures-as-jackson-state-falls-to-uab-after-strong-first-half.aspx",
+      "publisher": "Jackson State Athletics",
+      "role": "background",
+      "verified_at": "2026-12-24T22:04:15.839439+00:00",
+      "verification_url": "https://gojsutigers.com/news/2026/12/19/womens-basketball-three-tigers-score-in-double-figures-as-jackson-state-falls-to-uab-after-strong-first-half.aspx",
+      "published_at": null
+    },
+    {
+      "id": "campbell",
+      "title": "Campbell schedule",
+      "url": "https://gocamels.com/sports/mens-basketball/schedule/2026-27",
+      "publisher": "Campbell Athletics",
+      "role": "background",
+      "verified_at": "2026-12-24T22:04:15.839439+00:00",
+      "verification_url": "https://gocamels.com/sports/mens-basketball/schedule/2026-27",
+      "published_at": null
+    },
+    {
+      "id": "ecu",
+      "title": "Campbell at East Carolina",
+      "url": "https://gocamels.com/news/2026/12/18/mens-basketball-camels-beat-ecu-in-overtime.aspx",
+      "publisher": "Campbell Athletics",
+      "role": "background",
+      "verified_at": "2026-12-24T22:04:15.839439+00:00",
+      "verification_url": "https://gocamels.com/news/2026/12/18/mens-basketball-camels-beat-ecu-in-overtime.aspx",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Only one visiting team has finished within single digits of Mississippi State in a regular-season basketball game at Humphrey Coliseum this season. The women are 7\u20130 at home and the men are 6\u20130 heading into Monday\u2019s doubleheader in Starkville.",
+      "source_ids": [
+        "wgame",
+        "mgame",
+        "msw",
+        "msb",
+        "wbwin",
+        "mbwin"
+      ],
+      "evidence": "Counted all regular-season Starkville results on both schedules. The October men\u2019s exhibition against Memphis is excluded. The Dec. 28 game pages confirm the pairing.",
+      "statistics": "Seven plus six gives 13 home wins. Twelve margins were 10 points or more.",
+      "date_context": "Regular-season results through Dec. 24, 2026. Games Monday, Dec. 28, 2026. All times Central.",
+      "locality": "Starkville, Mississippi. Statewide basketball coverage for Pontotoc News readers.",
+      "identities": "Mississippi State women and men, Jackson State women and Campbell men at Humphrey Coliseum."
+    },
+    {
+      "id": "f2",
+      "statement": "Jackson State visits the Mississippi State women at 3 p.m. on Dec. 28. Campbell plays the men at 6:30 p.m. Both games will stream on SEC Network+. Times are Central.",
+      "source_ids": [
+        "wgame",
+        "mgame",
+        "wbwin",
+        "mbwin",
+        "jsu",
+        "campbell"
+      ],
+      "evidence": "The host lists both games at Humphrey Coliseum, the broadcast and local start times. Both visitors list the date and Starkville. Campbell lists 7:30 on its schedule. The host explicitly specifies 6:30 Central.",
+      "statistics": "3 p.m. and 6:30 p.m. Central.",
+      "date_context": "Regular-season results through Dec. 24, 2026. Games Monday, Dec. 28, 2026. All times Central.",
+      "locality": "Starkville, Mississippi. Statewide basketball coverage for Pontotoc News readers.",
+      "identities": "Mississippi State women and men, Jackson State women and Campbell men at Humphrey Coliseum."
+    },
+    {
+      "id": "f3",
+      "statement": "Virginia came closest to beating the Bulldogs at home, falling 81\u201376 to the women on Dec. 3. A night earlier, the Mississippi State men beat Georgia Tech 90\u201380 for their narrowest home win.",
+      "source_ids": [
+        "msw",
+        "msb"
+      ],
+      "evidence": "The Virginia and Georgia Tech margins are the smallest in the seven women\u2019s and six men\u2019s home games, respectively.",
+      "statistics": "Five points and 10 points.",
+      "date_context": "Regular-season results through Dec. 24, 2026. Games Monday, Dec. 28, 2026. All times Central.",
+      "locality": "Starkville, Mississippi. Statewide basketball coverage for Pontotoc News readers.",
+      "identities": "Mississippi State women and men, Jackson State women and Campbell men at Humphrey Coliseum."
+    },
+    {
+      "id": "f4",
+      "statement": "The Mississippi State women are 12\u20131 and have won five straight. Jackson State is 2\u20138 with one win in nine road games. The Tigers led UAB by seven at halftime on Dec. 19 before losing 72\u201349 in Birmingham. Cassidy Gladney led Jackson State with 12 points.",
+      "source_ids": [
+        "msw",
+        "jsu",
+        "uab"
+      ],
+      "evidence": "Jackson State\u2019s record and UAB result match the team schedule. The game report identifies Gladney as the top scorer and confirms the halftime margin.",
+      "statistics": "Five consecutive wins for the Bulldogs. Jackson State is 1\u20138 away.",
+      "date_context": "Regular-season results through Dec. 24, 2026. Games Monday, Dec. 28, 2026. All times Central.",
+      "locality": "Starkville, Mississippi. Statewide basketball coverage for Pontotoc News readers.",
+      "identities": "Mississippi State women and men, Jackson State women and Campbell men at Humphrey Coliseum."
+    },
+    {
+      "id": "f5",
+      "statement": "The Mississippi State men are 9\u20134. Campbell has played 11 of its 13 games on the road, winning four. The Camels erased a five-point deficit in the final 2:04 of regulation at East Carolina on Dec. 18 and won 89\u201380 in overtime. Rashawn Inglemon scored 22 points for Campbell.",
+      "source_ids": [
+        "msb",
+        "campbell",
+        "ecu"
+      ],
+      "evidence": "The Camels list two home and 11 away games. Campbell\u2019s report confirms the late deficit and Inglemon\u2019s total.",
+      "statistics": "Campbell is 6\u20137 overall and 4\u20137 away.",
+      "date_context": "Regular-season results through Dec. 24, 2026. Games Monday, Dec. 28, 2026. All times Central.",
+      "locality": "Starkville, Mississippi. Statewide basketball coverage for Pontotoc News readers.",
+      "identities": "Mississippi State women and men, Jackson State women and Campbell men at Humphrey Coliseum."
+    },
+    {
+      "id": "f6",
+      "statement": "The Bulldogs open Southeastern Conference play later that week. The women visit Missouri at 3 p.m. Thursday, Dec. 31. The men host Alabama at 5 p.m. Saturday, Jan. 2.",
+      "source_ids": [
+        "msw",
+        "msb"
+      ],
+      "evidence": "Both schedules show 0\u20130 league records and the first league games immediately after the Dec. 28 home dates.",
+      "statistics": "Dec. 31, 2026, and Jan. 2, 2027, Central time.",
+      "date_context": "Regular-season results through Dec. 24, 2026. Games Monday, Dec. 28, 2026. All times Central.",
+      "locality": "Starkville, Mississippi. Statewide basketball coverage for Pontotoc News readers.",
+      "identities": "Mississippi State women and men, Jackson State women and Campbell men at Humphrey Coliseum."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Only one visiting team has finished within single digits of Mississippi State in a regular-season basketball game at Humphrey Coliseum this season. The women are 7\u20130 at home and the men are 6\u20130 heading into Monday\u2019s doubleheader in Starkville.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Jackson State visits the Mississippi State women at 3 p.m. on Dec. 28. Campbell plays the men at 6:30 p.m. Both games will stream on SEC Network+. Times are Central.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Virginia came closest to beating the Bulldogs at home, falling 81\u201376 to the women on Dec. 3. A night earlier, the Mississippi State men beat Georgia Tech 90\u201380 for their narrowest home win.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The Mississippi State women are 12\u20131 and have won five straight. Jackson State is 2\u20138 with one win in nine road games. The Tigers led UAB by seven at halftime on Dec. 19 before losing 72\u201349 in Birmingham. Cassidy Gladney led Jackson State with 12 points.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The Mississippi State men are 9\u20134. Campbell has played 11 of its 13 games on the road, winning four. The Camels erased a five-point deficit in the final 2:04 of regulation at East Carolina on Dec. 18 and won 89\u201380 in overtime. Rashawn Inglemon scored 22 points for Campbell.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "The Bulldogs open Southeastern Conference play later that week. The women visit Missouri at 3 p.m. Thursday, Dec. 31. The men host Alabama at 5 p.m. Saturday, Jan. 2.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-state-unbeaten-home-basketball-doubleheader-december-28.png",
+    "sha256": "fed6fd00e28734c0c1126584159f19a774a56a0729f749fe228dd5ef62c50d6f",
+    "alt_text": "Mississippi State\u2019s women are 7\u20130 at home and the men are 6\u20130 ahead of Monday\u2019s games against Jackson State and Campbell.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-24T22:04:15.839439+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 24, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
