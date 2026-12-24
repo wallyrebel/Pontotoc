@@ -1,0 +1,211 @@
+{
+  "title": "Mississippi No. 1 sweet potatoes bring mostly $22 to $23 a carton for a fourth week",
+  "excerpt": "USDA reported a drop in the top price for jumbo cartons as demand eased ahead of Christmas. The most common prices for both numbered grades held steady.",
+  "locality": "Pontotoc County, Mississippi. Mississippi shipping-point market prices with state crop context and a local research connection.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:usda:2026-12-21:sweet-potato-shipping-point-prices"
+  ],
+  "sources": [
+    {
+      "id": "price1",
+      "title": "Shipping-point prices for Dec. 21",
+      "url": "https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/2411/2026-12-21/1373503/ams_2411_00592.pdf",
+      "publisher": "USDA Agricultural Marketing Service",
+      "role": "event",
+      "verified_at": "2026-12-24T22:24:38.537454+00:00",
+      "verification_url": "https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/2411/2026-12-21/1373503/ams_2411_00592.pdf",
+      "published_at": null
+    },
+    {
+      "id": "price2",
+      "title": "Shipping-point prices for Dec. 14",
+      "url": "https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/2411/2026-12-14/1371829/ams_2411_00591.pdf",
+      "publisher": "USDA Agricultural Marketing Service",
+      "role": "background",
+      "verified_at": "2026-12-24T22:24:38.537454+00:00",
+      "verification_url": "https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/2411/2026-12-14/1371829/ams_2411_00591.pdf",
+      "published_at": null
+    },
+    {
+      "id": "price3",
+      "title": "Shipping-point prices for Dec. 7",
+      "url": "https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/2411/2026-12-07/1370269/ams_2411_00590.pdf",
+      "publisher": "USDA Agricultural Marketing Service",
+      "role": "background",
+      "verified_at": "2026-12-24T22:24:38.537454+00:00",
+      "verification_url": "https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/2411/2026-12-07/1370269/ams_2411_00590.pdf",
+      "published_at": null
+    },
+    {
+      "id": "price4",
+      "title": "Shipping-point prices for Nov. 30",
+      "url": "https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/2411/2026-11-30/1368604/ams_2411_00589.pdf",
+      "publisher": "USDA Agricultural Marketing Service",
+      "role": "background",
+      "verified_at": "2026-12-24T22:24:38.537454+00:00",
+      "verification_url": "https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/2411/2026-11-30/1368604/ams_2411_00589.pdf",
+      "published_at": null
+    },
+    {
+      "id": "state",
+      "title": "2026 Mississippi crop estimates",
+      "url": "https://extension.msstate.edu/news/feature-story/2026/mississippi-ag-tops-10b-for-first-time",
+      "publisher": "Mississippi State University Extension Service",
+      "role": "background",
+      "verified_at": "2026-12-24T22:24:38.537454+00:00",
+      "verification_url": "https://extension.msstate.edu/news/feature-story/2026/mississippi-ag-tops-10b-for-first-time",
+      "published_at": null
+    },
+    {
+      "id": "local",
+      "title": "Sweet potato research and storage in Pontotoc",
+      "url": "https://www.msstate.edu/newsroom/article/2026/11/keeping-thanksgiving-sweet-msus-mafes-pontotoc-experiment-station-receives",
+      "publisher": "Mississippi State University",
+      "role": "background",
+      "verified_at": "2026-12-24T22:24:38.537454+00:00",
+      "verification_url": "https://www.msstate.edu/newsroom/article/2026/11/keeping-thanksgiving-sweet-msus-mafes-pontotoc-experiment-station-receives",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Mississippi\u2019s U.S. No. 1 orange sweet potatoes brought mostly $22 to $23 per 40-pound carton in the U.S. Department of Agriculture\u2019s Dec. 21 report. It was the fourth straight week USDA reported that range.",
+      "source_ids": [
+        "price1",
+        "price2",
+        "price3",
+        "price4"
+      ],
+      "evidence": "Read the Mississippi section on each of the four dated Thomasville shipping-point sheets. The Dec. 22 sheet has no Mississippi entry.",
+      "statistics": "The most common range is $22 to $23 from Nov. 30 through Dec. 21.",
+      "date_context": "Published USDA reports for Mondays Nov. 30, Dec. 7, Dec. 14 and Dec. 21, 2026. Prices per 40-pound carton of orange sweet potatoes.",
+      "locality": "Pontotoc County, Mississippi. Mississippi shipping-point market prices with state crop context and a local research connection.",
+      "identities": "U.S. Department of Agriculture, Mississippi State University and the Pontotoc Ridge-Flatwoods Branch."
+    },
+    {
+      "id": "f2",
+      "statement": "That works out to 55 to 57\u00bd cents a pound before freight. Prices ranged from $21 to $25 a carton across all reported sales of that grade. The report covers open-market sales at the shipping point. USDA gives no separate figure for Pontotoc County or for grocery store shelves.",
+      "source_ids": [
+        "price1"
+      ],
+      "evidence": "The report covers spot sales by first handlers and excludes freight on a shipping-point basis. No county breakout is listed.",
+      "statistics": "22 divided by 40 is 0.55. 23 divided by 40 is 0.575.",
+      "date_context": "Published USDA reports for Mondays Nov. 30, Dec. 7, Dec. 14 and Dec. 21, 2026. Prices per 40-pound carton of orange sweet potatoes.",
+      "locality": "Pontotoc County, Mississippi. Mississippi shipping-point market prices with state crop context and a local research connection.",
+      "identities": "U.S. Department of Agriculture, Mississippi State University and the Pontotoc Ridge-Flatwoods Branch."
+    },
+    {
+      "id": "f3",
+      "statement": "USDA described demand as moderate, down from fairly good a week earlier. For jumbo sweet potatoes sold without a grade mark, the high fell from $17 to $15.50 a carton, while the low stayed at $13.50.",
+      "source_ids": [
+        "price1",
+        "price2"
+      ],
+      "evidence": "Compared the full jumbo ranges under No Grade Marks. The upper end of the Dec. 14 most common range was $15.50, but the full range extended to $17.",
+      "statistics": "The upper end fell $1.50.",
+      "date_context": "Published USDA reports for Mondays Nov. 30, Dec. 7, Dec. 14 and Dec. 21, 2026. Prices per 40-pound carton of orange sweet potatoes.",
+      "locality": "Pontotoc County, Mississippi. Mississippi shipping-point market prices with state crop context and a local research connection.",
+      "identities": "U.S. Department of Agriculture, Mississippi State University and the Pontotoc Ridge-Flatwoods Branch."
+    },
+    {
+      "id": "f4",
+      "statement": "For U.S. No. 2 sweet potatoes, most 40-pound cartons brought $14 to $15. Both ends of that range were $8 below the corresponding prices for No. 1 cartons in each of the four reports.",
+      "source_ids": [
+        "price1",
+        "price2",
+        "price3",
+        "price4"
+      ],
+      "evidence": "The No. 2 line reports the same most common range on all four dates. Compare both lower bounds and both upper bounds.",
+      "statistics": "$22 minus $14 and $23 minus $15 both equal $8.",
+      "date_context": "Published USDA reports for Mondays Nov. 30, Dec. 7, Dec. 14 and Dec. 21, 2026. Prices per 40-pound carton of orange sweet potatoes.",
+      "locality": "Pontotoc County, Mississippi. Mississippi shipping-point market prices with state crop context and a local research connection.",
+      "identities": "U.S. Department of Agriculture, Mississippi State University and the Pontotoc Ridge-Flatwoods Branch."
+    },
+    {
+      "id": "f5",
+      "statement": "Mississippi State University economists estimate the state\u2019s 2026 sweet potato crop at $117 million. In Pontotoc County, the university\u2019s Ridge-Flatwoods Branch supplies planting material to growers and is adding a sweet potato storage facility for research.",
+      "source_ids": [
+        "state",
+        "local"
+      ],
+      "evidence": "Extension\u2019s December estimate covers the state. MSU reports that the Pontotoc branch supplies growers and has a storage facility under construction.",
+      "statistics": "Statewide estimate of $117 million.",
+      "date_context": "Published USDA reports for Mondays Nov. 30, Dec. 7, Dec. 14 and Dec. 21, 2026. Prices per 40-pound carton of orange sweet potatoes.",
+      "locality": "Pontotoc County, Mississippi. Mississippi shipping-point market prices with state crop context and a local research connection.",
+      "identities": "U.S. Department of Agriculture, Mississippi State University and the Pontotoc Ridge-Flatwoods Branch."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Mississippi\u2019s U.S. No. 1 orange sweet potatoes brought mostly $22 to $23 per 40-pound carton in the U.S. Department of Agriculture\u2019s Dec. 21 report. It was the fourth straight week USDA reported that range.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "That works out to 55 to 57\u00bd cents a pound before freight. Prices ranged from $21 to $25 a carton across all reported sales of that grade. The report covers open-market sales at the shipping point. USDA gives no separate figure for Pontotoc County or for grocery store shelves.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "USDA described demand as moderate, down from fairly good a week earlier. For jumbo sweet potatoes sold without a grade mark, the high fell from $17 to $15.50 a carton, while the low stayed at $13.50.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "For U.S. No. 2 sweet potatoes, most 40-pound cartons brought $14 to $15. Both ends of that range were $8 below the corresponding prices for No. 1 cartons in each of the four reports.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Mississippi State University economists estimate the state\u2019s 2026 sweet potato crop at $117 million. In Pontotoc County, the university\u2019s Ridge-Flatwoods Branch supplies planting material to growers and is adding a sweet potato storage facility for research.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-sweet-potato-carton-prices-four-weeks-december-21.png",
+    "sha256": "45698c3da37d30631b3f7208b109fcbe1ba6c0abd061ab63f3ea47243bca867a",
+    "alt_text": "Dec. 21 Mississippi prices per 40 pounds were mostly $22 to $23 for No. 1 and $14 to $15 for No. 2. Ungraded jumbos brought $13.50 to $15.50.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-24T22:24:38.537454+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 24, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
