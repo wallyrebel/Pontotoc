@@ -1,0 +1,203 @@
+{
+  "title": "Severe drought holds at 42.66% of Pontotoc County, twice Lee County\u2019s share",
+  "excerpt": "The share of Pontotoc County in severe drought or worse held at 42.66% this week, down from 100% four weeks ago. In neighboring Chickasaw County, it\u2019s still 100%.",
+  "locality": "Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:usdm:2026-12-22:weekly-drought-assessment"
+  ],
+  "sources": [
+    {
+      "id": "map",
+      "title": "Mississippi drought map for Dec. 22",
+      "url": "https://droughtmonitor.unl.edu/data/png/20261222/20261222_ms_text.png",
+      "publisher": "U.S. Drought Monitor",
+      "role": "event",
+      "verified_at": "2026-12-24T15:09:47.626145+00:00",
+      "verification_url": "https://droughtmonitor.unl.edu/data/png/20261222/20261222_ms_text.png",
+      "published_at": null
+    },
+    {
+      "id": "area",
+      "title": "Pontotoc County weekly figures since Nov. 24",
+      "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=28115&startdate=11/24/2026&enddate=12/22/2026&statisticsType=1",
+      "publisher": "U.S. Drought Monitor",
+      "role": "event",
+      "verified_at": "2026-12-24T15:09:47.626145+00:00",
+      "verification_url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=28115&startdate=11/24/2026&enddate=12/22/2026&statisticsType=1",
+      "published_at": null
+    },
+    {
+      "id": "lee",
+      "title": "Lee County area by drought level, Dec. 15 and 22",
+      "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=28081&startdate=12/15/2026&enddate=12/22/2026&statisticsType=1",
+      "publisher": "U.S. Drought Monitor",
+      "role": "event",
+      "verified_at": "2026-12-24T15:09:47.626145+00:00",
+      "verification_url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=28081&startdate=12/15/2026&enddate=12/22/2026&statisticsType=1",
+      "published_at": null
+    },
+    {
+      "id": "union",
+      "title": "Union County area by drought level, Dec. 15 and 22",
+      "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=28145&startdate=12/15/2026&enddate=12/22/2026&statisticsType=1",
+      "publisher": "U.S. Drought Monitor",
+      "role": "event",
+      "verified_at": "2026-12-24T15:09:47.626145+00:00",
+      "verification_url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=28145&startdate=12/15/2026&enddate=12/22/2026&statisticsType=1",
+      "published_at": null
+    },
+    {
+      "id": "chickasaw",
+      "title": "Chickasaw County area by drought level, Dec. 15 and 22",
+      "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=28017&startdate=12/15/2026&enddate=12/22/2026&statisticsType=1",
+      "publisher": "U.S. Drought Monitor",
+      "role": "event",
+      "verified_at": "2026-12-24T15:09:47.626145+00:00",
+      "verification_url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=28017&startdate=12/15/2026&enddate=12/22/2026&statisticsType=1",
+      "published_at": null
+    },
+    {
+      "id": "dates",
+      "title": "How to read the weekly map",
+      "url": "https://droughtmonitor.unl.edu/About/WhatistheUSDM.aspx",
+      "publisher": "U.S. Drought Monitor",
+      "role": "background",
+      "verified_at": "2026-12-24T15:09:47.626145+00:00",
+      "verification_url": "https://droughtmonitor.unl.edu/About/WhatistheUSDM.aspx",
+      "published_at": null
+    },
+    {
+      "id": "method",
+      "title": "How the area percentages work",
+      "url": "https://droughtmonitor.unl.edu/About/AbouttheData/StatisticsExplanation.aspx",
+      "publisher": "U.S. Drought Monitor",
+      "role": "background",
+      "verified_at": "2026-12-24T15:09:47.626145+00:00",
+      "verification_url": "https://droughtmonitor.unl.edu/About/AbouttheData/StatisticsExplanation.aspx",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Severe drought covers 42.66% of Pontotoc County, just over twice the share of neighboring Lee County, where the figure is 21.28%. The U.S. Drought Monitor released the new map Thursday using conditions as of Tuesday morning.",
+      "source_ids": [
+        "map",
+        "area",
+        "lee",
+        "dates"
+      ],
+      "evidence": "The map gives the Dec. 22 cutoff and Dec. 24 release. Neither county has D3 or D4 area. Comparing area shares gives a ratio of 2.005.",
+      "statistics": "Dec. 22 D2 or worse is 42.66% in Pontotoc and 21.28% in Lee.",
+      "date_context": "Map dated Tuesday, Dec. 22, 2026, released Thursday, Dec. 24. Weekly comparisons for Nov. 24 through Dec. 22, 2026.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "U.S. Drought Monitor county area statistics for Pontotoc, Lee, Chickasaw and Union counties in Mississippi"
+    },
+    {
+      "id": "f2",
+      "statement": "The contrast is sharper across Pontotoc County\u2019s northern and southern borders. No part of Union County is in severe drought, and just 11.36% is in moderate drought. All of Chickasaw County is in severe drought or worse, including 41.13% in extreme drought.",
+      "source_ids": [
+        "map",
+        "union",
+        "chickasaw",
+        "method"
+      ],
+      "evidence": "The Mississippi map locates both neighbors. Union has no D2 or higher. Chickasaw lists D2 across the county, with D3 included in that figure.",
+      "statistics": "Union D1 11.36% and D2 0%. Chickasaw D2 100% and D3 41.13%.",
+      "date_context": "Map dated Tuesday, Dec. 22, 2026, released Thursday, Dec. 24. Weekly comparisons for Nov. 24 through Dec. 22, 2026.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "U.S. Drought Monitor county area statistics for Pontotoc, Lee, Chickasaw and Union counties in Mississippi"
+    },
+    {
+      "id": "f3",
+      "statement": "In Pontotoc County, the improvement that began earlier in December has stalled. Severe drought or worse covered the entire county on Nov. 24 and Dec. 1. That share fell to 88.41% on Dec. 8 and 42.66% on Dec. 15, then held steady this week.",
+      "source_ids": [
+        "area",
+        "method"
+      ],
+      "evidence": "Five weekly county observations measure the same cumulative severity threshold.",
+      "statistics": "D2 or higher from Nov. 24 through Dec. 22 was 100%, 100%, 88.41%, 42.66% and 42.66%.",
+      "date_context": "Map dated Tuesday, Dec. 22, 2026, released Thursday, Dec. 24. Weekly comparisons for Nov. 24 through Dec. 22, 2026.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "U.S. Drought Monitor county area statistics for Pontotoc, Lee, Chickasaw and Union counties in Mississippi"
+    },
+    {
+      "id": "f4",
+      "statement": "The rest of Pontotoc County is split between moderate drought at 45.42% and abnormally dry conditions at 11.92%. The monitor puts that last category one step below drought. The percentages measure area, so they don\u2019t tell how many people are affected.",
+      "source_ids": [
+        "area",
+        "dates",
+        "method"
+      ],
+      "evidence": "Subtract the severe share from the cumulative moderate share. Subtract the moderate share from all dry area to isolate D0. The monitor explains thresholds and area measurement.",
+      "statistics": "88.08 minus 42.66 equals 45.42. 100 minus 88.08 equals 11.92.",
+      "date_context": "Map dated Tuesday, Dec. 22, 2026, released Thursday, Dec. 24. Weekly comparisons for Nov. 24 through Dec. 22, 2026.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "U.S. Drought Monitor county area statistics for Pontotoc, Lee, Chickasaw and Union counties in Mississippi"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Severe drought covers 42.66% of Pontotoc County, just over twice the share of neighboring Lee County, where the figure is 21.28%. The U.S. Drought Monitor released the new map Thursday using conditions as of Tuesday morning.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The contrast is sharper across Pontotoc County\u2019s northern and southern borders. No part of Union County is in severe drought, and just 11.36% is in moderate drought. All of Chickasaw County is in severe drought or worse, including 41.13% in extreme drought.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "In Pontotoc County, the improvement that began earlier in December has stalled. Severe drought or worse covered the entire county on Nov. 24 and Dec. 1. That share fell to 88.41% on Dec. 8 and 42.66% on Dec. 15, then held steady this week.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The rest of Pontotoc County is split between moderate drought at 45.42% and abnormally dry conditions at 11.92%. The monitor puts that last category one step below drought. The percentages measure area, so they don\u2019t tell how many people are affected.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-county-severe-drought-lee-chickasaw-december-22.png",
+    "sha256": "72eee70e84f20d4f7ecc71ba8cecd5337ef160171ad8407636b23af2e061895c",
+    "alt_text": "Severe drought or worse covers 100% of Chickasaw County, 42.66% of Pontotoc and 21.28% of Lee on Dec. 22.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-24T15:09:47.626145+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 24, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
