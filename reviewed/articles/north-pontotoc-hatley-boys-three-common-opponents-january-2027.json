@@ -1,0 +1,282 @@
+{
+  "title": "North Pontotoc boys went 3\u20130 against the same three teams that beat Hatley",
+  "excerpt": "The Vikings and Tigers both led by a point at halftime in Glen. Their games against Alcorn Central turned in opposite directions in the third quarter.",
+  "locality": "Ecru, Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:north-pontotoc:boys-basketball:2027-01-05:hatley-common-opponents"
+  ],
+  "sources": [
+    {
+      "id": "hatley",
+      "title": "Hatley boys results and schedule",
+      "url": "https://www.maxpreps.com/ms/amory/hatley-tigers/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-24T20:15:31.380063+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/amory/hatley-tigers/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "vikings",
+      "title": "North Pontotoc boys results and schedule",
+      "url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-24T20:15:31.380063+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "hamilton",
+      "title": "Dec. 22 final at Hamilton, Alabama",
+      "url": "https://www.maxpreps.com/inter-state/basketball/game/hamilton-al-vs-hatley-amory-ms/12-22-2026/?c=411974dd-3190-4692-a71b-a6c2e76fd640",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-24T20:15:31.380063+00:00",
+      "verification_url": "https://www.maxpreps.com/inter-state/basketball/game/hamilton-al-vs-hatley-amory-ms/12-22-2026/?c=411974dd-3190-4692-a71b-a6c2e76fd640",
+      "published_at": null
+    },
+    {
+      "id": "aggies",
+      "title": "Dec. 18 game against Hamilton, Alabama",
+      "url": "https://www.maxpreps.com/inter-state/basketball/game/hamilton-al-vs-hatley-amory-ms/12-18-2026/?c=5b75f1fb-9bd5-4ed0-bcf1-bc9f0d446b69",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-24T20:15:31.380063+00:00",
+      "verification_url": "https://www.maxpreps.com/inter-state/basketball/game/hamilton-al-vs-hatley-amory-ms/12-18-2026/?c=5b75f1fb-9bd5-4ed0-bcf1-bc9f0d446b69",
+      "published_at": null
+    },
+    {
+      "id": "glen",
+      "title": "Hatley at Alcorn Central",
+      "url": "https://www.maxpreps.com/ms/basketball/game/alcorn-central-glen-vs-hatley-amory/12-15-2026/?c=6ab3e8f9-01fb-4886-8e2b-b8427ffc9908",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-24T20:15:31.380063+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/game/alcorn-central-glen-vs-hatley-amory/12-15-2026/?c=6ab3e8f9-01fb-4886-8e2b-b8427ffc9908",
+      "published_at": null
+    },
+    {
+      "id": "bears",
+      "title": "North Pontotoc at Alcorn Central",
+      "url": "https://www.maxpreps.com/ms/basketball/game/alcorn-central-glen-vs-north-pontotoc-ecru/11-17-2026/?c=41f34b5a-c7e6-4ea9-8e00-c314e1205c02",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-24T20:15:31.380063+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/game/alcorn-central-glen-vs-north-pontotoc-ecru/11-17-2026/?c=41f34b5a-c7e6-4ea9-8e00-c314e1205c02",
+      "published_at": null
+    },
+    {
+      "id": "close",
+      "title": "North Pontotoc at Hamilton, Mississippi",
+      "url": "https://www.maxpreps.com/ms/basketball/game/hamilton-vs-north-pontotoc-ecru/11-30-2026/?c=5a4ad613-a617-4a46-b2b8-9e5c663f7bcd",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-24T20:15:31.380063+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/game/hamilton-vs-north-pontotoc-ecru/11-30-2026/?c=5a4ad613-a617-4a46-b2b8-9e5c663f7bcd",
+      "published_at": null
+    },
+    {
+      "id": "nettleton",
+      "title": "Hatley at Nettleton",
+      "url": "https://www.maxpreps.com/ms/basketball/game/hatley-amory-vs-nettleton/11-30-2026/?c=5363acc5-bdeb-4381-bea2-aa7867f81a51",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-24T20:15:31.380063+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/game/hatley-amory-vs-nettleton/11-30-2026/?c=5363acc5-bdeb-4381-bea2-aa7867f81a51",
+      "published_at": null
+    },
+    {
+      "id": "troopers",
+      "title": "Hatley at Mooreville",
+      "url": "https://www.maxpreps.com/ms/basketball/game/hatley-amory-vs-mooreville/11-20-2026/?c=a75031cb-81b7-4ba1-a42e-58bf26f0107c",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-24T20:15:31.380063+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/game/hatley-amory-vs-mooreville/11-20-2026/?c=a75031cb-81b7-4ba1-a42e-58bf26f0107c",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Four weeks apart, North Pontotoc and Hatley each led Alcorn Central by a point at halftime. The Vikings left Glen with a five-point win. The Tigers lost by 15.",
+      "source_ids": [
+        "glen",
+        "bears"
+      ],
+      "evidence": "Both teams led by one at halftime. The two teams played on different dates.",
+      "statistics": "North Pontotoc won 31\u201326. Hatley lost 63\u201348.",
+      "date_context": "Results from Nov. 3 through Dec. 22, 2026. The next meeting is scheduled for Jan. 5, 2027. Central time.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "North Pontotoc Vikings and Hatley Tigers boys varsity basketball"
+    },
+    {
+      "id": "f2",
+      "statement": "Alcorn Central, Mooreville and Nettleton are the three boys basketball teams both schools have played through Dec. 22. North Pontotoc went 3\u20130 against them. Hatley went 0\u20133.",
+      "source_ids": [
+        "hatley",
+        "vikings",
+        "glen",
+        "nettleton",
+        "troopers"
+      ],
+      "evidence": "Matched unique team pages in the two schedules and checked every dated sheet against both participants\u2019 schedules.",
+      "statistics": "Three common opponents and three games apiece.",
+      "date_context": "Results from Nov. 3 through Dec. 22, 2026. The next meeting is scheduled for Jan. 5, 2027. Central time.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "North Pontotoc Vikings and Hatley Tigers boys varsity basketball"
+    },
+    {
+      "id": "f3",
+      "statement": "The Vikings led the Bears 14\u201313 at halftime on Nov. 17, then outscored them 12\u20134 in the third quarter. The Bears cut that nine-point lead to five in the fourth as North Pontotoc won 31\u201326.",
+      "source_ids": [
+        "bears"
+      ],
+      "evidence": "Period scores of 6, 8, 12 and 5 against 6, 7, 4 and 9 reconcile to the final.",
+      "statistics": "26\u201317 after three quarters.",
+      "date_context": "Results from Nov. 3 through Dec. 22, 2026. The next meeting is scheduled for Jan. 5, 2027. Central time.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "North Pontotoc Vikings and Hatley Tigers boys varsity basketball"
+    },
+    {
+      "id": "f4",
+      "statement": "Hatley scored 23 points in the second quarter on Dec. 15 to go ahead 31\u201330. This time the Bears won the third quarter 19\u20137, turning a one-point deficit into an 11-point lead on the way to a 63\u201348 win.",
+      "source_ids": [
+        "glen"
+      ],
+      "evidence": "Hatley scored 8, 23, 7 and 10 to the Bears\u2019 11, 19, 19 and 14. Period totals reconcile.",
+      "statistics": "Alcorn Central led 49\u201338 after three.",
+      "date_context": "Results from Nov. 3 through Dec. 22, 2026. The next meeting is scheduled for Jan. 5, 2027. Central time.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "North Pontotoc Vikings and Hatley Tigers boys varsity basketball"
+    },
+    {
+      "id": "f5",
+      "statement": "North Pontotoc beat Nettleton 63\u201355 at home on Nov. 3 and edged Mooreville 55\u201354 on the road two nights later. Hatley went on the road for both games, losing 66\u201352 at Mooreville and 87\u201348 at Nettleton.",
+      "source_ids": [
+        "vikings",
+        "hatley",
+        "nettleton",
+        "troopers"
+      ],
+      "evidence": "Hatley played Mooreville on Nov. 20 and Nettleton on Nov. 30. Both opponents\u2019 schedules agree with the sheets.",
+      "statistics": "North Pontotoc won by eight and one. Hatley lost by 14 and 39.",
+      "date_context": "Results from Nov. 3 through Dec. 22, 2026. The next meeting is scheduled for Jan. 5, 2027. Central time.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "North Pontotoc Vikings and Hatley Tigers boys varsity basketball"
+    },
+    {
+      "id": "f6",
+      "statement": "Hamilton appears on both schedules, but the schools are in different states. North Pontotoc lost 60\u201358 to the Hamilton Lions in Mississippi on Nov. 30. Hatley lost twice to the Hamilton Aggies of Alabama, 64\u201344 on Dec. 18 and 56\u201341 on Dec. 22.",
+      "source_ids": [
+        "close",
+        "aggies",
+        "hamilton",
+        "vikings",
+        "hatley"
+      ],
+      "evidence": "Distinct school identities confirmed by the state, team name and schedule link for each game.",
+      "statistics": "The Lions and Aggies are excluded from the comparison.",
+      "date_context": "Results from Nov. 3 through Dec. 22, 2026. The next meeting is scheduled for Jan. 5, 2027. Central time.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "North Pontotoc Vikings and Hatley Tigers boys varsity basketball"
+    },
+    {
+      "id": "f7",
+      "statement": "The Vikings (11\u20136) are scheduled to host the Tigers (4\u201311) at 7:30 p.m. Tuesday, Jan. 5, in Ecru.",
+      "source_ids": [
+        "vikings",
+        "hatley"
+      ],
+      "evidence": "Both team schedules agree on the date, home team and time.",
+      "statistics": "11\u20136 and 4\u201311 through Dec. 22, 2026.",
+      "date_context": "Results from Nov. 3 through Dec. 22, 2026. The next meeting is scheduled for Jan. 5, 2027. Central time.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "North Pontotoc Vikings and Hatley Tigers boys varsity basketball"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Four weeks apart, North Pontotoc and Hatley each led Alcorn Central by a point at halftime. The Vikings left Glen with a five-point win. The Tigers lost by 15.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Alcorn Central, Mooreville and Nettleton are the three boys basketball teams both schools have played through Dec. 22. North Pontotoc went 3\u20130 against them. Hatley went 0\u20133.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The Vikings led the Bears 14\u201313 at halftime on Nov. 17, then outscored them 12\u20134 in the third quarter. The Bears cut that nine-point lead to five in the fourth as North Pontotoc won 31\u201326.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Hatley scored 23 points in the second quarter on Dec. 15 to go ahead 31\u201330. This time the Bears won the third quarter 19\u20137, turning a one-point deficit into an 11-point lead on the way to a 63\u201348 win.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "North Pontotoc beat Nettleton 63\u201355 at home on Nov. 3 and edged Mooreville 55\u201354 on the road two nights later. Hatley went on the road for both games, losing 66\u201352 at Mooreville and 87\u201348 at Nettleton.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Hamilton appears on both schedules, but the schools are in different states. North Pontotoc lost 60\u201358 to the Hamilton Lions in Mississippi on Nov. 30. Hatley lost twice to the Hamilton Aggies of Alabama, 64\u201344 on Dec. 18 and 56\u201341 on Dec. 22.",
+      "fact_ids": [
+        "f6"
+      ]
+    },
+    {
+      "text": "The Vikings (11\u20136) are scheduled to host the Tigers (4\u201311) at 7:30 p.m. Tuesday, Jan. 5, in Ecru.",
+      "fact_ids": [
+        "f7"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/north-pontotoc-hatley-boys-three-common-opponents-january-2027.png",
+    "sha256": "9801b95da9ecaa0fe339a4dd1fbd9e129081e14243eba470b332822fd3273e12",
+    "alt_text": "North Pontotoc went 3\u20130 and Hatley went 0\u20133 against Alcorn Central, Mooreville and Nettleton.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-24T20:15:31.380063+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental edition on December 24, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
