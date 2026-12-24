@@ -1,0 +1,197 @@
+{
+  "title": "UMMC adds 15 seats to accelerated nursing class starting Jan. 4 in Jackson",
+  "excerpt": "The 12-month program is for people who already have a bachelor\u2019s degree in another field. Jackson will welcome 90 students on Jan. 4.",
+  "locality": "Mississippi higher education. Pontotoc County graduates can compare the nearby Oxford program with the Jackson campus. No increase is attributed to Oxford.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ummc:2027-01-04:jackson-accelerated-bsn-expansion"
+  ],
+  "sources": [
+    {
+      "id": "news",
+      "title": "Dec. 21 enrollment announcement",
+      "url": "https://umc.edu/news/News_Articles/2026/12/bsn-program.html",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "event",
+      "verified_at": "2026-12-24T01:46:28.473781+00:00",
+      "verification_url": "https://umc.edu/news/News_Articles/2026/12/bsn-program.html",
+      "published_at": null
+    },
+    {
+      "id": "guide",
+      "title": "Accelerated nursing program",
+      "url": "https://www.umc.edu/son/Degree%20Programs/Accelerated%20BSN/Program%20Overview.html",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "background",
+      "verified_at": "2026-12-24T01:46:28.473781+00:00",
+      "verification_url": "https://www.umc.edu/son/Degree%20Programs/Accelerated%20BSN/Program%20Overview.html",
+      "published_at": null
+    },
+    {
+      "id": "faq",
+      "title": "Campus start dates and course load",
+      "url": "https://www.umc.edu/son/Degree%20Programs/Accelerated%20BSN/Accelerated-BSN-FAQ.html",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "background",
+      "verified_at": "2026-12-24T01:46:28.473781+00:00",
+      "verification_url": "https://www.umc.edu/son/Degree%20Programs/Accelerated%20BSN/Accelerated-BSN-FAQ.html",
+      "published_at": null
+    },
+    {
+      "id": "req",
+      "title": "Required courses and electives",
+      "url": "https://www.umc.edu/son/Prospective%20Students/Prerequisites.html",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "background",
+      "verified_at": "2026-12-24T01:46:28.473781+00:00",
+      "verification_url": "https://www.umc.edu/son/Prospective%20Students/Prerequisites.html",
+      "published_at": null
+    },
+    {
+      "id": "locations",
+      "title": "School of Nursing locations",
+      "url": "https://www.umc.edu/son/Prospective%20Students/Campus%20Locations.html",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "background",
+      "verified_at": "2026-12-24T01:46:28.473781+00:00",
+      "verification_url": "https://www.umc.edu/son/Prospective%20Students/Campus%20Locations.html",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The University of Mississippi Medical Center will welcome 90 students to its accelerated nursing program in Jackson on Jan. 4, an increase of 15 seats. For Pontotoc County residents looking at the same degree closer to home, the Oxford class starts in the fall.",
+      "source_ids": [
+        "news",
+        "faq",
+        "locations"
+      ],
+      "evidence": "UMMC identifies Jackson as the site of the expansion. The school lists Oxford as its other location and gives each a separate annual start.",
+      "statistics": "90 students, 15 additional seats, Jan. 4.",
+      "date_context": "UMMC dated the release Monday, Dec. 21, 2026 and shared it on Dec. 23. Spring classes begin Jan. 4, 2027. The FAQ distinguishes the two annual entry terms. The announcement and deadline table do not align on applications, so no application window or availability is asserted.",
+      "locality": "Mississippi higher education. Pontotoc County graduates can compare the nearby Oxford program with the Jackson campus. No increase is attributed to Oxford.",
+      "identities": "University of Mississippi Medical Center School of Nursing and the University of Mississippi in Oxford."
+    },
+    {
+      "id": "f2",
+      "statement": "The program gives people who already have a bachelor\u2019s degree in another field a way to earn a Bachelor of Science in Nursing in 12 months. Students complete three consecutive semesters and can then take the national licensing exam for registered nurses.",
+      "source_ids": [
+        "news",
+        "guide"
+      ],
+      "evidence": "Program description distinguishes graduating with a nursing degree from qualifying to sit for the NCLEX-RN.",
+      "statistics": "Three semesters in 12 months.",
+      "date_context": "UMMC dated the release Monday, Dec. 21, 2026 and shared it on Dec. 23. Spring classes begin Jan. 4, 2027. The FAQ distinguishes the two annual entry terms. The announcement and deadline table do not align on applications, so no application window or availability is asserted.",
+      "locality": "Mississippi higher education. Pontotoc County graduates can compare the nearby Oxford program with the Jackson campus. No increase is attributed to Oxford.",
+      "identities": "University of Mississippi Medical Center School of Nursing and the University of Mississippi in Oxford."
+    },
+    {
+      "id": "f3",
+      "statement": "Applicants can count courses they still plan to take toward the 76 credit hours the school requires for entry. They must finish all 76 before starting the nursing program. Those hours include 14 credits of academic electives in addition to the courses on the school\u2019s prerequisite list.",
+      "source_ids": [
+        "faq",
+        "req"
+      ],
+      "evidence": "The FAQ permits courses on a plan of study at application. The prerequisite list specifies the additional elective hours for accelerated students.",
+      "statistics": "76 total credit hours including 14 elective hours.",
+      "date_context": "UMMC dated the release Monday, Dec. 21, 2026 and shared it on Dec. 23. Spring classes begin Jan. 4, 2027. The FAQ distinguishes the two annual entry terms. The announcement and deadline table do not align on applications, so no application window or availability is asserted.",
+      "locality": "Mississippi higher education. Pontotoc County graduates can compare the nearby Oxford program with the Jackson campus. No increase is attributed to Oxford.",
+      "identities": "University of Mississippi Medical Center School of Nursing and the University of Mississippi in Oxford."
+    },
+    {
+      "id": "f4",
+      "statement": "At least two science grades must be posted before the application deadline. The school requires microbiology and two semesters of human anatomy and physiology, all with labs. It requires a C or better in each prerequisite.",
+      "source_ids": [
+        "faq",
+        "req"
+      ],
+      "evidence": "The committee requires two completed sciences with grades posted prior to the application deadline. No calendar deadline asserted.",
+      "statistics": "Two of three required sciences. The required lab courses are microbiology and anatomy and physiology I and II.",
+      "date_context": "UMMC dated the release Monday, Dec. 21, 2026 and shared it on Dec. 23. Spring classes begin Jan. 4, 2027. The FAQ distinguishes the two annual entry terms. The announcement and deadline table do not align on applications, so no application window or availability is asserted.",
+      "locality": "Mississippi higher education. Pontotoc County graduates can compare the nearby Oxford program with the Jackson campus. No increase is attributed to Oxford.",
+      "identities": "University of Mississippi Medical Center School of Nursing and the University of Mississippi in Oxford."
+    },
+    {
+      "id": "f5",
+      "statement": "The School of Nursing says classes typically run from 8 a.m. to 5 p.m., with some clinical work in the evenings and on weekends. Students get a calendar at the start of each semester and can discuss work commitments with a faculty adviser.",
+      "source_ids": [
+        "faq"
+      ],
+      "evidence": "The FAQ spells out typical hours, clinical scheduling outside the weekday, course calendars and advice to consult faculty before taking on work.",
+      "statistics": "Typical class hours of 8 a.m. to 5 p.m.",
+      "date_context": "UMMC dated the release Monday, Dec. 21, 2026 and shared it on Dec. 23. Spring classes begin Jan. 4, 2027. The FAQ distinguishes the two annual entry terms. The announcement and deadline table do not align on applications, so no application window or availability is asserted.",
+      "locality": "Mississippi higher education. Pontotoc County graduates can compare the nearby Oxford program with the Jackson campus. No increase is attributed to Oxford.",
+      "identities": "University of Mississippi Medical Center School of Nursing and the University of Mississippi in Oxford."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The University of Mississippi Medical Center will welcome 90 students to its accelerated nursing program in Jackson on Jan. 4, an increase of 15 seats. For Pontotoc County residents looking at the same degree closer to home, the Oxford class starts in the fall.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The program gives people who already have a bachelor\u2019s degree in another field a way to earn a Bachelor of Science in Nursing in 12 months. Students complete three consecutive semesters and can then take the national licensing exam for registered nurses.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Applicants can count courses they still plan to take toward the 76 credit hours the school requires for entry. They must finish all 76 before starting the nursing program. Those hours include 14 credits of academic electives in addition to the courses on the school\u2019s prerequisite list.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "At least two science grades must be posted before the application deadline. The school requires microbiology and two semesters of human anatomy and physiology, all with labs. It requires a C or better in each prerequisite.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The School of Nursing says classes typically run from 8 a.m. to 5 p.m., with some clinical work in the evenings and on weekends. Students get a calendar at the start of each semester and can discuss work commitments with a faculty adviser.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ummc-accelerated-nursing-jackson-expansion-oxford-fall-start.png",
+    "sha256": "034a5be7671ab5095cc30b7d20204e3a4166c724b9debd81b0e7a66798f75b5f",
+    "alt_text": "UMMC\u2019s accelerated nursing class in Jackson grows to 90 on Jan. 4. Oxford admits students in the fall.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-24T01:46:28.473781+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News evening edition on December 23, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
