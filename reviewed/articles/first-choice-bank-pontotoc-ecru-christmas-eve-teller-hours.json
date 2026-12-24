@@ -1,0 +1,129 @@
+{
+  "title": "First Choice Bank closes at noon Christmas Eve in Pontotoc and Ecru",
+  "excerpt": "The noon cutoff also applies to customers using a machine to reach a teller. First Choice says its ATMs will remain available around the clock.",
+  "locality": "Two offices in Pontotoc and a branch in Ecru, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:first-choice-bank:2026-12-24:christmas-hours"
+  ],
+  "sources": [
+    {
+      "id": "notice",
+      "title": "First Choice Bank\u2019s Christmas hours, shared by the Town of Ecru",
+      "url": "https://www.facebook.com/1204361708550928/posts/1505480271772402",
+      "publisher": "Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-12-24T01:40:38.326973+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-12-23T14:06:19+00:00"
+    },
+    {
+      "id": "list",
+      "title": "First Choice Bank branch directory",
+      "url": "https://api.fdic.gov/banks/locations?filters=STALP%3AMS+AND+NAME%3A%22First+Choice+Bank%22&fields=NAME%2COFFNAME%2CADDRESS%2CCITY%2CSTALP%2CZIP%2CCERT&limit=20&format=json",
+      "publisher": "Federal Deposit Insurance Corporation",
+      "role": "background",
+      "verified_at": "2026-12-24T01:40:38.326973+00:00",
+      "verification_url": "https://api.fdic.gov/banks/locations?filters=STALP%3AMS+AND+NAME%3A%22First+Choice+Bank%22&fields=NAME%2COFFNAME%2CADDRESS%2CCITY%2CSTALP%2CZIP%2CCERT&limit=20&format=json",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "First Choice Bank customers in Pontotoc and Ecru have until noon Thursday, Dec. 24, to see a teller before Christmas. The same cutoff applies to anyone using an interactive teller machine to reach a bank employee.",
+      "source_ids": [
+        "notice",
+        "list"
+      ],
+      "evidence": "The First Choice graphic and accompanying text specify all locations and teller-assisted ITMs. FDIC confirms the three local branches.",
+      "statistics": "Noon on Dec. 24.",
+      "date_context": "Notice shared Wednesday, Dec. 23, 2026. Thursday through Saturday are Dec. 24\u201326 in Mississippi. FDIC directory accessed Dec. 23. The bank\u2019s graphic was read in full.",
+      "locality": "Two offices in Pontotoc and a branch in Ecru, Mississippi.",
+      "identities": "First Choice Bank, Town of Ecru and Federal Deposit Insurance Corporation."
+    },
+    {
+      "id": "f2",
+      "statement": "The bank will keep its offices and teller-assisted machines closed Christmas Day and Saturday, Dec. 26, according to a notice the Town of Ecru shared Wednesday. Customers can still use First Choice ATMs at any hour.",
+      "source_ids": [
+        "notice"
+      ],
+      "evidence": "The Dec. 23 post and the signed First Choice holiday graphic both distinguish teller availability from round-the-clock ATM service.",
+      "statistics": "Dec. 25 and 26. ATMs available 24 hours a day.",
+      "date_context": "Notice shared Wednesday, Dec. 23, 2026. Thursday through Saturday are Dec. 24\u201326 in Mississippi. FDIC directory accessed Dec. 23. The bank\u2019s graphic was read in full.",
+      "locality": "Two offices in Pontotoc and a branch in Ecru, Mississippi.",
+      "identities": "First Choice Bank, Town of Ecru and Federal Deposit Insurance Corporation."
+    },
+    {
+      "id": "f3",
+      "statement": "The holiday schedule covers both Pontotoc offices, at 19 S. Main St. and on Highway 15 North, as well as the Ecru branch at 7670 Highway 15 North.",
+      "source_ids": [
+        "notice",
+        "list"
+      ],
+      "evidence": "All locations are included. The FDIC lists two Pontotoc branches and one in Ecru under certificate 5006. Addresses also confirmed in the bank\u2019s directory.",
+      "statistics": "Two in Pontotoc and one in Ecru. Address numbers 19 and 7670.",
+      "date_context": "Notice shared Wednesday, Dec. 23, 2026. Thursday through Saturday are Dec. 24\u201326 in Mississippi. FDIC directory accessed Dec. 23. The bank\u2019s graphic was read in full.",
+      "locality": "Two offices in Pontotoc and a branch in Ecru, Mississippi.",
+      "identities": "First Choice Bank, Town of Ecru and Federal Deposit Insurance Corporation."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "First Choice Bank customers in Pontotoc and Ecru have until noon Thursday, Dec. 24, to see a teller before Christmas. The same cutoff applies to anyone using an interactive teller machine to reach a bank employee.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The bank will keep its offices and teller-assisted machines closed Christmas Day and Saturday, Dec. 26, according to a notice the Town of Ecru shared Wednesday. Customers can still use First Choice ATMs at any hour.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The holiday schedule covers both Pontotoc offices, at 19 S. Main St. and on Highway 15 North, as well as the Ecru branch at 7670 Highway 15 North.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/first-choice-bank-pontotoc-ecru-christmas-eve-teller-hours.png",
+    "sha256": "40b77c554fbd621e2747ea321cfef489a649cd007ec17e59fde847fcad03b94e",
+    "alt_text": "Pontotoc and Ecru teller service ends at noon Dec. 24 and stays closed Dec. 25 and 26. ATMs remain available.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News evening desk",
+    "reviewed_at": "2026-12-24T01:40:38.326973+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News evening edition on December 23, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
