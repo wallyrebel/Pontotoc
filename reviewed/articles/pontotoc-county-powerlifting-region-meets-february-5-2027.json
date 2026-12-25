@@ -1,0 +1,179 @@
+{
+  "title": "Pontotoc hosts one of three regional powerlifting meets on the county schedule Feb. 5",
+  "excerpt": "Pontotoc\u2019s boys lift at home Feb. 5 as North Pontotoc\u2019s boys travel to Itawamba and South Pontotoc\u2019s girls head to Kosciusko.",
+  "locality": "Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc-county:powerlifting:2027:regional-meets"
+  ],
+  "sources": [
+    {
+      "id": "meets",
+      "title": "2027 powerlifting dates and sites, including the meet spreadsheet",
+      "url": "https://www.misshsaa.com/2026/07/15/2027-powerlifting-dates-and-sites/",
+      "publisher": "Mississippi High School Activities Association",
+      "role": "event",
+      "verified_at": "2026-12-25T19:55:22.741982+00:00",
+      "verification_url": "https://www.misshsaa.com/2026/07/15/2027-powerlifting-dates-and-sites/",
+      "published_at": "2026-07-15T17:17:27Z"
+    },
+    {
+      "id": "boys",
+      "title": "Boys powerlifting region assignments for 2025\u201327",
+      "url": "https://www.misshsaa.com/2024/11/20/2025-27-boys-powerlifting-regions/",
+      "publisher": "Mississippi High School Activities Association",
+      "role": "background",
+      "verified_at": "2026-12-25T19:55:22.741982+00:00",
+      "verification_url": "https://www.misshsaa.com/2024/11/20/2025-27-boys-powerlifting-regions/",
+      "published_at": "2024-11-21T00:18:16Z"
+    },
+    {
+      "id": "girls",
+      "title": "Girls powerlifting region assignments for 2025\u201327",
+      "url": "https://www.misshsaa.com/2024/11/20/2025-27-girls-powerlifting-regions/",
+      "publisher": "Mississippi High School Activities Association",
+      "role": "background",
+      "verified_at": "2026-12-25T19:55:22.741982+00:00",
+      "verification_url": "https://www.misshsaa.com/2024/11/20/2025-27-girls-powerlifting-regions/",
+      "published_at": "2024-11-21T00:10:02Z"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Three Pontotoc County powerlifting teams have regional meets in three different places Friday, Feb. 5. Pontotoc hosts the Class 5A Region 1 boys meet, North Pontotoc\u2019s boys go to Itawamba and South Pontotoc\u2019s girls travel to Kosciusko.",
+      "source_ids": [
+        "meets",
+        "boys",
+        "girls"
+      ],
+      "evidence": "The MHSAA schedule lists the same date in rows 40, 31 and 99. The current assignments place the schools in 5A Region 1, 4A Region 1 and 4A Region 2, respectively.",
+      "statistics": "Three of the six local teams lift Feb. 5.",
+      "date_context": "January and February 2027, Central time. MHSAA schedule published July 15, 2026, checked Dec. 25 with the 2025\u201327 region assignments.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Pontotoc, North Pontotoc and South Pontotoc high school boys and girls powerlifting teams"
+    },
+    {
+      "id": "f2",
+      "statement": "The Pontotoc girls open the county\u2019s regional schedule Saturday, Jan. 30, at East Union. The Mississippi High School Activities Association places the same six schools in Class 5A Region 1 for boys and girls. Caledonia, Columbus, Lafayette, New Hope and West Point join Pontotoc.",
+      "source_ids": [
+        "meets",
+        "girls",
+        "boys"
+      ],
+      "evidence": "Row 107 gives the first of the six dates for local teams. The two 5A Region 1 lists have the same six schools.",
+      "statistics": "Six schools assigned to each division.",
+      "date_context": "January and February 2027, Central time. MHSAA schedule published July 15, 2026, checked Dec. 25 with the 2025\u201327 region assignments.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Pontotoc, North Pontotoc and South Pontotoc high school boys and girls powerlifting teams"
+    },
+    {
+      "id": "f3",
+      "statement": "North Pontotoc is the only one of the three schools with both teams going to the same site. Itawamba hosts the Class 4A Region 1 girls Thursday, Feb. 4, and the boys the next day. Both regional lists include 10 schools, among them New Albany, Corinth and Ripley.",
+      "source_ids": [
+        "meets",
+        "girls",
+        "boys"
+      ],
+      "evidence": "Rows 98 and 31 list Itawamba on successive days. Both 4A Region 1 tables list North Pontotoc, New Albany, Corinth and Ripley.",
+      "statistics": "10 schools in each 4A Region 1 group.",
+      "date_context": "January and February 2027, Central time. MHSAA schedule published July 15, 2026, checked Dec. 25 with the 2025\u201327 region assignments.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Pontotoc, North Pontotoc and South Pontotoc high school boys and girls powerlifting teams"
+    },
+    {
+      "id": "f4",
+      "statement": "South Pontotoc has the longest gap between meets. Eight days after the girls lift in Kosciusko, the boys head to Senatobia on Saturday, Feb. 13. South Pontotoc is one of seven schools in the Class 4A Region 2 girls group and nine in the boys group.",
+      "source_ids": [
+        "meets",
+        "girls",
+        "boys"
+      ],
+      "evidence": "Rows 99 and 32 list Kosciusko and Senatobia. The region lists give seven girls programs and nine boys programs. The other schools have gaps of one and six days.",
+      "statistics": "Feb. 5 to Feb. 13 is eight days.",
+      "date_context": "January and February 2027, Central time. MHSAA schedule published July 15, 2026, checked Dec. 25 with the 2025\u201327 region assignments.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Pontotoc, North Pontotoc and South Pontotoc high school boys and girls powerlifting teams"
+    },
+    {
+      "id": "f5",
+      "statement": "The association\u2019s schedule lists dates and sites for all six meets. It does not give start times.",
+      "source_ids": [
+        "meets"
+      ],
+      "evidence": "The published table identifies class, region, site and date only.",
+      "statistics": "Six regional entries.",
+      "date_context": "January and February 2027, Central time. MHSAA schedule published July 15, 2026, checked Dec. 25 with the 2025\u201327 region assignments.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Pontotoc, North Pontotoc and South Pontotoc high school boys and girls powerlifting teams"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Three Pontotoc County powerlifting teams have regional meets in three different places Friday, Feb. 5. Pontotoc hosts the Class 5A Region 1 boys meet, North Pontotoc\u2019s boys go to Itawamba and South Pontotoc\u2019s girls travel to Kosciusko.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Pontotoc girls open the county\u2019s regional schedule Saturday, Jan. 30, at East Union. The Mississippi High School Activities Association places the same six schools in Class 5A Region 1 for boys and girls. Caledonia, Columbus, Lafayette, New Hope and West Point join Pontotoc.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "North Pontotoc is the only one of the three schools with both teams going to the same site. Itawamba hosts the Class 4A Region 1 girls Thursday, Feb. 4, and the boys the next day. Both regional lists include 10 schools, among them New Albany, Corinth and Ripley.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "South Pontotoc has the longest gap between meets. Eight days after the girls lift in Kosciusko, the boys head to Senatobia on Saturday, Feb. 13. South Pontotoc is one of seven schools in the Class 4A Region 2 girls group and nine in the boys group.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The association\u2019s schedule lists dates and sites for all six meets. It does not give start times.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-county-powerlifting-region-meets-february-5-2027.png",
+    "sha256": "6634886428fe1912e982230f4b84e32a04ba40f90012f721585cfa31f286d4a6",
+    "alt_text": "Feb. 5 regional powerlifting sites include Pontotoc for Pontotoc boys, Itawamba for North Pontotoc boys and Kosciusko for South Pontotoc girls.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-25T19:55:22.741982+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental edition on December 25, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
