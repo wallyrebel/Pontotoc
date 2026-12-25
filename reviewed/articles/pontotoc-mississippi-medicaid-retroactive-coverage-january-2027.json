@@ -1,0 +1,205 @@
+{
+  "title": "Mississippi Medicaid shortens retroactive coverage to two months starting Jan. 1",
+  "excerpt": "For Pontotoc County residents applying in January, November is the earliest month that could qualify. The state counts the day it receives the application.",
+  "locality": "Pontotoc County and the New Albany regional office in Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:medicaid:2027-01-01:retroactive-eligibility-period"
+  ],
+  "sources": [
+    {
+      "id": "notice",
+      "title": "Mississippi\u2019s Nov. 17 notice on retroactive Medicaid coverage",
+      "url": "https://www.medicaid.ms.gov/news/retroactive-medicaid-coverage-policy-change",
+      "publisher": "Mississippi Division of Medicaid",
+      "role": "event",
+      "verified_at": "2026-12-25T22:21:05.242370+00:00",
+      "verification_url": "https://www.medicaid.ms.gov/news/retroactive-medicaid-coverage-policy-change",
+      "published_at": "2026-11-17T00:00:00-06:00"
+    },
+    {
+      "id": "offices",
+      "title": "Regional offices by county",
+      "url": "https://www.medicaid.ms.gov/regional-office-locations",
+      "publisher": "Mississippi Division of Medicaid",
+      "role": "background",
+      "verified_at": "2026-12-25T22:21:05.242370+00:00",
+      "verification_url": "https://www.medicaid.ms.gov/regional-office-locations",
+      "published_at": null
+    },
+    {
+      "id": "apply",
+      "title": "Mississippi Common Web Portal",
+      "url": "https://www.access.ms.gov/",
+      "publisher": "State of Mississippi",
+      "role": "background",
+      "verified_at": "2026-12-25T22:21:05.242370+00:00",
+      "verification_url": "https://www.access.ms.gov/",
+      "published_at": null
+    },
+    {
+      "id": "cms",
+      "title": "Nov. 18 federal bulletin, Section 71112 on pages 2 and 28 (PDF)",
+      "url": "https://www.medicaid.gov/federal-policy-guidance/downloads/cib111826.pdf",
+      "publisher": "Centers for Medicare & Medicaid Services",
+      "role": "background",
+      "verified_at": "2026-12-25T22:21:05.242370+00:00",
+      "verification_url": "https://www.medicaid.gov/federal-policy-guidance/downloads/cib111826.pdf",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "A Pontotoc County resident who applies for Mississippi Medicaid in January could get help with eligible medical bills dating back to Nov. 1. An October bill would fall outside the new coverage window.",
+      "source_ids": [
+        "notice",
+        "cms",
+        "offices"
+      ],
+      "evidence": "Mississippi gives Nov. 1, 2026, as the earliest possible date for a January 2027 application. The state directory names Pontotoc County.",
+      "statistics": "November and December are the two months preceding January.",
+      "date_context": "Mississippi notice dated Nov. 17, 2026, at midnight local time. Federal bulletin dated Nov. 18, 2026, without a publication time. The change takes effect Jan. 1, 2027.",
+      "locality": "Pontotoc County and the New Albany regional office in Mississippi",
+      "identities": "Mississippi Division of Medicaid and Centers for Medicare & Medicaid Services"
+    },
+    {
+      "id": "f2",
+      "statement": "Starting Jan. 1, the Mississippi Division of Medicaid will reduce the maximum period for retroactive coverage from three months to two for applications and reinstatements.",
+      "source_ids": [
+        "notice"
+      ],
+      "evidence": "The state\u2019s Nov. 17 announcement specifies the effective date and maximum period for both filings.",
+      "statistics": "The maximum falls by one month.",
+      "date_context": "Mississippi notice dated Nov. 17, 2026, at midnight local time. Federal bulletin dated Nov. 18, 2026, without a publication time. The change takes effect Jan. 1, 2027.",
+      "locality": "Pontotoc County and the New Albany regional office in Mississippi",
+      "identities": "Mississippi Division of Medicaid and Centers for Medicare & Medicaid Services"
+    },
+    {
+      "id": "f3",
+      "statement": "The date that counts is the day the division receives the application. The agency urges people to apply as soon as they need coverage and warns that a delay in the mail could cost an applicant a month of eligibility.",
+      "source_ids": [
+        "notice"
+      ],
+      "evidence": "The state describes receipt as the application date and specifically flags mailing delays.",
+      "statistics": "One prior month could be lost if receipt crosses into the following month.",
+      "date_context": "Mississippi notice dated Nov. 17, 2026, at midnight local time. Federal bulletin dated Nov. 18, 2026, without a publication time. The change takes effect Jan. 1, 2027.",
+      "locality": "Pontotoc County and the New Albany regional office in Mississippi",
+      "identities": "Mississippi Division of Medicaid and Centers for Medicare & Medicaid Services"
+    },
+    {
+      "id": "f4",
+      "statement": "For example, if an application arrives in February instead of January, the two prior months would be December and January. November would drop out. To qualify for retroactive coverage, the person must have been eligible when the care was provided.",
+      "source_ids": [
+        "notice",
+        "cms"
+      ],
+      "evidence": "The federal bulletin measures the period in calendar months before the application month and requires eligibility at the time of service. The example uses Mississippi\u2019s announced maximum.",
+      "statistics": "February 2027 follows December 2026 and January 2027.",
+      "date_context": "Mississippi notice dated Nov. 17, 2026, at midnight local time. Federal bulletin dated Nov. 18, 2026, without a publication time. The change takes effect Jan. 1, 2027.",
+      "locality": "Pontotoc County and the New Albany regional office in Mississippi",
+      "identities": "Mississippi Division of Medicaid and Centers for Medicare & Medicaid Services"
+    },
+    {
+      "id": "f5",
+      "statement": "Pontotoc County residents can contact the New Albany regional office at 850 Denmill Road or call 662-534-0441. The office also serves Benton, Tippah and Union counties.",
+      "source_ids": [
+        "offices"
+      ],
+      "evidence": "The New Albany listing supplies the street address, telephone number and four counties.",
+      "statistics": "850 Denmill Road, New Albany, Mississippi. Voice line 662-534-0441.",
+      "date_context": "Mississippi notice dated Nov. 17, 2026, at midnight local time. Federal bulletin dated Nov. 18, 2026, without a publication time. The change takes effect Jan. 1, 2027.",
+      "locality": "Pontotoc County and the New Albany regional office in Mississippi",
+      "identities": "Mississippi Division of Medicaid and Centers for Medicare & Medicaid Services"
+    },
+    {
+      "id": "f6",
+      "statement": "The division accepts applications online through the Mississippi Common Web Portal, by fax at 601-576-4164 or in person at a regional office. The statewide member helpline is 800-421-2408.",
+      "source_ids": [
+        "notice",
+        "apply"
+      ],
+      "evidence": "The public notice gives the statewide application fax, online link and member number. The linked state portal identifies itself by name.",
+      "statistics": "Application fax 601-576-4164. Member line 800-421-2408.",
+      "date_context": "Mississippi notice dated Nov. 17, 2026, at midnight local time. Federal bulletin dated Nov. 18, 2026, without a publication time. The change takes effect Jan. 1, 2027.",
+      "locality": "Pontotoc County and the New Albany regional office in Mississippi",
+      "identities": "Mississippi Division of Medicaid and Centers for Medicare & Medicaid Services"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "A Pontotoc County resident who applies for Mississippi Medicaid in January could get help with eligible medical bills dating back to Nov. 1. An October bill would fall outside the new coverage window.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Starting Jan. 1, the Mississippi Division of Medicaid will reduce the maximum period for retroactive coverage from three months to two for applications and reinstatements.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The date that counts is the day the division receives the application. The agency urges people to apply as soon as they need coverage and warns that a delay in the mail could cost an applicant a month of eligibility.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "For example, if an application arrives in February instead of January, the two prior months would be December and January. November would drop out. To qualify for retroactive coverage, the person must have been eligible when the care was provided.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Pontotoc County residents can contact the New Albany regional office at 850 Denmill Road or call 662-534-0441. The office also serves Benton, Tippah and Union counties.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "The division accepts applications online through the Mississippi Common Web Portal, by fax at 601-576-4164 or in person at a regional office. The statewide member helpline is 800-421-2408.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-mississippi-medicaid-retroactive-coverage-january-2027.png",
+    "sha256": "77b80e1a42fd8c0af26c4c3c6afab12ef24d37832a57d0c1d49bb184bb6362e8",
+    "alt_text": "Under Mississippi\u2019s two-month limit, a January 2027 application can reach back to Nov. 1, 2026, and a February application to Dec. 1, 2026. Eligibility at the time of care is required.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-25T22:21:05.242370+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 25, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
