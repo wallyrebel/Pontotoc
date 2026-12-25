@@ -1,0 +1,229 @@
+{
+  "title": "South Pontotoc girls outscore opponents by 31 points a game heading into Father Ryan matchup",
+  "excerpt": "South Pontotoc has held six teams below 20 points in a 16\u20130 start. The boys face a Crescent team that has scored 70 or more in five of its last seven games.",
+  "locality": "South Pontotoc High School, Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:south:girls-basketball:2026-12-25:first-sixteen-defense-father-ryan",
+    "ms:pontotoc:south:boys-basketball:2026-12-25:crescent-scoring-comparison"
+  ],
+  "sources": [
+    {
+      "id": "girls",
+      "title": "South Pontotoc girls game results",
+      "url": "https://www.maxpreps.com/ms/pontotoc/south-pontotoc-cougars/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-25T15:18:07.664586+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/south-pontotoc-cougars/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "ryan",
+      "title": "Father Ryan girls scoring and results",
+      "url": "https://www.maxpreps.com/tn/nashville/father-ryan-irish/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-25T15:18:07.664586+00:00",
+      "verification_url": "https://www.maxpreps.com/tn/nashville/father-ryan-irish/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "gmatch",
+      "title": "Dec. 28 girls matchup",
+      "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/father-ryan-nashville-tn-vs-south-pontotoc-ms/12-28-2026/?c=7facb109-1cc1-4af0-9acc-39e9e07b8c1a",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-25T15:18:07.664586+00:00",
+      "verification_url": "https://www.maxpreps.com/inter-state/basketball/girls/game/father-ryan-nashville-tn-vs-south-pontotoc-ms/12-28-2026/?c=7facb109-1cc1-4af0-9acc-39e9e07b8c1a",
+      "published_at": null
+    },
+    {
+      "id": "boys",
+      "title": "South Pontotoc boys game results",
+      "url": "https://www.maxpreps.com/ms/pontotoc/south-pontotoc-cougars/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-25T15:18:07.664586+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/south-pontotoc-cougars/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "crescent",
+      "title": "Crescent boys scoring and results",
+      "url": "https://www.maxpreps.com/sc/iva/crescent-tigers/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-25T15:18:07.664586+00:00",
+      "verification_url": "https://www.maxpreps.com/sc/iva/crescent-tigers/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "bmatch",
+      "title": "Dec. 28 boys matchup",
+      "url": "https://www.maxpreps.com/inter-state/basketball/game/crescent-iva-sc-vs-south-pontotoc-ms/12-28-2026/?c=fd76c610-a0c5-4e12-9ac6-7df2fb3b3cd2",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-25T15:18:07.664586+00:00",
+      "verification_url": "https://www.maxpreps.com/inter-state/basketball/game/crescent-iva-sc-vs-south-pontotoc-ms/12-28-2026/?c=fd76c610-a0c5-4e12-9ac6-7df2fb3b3cd2",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "South Pontotoc\u2019s girls have scored more than twice as many points as they\u2019ve allowed in 16 wins. The Cougars take a 16\u20130 record and an average winning margin of 31 points into Monday\u2019s game against Father Ryan of Nashville, Tennessee.",
+      "source_ids": [
+        "girls",
+        "ryan",
+        "gmatch"
+      ],
+      "evidence": "All 16 listed finals are wins. The schedule totals 952 points for and 456 against. The Dec. 28 game page and both schedules agree on the opponent.",
+      "statistics": "952 exceeds twice 456. The 496-point difference divided by 16 is 31.",
+      "date_context": "MaxPreps 2026\u201327 varsity records checked Dec. 25, 2026. Totals cover completed games through Dec. 19. Both matchups are scheduled for Monday, Dec. 28. No tip time is asserted.",
+      "locality": "South Pontotoc High School, Pontotoc County, Mississippi",
+      "identities": "South Pontotoc Cougars, Father Ryan Irish of Nashville, Tennessee, and Crescent Tigers of Iva, South Carolina"
+    },
+    {
+      "id": "f2",
+      "statement": "The Cougars average 59.5 points a game and give up 28.5, according to a Pontotoc News tally of the final scores on MaxPreps. Six times they\u2019ve held an opponent below 20. Three of those games came in a four-day stretch just before the break.",
+      "source_ids": [
+        "girls"
+      ],
+      "evidence": "Opponent totals below 20 were 16, 19, 19, 17, 19 and 8. The last three came Dec. 14\u201317.",
+      "statistics": "952 and 456 divided by 16 give 59.5 and 28.5. Six of 16 below 20.",
+      "date_context": "MaxPreps 2026\u201327 varsity records checked Dec. 25, 2026. Totals cover completed games through Dec. 19. Both matchups are scheduled for Monday, Dec. 28. No tip time is asserted.",
+      "locality": "South Pontotoc High School, Pontotoc County, Mississippi",
+      "identities": "South Pontotoc Cougars, Father Ryan Irish of Nashville, Tennessee, and Crescent Tigers of Iva, South Carolina"
+    },
+    {
+      "id": "f3",
+      "statement": "Hamilton scored 17 against South Pontotoc on Dec. 14. North Pontotoc scored 19 the next night, and Bruce managed eight on Dec. 17. Those three teams combined for 44 points, one fewer than South Pontotoc scored in the Bruce game alone.",
+      "source_ids": [
+        "girls"
+      ],
+      "evidence": "South Pontotoc won 65\u201317, 57\u201319 and 45\u20138 in its final three games before the break.",
+      "statistics": "17 + 19 + 8 = 44. South Pontotoc scored 45 against Bruce.",
+      "date_context": "MaxPreps 2026\u201327 varsity records checked Dec. 25, 2026. Totals cover completed games through Dec. 19. Both matchups are scheduled for Monday, Dec. 28. No tip time is asserted.",
+      "locality": "South Pontotoc High School, Pontotoc County, Mississippi",
+      "identities": "South Pontotoc Cougars, Father Ryan Irish of Nashville, Tennessee, and Crescent Tigers of Iva, South Carolina"
+    },
+    {
+      "id": "f4",
+      "statement": "Father Ryan, 3\u20135, scored a season-high 55 in a 66\u201355 loss to Huntsville on Dec. 18. That\u2019s four more points than any team has scored against South Pontotoc this season. Mooreville had 51 in a nine-point loss to the Cougars on Nov. 24.",
+      "source_ids": [
+        "ryan",
+        "girls",
+        "gmatch"
+      ],
+      "evidence": "The highest of eight Irish point totals is 55. The highest opponent total in South Pontotoc\u2019s 16 results was Mooreville\u2019s 51.",
+      "statistics": "55 minus 51 is four. South Pontotoc beat Mooreville 60\u201351.",
+      "date_context": "MaxPreps 2026\u201327 varsity records checked Dec. 25, 2026. Totals cover completed games through Dec. 19. Both matchups are scheduled for Monday, Dec. 28. No tip time is asserted.",
+      "locality": "South Pontotoc High School, Pontotoc County, Mississippi",
+      "identities": "South Pontotoc Cougars, Father Ryan Irish of Nashville, Tennessee, and Crescent Tigers of Iva, South Carolina"
+    },
+    {
+      "id": "f5",
+      "statement": "The South Pontotoc boys face a different scoring test Monday, Dec. 28. Crescent of Iva, South Carolina, has scored at least 70 points in five of its past seven games and won all five. The Tigers are 7\u20133 and average 67.6 points.",
+      "source_ids": [
+        "crescent",
+        "bmatch"
+      ],
+      "evidence": "Crescent\u2019s last seven point totals were 75, 86, 80, 78, 66, 73 and 58. Both schedules and the matchup list Dec. 28.",
+      "statistics": "Five wins with 70 or more. Crescent scored 676 points in 10 games.",
+      "date_context": "MaxPreps 2026\u201327 varsity records checked Dec. 25, 2026. Totals cover completed games through Dec. 19. Both matchups are scheduled for Monday, Dec. 28. No tip time is asserted.",
+      "locality": "South Pontotoc High School, Pontotoc County, Mississippi",
+      "identities": "South Pontotoc Cougars, Father Ryan Irish of Nashville, Tennessee, and Crescent Tigers of Iva, South Carolina"
+    },
+    {
+      "id": "f6",
+      "statement": "Only Oxford has reached 70 against the South Pontotoc boys, winning 77\u201353 on Dec. 1. The Cougars are 6\u201310 after a 55\u201341 win over Bruce on Dec. 17.",
+      "source_ids": [
+        "boys",
+        "bmatch"
+      ],
+      "evidence": "The 16 final scores show one opponent with at least 70. The Cougars\u2019 most recent result was the Bruce win.",
+      "statistics": "Oxford 77, South Pontotoc 53. South Pontotoc 55, Bruce 41.",
+      "date_context": "MaxPreps 2026\u201327 varsity records checked Dec. 25, 2026. Totals cover completed games through Dec. 19. Both matchups are scheduled for Monday, Dec. 28. No tip time is asserted.",
+      "locality": "South Pontotoc High School, Pontotoc County, Mississippi",
+      "identities": "South Pontotoc Cougars, Father Ryan Irish of Nashville, Tennessee, and Crescent Tigers of Iva, South Carolina"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "South Pontotoc\u2019s girls have scored more than twice as many points as they\u2019ve allowed in 16 wins. The Cougars take a 16\u20130 record and an average winning margin of 31 points into Monday\u2019s game against Father Ryan of Nashville, Tennessee.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Cougars average 59.5 points a game and give up 28.5, according to a Pontotoc News tally of the final scores on MaxPreps. Six times they\u2019ve held an opponent below 20. Three of those games came in a four-day stretch just before the break.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Hamilton scored 17 against South Pontotoc on Dec. 14. North Pontotoc scored 19 the next night, and Bruce managed eight on Dec. 17. Those three teams combined for 44 points, one fewer than South Pontotoc scored in the Bruce game alone.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Father Ryan, 3\u20135, scored a season-high 55 in a 66\u201355 loss to Huntsville on Dec. 18. That\u2019s four more points than any team has scored against South Pontotoc this season. Mooreville had 51 in a nine-point loss to the Cougars on Nov. 24.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The South Pontotoc boys face a different scoring test Monday, Dec. 28. Crescent of Iva, South Carolina, has scored at least 70 points in five of its past seven games and won all five. The Tigers are 7\u20133 and average 67.6 points.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Only Oxford has reached 70 against the South Pontotoc boys, winning 77\u201353 on Dec. 1. The Cougars are 6\u201310 after a 55\u201341 win over Bruce on Dec. 17.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/south-pontotoc-girls-basketball-scoring-margin-father-ryan-crescent.png",
+    "sha256": "0391eb5ebb761b21739a644a49702be882565645414d63521e63ac676167a72a",
+    "alt_text": "South Pontotoc girls averaged 59.5 points and allowed 28.5 for a 31-point margin through 16 wins.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-25T15:18:07.664586+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f5"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 25, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
