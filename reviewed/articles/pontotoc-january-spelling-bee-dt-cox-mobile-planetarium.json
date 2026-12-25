@@ -1,0 +1,171 @@
+{
+  "title": "Pontotoc\u2019s countywide spelling bee and D.T. Cox planetarium visit both start Jan. 11",
+  "excerpt": "The spelling bee runs from 5 to 6 p.m. Monday, Jan. 11. A mobile planetarium is scheduled at D.T. Cox Elementary School that Monday and Tuesday.",
+  "locality": "Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:city-schools:2027-01-11:countywide-spelling-bee",
+    "ms:pontotoc:dt-cox:2027-01-11:mobile-planetarium"
+  ],
+  "sources": [
+    {
+      "id": "bee",
+      "title": "Countywide spelling bee on Jan. 11",
+      "url": "https://www.pontotoc.school/apps/events/2027/1/11/61526277/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-12-25T15:20:47.955109+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2027/1/11/61526277/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "planet",
+      "title": "Two-day mobile planetarium visit",
+      "url": "https://www.pontotoc.school/apps/events/2027/1/11/60824913/?id=0",
+      "publisher": "Pontotoc City School District",
+      "role": "event",
+      "verified_at": "2026-12-25T15:20:47.955109+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2027/1/11/60824913/?id=0",
+      "published_at": null
+    },
+    {
+      "id": "month",
+      "title": "January 2027 district calendar",
+      "url": "https://www.pontotoc.school/apps/events/2027/1/",
+      "publisher": "Pontotoc City School District",
+      "role": "background",
+      "verified_at": "2026-12-25T15:20:47.955109+00:00",
+      "verification_url": "https://www.pontotoc.school/apps/events/2027/1/",
+      "published_at": null
+    },
+    {
+      "id": "school",
+      "title": "D.T. Cox Elementary School contact information",
+      "url": "https://dtc.pontotoc.school/apps/pages/index.jsp?uREC_ID=2109744&type=d&pREC_ID=2149020",
+      "publisher": "D.T. Cox Elementary School",
+      "role": "background",
+      "verified_at": "2026-12-25T15:20:47.955109+00:00",
+      "verification_url": "https://dtc.pontotoc.school/apps/pages/index.jsp?uREC_ID=2109744&type=d&pREC_ID=2149020",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc\u2019s countywide spelling bee is set for 5 to 6 p.m. Monday, Jan. 11, the same day a mobile planetarium begins a two-day visit to D.T. Cox Elementary School.",
+      "source_ids": [
+        "bee",
+        "planet",
+        "month",
+        "school"
+      ],
+      "evidence": "The district gives a one-hour Monday time for the bee and lists the mobile planetarium at DTC on Jan. 11 and 12. The school identifies itself as DT Cox Elementary.",
+      "statistics": "Jan. 11 from 5 to 6 p.m. for the bee. Two days for the planetarium.",
+      "date_context": "January 2027 district dates checked Dec. 25, 2026. All hours are local Central time. Calendar listings are undated. The spelling bee venue and public access have not been announced in the listings.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc City School District and D.T. Cox Elementary School"
+    },
+    {
+      "id": "f2",
+      "statement": "The Pontotoc City School District calendar gives the hour for the spelling bee but lists no venue. Families can check with the district at 662-489-3336 before making the trip.",
+      "source_ids": [
+        "bee",
+        "month"
+      ],
+      "evidence": "The event page has a date and time with no location. The phone number belongs to the district office.",
+      "statistics": "District phone 662-489-3336.",
+      "date_context": "January 2027 district dates checked Dec. 25, 2026. All hours are local Central time. Calendar listings are undated. The spelling bee venue and public access have not been announced in the listings.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc City School District and D.T. Cox Elementary School"
+    },
+    {
+      "id": "f3",
+      "statement": "The planetarium visit at D.T. Cox continues through Tuesday, Jan. 12. The school is at 304 Clark St. Its office number is 662-489-2454. The calendar gives no individual class times or public viewing hours.",
+      "source_ids": [
+        "planet",
+        "school"
+      ],
+      "evidence": "District event spans Jan. 11\u201312 without a class timetable. The elementary school gives its address and telephone on its contact page.",
+      "statistics": "Jan. 11 and 12 at D.T. Cox. School address 304 Clark St. and phone 662-489-2454.",
+      "date_context": "January 2027 district dates checked Dec. 25, 2026. All hours are local Central time. Calendar listings are undated. The spelling bee venue and public access have not been announced in the listings.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc City School District and D.T. Cox Elementary School"
+    },
+    {
+      "id": "f4",
+      "statement": "Both events fall in the first full week of classes after Christmas break. The district has set aside Monday, Jan. 4, for staff training. Students return Tuesday, Jan. 5, and report cards follow Wednesday, Jan. 6.",
+      "source_ids": [
+        "month"
+      ],
+      "evidence": "January entries show professional development Monday, students back Tuesday and report cards Wednesday. The next Monday is the 11th.",
+      "statistics": "Jan. 4, 5 and 6 precede the week of Jan. 11.",
+      "date_context": "January 2027 district dates checked Dec. 25, 2026. All hours are local Central time. Calendar listings are undated. The spelling bee venue and public access have not been announced in the listings.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc City School District and D.T. Cox Elementary School"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc\u2019s countywide spelling bee is set for 5 to 6 p.m. Monday, Jan. 11, the same day a mobile planetarium begins a two-day visit to D.T. Cox Elementary School.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Pontotoc City School District calendar gives the hour for the spelling bee but lists no venue. Families can check with the district at 662-489-3336 before making the trip.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The planetarium visit at D.T. Cox continues through Tuesday, Jan. 12. The school is at 304 Clark St. Its office number is 662-489-2454. The calendar gives no individual class times or public viewing hours.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Both events fall in the first full week of classes after Christmas break. The district has set aside Monday, Jan. 4, for staff training. Students return Tuesday, Jan. 5, and report cards follow Wednesday, Jan. 6.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-january-spelling-bee-dt-cox-mobile-planetarium.png",
+    "sha256": "36110fa6a6d8e00559f0bc1a162721b5fa3e87c1fe1550ba8f0dd8e62b26f32a",
+    "alt_text": "Pontotoc students return Jan. 5. The spelling bee is Jan. 11 from 5 to 6 p.m. and the planetarium visits D.T. Cox Jan. 11\u201312.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-25T15:20:47.955109+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 25, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
