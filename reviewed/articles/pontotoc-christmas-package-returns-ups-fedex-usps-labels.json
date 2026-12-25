@@ -1,0 +1,217 @@
+{
+  "title": "Returning a Christmas gift in Pontotoc? Check the label before choosing a drop-off",
+  "excerpt": "The UPS stop at CVS takes packages with labels attached. FedEx lists return services on South Main, and USPS can print eligible labels at participating counters.",
+  "locality": "Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:2026-12-26:holiday-package-returns-carrier-options"
+  ],
+  "sources": [
+    {
+      "id": "ups",
+      "title": "Pontotoc UPS Access Point hours and drop-off requirements",
+      "url": "https://locations.ups.com/us/en/ms/pontotoc/access-point-location-174667.html",
+      "publisher": "UPS",
+      "role": "event",
+      "verified_at": "2026-12-25T15:28:23.158381+00:00",
+      "verification_url": "https://locations.ups.com/us/en/ms/pontotoc/access-point-location-174667.html",
+      "published_at": null
+    },
+    {
+      "id": "fedex",
+      "title": "Town Square Post Office shipping and return services",
+      "url": "https://local.fedex.com/en-us/ms/pontotoc/40154",
+      "publisher": "FedEx",
+      "role": "event",
+      "verified_at": "2026-12-25T15:28:23.158381+00:00",
+      "verification_url": "https://local.fedex.com/en-us/ms/pontotoc/40154",
+      "published_at": null
+    },
+    {
+      "id": "holiday",
+      "title": "Dec. 8 USPS announcement on Saturday service after Christmas",
+      "url": "https://about.usps.com/newsroom/national-releases/2026/1208-usps-is-ready-for-the-busiest-week-of-2026.htm",
+      "publisher": "U.S. Postal Service",
+      "role": "background",
+      "verified_at": "2026-12-25T15:28:23.158381+00:00",
+      "verification_url": "https://about.usps.com/newsroom/national-releases/2026/1208-usps-is-ready-for-the-busiest-week-of-2026.htm",
+      "published_at": null
+    },
+    {
+      "id": "broker",
+      "title": "How to print a prepaid USPS Label Broker return label",
+      "url": "https://www.usps.com/business/label-broker.htm",
+      "publisher": "U.S. Postal Service",
+      "role": "background",
+      "verified_at": "2026-12-25T15:28:23.158381+00:00",
+      "verification_url": "https://www.usps.com/business/label-broker.htm",
+      "published_at": null
+    },
+    {
+      "id": "locate",
+      "title": "Find a USPS counter with Label Broker service",
+      "url": "https://tools.usps.com/locations/home.htm?filters=LBRORETAIL",
+      "publisher": "U.S. Postal Service",
+      "role": "background",
+      "verified_at": "2026-12-25T15:28:23.158381+00:00",
+      "verification_url": "https://tools.usps.com/locations/home.htm?filters=LBRORETAIL",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc shoppers returning a Christmas gift this weekend can save a trip by checking what the seller sent them. A box with a UPS label attached can go to the CVS on Highway 15 North. A USPS Label Broker code calls for a different stop if you need the label printed.",
+      "source_ids": [
+        "ups",
+        "broker"
+      ],
+      "evidence": "UPS lists the CVS point for prepackaged, prelabeled shipments. USPS directs people with Label Broker IDs who need printing to participating locations.",
+      "statistics": "None asserted.",
+      "date_context": "Carrier listings checked Friday, Dec. 25, 2026. Saturday is Dec. 26 and Sunday is Dec. 27. Hours are regular local hours. No special holiday opening, exact collection or retailer deadline is asserted. The USPS release is dated Dec. 8, 2026, without a time of day.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "UPS Access Point inside CVS, FedEx Authorized ShipCenter at Town Square Post Office and U.S. Postal Service"
+    },
+    {
+      "id": "f2",
+      "statement": "The UPS Access Point inside CVS at 135 Highway 15 North takes packages that are already packed and labeled. UPS lists regular hours of 8 a.m. to 8 p.m. Saturday and 10 a.m. to 7 p.m. Sunday.",
+      "source_ids": [
+        "ups"
+      ],
+      "evidence": "The Pontotoc listing identifies store and street address and gives separate weekend hours.",
+      "statistics": "135 Highway 15 North. Regular Saturday 8 a.m.\u20138 p.m. and Sunday 10 a.m.\u20137 p.m.",
+      "date_context": "Carrier listings checked Friday, Dec. 25, 2026. Saturday is Dec. 26 and Sunday is Dec. 27. Hours are regular local hours. No special holiday opening, exact collection or retailer deadline is asserted. The USPS release is dated Dec. 8, 2026, without a time of day.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "UPS Access Point inside CVS, FedEx Authorized ShipCenter at Town Square Post Office and U.S. Postal Service"
+    },
+    {
+      "id": "f3",
+      "statement": "Those hours tell you when you can bring in a box. The UPS table lists no Saturday or Sunday cutoff for Ground or Air shipments, so a weekend drop-off doesn\u2019t tell you when the package will leave the store.",
+      "source_ids": [
+        "ups"
+      ],
+      "evidence": "The separate Ground and Air table has dashes for Saturday and Sunday. No departure time can be inferred from the store hours.",
+      "statistics": "No weekend Ground or Air cutoff shown.",
+      "date_context": "Carrier listings checked Friday, Dec. 25, 2026. Saturday is Dec. 26 and Sunday is Dec. 27. Hours are regular local hours. No special holiday opening, exact collection or retailer deadline is asserted. The USPS release is dated Dec. 8, 2026, without a time of day.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "UPS Access Point inside CVS, FedEx Authorized ShipCenter at Town Square Post Office and U.S. Postal Service"
+    },
+    {
+      "id": "f4",
+      "statement": "For FedEx returns, Town Square Post Office at 59 S. Main St. is a FedEx Authorized ShipCenter. It accepts packed, labeled FedEx returns. The location also offers packing services and supplies.",
+      "source_ids": [
+        "fedex"
+      ],
+      "evidence": "The FedEx location page lists the Pontotoc address, return shipping, packing services and packaging supplies. No claim about the shop\u2019s weekend hours or QR acceptance.",
+      "statistics": "59 S. Main St.",
+      "date_context": "Carrier listings checked Friday, Dec. 25, 2026. Saturday is Dec. 26 and Sunday is Dec. 27. Hours are regular local hours. No special holiday opening, exact collection or retailer deadline is asserted. The USPS release is dated Dec. 8, 2026, without a time of day.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "UPS Access Point inside CVS, FedEx Authorized ShipCenter at Town Square Post Office and U.S. Postal Service"
+    },
+    {
+      "id": "f5",
+      "statement": "The U.S. Postal Service says regular Saturday counter hours and mail delivery resume Dec. 26. If the seller sent a USPS Label Broker ID, look for a QR code with eight to 10 characters underneath. Take the code and the sealed package to a participating counter, where a clerk can print the label.",
+      "source_ids": [
+        "holiday",
+        "broker"
+      ],
+      "evidence": "The Dec. 8 release confirms Saturday retail and delivery service on Dec. 26. Label Broker instructions describe the ID, package preparation and printing.",
+      "statistics": "Dec. 26. The ID has eight to 10 characters.",
+      "date_context": "Carrier listings checked Friday, Dec. 25, 2026. Saturday is Dec. 26 and Sunday is Dec. 27. Hours are regular local hours. No special holiday opening, exact collection or retailer deadline is asserted. The USPS release is dated Dec. 8, 2026, without a time of day.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "UPS Access Point inside CVS, FedEx Authorized ShipCenter at Town Square Post Office and U.S. Postal Service"
+    },
+    {
+      "id": "f6",
+      "statement": "The Postal Service\u2019s location finder has a Label Broker Retail filter for finding a counter that offers the service. Customers with a printer can also use their ID to print the label at USPS.com.",
+      "source_ids": [
+        "broker",
+        "locate"
+      ],
+      "evidence": "USPS links to its filtered location finder and offers home printing. No individual post office is claimed to participate.",
+      "statistics": "None asserted.",
+      "date_context": "Carrier listings checked Friday, Dec. 25, 2026. Saturday is Dec. 26 and Sunday is Dec. 27. Hours are regular local hours. No special holiday opening, exact collection or retailer deadline is asserted. The USPS release is dated Dec. 8, 2026, without a time of day.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "UPS Access Point inside CVS, FedEx Authorized ShipCenter at Town Square Post Office and U.S. Postal Service"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc shoppers returning a Christmas gift this weekend can save a trip by checking what the seller sent them. A box with a UPS label attached can go to the CVS on Highway 15 North. A USPS Label Broker code calls for a different stop if you need the label printed.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The UPS Access Point inside CVS at 135 Highway 15 North takes packages that are already packed and labeled. UPS lists regular hours of 8 a.m. to 8 p.m. Saturday and 10 a.m. to 7 p.m. Sunday.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Those hours tell you when you can bring in a box. The UPS table lists no Saturday or Sunday cutoff for Ground or Air shipments, so a weekend drop-off doesn\u2019t tell you when the package will leave the store.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "For FedEx returns, Town Square Post Office at 59 S. Main St. is a FedEx Authorized ShipCenter. It accepts packed, labeled FedEx returns. The location also offers packing services and supplies.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The U.S. Postal Service says regular Saturday counter hours and mail delivery resume Dec. 26. If the seller sent a USPS Label Broker ID, look for a QR code with eight to 10 characters underneath. Take the code and the sealed package to a participating counter, where a clerk can print the label.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "The Postal Service\u2019s location finder has a Label Broker Retail filter for finding a counter that offers the service. Customers with a printer can also use their ID to print the label at USPS.com.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-christmas-package-returns-ups-fedex-usps-labels.png",
+    "sha256": "6f663cdbef670a11aec54915058e2bcb6a69c50ae2ae920b491413b798b23d0e",
+    "alt_text": "Pontotoc return options include UPS at 135 Highway 15 North, FedEx at 59 S. Main St. and USPS Label Broker at participating counters.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-25T15:28:23.158381+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2",
+      "f4",
+      "f5"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f4",
+      "f5"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 25, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
