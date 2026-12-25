@@ -1,0 +1,178 @@
+{
+  "title": "Pontotoc\u2019s weekend rain chances climb to 83% Saturday evening and drop by daybreak Sunday",
+  "excerpt": "Showers are likely Saturday night in Pontotoc, but the Weather Service expects light rainfall. Sunday looks mostly sunny with a high near 53.",
+  "locality": "Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:weather:2026-12-25:post-christmas-rain-timing"
+  ],
+  "sources": [
+    {
+      "id": "front",
+      "title": "Dec. 25 morning forecast discussion",
+      "url": "https://api.weather.gov/products/782f4995-ac0d-4b70-a373-62b55af656f9",
+      "publisher": "National Weather Service in Memphis",
+      "role": "event",
+      "verified_at": "2026-12-25T15:10:42.507798+00:00",
+      "verification_url": "https://api.weather.gov/products/782f4995-ac0d-4b70-a373-62b55af656f9",
+      "published_at": "2026-12-25T11:21:00+00:00"
+    },
+    {
+      "id": "hourly",
+      "title": "Hourly precipitation forecast for Pontotoc",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "publisher": "National Weather Service in Memphis",
+      "role": "background",
+      "verified_at": "2026-12-25T15:10:42.507798+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "published_at": null
+    },
+    {
+      "id": "local",
+      "title": "Pontotoc daily forecast and rainfall amounts",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "publisher": "National Weather Service in Memphis",
+      "role": "background",
+      "verified_at": "2026-12-25T15:10:42.507798+00:00",
+      "verification_url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc has an 83% chance of rain at 6 p.m. Saturday, but the National Weather Service says the showers could leave less than a tenth of an inch overnight.",
+      "source_ids": [
+        "hourly",
+        "local",
+        "front"
+      ],
+      "evidence": "The 6 p.m. local grid shows 83% for showers. The point forecast gives less than a tenth of an inch as a possible total for Saturday night.",
+      "statistics": "83% at 6 p.m. Dec. 26 and possible accumulation below 0.10 inch.",
+      "date_context": "Friday morning forecast Dec. 25, 2026, for Saturday Dec. 26 through Monday Dec. 28. Times are Central standard time. All temperatures are forecast in degrees Fahrenheit.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service Memphis forecast office and its forecast point in Pontotoc"
+    },
+    {
+      "id": "f2",
+      "statement": "For anyone planning a trip home after Christmas, Friday morning\u2019s forecast puts the wettest part of the weekend between two mostly sunny days. Pontotoc should reach about 56 degrees Saturday afternoon and 53 on Sunday.",
+      "source_ids": [
+        "local",
+        "front"
+      ],
+      "evidence": "Memphis expects dry conditions through Saturday afternoon and showers overnight. Local forecast shows Saturday becoming sunny, Sunday mostly sunny.",
+      "statistics": "Highs of 56\u00b0F Saturday and 53\u00b0F Sunday.",
+      "date_context": "Friday morning forecast Dec. 25, 2026, for Saturday Dec. 26 through Monday Dec. 28. Times are Central standard time. All temperatures are forecast in degrees Fahrenheit.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service Memphis forecast office and its forecast point in Pontotoc"
+    },
+    {
+      "id": "f3",
+      "statement": "The hourly forecast for Saturday, Dec. 26, shows a sharp change at dusk. The chance of rain goes from zero at 5 p.m. to 83% at 6 p.m. and stays there through 11 p.m. Those figures describe the chance of rain in each hour. They don\u2019t pinpoint when the first drops will fall.",
+      "source_ids": [
+        "hourly"
+      ],
+      "evidence": "Each of six consecutive grid entries from 18 through 23 CST lists 83 percent. The preceding hour is dry.",
+      "statistics": "0% at 5 p.m. and 83% from 6 through 11 p.m.",
+      "date_context": "Friday morning forecast Dec. 25, 2026, for Saturday Dec. 26 through Monday Dec. 28. Times are Central standard time. All temperatures are forecast in degrees Fahrenheit.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service Memphis forecast office and its forecast point in Pontotoc"
+    },
+    {
+      "id": "f4",
+      "statement": "From midnight through 5 a.m. Sunday, the chance of showers is 79%. By 6 a.m. it drops to zero. The overnight low should be around 41 degrees.",
+      "source_ids": [
+        "hourly",
+        "local"
+      ],
+      "evidence": "Sunday entries 00 through 05 CST each show 79 percent, followed by zero at 06. The daily point forecast lists a low of 41.",
+      "statistics": "79% midnight through 5 a.m. Sunday, 0% at 6 a.m. and a low near 41\u00b0F.",
+      "date_context": "Friday morning forecast Dec. 25, 2026, for Saturday Dec. 26 through Monday Dec. 28. Times are Central standard time. All temperatures are forecast in degrees Fahrenheit.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service Memphis forecast office and its forecast point in Pontotoc"
+    },
+    {
+      "id": "f5",
+      "statement": "Memphis forecasters expect a fast-moving front to bring less than half an inch of rain on average across the Mid-South. The forecast for Pontotoc turns colder again Sunday night, with a low near 26 and patchy fog possible early Monday before 8 a.m.",
+      "source_ids": [
+        "front",
+        "local"
+      ],
+      "evidence": "The Dec. 25 discussion describes the rapid passage of the system and a regional average under half an inch. Local forecast gives patchy fog after 3 a.m. and before 8 a.m. Monday.",
+      "statistics": "Regional average under 0.50 inch. Sunday night low near 26\u00b0F. Fog possible early Dec. 28.",
+      "date_context": "Friday morning forecast Dec. 25, 2026, for Saturday Dec. 26 through Monday Dec. 28. Times are Central standard time. All temperatures are forecast in degrees Fahrenheit.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service Memphis forecast office and its forecast point in Pontotoc"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc has an 83% chance of rain at 6 p.m. Saturday, but the National Weather Service says the showers could leave less than a tenth of an inch overnight.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "For anyone planning a trip home after Christmas, Friday morning\u2019s forecast puts the wettest part of the weekend between two mostly sunny days. Pontotoc should reach about 56 degrees Saturday afternoon and 53 on Sunday.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The hourly forecast for Saturday, Dec. 26, shows a sharp change at dusk. The chance of rain goes from zero at 5 p.m. to 83% at 6 p.m. and stays there through 11 p.m. Those figures describe the chance of rain in each hour. They don\u2019t pinpoint when the first drops will fall.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "From midnight through 5 a.m. Sunday, the chance of showers is 79%. By 6 a.m. it drops to zero. The overnight low should be around 41 degrees.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Memphis forecasters expect a fast-moving front to bring less than half an inch of rain on average across the Mid-South. The forecast for Pontotoc turns colder again Sunday night, with a low near 26 and patchy fog possible early Monday before 8 a.m.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-weekend-showers-saturday-night-sunday-morning-december-26.png",
+    "sha256": "f793332fe378df5ad99bb1f0045f65c1cbf0ad481f604969cb43507267cd6bbe",
+    "alt_text": "Pontotoc rain chances at 6 p.m. Saturday, midnight and 6 a.m. Sunday are 83%, 79% and 0%, respectively.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-25T15:10:42.507798+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f4"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 25, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
