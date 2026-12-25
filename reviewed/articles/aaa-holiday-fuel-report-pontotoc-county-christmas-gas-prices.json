@@ -1,0 +1,192 @@
+{
+  "title": "AAA reports a 50-cent jump over last Christmas Eve. How do Pontotoc gas prices compare?",
+  "excerpt": "At Christmas Day averages, 20 gallons of regular cost $62.70 in Pontotoc County, $61.09 statewide and $66.98 nationally.",
+  "locality": "Pontotoc County and neighboring counties in Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:aaa:2026-12-24:year-end-fuel-report"
+  ],
+  "sources": [
+    {
+      "id": "report",
+      "title": "AAA\u2019s final weekly fuel report of 2026",
+      "url": "https://gasprices.aaa.com/holiday-gas-prices-50-cents-higher-than-last-year/",
+      "publisher": "AAA",
+      "role": "event",
+      "verified_at": "2026-12-25T22:10:19.987803+00:00",
+      "verification_url": "https://gasprices.aaa.com/holiday-gas-prices-50-cents-higher-than-last-year/",
+      "published_at": "2026-12-24T15:46:26Z"
+    },
+    {
+      "id": "national",
+      "title": "National daily fuel averages",
+      "url": "https://gasprices.aaa.com/",
+      "publisher": "AAA",
+      "role": "background",
+      "verified_at": "2026-12-25T22:10:19.987803+00:00",
+      "verification_url": "https://gasprices.aaa.com/",
+      "published_at": null
+    },
+    {
+      "id": "state",
+      "title": "Mississippi daily averages and county price map",
+      "url": "https://gasprices.aaa.com/?state=MS",
+      "publisher": "AAA",
+      "role": "background",
+      "verified_at": "2026-12-25T22:10:19.987803+00:00",
+      "verification_url": "https://gasprices.aaa.com/?state=MS",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "AAA closed out its weekly fuel reports for 2026 with a national average of $3.35 a gallon for regular gasoline on Christmas Eve, up 50 cents from a year earlier. That put the extra cost of buying 20 gallons at about $10.",
+      "source_ids": [
+        "report"
+      ],
+      "evidence": "The final weekly release gives the national Christmas Eve average and the corresponding 2025 price. The difference is rounded only after multiplication.",
+      "statistics": "$3.3541 minus $2.8543 equals $0.4998 per gallon.",
+      "date_context": "AAA\u2019s final weekly report on Dec. 24, 2026, compared Christmas Eves. Daily map and state comparisons checked Dec. 25, 2026, Central time.",
+      "locality": "Pontotoc County and neighboring counties in Mississippi",
+      "identities": "AAA, regular gasoline and diesel retail averages"
+    },
+    {
+      "id": "f2",
+      "statement": "On Christmas Day, a driver buying 20 gallons at the Pontotoc County average would pay $62.70. That\u2019s $4.28 less than the national average for the same purchase and $1.61 more than the Mississippi average.",
+      "source_ids": [
+        "state",
+        "national"
+      ],
+      "evidence": "AAA\u2019s Dec. 25 Mississippi map shows $3.135 for Pontotoc County. The daily tables list $3.3492 nationally and $3.0544 statewide.",
+      "statistics": "$62.70 in Pontotoc County, $66.98 nationally and $61.09 statewide.",
+      "date_context": "AAA\u2019s final weekly report on Dec. 24, 2026, compared Christmas Eves. Daily map and state comparisons checked Dec. 25, 2026, Central time.",
+      "locality": "Pontotoc County and neighboring counties in Mississippi",
+      "identities": "AAA, regular gasoline and diesel retail averages"
+    },
+    {
+      "id": "f3",
+      "statement": "The same amount of regular would cost $60.72 in Union County, $62.08 in Lee County and $64.38 in Lafayette County at Friday\u2019s averages. Prices at individual stations vary.",
+      "source_ids": [
+        "state"
+      ],
+      "evidence": "County figures read from the Dec. 25 AAA Mississippi map in dollars per gallon. Each comparison uses 20 gallons.",
+      "statistics": "Union $3.036, Lee $3.104 and Lafayette $3.219.",
+      "date_context": "AAA\u2019s final weekly report on Dec. 24, 2026, compared Christmas Eves. Daily map and state comparisons checked Dec. 25, 2026, Central time.",
+      "locality": "Pontotoc County and neighboring counties in Mississippi",
+      "identities": "AAA, regular gasoline and diesel retail averages"
+    },
+    {
+      "id": "f4",
+      "statement": "Mississippi drivers have seen prices fall over the past month. At Friday\u2019s statewide average, 20 gallons of regular cost $5.65 less than a month ago but $11.57 more than on Christmas Day last year.",
+      "source_ids": [
+        "state"
+      ],
+      "evidence": "The statewide table compares the daily average with the same date a month and a year earlier. These are statewide comparisons.",
+      "statistics": "Regular $3.0544 now, $3.3369 a month ago and $2.4757 a year ago.",
+      "date_context": "AAA\u2019s final weekly report on Dec. 24, 2026, compared Christmas Eves. Daily map and state comparisons checked Dec. 25, 2026, Central time.",
+      "locality": "Pontotoc County and neighboring counties in Mississippi",
+      "identities": "AAA, regular gasoline and diesel retail averages"
+    },
+    {
+      "id": "f5",
+      "statement": "The year-to-year difference was larger for diesel. Mississippi\u2019s average rose from about $3.19 to $4.59 a gallon, adding nearly $28 to the cost of 20 gallons.",
+      "source_ids": [
+        "state"
+      ],
+      "evidence": "The same daily table lists both Dec. 25 statewide diesel prices.",
+      "statistics": "$4.5926 minus $3.1927 amounts to $27.998 for 20 gallons.",
+      "date_context": "AAA\u2019s final weekly report on Dec. 24, 2026, compared Christmas Eves. Daily map and state comparisons checked Dec. 25, 2026, Central time.",
+      "locality": "Pontotoc County and neighboring counties in Mississippi",
+      "identities": "AAA, regular gasoline and diesel retail averages"
+    },
+    {
+      "id": "f6",
+      "statement": "AAA said the national average for regular so far in 2026 was $3.84, 12 cents below the annual record set in 2022. Its next weekly fuel report is due Jan. 7. The county map updates daily.",
+      "source_ids": [
+        "report",
+        "state"
+      ],
+      "evidence": "AAA describes the year-to-date average, 2022 record and next report date. The Mississippi page gives the county update frequency.",
+      "statistics": "$3.96 record less $3.84 equals 12 cents.",
+      "date_context": "AAA\u2019s final weekly report on Dec. 24, 2026, compared Christmas Eves. Daily map and state comparisons checked Dec. 25, 2026, Central time.",
+      "locality": "Pontotoc County and neighboring counties in Mississippi",
+      "identities": "AAA, regular gasoline and diesel retail averages"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "AAA closed out its weekly fuel reports for 2026 with a national average of $3.35 a gallon for regular gasoline on Christmas Eve, up 50 cents from a year earlier. That put the extra cost of buying 20 gallons at about $10.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "On Christmas Day, a driver buying 20 gallons at the Pontotoc County average would pay $62.70. That\u2019s $4.28 less than the national average for the same purchase and $1.61 more than the Mississippi average.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The same amount of regular would cost $60.72 in Union County, $62.08 in Lee County and $64.38 in Lafayette County at Friday\u2019s averages. Prices at individual stations vary.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Mississippi drivers have seen prices fall over the past month. At Friday\u2019s statewide average, 20 gallons of regular cost $5.65 less than a month ago but $11.57 more than on Christmas Day last year.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The year-to-year difference was larger for diesel. Mississippi\u2019s average rose from about $3.19 to $4.59 a gallon, adding nearly $28 to the cost of 20 gallons.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "AAA said the national average for regular so far in 2026 was $3.84, 12 cents below the annual record set in 2022. Its next weekly fuel report is due Jan. 7. The county map updates daily.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/aaa-holiday-fuel-report-pontotoc-county-christmas-gas-prices.png",
+    "sha256": "aa9f277a21f16a13ed1e76ca2f45a448fcdd8d1e9c0594758bc5f047d9d41931",
+    "alt_text": "A 20-gallon purchase of regular gasoline at Dec. 25 averages costs $62.70 in Pontotoc County, $61.09 statewide and $66.98 nationally.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-25T22:10:19.987803+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 25, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
