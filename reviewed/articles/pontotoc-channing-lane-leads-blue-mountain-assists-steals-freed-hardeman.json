@@ -1,0 +1,233 @@
+{
+  "title": "Pontotoc\u2019s Channing Lane leads Blue Mountain in assists and steals ahead of trip to unbeaten Freed-Hardeman",
+  "excerpt": "Lane set up three 3-pointers in one quarter against Tennessee Southern. Blue Mountain visits 14\u20130 Freed-Hardeman on Dec. 30.",
+  "locality": "Pontotoc, Mississippi, and Henderson, Tennessee",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:channing-lane:2026-12-30:blue-mountain-at-freed-hardeman"
+  ],
+  "sources": [
+    {
+      "id": "leaders",
+      "title": "Blue Mountain season statistics through 13 games",
+      "url": "https://bmcusports.com/sports/womens-basketball/stats/2026-27",
+      "publisher": "Blue Mountain Christian University Athletics",
+      "role": "event",
+      "verified_at": "2026-12-25T19:47:47.629651+00:00",
+      "verification_url": "https://bmcusports.com/sports/womens-basketball/stats/2026-27",
+      "published_at": null
+    },
+    {
+      "id": "bio",
+      "title": "Channing Lane\u2019s roster entry",
+      "url": "https://bmcusports.com/sports/womens-basketball/roster/channing-lane/4459",
+      "publisher": "Blue Mountain Christian University Athletics",
+      "role": "background",
+      "verified_at": "2026-12-25T19:47:47.629651+00:00",
+      "verification_url": "https://bmcusports.com/sports/womens-basketball/roster/channing-lane/4459",
+      "published_at": null
+    },
+    {
+      "id": "plays",
+      "title": "Tennessee Southern box score and play-by-play",
+      "url": "https://bmcusports.com/sports/womens-basketball/stats/2026-27/university-of-tennessee-southern/boxscore/5890",
+      "publisher": "Blue Mountain Christian University Athletics",
+      "role": "event",
+      "verified_at": "2026-12-25T19:47:47.629651+00:00",
+      "verification_url": "https://bmcusports.com/sports/womens-basketball/stats/2026-27/university-of-tennessee-southern/boxscore/5890",
+      "published_at": null
+    },
+    {
+      "id": "road",
+      "title": "Blue Mountain women\u2019s schedule",
+      "url": "https://bmcusports.com/sports/womens-basketball/schedule/2026-27",
+      "publisher": "Blue Mountain Christian University Athletics",
+      "role": "event",
+      "verified_at": "2026-12-25T19:47:47.629651+00:00",
+      "verification_url": "https://bmcusports.com/sports/womens-basketball/schedule/2026-27",
+      "published_at": null
+    },
+    {
+      "id": "home",
+      "title": "Freed-Hardeman women\u2019s schedule",
+      "url": "https://gofhulions.com/sports/womens-basketball/schedule/2026-27",
+      "publisher": "Freed-Hardeman University Athletics",
+      "role": "event",
+      "verified_at": "2026-12-25T19:47:47.629651+00:00",
+      "verification_url": "https://gofhulions.com/sports/womens-basketball/schedule/2026-27",
+      "published_at": null
+    },
+    {
+      "id": "loyola",
+      "title": "Freed-Hardeman at Loyola box score",
+      "url": "https://gofhulions.com/sports/womens-basketball/stats/2026-27/loyola-university/boxscore/9827",
+      "publisher": "Freed-Hardeman University Athletics",
+      "role": "background",
+      "verified_at": "2026-12-25T19:47:47.629651+00:00",
+      "verification_url": "https://gofhulions.com/sports/womens-basketball/stats/2026-27/loyola-university/boxscore/9827",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc\u2019s Channing Lane has recorded nearly one in four assists and one in four steals for the Blue Mountain Christian women\u2019s basketball team. The sophomore leads the team in both categories heading into a Dec. 30 road game against unbeaten Freed-Hardeman.",
+      "source_ids": [
+        "bio",
+        "leaders",
+        "home",
+        "road"
+      ],
+      "evidence": "Lane\u2019s official bio lists Pontotoc as her hometown. Her totals lead both columns on the team\u2019s cumulative table. The schools agree on the date and the host lists 14 wins without a loss.",
+      "statistics": "42 of 174 assists, or 24.1%, and 33 of 135 steals, or 24.4%.",
+      "date_context": "2026\u201327 season through Dec. 17 for Blue Mountain and Dec. 18 for Freed-Hardeman. Dec. 30, 2026, game in Central time.",
+      "locality": "Pontotoc, Mississippi, and Henderson, Tennessee",
+      "identities": "Channing Lane of Pontotoc, Blue Mountain Christian women\u2019s basketball and Freed-Hardeman University"
+    },
+    {
+      "id": "f2",
+      "statement": "Lane has 42 of Blue Mountain\u2019s 174 assists and 33 of its 135 steals through 13 games. She also ranks second on the team with 83 rebounds, behind McKenzie Williams\u2019 125. Lane has started 12 times and averages 9.7 points and 6.4 rebounds.",
+      "source_ids": [
+        "leaders"
+      ],
+      "evidence": "The overall player table and team totals cover the same 13 games. Williams and Lane are the only players with at least 80 rebounds.",
+      "statistics": "126 points and 83 rebounds in 13 games.",
+      "date_context": "2026\u201327 season through Dec. 17 for Blue Mountain and Dec. 18 for Freed-Hardeman. Dec. 30, 2026, game in Central time.",
+      "locality": "Pontotoc, Mississippi, and Henderson, Tennessee",
+      "identities": "Channing Lane of Pontotoc, Blue Mountain Christian women\u2019s basketball and Freed-Hardeman University"
+    },
+    {
+      "id": "f3",
+      "statement": "All three of Lane\u2019s assists in Blue Mountain\u2019s last game came on 3-pointers in the third quarter. Dominique Collins hit the first with nine minutes left, Keyauna Foote the second at 5:40 and Brooklyn Hodum the third with 1:05 to go. Those baskets accounted for half of Blue Mountain\u2019s 18 points in the quarter.",
+      "source_ids": [
+        "plays",
+        "road"
+      ],
+      "evidence": "Three consecutive assist entries for Lane follow made threes by Collins, Foote and Hodum at those times in the third quarter. The team period totals reconcile with the final.",
+      "statistics": "Three baskets worth nine of 18 points.",
+      "date_context": "2026\u201327 season through Dec. 17 for Blue Mountain and Dec. 18 for Freed-Hardeman. Dec. 30, 2026, game in Central time.",
+      "locality": "Pontotoc, Mississippi, and Henderson, Tennessee",
+      "identities": "Channing Lane of Pontotoc, Blue Mountain Christian women\u2019s basketball and Freed-Hardeman University"
+    },
+    {
+      "id": "f4",
+      "statement": "Lane twice turned a first-quarter steal into points within two seconds. She scored a layup with 8:20 left, then hit two free throws with 1:11 remaining. She finished with eight points, four rebounds and three steals in the 68\u201357 home loss to Tennessee Southern on Dec. 17.",
+      "source_ids": [
+        "plays",
+        "road"
+      ],
+      "evidence": "The official first-quarter record lists steals at 8:22 and 1:13 and Lane scoring at 8:20 and 1:11. The full box score and schedule confirm the result and site.",
+      "statistics": "Two steals in the first quarter, three for the game.",
+      "date_context": "2026\u201327 season through Dec. 17 for Blue Mountain and Dec. 18 for Freed-Hardeman. Dec. 30, 2026, game in Central time.",
+      "locality": "Pontotoc, Mississippi, and Henderson, Tennessee",
+      "identities": "Channing Lane of Pontotoc, Blue Mountain Christian women\u2019s basketball and Freed-Hardeman University"
+    },
+    {
+      "id": "f5",
+      "statement": "Blue Mountain is 9\u20134 overall and 5\u20131 on the road. Freed-Hardeman improved to 14\u20130 with an 81\u201378 win at Loyola in New Orleans on Dec. 18. Lilly Kee grabbed 15 rebounds and Jenna Satterly had eight assists for Freed-Hardeman in that game.",
+      "source_ids": [
+        "road",
+        "home",
+        "loyola"
+      ],
+      "evidence": "Both season schedules and the Loyola box score support the records, date, result and individual totals.",
+      "statistics": "Kee had four offensive rebounds and 11 defensive rebounds.",
+      "date_context": "2026\u201327 season through Dec. 17 for Blue Mountain and Dec. 18 for Freed-Hardeman. Dec. 30, 2026, game in Central time.",
+      "locality": "Pontotoc, Mississippi, and Henderson, Tennessee",
+      "identities": "Channing Lane of Pontotoc, Blue Mountain Christian women\u2019s basketball and Freed-Hardeman University"
+    },
+    {
+      "id": "f6",
+      "statement": "Wednesday\u2019s game tips off at 2 p.m. Central at the Brewer Sports Center in Henderson, Tennessee. It is the last December game on both teams\u2019 schedules.",
+      "source_ids": [
+        "road",
+        "home"
+      ],
+      "evidence": "Both schedules list Wednesday, Dec. 30, at 2 p.m. The host names the facility. The next listed games are in January.",
+      "statistics": "Dec. 30, 2026, 2 p.m. Central.",
+      "date_context": "2026\u201327 season through Dec. 17 for Blue Mountain and Dec. 18 for Freed-Hardeman. Dec. 30, 2026, game in Central time.",
+      "locality": "Pontotoc, Mississippi, and Henderson, Tennessee",
+      "identities": "Channing Lane of Pontotoc, Blue Mountain Christian women\u2019s basketball and Freed-Hardeman University"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc\u2019s Channing Lane has recorded nearly one in four assists and one in four steals for the Blue Mountain Christian women\u2019s basketball team. The sophomore leads the team in both categories heading into a Dec. 30 road game against unbeaten Freed-Hardeman.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Lane has 42 of Blue Mountain\u2019s 174 assists and 33 of its 135 steals through 13 games. She also ranks second on the team with 83 rebounds, behind McKenzie Williams\u2019 125. Lane has started 12 times and averages 9.7 points and 6.4 rebounds.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "All three of Lane\u2019s assists in Blue Mountain\u2019s last game came on 3-pointers in the third quarter. Dominique Collins hit the first with nine minutes left, Keyauna Foote the second at 5:40 and Brooklyn Hodum the third with 1:05 to go. Those baskets accounted for half of Blue Mountain\u2019s 18 points in the quarter.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Lane twice turned a first-quarter steal into points within two seconds. She scored a layup with 8:20 left, then hit two free throws with 1:11 remaining. She finished with eight points, four rebounds and three steals in the 68\u201357 home loss to Tennessee Southern on Dec. 17.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Blue Mountain is 9\u20134 overall and 5\u20131 on the road. Freed-Hardeman improved to 14\u20130 with an 81\u201378 win at Loyola in New Orleans on Dec. 18. Lilly Kee grabbed 15 rebounds and Jenna Satterly had eight assists for Freed-Hardeman in that game.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Wednesday\u2019s game tips off at 2 p.m. Central at the Brewer Sports Center in Henderson, Tennessee. It is the last December game on both teams\u2019 schedules.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-channing-lane-leads-blue-mountain-assists-steals-freed-hardeman.png",
+    "sha256": "34e5e8b388251d35d81e334b9d98a84bc9c91081d04104c438ed3a0c6d0b8443",
+    "alt_text": "Pontotoc\u2019s Channing Lane leads Blue Mountain with 42 assists and 33 steals and ranks second with 83 rebounds through 13 games.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-25T19:47:47.629651+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2",
+      "f5",
+      "f6"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3",
+      "f5",
+      "f6"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental edition on December 25, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
