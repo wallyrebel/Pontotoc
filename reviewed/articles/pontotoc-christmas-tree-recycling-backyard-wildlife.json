@@ -1,0 +1,186 @@
+{
+  "title": "Taking down a Christmas tree in Pontotoc? Check before leaving it at the curb",
+  "excerpt": "Mississippi\u2019s recycling directory lists no community program for Pontotoc County. A bare tree can shelter birds in the yard, and city residents can call about collection.",
+  "locality": "Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:2026-12-26:christmas-tree-reuse-and-collection"
+  ],
+  "sources": [
+    {
+      "id": "guide",
+      "title": "How to recycle Christmas trees",
+      "url": "https://extension.msstate.edu/blogs/extension-for-real-life/how-recycle-christmas-trees",
+      "publisher": "Mississippi State University Extension Service",
+      "role": "event",
+      "verified_at": "2026-12-26T15:26:27.997240+00:00",
+      "verification_url": "https://extension.msstate.edu/blogs/extension-for-real-life/how-recycle-christmas-trees",
+      "published_at": null
+    },
+    {
+      "id": "state",
+      "title": "Pontotoc County recycling directory",
+      "url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/recycling-directory/pontotoc-county/",
+      "publisher": "Mississippi Department of Environmental Quality",
+      "role": "event",
+      "verified_at": "2026-12-26T15:26:27.997240+00:00",
+      "verification_url": "https://www.mdeq.ms.gov/land/waste-division/solid-waste-management-programs/recycling/recycling-directory/pontotoc-county/",
+      "published_at": null
+    },
+    {
+      "id": "city",
+      "title": "City of Pontotoc phone and address",
+      "url": "https://www.mmlonline.com/members/municipalities/Pontotoc/",
+      "publisher": "Mississippi Municipal League",
+      "role": "background",
+      "verified_at": "2026-12-26T15:26:27.997240+00:00",
+      "verification_url": "https://www.mmlonline.com/members/municipalities/Pontotoc/",
+      "published_at": null
+    },
+    {
+      "id": "office",
+      "title": "Pontotoc County Extension office",
+      "url": "https://extension.msstate.edu/msu-extension-pontotoc-county",
+      "publisher": "Mississippi State University Extension Service",
+      "role": "background",
+      "verified_at": "2026-12-26T15:26:27.997240+00:00",
+      "verification_url": "https://extension.msstate.edu/msu-extension-pontotoc-county",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Before hauling a cut Christmas tree to the curb, Pontotoc residents can call the city at 662-489-4321 and ask whether crews will take it or whether there\u2019s a drop-off site. Mississippi State University Extension recommends checking with public works before setting out a tree.",
+      "source_ids": [
+        "guide",
+        "city"
+      ],
+      "evidence": "The Mississippi Municipal League lists the city\u2019s main line. Extension directs residents to check with public works about tree pickup or drop-off.",
+      "statistics": "City of Pontotoc, 662-489-4321.",
+      "date_context": "Dec. 26, 2026, after Christmas. The general directory and Extension guide are undated. No pickup date, special collection or local tree donation site has been confirmed.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Mississippi State University Extension Service, Mississippi Department of Environmental Quality and City of Pontotoc"
+    },
+    {
+      "id": "f2",
+      "statement": "The Mississippi Department of Environmental Quality lists no community recycling program for Pontotoc County in its online directory. That listing does not say whether a town will pick up Christmas trees with yard waste or offer a one-time collection. The state lists 601-961-5739 for recycling questions.",
+      "source_ids": [
+        "state"
+      ],
+      "evidence": "The state directory describes community recycling availability and refers residents to local government. It gives no holiday tree collection schedule. The entry includes the recycling coordinator\u2019s number.",
+      "statistics": "State recycling coordinator, 601-961-5739.",
+      "date_context": "Dec. 26, 2026, after Christmas. The general directory and Extension guide are undated. No pickup date, special collection or local tree donation site has been confirmed.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Mississippi State University Extension Service, Mississippi Department of Environmental Quality and City of Pontotoc"
+    },
+    {
+      "id": "f3",
+      "statement": "One option for a real tree requires no hauling beyond the backyard. Extension suggests laying it down or propping it up away from driveways and walking paths. Birds and small mammals can find food and cover among the branches. On an upright tree, a homemade suet feeder can take the place of an ornament.",
+      "source_ids": [
+        "guide"
+      ],
+      "evidence": "Extension describes backyard cover for birds and small mammals, locations away from foot and vehicle traffic and the option of hanging suet.",
+      "statistics": "None asserted",
+      "date_context": "Dec. 26, 2026, after Christmas. The general directory and Extension guide are undated. No pickup date, special collection or local tree donation site has been confirmed.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Mississippi State University Extension Service, Mississippi Department of Environmental Quality and City of Pontotoc"
+    },
+    {
+      "id": "f4",
+      "statement": "First, strip off every decoration, including the tinsel. Animals can swallow the material or get tangled in it. The same precaution applies if you plan to use the tree for fish cover in a pond.",
+      "source_ids": [
+        "guide"
+      ],
+      "evidence": "The wildlife guidance calls for removing decorations and tinsel for both backyard and pond uses because of ingestion and entanglement risks.",
+      "statistics": "None asserted",
+      "date_context": "Dec. 26, 2026, after Christmas. The general directory and Extension guide are undated. No pickup date, special collection or local tree donation site has been confirmed.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Mississippi State University Extension Service, Mississippi Department of Environmental Quality and City of Pontotoc"
+    },
+    {
+      "id": "f5",
+      "statement": "Most Christmas trees break down quickly in water. Cedar lasts longer and needs an anchor, according to Extension. Get the owner\u2019s permission before putting a tree in someone else\u2019s pond or lake. The Pontotoc County Extension office can be reached at 662-489-3910.",
+      "source_ids": [
+        "guide",
+        "office"
+      ],
+      "evidence": "Extension compares decomposition rates and notes the need to anchor cedar and obtain permission on waters the reader does not own. The local office directory supplies the number.",
+      "statistics": "Pontotoc County Extension, 662-489-3910.",
+      "date_context": "Dec. 26, 2026, after Christmas. The general directory and Extension guide are undated. No pickup date, special collection or local tree donation site has been confirmed.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Mississippi State University Extension Service, Mississippi Department of Environmental Quality and City of Pontotoc"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Before hauling a cut Christmas tree to the curb, Pontotoc residents can call the city at 662-489-4321 and ask whether crews will take it or whether there\u2019s a drop-off site. Mississippi State University Extension recommends checking with public works before setting out a tree.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Mississippi Department of Environmental Quality lists no community recycling program for Pontotoc County in its online directory. That listing does not say whether a town will pick up Christmas trees with yard waste or offer a one-time collection. The state lists 601-961-5739 for recycling questions.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "One option for a real tree requires no hauling beyond the backyard. Extension suggests laying it down or propping it up away from driveways and walking paths. Birds and small mammals can find food and cover among the branches. On an upright tree, a homemade suet feeder can take the place of an ornament.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "First, strip off every decoration, including the tinsel. Animals can swallow the material or get tangled in it. The same precaution applies if you plan to use the tree for fish cover in a pond.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Most Christmas trees break down quickly in water. Cedar lasts longer and needs an anchor, according to Extension. Get the owner\u2019s permission before putting a tree in someone else\u2019s pond or lake. The Pontotoc County Extension office can be reached at 662-489-3910.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-christmas-tree-recycling-backyard-wildlife.png",
+    "sha256": "d954d86270abff005a282be65352b1813315e3d7ed6588008e6c56e74e773820",
+    "alt_text": "City of Pontotoc, 662-489-4321. County Extension, 662-489-3910. State recycling coordinator, 601-961-5739.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-26T15:26:27.997240+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 26, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
