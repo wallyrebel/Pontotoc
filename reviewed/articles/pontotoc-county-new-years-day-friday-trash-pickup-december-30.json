@@ -1,0 +1,117 @@
+{
+  "title": "Pontotoc County moves New Year\u2019s Day trash pickup to Wednesday, Dec. 30",
+  "excerpt": "Pontotoc County Solid Waste will pick up its regular Friday routes two days early and close Friday, Jan. 1.",
+  "locality": "Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:solid-waste:2027-01-01:new-year-friday-routes"
+  ],
+  "sources": [
+    {
+      "id": "ecru",
+      "title": "Pontotoc County Solid Waste notice for New Year\u2019s Day",
+      "url": "https://www.facebook.com/1204361708550928/posts/1508627984790964",
+      "publisher": "Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-12-26T19:46:24.070130+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-12-26T14:12:47+00:00"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County Solid Waste customers on the regular Friday route will have trash pickup two days early during New Year\u2019s week. Crews will collect those routes Wednesday, Dec. 30.",
+      "source_ids": [
+        "ecru"
+      ],
+      "evidence": "The caption addresses county residents with normal Friday service. The attached printed notice moves Friday trash service to Wednesday, December 30.",
+      "statistics": "Two calendar days before Jan. 1.",
+      "date_context": "Town of Ecru shared the county notice Saturday, Dec. 26, 2026. Collection Wednesday, Dec. 30, 2026, replaces Friday, Jan. 1, 2027. All dates local to Mississippi.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Pontotoc County Solid Waste and the Town of Ecru"
+    },
+    {
+      "id": "f2",
+      "statement": "The department will close Friday, Jan. 1, for New Year\u2019s Day, according to a county notice the Town of Ecru shared Saturday.",
+      "source_ids": [
+        "ecru"
+      ],
+      "evidence": "The pictured notice names Pontotoc County Solid Waste and the Friday, January 1 closing. The feed identifies the Town of Ecru and dates the post Dec. 26, 2026.",
+      "statistics": "None asserted.",
+      "date_context": "Town of Ecru shared the county notice Saturday, Dec. 26, 2026. Collection Wednesday, Dec. 30, 2026, replaces Friday, Jan. 1, 2027. All dates local to Mississippi.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Pontotoc County Solid Waste and the Town of Ecru"
+    },
+    {
+      "id": "f3",
+      "statement": "The change applies to the county\u2019s Friday pickup. The notice gives no change for other collection days and lists no pickup time.",
+      "source_ids": [
+        "ecru"
+      ],
+      "evidence": "Both the image and caption specify the Friday service. No collection hour or other route appears in either.",
+      "statistics": "None asserted.",
+      "date_context": "Town of Ecru shared the county notice Saturday, Dec. 26, 2026. Collection Wednesday, Dec. 30, 2026, replaces Friday, Jan. 1, 2027. All dates local to Mississippi.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Pontotoc County Solid Waste and the Town of Ecru"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County Solid Waste customers on the regular Friday route will have trash pickup two days early during New Year\u2019s week. Crews will collect those routes Wednesday, Dec. 30.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The department will close Friday, Jan. 1, for New Year\u2019s Day, according to a county notice the Town of Ecru shared Saturday.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The change applies to the county\u2019s Friday pickup. The notice gives no change for other collection days and lists no pickup time.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-county-new-years-day-friday-trash-pickup-december-30.png",
+    "sha256": "6789d69ee0a6abcb82ad951bd3159e15e6d0539b8be08d23c6328bce95820baa",
+    "alt_text": "Pontotoc County Solid Waste will collect Friday routes Wednesday, Dec. 30, and close Friday, Jan. 1, for New Year\u2019s Day.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-26T19:46:24.070130+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental edition on December 26, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
