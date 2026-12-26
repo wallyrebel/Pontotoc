@@ -1,0 +1,203 @@
+{
+  "title": "Mississippi lowers age for veterans\u2019 full homestead exemption from 90 to 85 in 2027",
+  "excerpt": "The age test comes on Jan. 1. Pontotoc County homeowners moving to a higher exemption tier need to reapply with the assessor during the Jan. 1\u2013April 1 filing period.",
+  "locality": "Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:homestead:2027-01-01:hb420-veterans-age-85"
+  ],
+  "sources": [
+    {
+      "id": "bill",
+      "title": "Signed House Bill 420, pages 6\u20138",
+      "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0400-0499/HB0420SG.pdf",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2026-12-26T15:19:39.349739+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0400-0499/HB0420SG.pdf",
+      "published_at": null
+    },
+    {
+      "id": "summary",
+      "title": "2026 legislation, property tax section",
+      "url": "https://www.dor.ms.gov/forms-resources/laws-regulations/2026-legislation",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "event",
+      "verified_at": "2026-12-26T15:19:39.349739+00:00",
+      "verification_url": "https://www.dor.ms.gov/forms-resources/laws-regulations/2026-legislation",
+      "published_at": null
+    },
+    {
+      "id": "filing",
+      "title": "Filing periods, changes in eligibility and the 2026 age rule",
+      "url": "https://www.dor.ms.gov/county-services/homestead-exemption",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "background",
+      "verified_at": "2026-12-26T15:19:39.349739+00:00",
+      "verification_url": "https://www.dor.ms.gov/county-services/homestead-exemption",
+      "published_at": null
+    },
+    {
+      "id": "assessor",
+      "title": "Pontotoc County offices, page 103",
+      "url": "https://www.sos.ms.gov/sites/default/files/publications/County%20Offices%20and%20Directory_2026.pdf",
+      "publisher": "Mississippi Secretary of State",
+      "role": "background",
+      "verified_at": "2026-12-26T15:19:39.349739+00:00",
+      "verification_url": "https://www.sos.ms.gov/sites/default/files/publications/County%20Offices%20and%20Directory_2026.pdf",
+      "published_at": null
+    },
+    {
+      "id": "specialist",
+      "title": "Veterans benefits offices by county",
+      "url": "https://www.msva.ms.gov/serviceofficers",
+      "publisher": "Mississippi Veterans Affairs",
+      "role": "background",
+      "verified_at": "2026-12-26T15:19:39.349739+00:00",
+      "verification_url": "https://www.msva.ms.gov/serviceofficers",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County veterans who will be 85 to 89 years old on Jan. 1 could qualify for a full property tax exemption on their homes in 2027. Mississippi has lowered the age requirement from 90 to 85 for honorably discharged U.S. veterans who qualify for homestead exemption.",
+      "source_ids": [
+        "bill",
+        "summary",
+        "assessor"
+      ],
+      "evidence": "Page 6, lines 130\u2013142, lowers the qualifying age from 90 to 85. The newly included ages run from 85 through 89. The exemption applies to the assessed value of the qualifying homestead.",
+      "statistics": "90 in 2026, 85 in 2027. Ages 85 through 89 newly meet the age test.",
+      "date_context": "Checked Dec. 26, 2026. House Bill 420 took effect July 1, 2026. The new age provision first applies to 2027 claims. All dates are local to Mississippi.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Honorably discharged U.S. veterans, qualifying surviving spouses and the Pontotoc County tax assessor"
+    },
+    {
+      "id": "f2",
+      "statement": "The birthday cutoff matters. A veteran who turns 85 on Jan. 1, 2027, meets the age test for that year. Someone who turns 85 on Jan. 2 will first meet it in 2028. The law also covers a qualifying homeowner whose spouse met the veteran requirements and who has not remarried since that spouse died.",
+      "source_ids": [
+        "bill",
+        "summary"
+      ],
+      "evidence": "The statute tests age on or before Jan. 1 of the claim year. Lines 151\u2013156 extend the provision to the unremarried surviving spouse of a qualifying homeowner.",
+      "statistics": "Jan. 1 and Jan. 2, 2027, examples. The next age test falls on Jan. 1, 2028.",
+      "date_context": "Checked Dec. 26, 2026. House Bill 420 took effect July 1, 2026. The new age provision first applies to 2027 claims. All dates are local to Mississippi.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Honorably discharged U.S. veterans, qualifying surviving spouses and the Pontotoc County tax assessor"
+    },
+    {
+      "id": "f3",
+      "statement": "Homeowners checking the state\u2019s website may see two ages. As of Dec. 26, the Mississippi Department of Revenue\u2019s general homestead guide still listed 90 under its full exemption rules. The department\u2019s summary of House Bill 420 lists 85, and the signed law specifies that the lower age applies to claims starting in 2027.",
+      "source_ids": [
+        "filing",
+        "bill",
+        "summary"
+      ],
+      "evidence": "The Tier 3 guide gives the earlier age. Pages 6 and 8 of the signed bill and the department\u2019s 2026 property tax legislation summary establish the change.",
+      "statistics": "Age 90 on the guide, 85 under HB 420 for 2027 claims.",
+      "date_context": "Checked Dec. 26, 2026. House Bill 420 took effect July 1, 2026. The new age provision first applies to 2027 claims. All dates are local to Mississippi.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Honorably discharged U.S. veterans, qualifying surviving spouses and the Pontotoc County tax assessor"
+    },
+    {
+      "id": "f4",
+      "statement": "The department says homeowners who qualify for a different exemption tier need to reapply. The county tax assessor takes homestead applications during regular business hours in the Jan. 1\u2013April 1 filing period. Call 662-489-3904 before going to 11 E. Washington St. in Pontotoc to ask what proof of age and military service to bring.",
+      "source_ids": [
+        "filing",
+        "assessor",
+        "bill"
+      ],
+      "evidence": "A change of tier is an exception to automatic renewal. The state advises calling about county requirements. The county directory lists the assessor\u2019s address and telephone. No specific office opening on the Jan. 1 holiday is asserted.",
+      "statistics": "Jan. 1\u2013April 1. Assessor at 11 E. Washington St., 662-489-3904.",
+      "date_context": "Checked Dec. 26, 2026. House Bill 420 took effect July 1, 2026. The new age provision first applies to 2027 claims. All dates are local to Mississippi.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Honorably discharged U.S. veterans, qualifying surviving spouses and the Pontotoc County tax assessor"
+    },
+    {
+      "id": "f5",
+      "statement": "For help with veterans benefits, Mississippi Veterans Affairs lists a separate Pontotoc County office at 311 Center Ridge Drive. Its number is 662-489-3907. Homestead applications go to the tax assessor on Washington Street.",
+      "source_ids": [
+        "specialist",
+        "filing",
+        "assessor"
+      ],
+      "evidence": "The state veterans directory gives the Center Ridge Drive address. The Department of Revenue specifies the county tax assessor as the filing office.",
+      "statistics": "311 Center Ridge Drive, 662-489-3907.",
+      "date_context": "Checked Dec. 26, 2026. House Bill 420 took effect July 1, 2026. The new age provision first applies to 2027 claims. All dates are local to Mississippi.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Honorably discharged U.S. veterans, qualifying surviving spouses and the Pontotoc County tax assessor"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County veterans who will be 85 to 89 years old on Jan. 1 could qualify for a full property tax exemption on their homes in 2027. Mississippi has lowered the age requirement from 90 to 85 for honorably discharged U.S. veterans who qualify for homestead exemption.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The birthday cutoff matters. A veteran who turns 85 on Jan. 1, 2027, meets the age test for that year. Someone who turns 85 on Jan. 2 will first meet it in 2028. The law also covers a qualifying homeowner whose spouse met the veteran requirements and who has not remarried since that spouse died.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Homeowners checking the state\u2019s website may see two ages. As of Dec. 26, the Mississippi Department of Revenue\u2019s general homestead guide still listed 90 under its full exemption rules. The department\u2019s summary of House Bill 420 lists 85, and the signed law specifies that the lower age applies to claims starting in 2027.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The department says homeowners who qualify for a different exemption tier need to reapply. The county tax assessor takes homestead applications during regular business hours in the Jan. 1\u2013April 1 filing period. Call 662-489-3904 before going to 11 E. Washington St. in Pontotoc to ask what proof of age and military service to bring.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "For help with veterans benefits, Mississippi Veterans Affairs lists a separate Pontotoc County office at 311 Center Ridge Drive. Its number is 662-489-3907. Homestead applications go to the tax assessor on Washington Street.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-veterans-homestead-exemption-age-85-2027.png",
+    "sha256": "4adf90f2b19ba5320db789bbed83372f2bd3a0c59da7eb80e7d469d103f789af",
+    "alt_text": "For 2027, qualifying veterans must be at least 85 on Jan. 1 under the age rule. The Pontotoc County tax assessor takes filings Jan. 1 through April 1 at 11 E. Washington St.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-26T15:19:39.349739+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 26, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
