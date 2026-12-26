@@ -1,0 +1,211 @@
+{
+  "title": "Pontotoc could get up to half an inch of rain tonight as chances peak at midnight",
+  "excerpt": "The Saturday afternoon forecast raises the expected rainfall in Pontotoc. The chance of showers climbs from 13% at 9 p.m. to 98% at midnight.",
+  "locality": "Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:nws:2026-12-26:afternoon-rainfall-revision"
+  ],
+  "sources": [
+    {
+      "id": "memphis",
+      "title": "Dec. 26 midday forecast discussion",
+      "url": "https://api.weather.gov/products/24577aeb-8810-4982-b829-094b55c3246c",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-26T22:02:10.884164+00:00",
+      "verification_url": "https://api.weather.gov/products/24577aeb-8810-4982-b829-094b55c3246c",
+      "published_at": "2026-12-26T18:25:00+00:00"
+    },
+    {
+      "id": "local",
+      "title": "Pontotoc forecast and rainfall amounts",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "publisher": "National Weather Service Memphis",
+      "role": "background",
+      "verified_at": "2026-12-26T22:02:10.884164+00:00",
+      "verification_url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "published_at": null
+    },
+    {
+      "id": "hours",
+      "title": "Hourly rain probabilities for Pontotoc",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "publisher": "National Weather Service Memphis",
+      "role": "background",
+      "verified_at": "2026-12-26T22:02:10.884164+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "published_at": null
+    },
+    {
+      "id": "grid",
+      "title": "Pontotoc forecast by day and night",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "publisher": "National Weather Service Memphis",
+      "role": "background",
+      "verified_at": "2026-12-26T22:02:10.884164+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The National Weather Service raised its rainfall forecast for Pontotoc on Saturday afternoon. A quarter to half an inch could fall overnight, with showers most likely around midnight.",
+      "source_ids": [
+        "local",
+        "hours",
+        "grid",
+        "memphis"
+      ],
+      "evidence": "Pontotoc grid MEG 82,28 and the local page give the overnight range. The highest hourly probability in the overnight period is 98% at midnight. The midday discussion describes the wetter outlook.",
+      "statistics": "0.25 to 0.50 inch possible overnight.",
+      "date_context": "Saturday, Dec. 26, to Sunday, Dec. 27, 2026, Central Standard Time. Compare the saved 5:15 a.m. and 3:05 p.m. forecasts for the same point. Forecasts are subject to change.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service in Memphis"
+    },
+    {
+      "id": "f2",
+      "statement": "At 5:15 a.m., the Weather Service had put the range at a tenth to a quarter of an inch. By the 3:05 p.m. update, a quarter of an inch was at the low end of the forecast.",
+      "source_ids": [
+        "grid",
+        "memphis",
+        "local"
+      ],
+      "evidence": "Saved Dec. 26 MEG grid forecasts at 11:15 and 21:05 UTC show both ranges. The 12:25 p.m. Memphis discussion confirms the earlier range and explains the change.",
+      "statistics": "Morning 0.10 to 0.25 inch. Afternoon 0.25 to 0.50 inch.",
+      "date_context": "Saturday, Dec. 26, to Sunday, Dec. 27, 2026, Central Standard Time. Compare the saved 5:15 a.m. and 3:05 p.m. forecasts for the same point. Forecasts are subject to change.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service in Memphis"
+    },
+    {
+      "id": "f3",
+      "statement": "For anyone driving home Saturday evening, the biggest jump in rain chances comes between 9 p.m. and 11 p.m. The hourly forecast for Pontotoc puts the chance at 13% at 9, 44% at 10 and 78% at 11.",
+      "source_ids": [
+        "hours"
+      ],
+      "evidence": "These are the consecutive evening hourly probabilities at the city forecast point. The 65 percentage point two-hour increase is the largest of the evening.",
+      "statistics": "9 p.m. 13%, 10 p.m. 44%, 11 p.m. 78%.",
+      "date_context": "Saturday, Dec. 26, to Sunday, Dec. 27, 2026, Central Standard Time. Compare the saved 5:15 a.m. and 3:05 p.m. forecasts for the same point. Forecasts are subject to change.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service in Memphis"
+    },
+    {
+      "id": "f4",
+      "statement": "The chance reaches 98% at midnight and stays above 85% through 2 a.m. Sunday. It drops to 42% at 3 a.m. and 13% at 4 a.m.",
+      "source_ids": [
+        "hours"
+      ],
+      "evidence": "The hourly series for Dec. 27 at the point in Pontotoc runs from 98 to 96 to 88 to 42 to 13 percent.",
+      "statistics": "Midnight to 4 a.m. CST, 98%, 96%, 88%, 42% and 13%.",
+      "date_context": "Saturday, Dec. 26, to Sunday, Dec. 27, 2026, Central Standard Time. Compare the saved 5:15 a.m. and 3:05 p.m. forecasts for the same point. Forecasts are subject to change.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service in Memphis"
+    },
+    {
+      "id": "f5",
+      "statement": "Memphis forecasters expect the heavier rain to favor West Tennessee and see little chance of thunderstorms across the region. In Pontotoc, the low should stay near 41 degrees tonight.",
+      "source_ids": [
+        "memphis",
+        "local"
+      ],
+      "evidence": "The discussion highlights West Tennessee and low thunderstorm probabilities. The Pontotoc forecast gives an overnight low near 41.",
+      "statistics": "41 degrees Fahrenheit.",
+      "date_context": "Saturday, Dec. 26, to Sunday, Dec. 27, 2026, Central Standard Time. Compare the saved 5:15 a.m. and 3:05 p.m. forecasts for the same point. Forecasts are subject to change.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service in Memphis"
+    },
+    {
+      "id": "f6",
+      "statement": "Sunday\u2019s forecast still carries a 30% chance of showers before 10 a.m. Skies should be mostly cloudy with a high near 54. The forecast low for Sunday night is now 32 degrees, up from 30 in the morning update.",
+      "source_ids": [
+        "local",
+        "grid"
+      ],
+      "evidence": "The Saturday afternoon forecast gives the chance before 10 a.m. and high near 54. The saved morning and afternoon grids give 30 and 32 respectively for Sunday night.",
+      "statistics": "30% before 10 a.m., high 54, low revised from 30 to 32 degrees.",
+      "date_context": "Saturday, Dec. 26, to Sunday, Dec. 27, 2026, Central Standard Time. Compare the saved 5:15 a.m. and 3:05 p.m. forecasts for the same point. Forecasts are subject to change.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service in Memphis"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The National Weather Service raised its rainfall forecast for Pontotoc on Saturday afternoon. A quarter to half an inch could fall overnight, with showers most likely around midnight.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "At 5:15 a.m., the Weather Service had put the range at a tenth to a quarter of an inch. By the 3:05 p.m. update, a quarter of an inch was at the low end of the forecast.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For anyone driving home Saturday evening, the biggest jump in rain chances comes between 9 p.m. and 11 p.m. The hourly forecast for Pontotoc puts the chance at 13% at 9, 44% at 10 and 78% at 11.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The chance reaches 98% at midnight and stays above 85% through 2 a.m. Sunday. It drops to 42% at 3 a.m. and 13% at 4 a.m.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Memphis forecasters expect the heavier rain to favor West Tennessee and see little chance of thunderstorms across the region. In Pontotoc, the low should stay near 41 degrees tonight.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Sunday\u2019s forecast still carries a 30% chance of showers before 10 a.m. Skies should be mostly cloudy with a high near 54. The forecast low for Sunday night is now 32 degrees, up from 30 in the morning update.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-rainfall-forecast-rises-midnight-december-26.png",
+    "sha256": "e6e40b2a7893495b91aedef7cd40afe475dcc707d3f023e795af0241645c2006",
+    "alt_text": "Pontotoc rain chances rise from 13% at 9 p.m. Saturday to 98% at midnight, then drop to 13% at 4 a.m. Sunday.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-26T22:02:10.884164+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2",
+      "f4"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 26, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
