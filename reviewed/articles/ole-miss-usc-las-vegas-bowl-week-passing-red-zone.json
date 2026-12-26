@@ -1,0 +1,219 @@
+{
+  "title": "Just 9 passing yards separate Ole Miss and USC as Las Vegas Bowl week opens Sunday",
+  "excerpt": "The Rebels and Trojans each threw for more than 3,300 yards in 12 games. An open pep rally on Fremont Street precedes Thursday\u2019s 2:45 p.m. Central kickoff on ESPN.",
+  "locality": "Oxford, Mississippi, and Las Vegas, Nevada",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ole-miss:football:2026-12-27:las-vegas-bowl-week-arrivals-and-matchup"
+  ],
+  "sources": [
+    {
+      "id": "week",
+      "title": "2026 Las Vegas Bowl team and fan events",
+      "url": "https://lvbowl.com/bowl-week-events/",
+      "publisher": "Las Vegas Bowl",
+      "role": "event",
+      "verified_at": "2026-12-26T15:23:29.130966+00:00",
+      "verification_url": "https://lvbowl.com/bowl-week-events/",
+      "published_at": null
+    },
+    {
+      "id": "info",
+      "title": "Bowl participants, stadium and television coverage",
+      "url": "https://lvbowl.com/game-facts/",
+      "publisher": "Las Vegas Bowl",
+      "role": "background",
+      "verified_at": "2026-12-26T15:23:29.130966+00:00",
+      "verification_url": "https://lvbowl.com/game-facts/",
+      "published_at": null
+    },
+    {
+      "id": "rebels",
+      "title": "Ole Miss team statistics through the Egg Bowl",
+      "url": "https://olemisssports.com/sports/football/stats/2026",
+      "publisher": "Ole Miss Athletics",
+      "role": "event",
+      "verified_at": "2026-12-26T15:23:29.130966+00:00",
+      "verification_url": "https://olemisssports.com/sports/football/stats/2026",
+      "published_at": null
+    },
+    {
+      "id": "trojans",
+      "title": "USC team statistics through the UCLA game",
+      "url": "https://usctrojans.com/sports/football/stats/2026",
+      "publisher": "USC Athletics",
+      "role": "event",
+      "verified_at": "2026-12-26T15:23:29.130966+00:00",
+      "verification_url": "https://usctrojans.com/sports/football/stats/2026",
+      "published_at": null
+    },
+    {
+      "id": "time",
+      "title": "Ole Miss schedule and Central time kickoff",
+      "url": "https://olemisssports.com/sports/football/schedule",
+      "publisher": "Ole Miss Athletics",
+      "role": "background",
+      "verified_at": "2026-12-26T15:23:29.130966+00:00",
+      "verification_url": "https://olemisssports.com/sports/football/schedule",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Ole Miss and USC are due in Las Vegas on Sunday after finishing their 12-game regular seasons just nine yards apart in passing. USC threw for 3,378 yards and Ole Miss for 3,369. The Rebels had three more touchdown passes, 28 to 25.",
+      "source_ids": [
+        "week",
+        "info",
+        "rebels",
+        "trojans"
+      ],
+      "evidence": "Bowl organizers list team arrivals Dec. 27. Each school\u2019s passing total includes all passers in 12 games. These totals describe completed games and make no assumptions about the bowl lineups.",
+      "statistics": "3,378 minus 3,369 equals 9 yards. 28 minus 25 equals 3 touchdowns.",
+      "date_context": "Dec. 26, 2026. Regular-season totals before the Dec. 27\u201331 bowl schedule. Event times are local to Las Vegas except the kickoff shown in Central time for Mississippi readers.",
+      "locality": "Oxford, Mississippi, and Las Vegas, Nevada",
+      "identities": "Ole Miss Rebels, USC Trojans and the Las Vegas Bowl"
+    },
+    {
+      "id": "f2",
+      "statement": "The bigger difference came on the ground. Ole Miss ran for 1,850 yards, 173 more than USC. That gave the Rebels a 164-yard edge in total offense, 5,219 yards to 5,055.",
+      "source_ids": [
+        "rebels",
+        "trojans"
+      ],
+      "evidence": "Compare the net rushing totals, then total offense. USC finished the regular season with 1,677 rushing yards.",
+      "statistics": "1,850 minus 1,677 equals 173. Subtract USC\u2019s nine extra passing yards to get 164.",
+      "date_context": "Dec. 26, 2026. Regular-season totals before the Dec. 27\u201331 bowl schedule. Event times are local to Las Vegas except the kickoff shown in Central time for Mississippi readers.",
+      "locality": "Oxford, Mississippi, and Las Vegas, Nevada",
+      "identities": "Ole Miss Rebels, USC Trojans and the Las Vegas Bowl"
+    },
+    {
+      "id": "f3",
+      "statement": "USC reached the red zone 15 more times than Ole Miss but came away with just three more touchdowns on those trips. The Trojans scored touchdowns on 39 of 62 chances, or 62.9%. The Rebels converted 36 of 47, or 76.6%.",
+      "source_ids": [
+        "rebels",
+        "trojans"
+      ],
+      "evidence": "Both team tables list red zone touchdowns separately from all red zone scores. Divide touchdowns by attempts, rounding to one decimal place.",
+      "statistics": "62 minus 47 equals 15 trips. 39 minus 36 equals 3 touchdowns. Rates are 62.9% and 76.6%.",
+      "date_context": "Dec. 26, 2026. Regular-season totals before the Dec. 27\u201331 bowl schedule. Event times are local to Las Vegas except the kickoff shown in Central time for Mississippi readers.",
+      "locality": "Oxford, Mississippi, and Las Vegas, Nevada",
+      "identities": "Ole Miss Rebels, USC Trojans and the Las Vegas Bowl"
+    },
+    {
+      "id": "f4",
+      "statement": "The teams have a welcome reception and a player talent show Monday on Fremont Street. Tuesday\u2019s schedule includes a visit to Opportunity Village, a nonprofit that serves people with intellectual disabilities.",
+      "source_ids": [
+        "week"
+      ],
+      "evidence": "The 2026 event calendar lists a Dec. 28 reception with a player talent show and a Dec. 29 visit to Opportunity Village.",
+      "statistics": "Dec. 28 and 29, 2026.",
+      "date_context": "Dec. 26, 2026. Regular-season totals before the Dec. 27\u201331 bowl schedule. Event times are local to Las Vegas except the kickoff shown in Central time for Mississippi readers.",
+      "locality": "Oxford, Mississippi, and Las Vegas, Nevada",
+      "identities": "Ole Miss Rebels, USC Trojans and the Las Vegas Bowl"
+    },
+    {
+      "id": "f5",
+      "statement": "Fans can attend a pep rally Wednesday, Dec. 30, from 5 to 6:30 p.m. Las Vegas time at the Fremont Street Experience. The two schools\u2019 bands will face off at the pregame fan festival Thursday in Lot C outside Allegiant Stadium.",
+      "source_ids": [
+        "week"
+      ],
+      "evidence": "The bowl lists an open rally on Dec. 30 and a battle of the participating schools\u2019 bands on Dec. 31 in Lot C. The rally time is given in Las Vegas local time.",
+      "statistics": "Dec. 30 from 5 to 6:30 p.m. and Dec. 31 before the game.",
+      "date_context": "Dec. 26, 2026. Regular-season totals before the Dec. 27\u201331 bowl schedule. Event times are local to Las Vegas except the kickoff shown in Central time for Mississippi readers.",
+      "locality": "Oxford, Mississippi, and Las Vegas, Nevada",
+      "identities": "Ole Miss Rebels, USC Trojans and the Las Vegas Bowl"
+    },
+    {
+      "id": "f6",
+      "statement": "ESPN will carry the game at 2:45 p.m. Central on New Year\u2019s Eve. Ole Miss enters at 8\u20134 after a 41\u201317 win over Mississippi State. USC finished 9\u20133 with a 45\u201310 win over UCLA.",
+      "source_ids": [
+        "time",
+        "info",
+        "rebels",
+        "trojans"
+      ],
+      "evidence": "Ole Miss lists Dec. 31 at 2:45 p.m., matching the organizer\u2019s 12:45 p.m. Pacific kickoff. Both schools list their final records and rivalry game scores.",
+      "statistics": "Dec. 31 at 2:45 p.m. Central. Ole Miss 8\u20134 and USC 9\u20133.",
+      "date_context": "Dec. 26, 2026. Regular-season totals before the Dec. 27\u201331 bowl schedule. Event times are local to Las Vegas except the kickoff shown in Central time for Mississippi readers.",
+      "locality": "Oxford, Mississippi, and Las Vegas, Nevada",
+      "identities": "Ole Miss Rebels, USC Trojans and the Las Vegas Bowl"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Ole Miss and USC are due in Las Vegas on Sunday after finishing their 12-game regular seasons just nine yards apart in passing. USC threw for 3,378 yards and Ole Miss for 3,369. The Rebels had three more touchdown passes, 28 to 25.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The bigger difference came on the ground. Ole Miss ran for 1,850 yards, 173 more than USC. That gave the Rebels a 164-yard edge in total offense, 5,219 yards to 5,055.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "USC reached the red zone 15 more times than Ole Miss but came away with just three more touchdowns on those trips. The Trojans scored touchdowns on 39 of 62 chances, or 62.9%. The Rebels converted 36 of 47, or 76.6%.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The teams have a welcome reception and a player talent show Monday on Fremont Street. Tuesday\u2019s schedule includes a visit to Opportunity Village, a nonprofit that serves people with intellectual disabilities.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Fans can attend a pep rally Wednesday, Dec. 30, from 5 to 6:30 p.m. Las Vegas time at the Fremont Street Experience. The two schools\u2019 bands will face off at the pregame fan festival Thursday in Lot C outside Allegiant Stadium.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "ESPN will carry the game at 2:45 p.m. Central on New Year\u2019s Eve. Ole Miss enters at 8\u20134 after a 41\u201317 win over Mississippi State. USC finished 9\u20133 with a 45\u201310 win over UCLA.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ole-miss-usc-las-vegas-bowl-week-passing-red-zone.png",
+    "sha256": "d22e435cb75e3509a3ee29bcdcfe57d2d1efe052fe2df6b4986272639578649b",
+    "alt_text": "Ole Miss and USC finished nine yards apart in passing. The Rebels scored touchdowns on 76.6% of red zone trips and the Trojans on 62.9%.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-26T15:23:29.130966+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f5",
+      "f6"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 26, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
