@@ -1,0 +1,218 @@
+{
+  "title": "Police spent $89,099 on traffic safety in Pontotoc and Sherman in 2024. New grant requests due Jan. 29",
+  "excerpt": "Mississippi wants police departments and sheriffs to use 2024 crash data in grant requests. The state counted seven traffic deaths and 222 injuries in Pontotoc County that year.",
+  "locality": "Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:highway-safety:fy2028:2027-01-29:law-enforcement-applications"
+  ],
+  "sources": [
+    {
+      "id": "grants",
+      "title": "Traffic safety programs and application forms",
+      "url": "https://www.dps.ms.gov/public-safety-planning/highway-safety/grant-application-information",
+      "publisher": "Mississippi Office of Highway Safety",
+      "role": "event",
+      "verified_at": "2026-12-26T22:05:09.285531+00:00",
+      "verification_url": "https://www.dps.ms.gov/public-safety-planning/highway-safety/grant-application-information",
+      "published_at": null
+    },
+    {
+      "id": "memo",
+      "title": "Dec. 4 memo on the federal funding cycle",
+      "url": "https://www.dps.ms.gov/sites/dps/files/FY28%20Grant%20Application%20Memo.pdf",
+      "publisher": "Mississippi Office of Highway Safety",
+      "role": "event",
+      "verified_at": "2026-12-26T22:05:09.285531+00:00",
+      "verification_url": "https://www.dps.ms.gov/sites/dps/files/FY28%20Grant%20Application%20Memo.pdf",
+      "published_at": null
+    },
+    {
+      "id": "police",
+      "title": "Law enforcement instructions, pages 2 and 6",
+      "url": "https://www.dps.ms.gov/sites/dps/files/FY28%20Highway%20Safety%20Funding%20Guidelines%20-%20Law%20Enforcement%20(1).pdf",
+      "publisher": "Mississippi Office of Highway Safety",
+      "role": "event",
+      "verified_at": "2026-12-26T22:05:09.285531+00:00",
+      "verification_url": "https://www.dps.ms.gov/sites/dps/files/FY28%20Highway%20Safety%20Funding%20Guidelines%20-%20Law%20Enforcement%20(1).pdf",
+      "published_at": null
+    },
+    {
+      "id": "report24",
+      "title": "Fiscal 2024 spending by police department, page 59",
+      "url": "https://www.dps.ms.gov/sites/dps/files/FY24%20MOHS%20Annual%20Report%20.pdf",
+      "publisher": "Mississippi Office of Highway Safety",
+      "role": "background",
+      "verified_at": "2026-12-26T22:05:09.285531+00:00",
+      "verification_url": "https://www.dps.ms.gov/sites/dps/files/FY24%20MOHS%20Annual%20Report%20.pdf",
+      "published_at": null
+    },
+    {
+      "id": "data",
+      "title": "2024 traffic data, overall fatalities and injuries by county",
+      "url": "https://www.dps.ms.gov/public-safety-planning/highway-safety/data/reporting-year-2024",
+      "publisher": "Mississippi Office of Highway Safety",
+      "role": "background",
+      "verified_at": "2026-12-26T22:05:09.285531+00:00",
+      "verification_url": "https://www.dps.ms.gov/public-safety-planning/highway-safety/data/reporting-year-2024",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc and Sherman police spent a combined $89,099 in federal traffic safety money in fiscal 2024, state records show. Mississippi is taking applications through Jan. 29 for the funding cycle that starts next October.",
+      "source_ids": [
+        "report24",
+        "memo",
+        "grants"
+      ],
+      "evidence": "Printed page 59 of the federal fiscal 2024 report lists both departments under police traffic services. The Dec. 4 memo sets the deadline and start date.",
+      "statistics": "Combined expenses $49,992.00 plus $39,106.94 equal $89,098.94, rounded to $89,099. Deadline Jan. 29, 2027.",
+      "date_context": "Federal fiscal 2024 spending is historical. Crash data cover reporting year 2024. Applications opened Dec. 4, 2026, and are due Jan. 29, 2027, for federal fiscal 2028. Times follow the state guidelines.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Mississippi Office of Highway Safety, Pontotoc Police Department and Sherman Police Department"
+    },
+    {
+      "id": "f2",
+      "statement": "The Mississippi Office of Highway Safety lists $49,992 in spending for the Pontotoc Police Department, just $8 shy of the $50,000 set aside. Sherman police used $39,106.94 of $67,008. The report lists matching funds separately.",
+      "source_ids": [
+        "report24"
+      ],
+      "evidence": "Rows PT-2024-PT-15-81 and PT-2024-PT-88-11 give obligated, expended, unexpended and matching amounts. The combined figure uses only the expended column.",
+      "statistics": "Pontotoc $50,000 obligated, $49,992 spent, $8 unspent. Sherman $67,008 obligated and $39,106.94 spent.",
+      "date_context": "Federal fiscal 2024 spending is historical. Crash data cover reporting year 2024. Applications opened Dec. 4, 2026, and are due Jan. 29, 2027, for federal fiscal 2028. Times follow the state guidelines.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Mississippi Office of Highway Safety, Pontotoc Police Department and Sherman Police Department"
+    },
+    {
+      "id": "f3",
+      "statement": "For the new applications, the state asks agencies to use its 2024 figures for crashes involving deaths and injuries when setting targets. The county tables show seven traffic deaths and 222 injuries in Pontotoc County that year. The tables count each person killed or injured.",
+      "source_ids": [
+        "police",
+        "data"
+      ],
+      "evidence": "Page 6 specifies 2024 state data where available. The Overall Fatalities and Overall Injuries workbooks each have a County tab. The Pontotoc County rows are distinct from the city rows.",
+      "statistics": "Pontotoc County, 2024. Seven fatalities and 222 injuries.",
+      "date_context": "Federal fiscal 2024 spending is historical. Crash data cover reporting year 2024. Applications opened Dec. 4, 2026, and are due Jan. 29, 2027, for federal fiscal 2028. Times follow the state guidelines.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Mississippi Office of Highway Safety, Pontotoc Police Department and Sherman Police Department"
+    },
+    {
+      "id": "f4",
+      "statement": "Municipal police departments and county sheriffs can seek money for overtime patrols targeting impaired driving, speeding or seat belt violations. Each agency has up to 350 words to explain its local traffic problem. It must also say how it plans to measure progress.",
+      "source_ids": [
+        "grants",
+        "police"
+      ],
+      "evidence": "The application page lists eligible agencies, overtime and enforcement categories. Page 6 limits the problem summary to 350 words and asks for a target and a performance measure.",
+      "statistics": "350 words for the problem summary.",
+      "date_context": "Federal fiscal 2024 spending is historical. Crash data cover reporting year 2024. Applications opened Dec. 4, 2026, and are due Jan. 29, 2027, for federal fiscal 2028. Times follow the state guidelines.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Mississippi Office of Highway Safety, Pontotoc Police Department and Sherman Police Department"
+    },
+    {
+      "id": "f5",
+      "statement": "The office asks agencies to email the application and their latest financial audit to mohs@dps.ms.gov by 5 p.m. Friday, Jan. 29, 2027. An application without the audit is ineligible.",
+      "source_ids": [
+        "memo",
+        "police"
+      ],
+      "evidence": "The memo supplies the submission address. The law enforcement instructions on page 2 give the time and require the most recent A-133 audit or most recent financial audit if A-133 does not apply.",
+      "statistics": "5 p.m. Jan. 29, 2027.",
+      "date_context": "Federal fiscal 2024 spending is historical. Crash data cover reporting year 2024. Applications opened Dec. 4, 2026, and are due Jan. 29, 2027, for federal fiscal 2028. Times follow the state guidelines.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Mississippi Office of Highway Safety, Pontotoc Police Department and Sherman Police Department"
+    },
+    {
+      "id": "f6",
+      "statement": "The state expects to notify applicants by July. The grants cover Oct. 1, 2027, through Sept. 30, 2028. Neither the funding notice nor the earlier spending report says whether either department will apply.",
+      "source_ids": [
+        "police",
+        "memo",
+        "report24"
+      ],
+      "evidence": "Guidelines page 2 sets July 2027 for notification. The memo specifies the fiscal period. No current request or award to a local department is asserted.",
+      "statistics": "July 2027 notices. Oct. 1, 2027, through Sept. 30, 2028.",
+      "date_context": "Federal fiscal 2024 spending is historical. Crash data cover reporting year 2024. Applications opened Dec. 4, 2026, and are due Jan. 29, 2027, for federal fiscal 2028. Times follow the state guidelines.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Mississippi Office of Highway Safety, Pontotoc Police Department and Sherman Police Department"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc and Sherman police spent a combined $89,099 in federal traffic safety money in fiscal 2024, state records show. Mississippi is taking applications through Jan. 29 for the funding cycle that starts next October.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Mississippi Office of Highway Safety lists $49,992 in spending for the Pontotoc Police Department, just $8 shy of the $50,000 set aside. Sherman police used $39,106.94 of $67,008. The report lists matching funds separately.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For the new applications, the state asks agencies to use its 2024 figures for crashes involving deaths and injuries when setting targets. The county tables show seven traffic deaths and 222 injuries in Pontotoc County that year. The tables count each person killed or injured.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Municipal police departments and county sheriffs can seek money for overtime patrols targeting impaired driving, speeding or seat belt violations. Each agency has up to 350 words to explain its local traffic problem. It must also say how it plans to measure progress.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The office asks agencies to email the application and their latest financial audit to mohs@dps.ms.gov by 5 p.m. Friday, Jan. 29, 2027. An application without the audit is ineligible.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "The state expects to notify applicants by July. The grants cover Oct. 1, 2027, through Sept. 30, 2028. Neither the funding notice nor the earlier spending report says whether either department will apply.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-sherman-police-mississippi-highway-safety-grants-2027.png",
+    "sha256": "37b97389d456261dc8b33cbce63e4cce0c84cdea3a17f35b23b8e5190a68c2ff",
+    "alt_text": "Fiscal 2024 police traffic safety spending of $49,992 in Pontotoc and $39,106.94 in Sherman totaled $89,098.94.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-26T22:05:09.285531+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 26, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
