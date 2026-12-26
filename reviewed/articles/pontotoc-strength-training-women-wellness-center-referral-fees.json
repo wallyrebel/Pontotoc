@@ -1,0 +1,209 @@
+{
+  "title": "UMMC encourages strength training for women. What does it cost to start in Pontotoc?",
+  "excerpt": "A chair can be a starting point at home. The Pontotoc Wellness Center lists a $10 guest visit and a separate referral program with a $30 joining fee plus monthly dues.",
+  "locality": "Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ummc:2026-12-26:women-strength-training-pontotoc-options"
+  ],
+  "sources": [
+    {
+      "id": "post",
+      "title": "Dec. 26 message on strength training",
+      "url": "https://www.facebook.com/1291582679669685/posts/1624966232997993",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "event",
+      "verified_at": "2026-12-26T22:06:15.138778+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vcdHO6AP1zO.rss",
+      "published_at": "2026-12-26T16:11:01+00:00"
+    },
+    {
+      "id": "clinic",
+      "title": "How strength helps with everyday tasks, Dec. 1",
+      "url": "https://www.umc.edu/news/CONSULT/2026/December/CON120126C.html",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "event",
+      "verified_at": "2026-12-26T22:06:15.138778+00:00",
+      "verification_url": "https://www.umc.edu/news/CONSULT/2026/December/CON120126C.html",
+      "published_at": null
+    },
+    {
+      "id": "local",
+      "title": "Pontotoc center fees, hours and equipment",
+      "url": "https://www.nmhs.net/locations/north-mississippi-wellness-center-pontotoc",
+      "publisher": "North Mississippi Health Services",
+      "role": "background",
+      "verified_at": "2026-12-26T22:06:15.138778+00:00",
+      "verification_url": "https://www.nmhs.net/locations/north-mississippi-wellness-center-pontotoc",
+      "published_at": null
+    },
+    {
+      "id": "form",
+      "title": "Bridge to Wellness referral form and monthly fees",
+      "url": "https://media.nmhs.net/v1/media/edge/images/merge1-nmhsxmcloud-production-5c00/media/nmhs/files/locations/bridge-to-wellness-brochure.pdf",
+      "publisher": "North Mississippi Health Services",
+      "role": "background",
+      "verified_at": "2026-12-26T22:06:15.138778+00:00",
+      "verification_url": "https://media.nmhs.net/v1/media/edge/images/merge1-nmhsxmcloud-production-5c00/media/nmhs/files/locations/bridge-to-wellness-brochure.pdf",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "One way to begin strength training costs nothing if you already have a chair. For women who want to try weights at a gym, the North Mississippi Wellness Center in Pontotoc lists a $10 guest fee per visit.",
+      "source_ids": [
+        "clinic",
+        "local"
+      ],
+      "evidence": "UMMC describes a bodyweight movement using a chair without added weight. The local facility has free weights and charges $10 for a guest visit.",
+      "statistics": "$10 per guest visit.",
+      "date_context": "UMMC shared its Dec. 1 feature on Dec. 26, 2026. The local fees are listed as of Dec. 26. No price change, holiday staffing or new program is implied.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "University of Mississippi Medical Center, Tommy Berg, Rebecca Turner, North Mississippi Health Services and North Mississippi Wellness Center-Pontotoc"
+    },
+    {
+      "id": "f2",
+      "statement": "The University of Mississippi Medical Center encouraged women on Saturday to build strength for everyday tasks. In the Dec. 1 article the medical center shared, registered dietitian Rebecca Turner pointed to carrying groceries and getting up from the floor without help as examples of where muscle strength matters.",
+      "source_ids": [
+        "post",
+        "clinic"
+      ],
+      "evidence": "Saturday post links the Dec. 1 CONSULT feature. Turner works at the Lifestyle Medicine Clinic and discusses both examples of maintaining independence.",
+      "statistics": "Dec. 1 article shared Dec. 26.",
+      "date_context": "UMMC shared its Dec. 1 feature on Dec. 26, 2026. The local fees are listed as of Dec. 26. No price change, holiday staffing or new program is implied.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "University of Mississippi Medical Center, Tommy Berg, Rebecca Turner, North Mississippi Health Services and North Mississippi Wellness Center-Pontotoc"
+    },
+    {
+      "id": "f3",
+      "statement": "Tommy Berg, an exercise physiologist quoted in the article, suggested slowly standing up from a chair and sitting back down under control, provided the movement is pain-free. For people using weights, he suggested getting comfortable with more repetitions over several sessions before adding a little weight.",
+      "source_ids": [
+        "clinic"
+      ],
+      "evidence": "Berg describes a controlled sit-to-stand with no pain and a gradual increase in repetitions before any increase in load. General information only.",
+      "statistics": "None asserted",
+      "date_context": "UMMC shared its Dec. 1 feature on Dec. 26, 2026. The local fees are listed as of Dec. 26. No price change, holiday staffing or new program is implied.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "University of Mississippi Medical Center, Tommy Berg, Rebecca Turner, North Mississippi Health Services and North Mississippi Wellness Center-Pontotoc"
+    },
+    {
+      "id": "f4",
+      "statement": "In Pontotoc, the center at 38 West Reynolds St. has free weights, weight training equipment and an indoor track. It also offers a separate membership option for patients referred by a health care provider.",
+      "source_ids": [
+        "local",
+        "form"
+      ],
+      "evidence": "The Pontotoc location lists these facilities and offers Bridge to Wellness. The referral form independently lists the same address.",
+      "statistics": "38 West Reynolds St.",
+      "date_context": "UMMC shared its Dec. 1 feature on Dec. 26, 2026. The local fees are listed as of Dec. 26. No price change, holiday staffing or new program is implied.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "University of Mississippi Medical Center, Tommy Berg, Rebecca Turner, North Mississippi Health Services and North Mississippi Wellness Center-Pontotoc"
+    },
+    {
+      "id": "f5",
+      "statement": "The $30 charge for that program, called Bridge to Wellness, is a one-time joining fee. Members also pay monthly dues at a discount. North Mississippi Health Services lists a fitness assessment, an introduction to the equipment and an individual exercise plan among the benefits.",
+      "source_ids": [
+        "form",
+        "local"
+      ],
+      "evidence": "The brochure separates the discounted enrollment fee from recurring dues and describes assessment, equipment orientation and a personal program. No monthly dollar rate is specified.",
+      "statistics": "$30 to join with a provider referral. Monthly charges are separate.",
+      "date_context": "UMMC shared its Dec. 1 feature on Dec. 26, 2026. The local fees are listed as of Dec. 26. No price change, holiday staffing or new program is implied.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "University of Mississippi Medical Center, Tommy Berg, Rebecca Turner, North Mississippi Health Services and North Mississippi Wellness Center-Pontotoc"
+    },
+    {
+      "id": "f6",
+      "statement": "Patients can ask their provider to complete the referral form, then mail, fax or bring the signed form to the center. For the monthly rate or to check when staff will be available during the holidays, call 662-489-1335.",
+      "source_ids": [
+        "form",
+        "local"
+      ],
+      "evidence": "The form describes all three delivery options. The location and referral form agree on the phone number. Holiday hours are not inferred from regular hours.",
+      "statistics": "Pontotoc center, 662-489-1335.",
+      "date_context": "UMMC shared its Dec. 1 feature on Dec. 26, 2026. The local fees are listed as of Dec. 26. No price change, holiday staffing or new program is implied.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "University of Mississippi Medical Center, Tommy Berg, Rebecca Turner, North Mississippi Health Services and North Mississippi Wellness Center-Pontotoc"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "One way to begin strength training costs nothing if you already have a chair. For women who want to try weights at a gym, the North Mississippi Wellness Center in Pontotoc lists a $10 guest fee per visit.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The University of Mississippi Medical Center encouraged women on Saturday to build strength for everyday tasks. In the Dec. 1 article the medical center shared, registered dietitian Rebecca Turner pointed to carrying groceries and getting up from the floor without help as examples of where muscle strength matters.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Tommy Berg, an exercise physiologist quoted in the article, suggested slowly standing up from a chair and sitting back down under control, provided the movement is pain-free. For people using weights, he suggested getting comfortable with more repetitions over several sessions before adding a little weight.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "In Pontotoc, the center at 38 West Reynolds St. has free weights, weight training equipment and an indoor track. It also offers a separate membership option for patients referred by a health care provider.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The $30 charge for that program, called Bridge to Wellness, is a one-time joining fee. Members also pay monthly dues at a discount. North Mississippi Health Services lists a fitness assessment, an introduction to the equipment and an individual exercise plan among the benefits.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Patients can ask their provider to complete the referral form, then mail, fax or bring the signed form to the center. For the monthly rate or to check when staff will be available during the holidays, call 662-489-1335.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-strength-training-women-wellness-center-referral-fees.png",
+    "sha256": "f4c961a189891f6d76e62b7323260aa0a4bf08408827404978a587bf7541b5c6",
+    "alt_text": "Pontotoc guest visits cost $10. Bridge to Wellness costs $30 to join with a provider referral, plus discounted monthly dues.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-26T22:06:15.138778+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2",
+      "f4",
+      "f5"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3",
+      "f5"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 26, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
