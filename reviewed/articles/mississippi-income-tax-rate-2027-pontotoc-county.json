@@ -1,0 +1,206 @@
+{
+  "title": "Mississippi income tax rate falls to 3.75% in 2027. What changes at $50,000 in taxable income?",
+  "excerpt": "The rate drops from 4% on the portion above $10,000. For a single filer with $50,000 in taxable income, the difference comes to $100 before credits.",
+  "locality": "Pontotoc County and Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:individual-income-tax:2027-01-01:rate-cut-375"
+  ],
+  "sources": [
+    {
+      "id": "rates",
+      "title": "Mississippi individual income tax rates for 2026 and 2027",
+      "url": "https://www.dor.ms.gov/general-information",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "event",
+      "verified_at": "2026-12-26T15:10:41.630015+00:00",
+      "verification_url": "https://www.dor.ms.gov/general-information",
+      "published_at": null
+    },
+    {
+      "id": "law",
+      "title": "House Bill 1 and the phase-in of individual tax rates",
+      "url": "https://www.dor.ms.gov/forms-resources/laws-regulations/2025-legislation",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "event",
+      "verified_at": "2026-12-26T15:10:41.630015+00:00",
+      "verification_url": "https://www.dor.ms.gov/forms-resources/laws-regulations/2025-legislation",
+      "published_at": null
+    },
+    {
+      "id": "county",
+      "title": "Pontotoc County returns for 2024, page 40",
+      "url": "https://www.dor.ms.gov/sites/default/files/statistics/annual-reports/Annual-Report-FY-2026.pdf",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "background",
+      "verified_at": "2026-12-26T15:10:41.630015+00:00",
+      "verification_url": "https://www.dor.ms.gov/sites/default/files/statistics/annual-reports/Annual-Report-FY-2026.pdf",
+      "published_at": null
+    },
+    {
+      "id": "prior",
+      "title": "Pontotoc County returns for 2023, page 42",
+      "url": "https://www.dor.ms.gov/sites/default/files/statistics/annual-reports/Annual%20Report%20FY2025%20final%2012052025.pdf",
+      "publisher": "Mississippi Department of Revenue",
+      "role": "background",
+      "verified_at": "2026-12-26T15:10:41.630015+00:00",
+      "verification_url": "https://www.dor.ms.gov/sites/default/files/statistics/annual-reports/Annual%20Report%20FY2025%20final%2012052025.pdf",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "A single filer in Pontotoc County with $50,000 in Mississippi taxable income would owe $100 less in state income tax before credits in 2027 than in 2026, assuming the same taxable income both years.",
+      "source_ids": [
+        "rates",
+        "law"
+      ],
+      "evidence": "Apply the two published rates to the same $40,000 above the threshold for one individual. This is a rate comparison, not a county average.",
+      "statistics": "2026 tax of $1,600 minus 2027 tax of $1,500 equals $100.",
+      "date_context": "Dec. 26, 2026, comparison for tax years 2026 and 2027. The fiscal 2026 and 2025 state reports cover individual returns for tax years 2024 and 2023, respectively.",
+      "locality": "Pontotoc County and Mississippi",
+      "identities": "Mississippi Department of Revenue, Pontotoc County individual income tax returns and single-filer examples"
+    },
+    {
+      "id": "f2",
+      "statement": "The Mississippi Department of Revenue lists a 3.75% rate for the portion of individual taxable income above $10,000 starting Jan. 1. The 4% rate still applies to that portion of 2026 income, including on a 2026 return filed in 2027.",
+      "source_ids": [
+        "rates",
+        "law"
+      ],
+      "evidence": "The department assigns the rates to the tax year and the law summary specifies calendar year 2027. The filing date does not change the year of income used in the example.",
+      "statistics": "4% in 2026, 3.75% in 2027. Both rates apply above $10,000.",
+      "date_context": "Dec. 26, 2026, comparison for tax years 2026 and 2027. The fiscal 2026 and 2025 state reports cover individual returns for tax years 2024 and 2023, respectively.",
+      "locality": "Pontotoc County and Mississippi",
+      "identities": "Mississippi Department of Revenue, Pontotoc County individual income tax returns and single-filer examples"
+    },
+    {
+      "id": "f3",
+      "statement": "At $50,000 in taxable income, the first $10,000 carries no tax. Applying the rate to the remaining $40,000 gives $1,600 for 2026 and $1,500 for 2027. The starting figure is taxable income, which can differ from a worker\u2019s gross pay.",
+      "source_ids": [
+        "rates"
+      ],
+      "evidence": "The state table and its single-filer example apply zero to the first $10,000 and the year\u2019s rate to the remainder. The amount used in this example is taxable income.",
+      "statistics": "40,000 times 0.04 equals 1,600. At 0.0375 the tax is 1,500.",
+      "date_context": "Dec. 26, 2026, comparison for tax years 2026 and 2027. The fiscal 2026 and 2025 state reports cover individual returns for tax years 2024 and 2023, respectively.",
+      "locality": "Pontotoc County and Mississippi",
+      "identities": "Mississippi Department of Revenue, Pontotoc County individual income tax returns and single-filer examples"
+    },
+    {
+      "id": "f4",
+      "statement": "The difference works out to $25 for each $10,000 above the threshold. For a single filer with $30,000 in taxable income, the reduction is $50. At $70,000, it is $150. Those examples also hold taxable income constant and exclude credits.",
+      "source_ids": [
+        "rates",
+        "law"
+      ],
+      "evidence": "The difference in the rates is 0.0025. Apply it to $20,000 or $60,000 after subtracting the same threshold.",
+      "statistics": "0.25 percentage point, or $25 on each $10,000. Differences of $50 and $150.",
+      "date_context": "Dec. 26, 2026, comparison for tax years 2026 and 2027. The fiscal 2026 and 2025 state reports cover individual returns for tax years 2024 and 2023, respectively.",
+      "locality": "Pontotoc County and Mississippi",
+      "identities": "Mississippi Department of Revenue, Pontotoc County individual income tax returns and single-filer examples"
+    },
+    {
+      "id": "f5",
+      "statement": "The department\u2019s fiscal 2026 report lists 11,108 individual returns for Pontotoc County for tax year 2024. They accounted for $459.6 million in net taxable income and $16.4 million in gross income tax.",
+      "source_ids": [
+        "county"
+      ],
+      "evidence": "Individual Income Tax by County, printed page 40, right-hand column. The report label is fiscal year 2026 and the table label is tax year 2024.",
+      "statistics": "11,108 returns, $459,551,613 in net taxable income and $16,442,868 in gross income tax.",
+      "date_context": "Dec. 26, 2026, comparison for tax years 2026 and 2027. The fiscal 2026 and 2025 state reports cover individual returns for tax years 2024 and 2023, respectively.",
+      "locality": "Pontotoc County and Mississippi",
+      "identities": "Mississippi Department of Revenue, Pontotoc County individual income tax returns and single-filer examples"
+    },
+    {
+      "id": "f6",
+      "statement": "Compared with 2023, that was 39 more returns and nearly $23.8 million more in net taxable income. The county totals do not show how much each filer reported above the $10,000 threshold, so they cannot establish a countywide savings figure for 2027.",
+      "source_ids": [
+        "prior",
+        "county",
+        "rates"
+      ],
+      "evidence": "The fiscal 2025 report lists 11,069 returns and $435,798,920 in net taxable income for 2023. Both tables report aggregates only and predate the change.",
+      "statistics": "11,108 minus 11,069 equals 39. Net taxable income increased by $23,752,693.",
+      "date_context": "Dec. 26, 2026, comparison for tax years 2026 and 2027. The fiscal 2026 and 2025 state reports cover individual returns for tax years 2024 and 2023, respectively.",
+      "locality": "Pontotoc County and Mississippi",
+      "identities": "Mississippi Department of Revenue, Pontotoc County individual income tax returns and single-filer examples"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "A single filer in Pontotoc County with $50,000 in Mississippi taxable income would owe $100 less in state income tax before credits in 2027 than in 2026, assuming the same taxable income both years.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Mississippi Department of Revenue lists a 3.75% rate for the portion of individual taxable income above $10,000 starting Jan. 1. The 4% rate still applies to that portion of 2026 income, including on a 2026 return filed in 2027.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "At $50,000 in taxable income, the first $10,000 carries no tax. Applying the rate to the remaining $40,000 gives $1,600 for 2026 and $1,500 for 2027. The starting figure is taxable income, which can differ from a worker\u2019s gross pay.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The difference works out to $25 for each $10,000 above the threshold. For a single filer with $30,000 in taxable income, the reduction is $50. At $70,000, it is $150. Those examples also hold taxable income constant and exclude credits.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The department\u2019s fiscal 2026 report lists 11,108 individual returns for Pontotoc County for tax year 2024. They accounted for $459.6 million in net taxable income and $16.4 million in gross income tax.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Compared with 2023, that was 39 more returns and nearly $23.8 million more in net taxable income. The county totals do not show how much each filer reported above the $10,000 threshold, so they cannot establish a countywide savings figure for 2027.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-income-tax-rate-2027-pontotoc-county.png",
+    "sha256": "ab09d461247ed27d75a963362937b1b273ce027c4eb244e42c916ed012de7ced",
+    "alt_text": "At taxable incomes of $30,000, $50,000 and $70,000, the 2027 rate reduces tax before credits by $50, $100 and $150 respectively.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-26T15:10:41.630015+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 26, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
