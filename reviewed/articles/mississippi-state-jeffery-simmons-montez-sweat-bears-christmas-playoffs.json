@@ -1,0 +1,264 @@
+{
+  "title": "Jeffery Simmons makes nine tackles as Bears clinch playoff spot on Christmas",
+  "excerpt": "Simmons sacked Jordan Love on third down in the fourth quarter. His former Mississippi State teammate Montez Sweat hit Love on a pass Chicago intercepted.",
+  "locality": "Starkville and Wesson, Mississippi, and Soldier Field in Chicago, Illinois",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:mississippi-state:nfl:2026-12-25:chicago-green-bay-simmons-sweat"
+  ],
+  "sources": [
+    {
+      "id": "book",
+      "title": "NFL gamebook, defensive statistics and play-by-play (PDF)",
+      "url": "https://static.clubs.nfl.com/image/upload/packers/okfsxnzwiabbvq0xhcsb",
+      "publisher": "National Football League",
+      "role": "event",
+      "verified_at": "2026-12-26T01:58:06.790309+00:00",
+      "verification_url": "https://static.clubs.nfl.com/image/upload/packers/okfsxnzwiabbvq0xhcsb",
+      "published_at": null
+    },
+    {
+      "id": "playoffs",
+      "title": "NFL playoff report on Chicago and Detroit",
+      "url": "https://www.nfl.com/news/bears-lions-clinch-playoff-berths-packers-loss",
+      "publisher": "National Football League",
+      "role": "event",
+      "verified_at": "2026-12-26T01:58:06.790309+00:00",
+      "verification_url": "https://www.nfl.com/news/bears-lions-clinch-playoff-berths-packers-loss",
+      "published_at": "2026-12-25T21:11:03.868Z"
+    },
+    {
+      "id": "simmons",
+      "title": "Jeffery Simmons\u2019 Mississippi football background",
+      "url": "https://www.chicagobears.com/team/players-roster/jeffery-simmons/",
+      "publisher": "Chicago Bears",
+      "role": "background",
+      "verified_at": "2026-12-26T01:58:06.790309+00:00",
+      "verification_url": "https://www.chicagobears.com/team/players-roster/jeffery-simmons/",
+      "published_at": null
+    },
+    {
+      "id": "sweat",
+      "title": "Montez Sweat\u2019s college career",
+      "url": "https://www.chicagobears.com/team/players-roster/montez-sweat/",
+      "publisher": "Chicago Bears",
+      "role": "background",
+      "verified_at": "2026-12-26T01:58:06.790309+00:00",
+      "verification_url": "https://www.chicagobears.com/team/players-roster/montez-sweat/",
+      "published_at": null
+    },
+    {
+      "id": "simlog",
+      "title": "Simmons\u2019 game log",
+      "url": "https://www.chicagobears.com/team/players-roster/jeffery-simmons/logs/",
+      "publisher": "Chicago Bears",
+      "role": "background",
+      "verified_at": "2026-12-26T01:58:06.790309+00:00",
+      "verification_url": "https://www.chicagobears.com/team/players-roster/jeffery-simmons/logs/",
+      "published_at": null
+    },
+    {
+      "id": "sweatlog",
+      "title": "Sweat\u2019s game log",
+      "url": "https://www.chicagobears.com/team/players-roster/montez-sweat/logs/",
+      "publisher": "Chicago Bears",
+      "role": "background",
+      "verified_at": "2026-12-26T01:58:06.790309+00:00",
+      "verification_url": "https://www.chicagobears.com/team/players-roster/montez-sweat/logs/",
+      "published_at": null
+    },
+    {
+      "id": "roster",
+      "title": "Green Bay roster",
+      "url": "https://www.packers.com/team/players-roster/",
+      "publisher": "Green Bay Packers",
+      "role": "background",
+      "verified_at": "2026-12-26T01:58:06.790309+00:00",
+      "verification_url": "https://www.packers.com/team/players-roster/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Jeffery Simmons sacked Jordan Love in the fourth quarter. Montez Sweat hit the Green Bay quarterback on a throw the Chicago Bears intercepted near their own goal line. The former Mississippi State teammates helped Chicago clinch a playoff berth on Christmas Day.",
+      "source_ids": [
+        "book",
+        "playoffs",
+        "simmons",
+        "sweat",
+        "roster"
+      ],
+      "evidence": "The NFL report confirms the berth. The gamebook lists the sack and credits Sweat with a hit on the second-quarter interception. The Bears identify the pair as former college teammates.",
+      "statistics": "The plays came in the fourth and second quarters.",
+      "date_context": "Friday, Dec. 25, 2026. The game started at 12:03 p.m. Central. Times in the story refer to the game clock.",
+      "locality": "Starkville and Wesson, Mississippi, and Soldier Field in Chicago, Illinois",
+      "identities": "Former Mississippi State teammates Jeffery Simmons and Montez Sweat, Chicago Bears and Green Bay Packers"
+    },
+    {
+      "id": "f2",
+      "statement": "Simmons led the Bears with nine tackles in a 21\u201319 win over the Packers at Soldier Field. The former Noxubee County High School standout made two solo stops and assisted on seven.",
+      "source_ids": [
+        "book",
+        "simlog",
+        "simmons"
+      ],
+      "evidence": "The NFL final defensive table on page 5 lists Simmons first for Chicago. His game log and biography confirm the totals and high school.",
+      "statistics": "Nine combined tackles. Chicago\u2019s next highest total was eight.",
+      "date_context": "Friday, Dec. 25, 2026. The game started at 12:03 p.m. Central. Times in the story refer to the game clock.",
+      "locality": "Starkville and Wesson, Mississippi, and Soldier Field in Chicago, Illinois",
+      "identities": "Former Mississippi State teammates Jeffery Simmons and Montez Sweat, Chicago Bears and Green Bay Packers"
+    },
+    {
+      "id": "f3",
+      "statement": "Green Bay had a first down at the Chicago 14 with just under six minutes left. The Packers went backward on three straight plays. A short pass lost two yards, Austin Booker sacked Jordan Love for a loss of seven and Simmons dropped Love for eight more on third and 19.",
+      "source_ids": [
+        "book",
+        "simmons",
+        "roster"
+      ],
+      "evidence": "Fourth-quarter play-by-play on PDF page 14 starts this sequence at 5:57. The two rosters confirm the players\u2019 names.",
+      "statistics": "The ball moved from the 14 to the 16, then to the 23 and the 31.",
+      "date_context": "Friday, Dec. 25, 2026. The game started at 12:03 p.m. Central. Times in the story refer to the game clock.",
+      "locality": "Starkville and Wesson, Mississippi, and Soldier Field in Chicago, Illinois",
+      "identities": "Former Mississippi State teammates Jeffery Simmons and Montez Sweat, Chicago Bears and Green Bay Packers"
+    },
+    {
+      "id": "f4",
+      "statement": "That left the Packers facing fourth and 27. A 49-yard field goal cut Chicago\u2019s lead to 21\u201313 with 3:51 left.",
+      "source_ids": [
+        "book"
+      ],
+      "evidence": "The next play was a successful field goal. The scoring summary records the time and score.",
+      "statistics": "Fourth and 27 from the 31. Chicago led by eight.",
+      "date_context": "Friday, Dec. 25, 2026. The game started at 12:03 p.m. Central. Times in the story refer to the game clock.",
+      "locality": "Starkville and Wesson, Mississippi, and Soldier Field in Chicago, Illinois",
+      "identities": "Former Mississippi State teammates Jeffery Simmons and Montez Sweat, Chicago Bears and Green Bay Packers"
+    },
+    {
+      "id": "f5",
+      "statement": "Sweat, who played at Copiah-Lincoln Community College in Wesson before transferring to Mississippi State, had three assisted tackles. Early in the second quarter, he hit Love on a deep throw intended for Savion Williams. Dillon Thieneman intercepted the pass at the Chicago 4 and returned it 17 yards.",
+      "source_ids": [
+        "sweat",
+        "sweatlog",
+        "book",
+        "roster",
+        "simmons"
+      ],
+      "evidence": "Sweat\u2019s game log and biography supply his totals and transfer. Page 10 credits Sweat with the hit as Thieneman intercepted at the 4. Team records give full names.",
+      "statistics": "Three assists. Interception returned from the 4 to the 21.",
+      "date_context": "Friday, Dec. 25, 2026. The game started at 12:03 p.m. Central. Times in the story refer to the game clock.",
+      "locality": "Starkville and Wesson, Mississippi, and Soldier Field in Chicago, Illinois",
+      "identities": "Former Mississippi State teammates Jeffery Simmons and Montez Sweat, Chicago Bears and Green Bay Packers"
+    },
+    {
+      "id": "f6",
+      "statement": "Love found Williams for a 14-yard touchdown with 1:16 remaining, but his two-point pass to Matthew Golden fell incomplete. Chicago recovered the onside kick and ran out the clock.",
+      "source_ids": [
+        "book",
+        "roster"
+      ],
+      "evidence": "The final scoring summary and page 15 show the touchdown, unsuccessful conversion, Bears recovery and two kneel-downs.",
+      "statistics": "Green Bay closed to 21\u201319.",
+      "date_context": "Friday, Dec. 25, 2026. The game started at 12:03 p.m. Central. Times in the story refer to the game clock.",
+      "locality": "Starkville and Wesson, Mississippi, and Soldier Field in Chicago, Illinois",
+      "identities": "Former Mississippi State teammates Jeffery Simmons and Montez Sweat, Chicago Bears and Green Bay Packers"
+    },
+    {
+      "id": "f7",
+      "statement": "The Bears improved to 12\u20133 and secured their second straight playoff appearance. Green Bay\u2019s loss also put Detroit in the playoffs.",
+      "source_ids": [
+        "playoffs"
+      ],
+      "evidence": "The league\u2019s Friday report confirms both teams clinched and lists Chicago\u2019s record.",
+      "statistics": "Chicago 12\u20133.",
+      "date_context": "Friday, Dec. 25, 2026. The game started at 12:03 p.m. Central. Times in the story refer to the game clock.",
+      "locality": "Starkville and Wesson, Mississippi, and Soldier Field in Chicago, Illinois",
+      "identities": "Former Mississippi State teammates Jeffery Simmons and Montez Sweat, Chicago Bears and Green Bay Packers"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Jeffery Simmons sacked Jordan Love in the fourth quarter. Montez Sweat hit the Green Bay quarterback on a throw the Chicago Bears intercepted near their own goal line. The former Mississippi State teammates helped Chicago clinch a playoff berth on Christmas Day.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Simmons led the Bears with nine tackles in a 21\u201319 win over the Packers at Soldier Field. The former Noxubee County High School standout made two solo stops and assisted on seven.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Green Bay had a first down at the Chicago 14 with just under six minutes left. The Packers went backward on three straight plays. A short pass lost two yards, Austin Booker sacked Jordan Love for a loss of seven and Simmons dropped Love for eight more on third and 19.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "That left the Packers facing fourth and 27. A 49-yard field goal cut Chicago\u2019s lead to 21\u201313 with 3:51 left.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Sweat, who played at Copiah-Lincoln Community College in Wesson before transferring to Mississippi State, had three assisted tackles. Early in the second quarter, he hit Love on a deep throw intended for Savion Williams. Dillon Thieneman intercepted the pass at the Chicago 4 and returned it 17 yards.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Love found Williams for a 14-yard touchdown with 1:16 remaining, but his two-point pass to Matthew Golden fell incomplete. Chicago recovered the onside kick and ran out the clock.",
+      "fact_ids": [
+        "f6"
+      ]
+    },
+    {
+      "text": "The Bears improved to 12\u20133 and secured their second straight playoff appearance. Green Bay\u2019s loss also put Detroit in the playoffs.",
+      "fact_ids": [
+        "f7"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-state-jeffery-simmons-montez-sweat-bears-christmas-playoffs.png",
+    "sha256": "c70ee61e615c111728ff195e2016422d35343256938490093af20b8699019e40",
+    "alt_text": "Former Mississippi State teammates Jeffery Simmons and Montez Sweat recorded nine and three tackles as Chicago beat Green Bay 21\u201319.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-26T01:58:06.790309+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2",
+      "f7"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3",
+      "f5"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental edition on December 25, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
