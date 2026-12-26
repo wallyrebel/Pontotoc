@@ -1,0 +1,197 @@
+{
+  "title": "Mississippi lists two February deadlines for the same local cybersecurity grant",
+  "excerpt": "The state plans to open applications Jan. 4. Its calendar lists Feb. 20, but the funding notice says Feb. 12. Local governments and school districts can check with the grants office.",
+  "locality": "Pontotoc County and Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:homeland-security:slcgp:2027-01-04:application-notice"
+  ],
+  "sources": [
+    {
+      "id": "calendar",
+      "title": "State grant calendar with the Feb. 20 listing",
+      "url": "https://www.homelandsecurity.ms.gov/grants/homeland-security-state-and-local-cybersecurity-grant-program-slcgp",
+      "publisher": "Mississippi Office of Homeland Security",
+      "role": "event",
+      "verified_at": "2026-12-26T22:07:07.922647+00:00",
+      "verification_url": "https://www.homelandsecurity.ms.gov/grants/homeland-security-state-and-local-cybersecurity-grant-program-slcgp",
+      "published_at": null
+    },
+    {
+      "id": "notice",
+      "title": "Dec. 18 funding notice with the Feb. 12 deadline on page 2",
+      "url": "https://www.homelandsecurity.ms.gov/sites/mohs/files/Grants%20Documents/SLCGP%20Grant%20Application%202027/SLCGP%20Notice%20of%20Funding%2012.18.26.pdf",
+      "publisher": "Mississippi Office of Homeland Security",
+      "role": "event",
+      "verified_at": "2026-12-26T22:07:07.922647+00:00",
+      "verification_url": "https://www.homelandsecurity.ms.gov/sites/mohs/files/Grants%20Documents/SLCGP%20Grant%20Application%202027/SLCGP%20Notice%20of%20Funding%2012.18.26.pdf",
+      "published_at": null
+    },
+    {
+      "id": "phone",
+      "title": "Grant staff and contact information",
+      "url": "https://www.homelandsecurity.ms.gov/grants/homeland-security-grant-staff-contacts",
+      "publisher": "Mississippi Office of Homeland Security",
+      "role": "background",
+      "verified_at": "2026-12-26T22:07:07.922647+00:00",
+      "verification_url": "https://www.homelandsecurity.ms.gov/grants/homeland-security-grant-staff-contacts",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Local governments and school districts in Pontotoc County looking into a state cybersecurity grant will find two different deadlines in Mississippi\u2019s application materials. The dates are eight days apart.",
+      "source_ids": [
+        "calendar",
+        "notice"
+      ],
+      "evidence": "The state definition includes counties, towns and school districts. The program page links to the memo for the same application cycle. The two February dates differ by eight days.",
+      "statistics": "Feb. 20 minus Feb. 12 is eight days.",
+      "date_context": "The calendar marked Dec. 17 and the funding announcement dated Dec. 18, 2026, were compared Dec. 26. Application dates and workshops are in 2027. Times are as printed. Neither disputed deadline is presented as controlling.",
+      "locality": "Pontotoc County and Mississippi",
+      "identities": "Mississippi Office of Homeland Security and State and Local Cybersecurity Grant Program"
+    },
+    {
+      "id": "f2",
+      "statement": "The Mississippi Office of Homeland Security lists Feb. 20, 2027, on its program page, marked updated Dec. 17. The funding notice dated Dec. 18 puts the deadline at 5 p.m. Feb. 12. Both say the application will be available Monday, Jan. 4.",
+      "source_ids": [
+        "calendar",
+        "notice"
+      ],
+      "evidence": "Calendar announcement and funding notice pages 1 and 2 agree on application release. The calendar gives Feb. 20 and the instructions on page 2 give 5 p.m. Feb. 12.",
+      "statistics": "Jan. 4, Feb. 12 and Feb. 20, 2027.",
+      "date_context": "The calendar marked Dec. 17 and the funding announcement dated Dec. 18, 2026, were compared Dec. 26. Application dates and workshops are in 2027. Times are as printed. Neither disputed deadline is presented as controlling.",
+      "locality": "Pontotoc County and Mississippi",
+      "identities": "Mississippi Office of Homeland Security and State and Local Cybersecurity Grant Program"
+    },
+    {
+      "id": "f3",
+      "statement": "The notice also gives two sets of filing instructions. Page one directs applicants to use the official online form. Page two tells them to send the application and required documents by email. Applicants can confirm the deadline and how to file with the grants office at 601-987-1278 or mohsgrants@dps.ms.gov.",
+      "source_ids": [
+        "notice",
+        "phone"
+      ],
+      "evidence": "The electronic application section and instructions section differ. The state grants directory provides the phone number and the notice gives an email for questions.",
+      "statistics": "Pages 1 and 2. Grants line 601-987-1278.",
+      "date_context": "The calendar marked Dec. 17 and the funding announcement dated Dec. 18, 2026, were compared Dec. 26. Application dates and workshops are in 2027. Times are as printed. Neither disputed deadline is presented as controlling.",
+      "locality": "Pontotoc County and Mississippi",
+      "identities": "Mississippi Office of Homeland Security and State and Local Cybersecurity Grant Program"
+    },
+    {
+      "id": "f4",
+      "statement": "The state limits this round to agencies and local entities that already submitted a memorandum of understanding and consent for all three earlier groups, which the notice calls batches 1, 2 and 3. The documents give no indication of which Pontotoc County agencies have completed that step.",
+      "source_ids": [
+        "notice",
+        "calendar"
+      ],
+      "evidence": "The eligibility paragraph specifies an MOU and consent for all three batches. Neither announcement names local applicants.",
+      "statistics": "Batches 1, 2 and 3.",
+      "date_context": "The calendar marked Dec. 17 and the funding announcement dated Dec. 18, 2026, were compared Dec. 26. Application dates and workshops are in 2027. Times are as printed. Neither disputed deadline is presented as controlling.",
+      "locality": "Pontotoc County and Mississippi",
+      "identities": "Mississippi Office of Homeland Security and State and Local Cybersecurity Grant Program"
+    },
+    {
+      "id": "f5",
+      "statement": "Eligible applicants can seek funding for work such as training employees or improving plans for keeping services running during a cybersecurity incident. The state says applicants must include their latest audit.",
+      "source_ids": [
+        "notice"
+      ],
+      "evidence": "The notice describes planning for continuity and staff training among its objectives. Its attachment list includes the most recent audit.",
+      "statistics": "None asserted",
+      "date_context": "The calendar marked Dec. 17 and the funding announcement dated Dec. 18, 2026, were compared Dec. 26. Application dates and workshops are in 2027. Times are as printed. Neither disputed deadline is presented as controlling.",
+      "locality": "Pontotoc County and Mississippi",
+      "identities": "Mississippi Office of Homeland Security and State and Local Cybersecurity Grant Program"
+    },
+    {
+      "id": "f6",
+      "statement": "Both listings give the same time for the first online grant workshop, 9 to 10 a.m. Jan. 13. Anyone planning to attend the Feb. 2 session should check the time with the office. The calendar lists 9 to 10 a.m. and the notice lists 1:30 to 2:30 p.m.",
+      "source_ids": [
+        "calendar",
+        "notice"
+      ],
+      "evidence": "The two workshop schedules agree for Jan. 13. The Feb. 2 morning on the program page differs from the afternoon time on page 2 of the notice.",
+      "statistics": "Jan. 13, 9 to 10 a.m. Feb. 2, 9 to 10 a.m. or 1:30 to 2:30 p.m. as listed.",
+      "date_context": "The calendar marked Dec. 17 and the funding announcement dated Dec. 18, 2026, were compared Dec. 26. Application dates and workshops are in 2027. Times are as printed. Neither disputed deadline is presented as controlling.",
+      "locality": "Pontotoc County and Mississippi",
+      "identities": "Mississippi Office of Homeland Security and State and Local Cybersecurity Grant Program"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Local governments and school districts in Pontotoc County looking into a state cybersecurity grant will find two different deadlines in Mississippi\u2019s application materials. The dates are eight days apart.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Mississippi Office of Homeland Security lists Feb. 20, 2027, on its program page, marked updated Dec. 17. The funding notice dated Dec. 18 puts the deadline at 5 p.m. Feb. 12. Both say the application will be available Monday, Jan. 4.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The notice also gives two sets of filing instructions. Page one directs applicants to use the official online form. Page two tells them to send the application and required documents by email. Applicants can confirm the deadline and how to file with the grants office at 601-987-1278 or mohsgrants@dps.ms.gov.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The state limits this round to agencies and local entities that already submitted a memorandum of understanding and consent for all three earlier groups, which the notice calls batches 1, 2 and 3. The documents give no indication of which Pontotoc County agencies have completed that step.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Eligible applicants can seek funding for work such as training employees or improving plans for keeping services running during a cybersecurity incident. The state says applicants must include their latest audit.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Both listings give the same time for the first online grant workshop, 9 to 10 a.m. Jan. 13. Anyone planning to attend the Feb. 2 session should check the time with the office. The calendar lists 9 to 10 a.m. and the notice lists 1:30 to 2:30 p.m.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-cybersecurity-grant-conflicting-february-deadlines.png",
+    "sha256": "89b4161c45ee03a3e0a970caeef15c185255e5a0d5931239af652d7fbf767ee8",
+    "alt_text": "Mississippi\u2019s cybersecurity grant notice lists Feb. 12, 2027, at 5 p.m. The calendar lists Feb. 20. Confirm with the grants office at 601-987-1278.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-26T22:07:07.922647+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 26, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
