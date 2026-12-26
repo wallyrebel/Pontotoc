@@ -1,0 +1,196 @@
+{
+  "title": "Pontotoc faces four nights below freezing before a New Year\u2019s Day high near 60",
+  "excerpt": "The National Weather Service forecasts a low of 28 degrees Tuesday night in Pontotoc. By New Year\u2019s Eve, the overnight low is expected to stay above freezing.",
+  "locality": "Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:weather:2026-12-26:four-freezes-new-years-warmup"
+  ],
+  "sources": [
+    {
+      "id": "outlook",
+      "title": "Dec. 26 forecast discussion for the Mid-South",
+      "url": "https://api.weather.gov/products/af040fe6-6182-4071-b7b0-a1934023ca20",
+      "publisher": "National Weather Service in Memphis",
+      "role": "event",
+      "verified_at": "2026-12-26T15:05:49.937942+00:00",
+      "verification_url": "https://api.weather.gov/products/af040fe6-6182-4071-b7b0-a1934023ca20",
+      "published_at": "2026-12-26T11:26:00+00:00"
+    },
+    {
+      "id": "local",
+      "title": "Pontotoc forecast through New Year\u2019s Day",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "publisher": "National Weather Service in Memphis",
+      "role": "background",
+      "verified_at": "2026-12-26T15:05:49.937942+00:00",
+      "verification_url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "published_at": null
+    },
+    {
+      "id": "daily",
+      "title": "Day and night temperatures for the Pontotoc forecast point",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "publisher": "National Weather Service in Memphis",
+      "role": "background",
+      "verified_at": "2026-12-26T15:05:49.937942+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc is in for four straight nights below freezing starting Sunday, but the National Weather Service expects the temperature to reach about 60 degrees on New Year\u2019s Day.",
+      "source_ids": [
+        "local",
+        "daily"
+      ],
+      "evidence": "The local point forecast lists four successive lows below 32 from Sunday night through Wednesday night. Friday is Jan. 1.",
+      "statistics": "Four nights below 32 degrees and a Jan. 1 high near 60.",
+      "date_context": "Issued Saturday, Dec. 26, 2026. Central time. Forecast covers Dec. 26, 2026, through Friday, Jan. 1, 2027. Temperatures in degrees Fahrenheit.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service in Memphis and its forecast point in Pontotoc"
+    },
+    {
+      "id": "f2",
+      "statement": "Tuesday night looks coldest. The Weather Service\u2019s 5:15 a.m. Saturday forecast for Pontotoc puts the low near 30 degrees Sunday night, 29 Monday night, 28 Tuesday night and 31 Wednesday night.",
+      "source_ids": [
+        "local",
+        "daily"
+      ],
+      "evidence": "The point page carries a Dec. 26 update at 5:15 a.m. CST. The four lows match the grid forecast for the same update.",
+      "statistics": "Dec. 27\u201330 nighttime lows of 30, 29, 28 and 31 degrees.",
+      "date_context": "Issued Saturday, Dec. 26, 2026. Central time. Forecast covers Dec. 26, 2026, through Friday, Jan. 1, 2027. Temperatures in degrees Fahrenheit.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service in Memphis and its forecast point in Pontotoc"
+    },
+    {
+      "id": "f3",
+      "statement": "Before the colder nights set in, the forecast calls for showers mainly between 11 p.m. Saturday and 3 a.m. Sunday. Sunday afternoon should be partly sunny with a high near 52.",
+      "source_ids": [
+        "local"
+      ],
+      "evidence": "The Saturday morning point forecast gives this overnight window and the Sunday daytime sky and temperature.",
+      "statistics": "11 p.m. Dec. 26 to 3 a.m. Dec. 27, then a high near 52.",
+      "date_context": "Issued Saturday, Dec. 26, 2026. Central time. Forecast covers Dec. 26, 2026, through Friday, Jan. 1, 2027. Temperatures in degrees Fahrenheit.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service in Memphis and its forecast point in Pontotoc"
+    },
+    {
+      "id": "f4",
+      "statement": "Patchy fog could develop after 1 a.m. Tuesday and linger into the early morning. The forecast calls for sunshine and a high near 53 both Monday and Tuesday, followed by a mostly sunny Wednesday with a high near 54.",
+      "source_ids": [
+        "local",
+        "daily"
+      ],
+      "evidence": "Monday night lists patchy fog after 1 a.m. and Tuesday lists fog before 7 a.m. The daily forecast gives both sunny highs and Wednesday\u2019s mostly sunny forecast.",
+      "statistics": "Early Tuesday fog. Highs of 53, 53 and 54.",
+      "date_context": "Issued Saturday, Dec. 26, 2026. Central time. Forecast covers Dec. 26, 2026, through Friday, Jan. 1, 2027. Temperatures in degrees Fahrenheit.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service in Memphis and its forecast point in Pontotoc"
+    },
+    {
+      "id": "f5",
+      "statement": "For New Year\u2019s Eve, Thursday, Dec. 31, the forecast puts the high near 57 and the low around 39. That would be an 11-degree rise in the overnight low in two nights.",
+      "source_ids": [
+        "local",
+        "daily"
+      ],
+      "evidence": "Thursday is Dec. 31. The Thursday night low minus the Tuesday night low is 39 minus 28.",
+      "statistics": "High 57, low 39, up 11 degrees from Tuesday night.",
+      "date_context": "Issued Saturday, Dec. 26, 2026. Central time. Forecast covers Dec. 26, 2026, through Friday, Jan. 1, 2027. Temperatures in degrees Fahrenheit.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service in Memphis and its forecast point in Pontotoc"
+    },
+    {
+      "id": "f6",
+      "statement": "The Weather Service\u2019s Memphis office favors a warmer, wetter pattern across the Mid-South in early January. In Pontotoc, the forecast for Friday, Jan. 1, calls for partly sunny skies and a 20% chance of showers.",
+      "source_ids": [
+        "outlook",
+        "local"
+      ],
+      "evidence": "Memphis describes a shift toward above-normal temperatures and wetter conditions in early January. The public point forecast gives a rounded New Year\u2019s Day probability.",
+      "statistics": "20% chance of showers Jan. 1.",
+      "date_context": "Issued Saturday, Dec. 26, 2026. Central time. Forecast covers Dec. 26, 2026, through Friday, Jan. 1, 2027. Temperatures in degrees Fahrenheit.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service in Memphis and its forecast point in Pontotoc"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc is in for four straight nights below freezing starting Sunday, but the National Weather Service expects the temperature to reach about 60 degrees on New Year\u2019s Day.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Tuesday night looks coldest. The Weather Service\u2019s 5:15 a.m. Saturday forecast for Pontotoc puts the low near 30 degrees Sunday night, 29 Monday night, 28 Tuesday night and 31 Wednesday night.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Before the colder nights set in, the forecast calls for showers mainly between 11 p.m. Saturday and 3 a.m. Sunday. Sunday afternoon should be partly sunny with a high near 52.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Patchy fog could develop after 1 a.m. Tuesday and linger into the early morning. The forecast calls for sunshine and a high near 53 both Monday and Tuesday, followed by a mostly sunny Wednesday with a high near 54.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "For New Year\u2019s Eve, Thursday, Dec. 31, the forecast puts the high near 57 and the low around 39. That would be an 11-degree rise in the overnight low in two nights.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "The Weather Service\u2019s Memphis office favors a warmer, wetter pattern across the Mid-South in early January. In Pontotoc, the forecast for Friday, Jan. 1, calls for partly sunny skies and a 20% chance of showers.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-four-freezing-nights-new-years-day-forecast-2027.png",
+    "sha256": "a58a1f725bd0c69f096662cd4bb0a210739bbc808c93ce900e990bfc0c9f89b0",
+    "alt_text": "Pontotoc forecast shows a low near 28 degrees Tuesday night, 39 Thursday night and a high near 60 on New Year\u2019s Day.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-26T15:05:49.937942+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f5"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 26, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
