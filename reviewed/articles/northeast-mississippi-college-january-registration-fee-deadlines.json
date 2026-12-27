@@ -1,0 +1,210 @@
+{
+  "title": "Northeast Mississippi Community College lists Jan. 7 fee deadline, a day before registration ends",
+  "excerpt": "The college lists Jan. 7 for full-term classroom fees and Jan. 14 for two online terms. Registration runs until 3 p.m. Jan. 8 at all campuses, including New Albany.",
+  "locality": "Northeast Mississippi, including the New Albany campus in Union County and online classes available to Pontotoc County readers",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:nemcc:2027-01-08:spring-registration-and-fee-dates"
+  ],
+  "sources": [
+    {
+      "id": "grids",
+      "title": "Spring 2027 deadlines by term",
+      "url": "https://www.nemcc.edu/catalog/general-information/calendar-grids.html",
+      "publisher": "Northeast Mississippi Community College",
+      "role": "event",
+      "verified_at": "2026-12-27T22:16:48.395614+00:00",
+      "verification_url": "https://www.nemcc.edu/catalog/general-information/calendar-grids.html",
+      "published_at": null
+    },
+    {
+      "id": "dates",
+      "title": "Registration hours and academic calendar",
+      "url": "https://www.nemcc.edu/catalog/general-information/calendar.html",
+      "publisher": "Northeast Mississippi Community College",
+      "role": "event",
+      "verified_at": "2026-12-27T22:16:48.395614+00:00",
+      "verification_url": "https://www.nemcc.edu/catalog/general-information/calendar.html",
+      "published_at": null
+    },
+    {
+      "id": "campus",
+      "title": "New Albany campus and phone number",
+      "url": "https://www.nemcc.edu/about/location-hours/",
+      "publisher": "Northeast Mississippi Community College",
+      "role": "background",
+      "verified_at": "2026-12-27T22:16:48.395614+00:00",
+      "verification_url": "https://www.nemcc.edu/about/location-hours/",
+      "published_at": null
+    },
+    {
+      "id": "online",
+      "title": "Online course dates",
+      "url": "https://nemcc.edu/distance-learning/important-dates/index.html",
+      "publisher": "Northeast Mississippi Community College",
+      "role": "event",
+      "verified_at": "2026-12-27T22:16:48.395614+00:00",
+      "verification_url": "https://nemcc.edu/distance-learning/important-dates/index.html",
+      "published_at": null
+    },
+    {
+      "id": "plans",
+      "title": "How to request a payment plan",
+      "url": "https://www.nemcc.edu/business-office/payment-plans/index.html",
+      "publisher": "Northeast Mississippi Community College",
+      "role": "background",
+      "verified_at": "2026-12-27T22:16:48.395614+00:00",
+      "verification_url": "https://www.nemcc.edu/business-office/payment-plans/index.html",
+      "published_at": null
+    },
+    {
+      "id": "billing",
+      "title": "Business office and payment portal",
+      "url": "https://www.nemcc.edu/business-office/index.html",
+      "publisher": "Northeast Mississippi Community College",
+      "role": "background",
+      "verified_at": "2026-12-27T22:16:48.395614+00:00",
+      "verification_url": "https://www.nemcc.edu/business-office/index.html",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County students planning to register at Northeast Mississippi Community College in New Albany have two January deadlines to check. The college lists Thursday, Jan. 7, as the fee payment deadline for full-term classroom courses, a day before registration ends.",
+      "source_ids": [
+        "grids",
+        "dates",
+        "campus"
+      ],
+      "evidence": "The seated full-term column shows fees due Jan. 7 and registration through Jan. 8. The college lists a New Albany campus. No county attendance requirement or local enrollment count is asserted.",
+      "statistics": "Jan. 7 is one day before Jan. 8.",
+      "date_context": "Spring 2027 deadlines and class dates. The Jan. 8 extended registration hours are specific to that Friday. Times Central.",
+      "locality": "Northeast Mississippi, including the New Albany campus in Union County and online classes available to Pontotoc County readers",
+      "identities": "Northeast Mississippi Community College, Northeast at New Albany and the college business office"
+    },
+    {
+      "id": "f2",
+      "statement": "Northeast will extend registration hours until 3 p.m. Friday, Jan. 8, at all campuses. The New Albany office is at 301 North Street. Students can reach it at 662-692-1501. Full-term classroom instruction starts Monday, Jan. 11.",
+      "source_ids": [
+        "dates",
+        "campus"
+      ],
+      "evidence": "The spring calendar specifies extended hours on Jan. 8 and the first full-term seated class date. The locations directory provides the New Albany address and phone.",
+      "statistics": "3 p.m. Jan. 8. 301 North Street. 662-692-1501. Jan. 11.",
+      "date_context": "Spring 2027 deadlines and class dates. The Jan. 8 extended registration hours are specific to that Friday. Times Central.",
+      "locality": "Northeast Mississippi, including the New Albany campus in Union County and online classes available to Pontotoc County readers",
+      "identities": "Northeast Mississippi Community College, Northeast at New Albany and the college business office"
+    },
+    {
+      "id": "f3",
+      "statement": "For online students, registration closes Jan. 8 for both the full semester and the first eight-week session. Fees for those classes are due Thursday, Jan. 14, six days after registration ends.",
+      "source_ids": [
+        "grids",
+        "online"
+      ],
+      "evidence": "The virtual full-term and first virtual short-term columns both have Jan. 8 and Jan. 14. The distance learning office identifies the shorter term as eight weeks.",
+      "statistics": "Six days from Jan. 8 to Jan. 14. Eight weeks.",
+      "date_context": "Spring 2027 deadlines and class dates. The Jan. 8 extended registration hours are specific to that Friday. Times Central.",
+      "locality": "Northeast Mississippi, including the New Albany campus in Union County and online classes available to Pontotoc County readers",
+      "identities": "Northeast Mississippi Community College, Northeast at New Albany and the college business office"
+    },
+    {
+      "id": "f4",
+      "statement": "Both online sessions start Tuesday, Jan. 19. Students have through the next day, Wednesday, Jan. 20, to add or drop a course in either session. The shorter term ends March 13, and the full term runs through May 1.",
+      "source_ids": [
+        "online",
+        "grids"
+      ],
+      "evidence": "Both official pages agree on the start and add/drop dates. The distance learning schedule identifies the last day of each term.",
+      "statistics": "Jan. 19 and 20. March 13 and May 1.",
+      "date_context": "Spring 2027 deadlines and class dates. The Jan. 8 extended registration hours are specific to that Friday. Times Central.",
+      "locality": "Northeast Mississippi, including the New Albany campus in Union County and online classes available to Pontotoc County readers",
+      "identities": "Northeast Mississippi Community College, Northeast at New Albany and the college business office"
+    },
+    {
+      "id": "f5",
+      "statement": "Students who cannot pay in full at registration can review installment options under Payment Plans in their student accounts. The college directs questions about those arrangements to its business office at businessoffice@nemcc.edu.",
+      "source_ids": [
+        "plans",
+        "billing"
+      ],
+      "evidence": "The college offers a deferred payment arrangement, describes the portal selection and directs students to the business office for terms. The business office publishes the contact email. No change to deadlines is inferred.",
+      "statistics": "None asserted.",
+      "date_context": "Spring 2027 deadlines and class dates. The Jan. 8 extended registration hours are specific to that Friday. Times Central.",
+      "locality": "Northeast Mississippi, including the New Albany campus in Union County and online classes available to Pontotoc County readers",
+      "identities": "Northeast Mississippi Community College, Northeast at New Albany and the college business office"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County students planning to register at Northeast Mississippi Community College in New Albany have two January deadlines to check. The college lists Thursday, Jan. 7, as the fee payment deadline for full-term classroom courses, a day before registration ends.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Northeast will extend registration hours until 3 p.m. Friday, Jan. 8, at all campuses. The New Albany office is at 301 North Street. Students can reach it at 662-692-1501. Full-term classroom instruction starts Monday, Jan. 11.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For online students, registration closes Jan. 8 for both the full semester and the first eight-week session. Fees for those classes are due Thursday, Jan. 14, six days after registration ends.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Both online sessions start Tuesday, Jan. 19. Students have through the next day, Wednesday, Jan. 20, to add or drop a course in either session. The shorter term ends March 13, and the full term runs through May 1.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Students who cannot pay in full at registration can review installment options under Payment Plans in their student accounts. The college directs questions about those arrangements to its business office at businessoffice@nemcc.edu.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/northeast-mississippi-college-january-registration-fee-deadlines.png",
+    "sha256": "7135adbad6c88a8a60d7b9a857fa2c048dc2aaa276960fbc196729f3d3827472",
+    "alt_text": "Northeast lists Jan. 7 for classroom fees, Jan. 8 for the end of registration and Jan. 14 for online fees for full-term spring courses.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-27T22:16:48.395614+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 27, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
