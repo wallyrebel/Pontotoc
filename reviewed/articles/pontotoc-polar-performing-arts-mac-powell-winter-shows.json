@@ -1,0 +1,200 @@
+{
+  "title": "Acrobats head to Pontotoc\u2019s Agri-Center in January, Mac Powell to Green Valley in February",
+  "excerpt": "The Jan. 13 acrobatics show starts at 6:30 p.m. For the Feb. 6 concert, two calendars list different start times. The promoter lists regular entry at 6:45 p.m.",
+  "locality": "Pontotoc, Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:agri-center:2027-01-13:polar-performing-arts",
+    "ms:pontotoc:green-valley-baptist:2027-02-06:mac-powell-solo-tour"
+  ],
+  "sources": [
+    {
+      "id": "acrobat",
+      "title": "Jan. 13 performance and ticket listing",
+      "url": "https://www.eventbrite.com/e/polar-performing-arts-pontotocms-tickets-2007191838822",
+      "publisher": "Polar Performing Arts on Eventbrite",
+      "role": "event",
+      "verified_at": "2026-12-27T22:15:26.986235+00:00",
+      "verification_url": "https://www.eventbrite.com/e/polar-performing-arts-pontotocms-tickets-2007191838822",
+      "published_at": null
+    },
+    {
+      "id": "dates",
+      "title": "Polar Performing Arts tour dates",
+      "url": "https://www.eventbrite.com/o/polar-performing-arts-121552071854",
+      "publisher": "Polar Performing Arts on Eventbrite",
+      "role": "background",
+      "verified_at": "2026-12-27T22:15:26.986235+00:00",
+      "verification_url": "https://www.eventbrite.com/o/polar-performing-arts-121552071854",
+      "published_at": null
+    },
+    {
+      "id": "local",
+      "title": "Feb. 6 concert details and door times",
+      "url": "https://www.awakeningevents.com/macpowell/020627",
+      "publisher": "Awakening Events",
+      "role": "event",
+      "verified_at": "2026-12-27T22:15:26.986235+00:00",
+      "verification_url": "https://www.awakeningevents.com/macpowell/020627",
+      "published_at": null
+    },
+    {
+      "id": "tour",
+      "title": "Mac Powell solo tour and VIP details",
+      "url": "https://www.awakeningevents.com/macpowell?category=Mississippi",
+      "publisher": "Awakening Events",
+      "role": "background",
+      "verified_at": "2026-12-27T22:15:26.986235+00:00",
+      "verification_url": "https://www.awakeningevents.com/macpowell?category=Mississippi",
+      "published_at": null
+    },
+    {
+      "id": "listing",
+      "title": "Separate concert time on Apple Music",
+      "url": "https://music.apple.com/us/concerts/ce.95545565-7a2b-4ff2-a10f-f5ea8e782c3c",
+      "publisher": "Bandsintown via Apple Music",
+      "role": "background",
+      "verified_at": "2026-12-27T22:15:26.986235+00:00",
+      "verification_url": "https://music.apple.com/us/concerts/ce.95545565-7a2b-4ff2-a10f-f5ea8e782c3c",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "A traveling acrobatics show is coming to the Pontotoc County Agri-Center on Wednesday, Jan. 13. On Feb. 6, Third Day singer Mac Powell will bring his solo acoustic tour to Green Valley Baptist Church.",
+      "source_ids": [
+        "acrobat",
+        "local",
+        "tour"
+      ],
+      "evidence": "The local listings place both performances in Pontotoc. The tour promoter identifies the singer and describes an acoustic performance. The two events are 24 days apart.",
+      "statistics": "Jan. 13 and Feb. 6, 2027.",
+      "date_context": "Checked Dec. 27, 2026. Events Wednesday, Jan. 13, and Saturday, Feb. 6, 2027. Central time. The concert time differs between the promoter and the third-party listing.",
+      "locality": "Pontotoc, Pontotoc County, Mississippi",
+      "identities": "Polar Performing Arts, Pontotoc County Agri-Center, Mac Powell of Third Day, Green Valley Baptist Church, Awakening Events, Eventbrite, Bandsintown and Apple Music"
+    },
+    {
+      "id": "f2",
+      "statement": "Polar Performing Arts lists a 6:30 p.m. start at the Agri-Center, 430 C.J. Hardin Junior Drive. The troupe\u2019s next Mississippi stop is the Attala County Coliseum in Kosciusko the following evening.",
+      "source_ids": [
+        "acrobat",
+        "dates"
+      ],
+      "evidence": "The organizer\u2019s two listings agree on the Jan. 13 time and venue. The tour calendar lists Kosciusko next on Jan. 14. No running time is inferred from the identical start and end fields.",
+      "statistics": "6:30 p.m. Jan. 13. 430 C.J. Hardin Junior Drive. Jan. 14.",
+      "date_context": "Checked Dec. 27, 2026. Events Wednesday, Jan. 13, and Saturday, Feb. 6, 2027. Central time. The concert time differs between the promoter and the third-party listing.",
+      "locality": "Pontotoc, Pontotoc County, Mississippi",
+      "identities": "Polar Performing Arts, Pontotoc County Agri-Center, Mac Powell of Third Day, Green Valley Baptist Church, Awakening Events, Eventbrite, Bandsintown and Apple Music"
+    },
+    {
+      "id": "f3",
+      "statement": "The organizer\u2019s Eventbrite listing showed a ticket range of $17.79 to $23.11 on Sunday, Dec. 27. It lists refunds up to seven days before the show. That puts the refund date on Wednesday, Jan. 6.",
+      "source_ids": [
+        "acrobat"
+      ],
+      "evidence": "The public event\u2019s USD offer lists the low and high prices. The organizer states the seven-day refund window. The date is calculated without inferring an exact cutoff hour or additional fees.",
+      "statistics": "Listed range $17.79 to $23.11 as of Dec. 27, 2026. Seven days before Jan. 13 is Jan. 6.",
+      "date_context": "Checked Dec. 27, 2026. Events Wednesday, Jan. 13, and Saturday, Feb. 6, 2027. Central time. The concert time differs between the promoter and the third-party listing.",
+      "locality": "Pontotoc, Pontotoc County, Mississippi",
+      "identities": "Polar Performing Arts, Pontotoc County Agri-Center, Mac Powell of Third Day, Green Valley Baptist Church, Awakening Events, Eventbrite, Bandsintown and Apple Music"
+    },
+    {
+      "id": "f4",
+      "statement": "Powell\u2019s concert is Saturday, Feb. 6, at 265 Old Airport Road South. Fans should check the time on their tickets. Awakening Events, the promoter, lists a 7:30 p.m. show. The Bandsintown listing on Apple Music gives 7 p.m. for the same church and date.",
+      "source_ids": [
+        "local",
+        "listing"
+      ],
+      "evidence": "The promoter and Bandsintown listings agree on date and address. Each time is attributed explicitly.",
+      "statistics": "Feb. 6. 265 Old Airport Road South. 7:30 p.m. and 7 p.m. differ by 30 minutes.",
+      "date_context": "Checked Dec. 27, 2026. Events Wednesday, Jan. 13, and Saturday, Feb. 6, 2027. Central time. The concert time differs between the promoter and the third-party listing.",
+      "locality": "Pontotoc, Pontotoc County, Mississippi",
+      "identities": "Polar Performing Arts, Pontotoc County Agri-Center, Mac Powell of Third Day, Green Valley Baptist Church, Awakening Events, Eventbrite, Bandsintown and Apple Music"
+    },
+    {
+      "id": "f5",
+      "statement": "The promoter lists three entry times. VIP ticket holders must arrive by 5:30 p.m. for the meet-and-greet. Early entry starts at 6:30 p.m., and the doors open for regular admission at 6:45 p.m.",
+      "source_ids": [
+        "local",
+        "tour"
+      ],
+      "evidence": "The Pontotoc page distinguishes three door times. The promoter warns that late VIP arrivals lose the meeting opportunity.",
+      "statistics": "5:30 p.m., 6:30 p.m. and 6:45 p.m.",
+      "date_context": "Checked Dec. 27, 2026. Events Wednesday, Jan. 13, and Saturday, Feb. 6, 2027. Central time. The concert time differs between the promoter and the third-party listing.",
+      "locality": "Pontotoc, Pontotoc County, Mississippi",
+      "identities": "Polar Performing Arts, Pontotoc County Agri-Center, Mac Powell of Third Day, Green Valley Baptist Church, Awakening Events, Eventbrite, Bandsintown and Apple Music"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "A traveling acrobatics show is coming to the Pontotoc County Agri-Center on Wednesday, Jan. 13. On Feb. 6, Third Day singer Mac Powell will bring his solo acoustic tour to Green Valley Baptist Church.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Polar Performing Arts lists a 6:30 p.m. start at the Agri-Center, 430 C.J. Hardin Junior Drive. The troupe\u2019s next Mississippi stop is the Attala County Coliseum in Kosciusko the following evening.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The organizer\u2019s Eventbrite listing showed a ticket range of $17.79 to $23.11 on Sunday, Dec. 27. It lists refunds up to seven days before the show. That puts the refund date on Wednesday, Jan. 6.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Powell\u2019s concert is Saturday, Feb. 6, at 265 Old Airport Road South. Fans should check the time on their tickets. Awakening Events, the promoter, lists a 7:30 p.m. show. The Bandsintown listing on Apple Music gives 7 p.m. for the same church and date.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The promoter lists three entry times. VIP ticket holders must arrive by 5:30 p.m. for the meet-and-greet. Early entry starts at 6:30 p.m., and the doors open for regular admission at 6:45 p.m.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-polar-performing-arts-mac-powell-winter-shows.png",
+    "sha256": "d3774527784dccd8abc91e32cea6e4e97870de5a8cbb24b440c31efd1db47335",
+    "alt_text": "Polar Performing Arts comes to the Pontotoc County Agri-Center Jan. 13. Mac Powell plays Green Valley Baptist Church Feb. 6.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-27T22:15:26.986235+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f4"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f4",
+      "f5"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 27, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
