@@ -1,0 +1,251 @@
+{
+  "title": "Pontotoc girls hit 50 in 12 of 13 games. Terry is 1\u20135 when opponents reach that mark",
+  "excerpt": "The Warriors and Bulldogs are scheduled to meet Jan. 2 at the Non-District Tangle in Pontotoc. Terry won all seven games in which it held opponents below 50.",
+  "locality": "Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:phs:girls-basketball:2027-01-02:terry-preview"
+  ],
+  "sources": [
+    {
+      "id": "game",
+      "title": "Jan. 2 girls matchup",
+      "url": "https://www.maxpreps.com/ms/basketball/girls/game/pontotoc-vs-terry/1-2-2027/?c=53eff0f5-eb49-4703-84eb-9b1399b310de",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-27T15:05:18.758591+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/girls/game/pontotoc-vs-terry/1-2-2027/?c=53eff0f5-eb49-4703-84eb-9b1399b310de",
+      "published_at": null
+    },
+    {
+      "id": "school",
+      "title": "Pontotoc varsity schedules and Tangle listing",
+      "url": "https://www.watchnmsn.com/basketball/pontotoc",
+      "publisher": "NMSN",
+      "role": "background",
+      "verified_at": "2026-12-27T15:05:18.758591+00:00",
+      "verification_url": "https://www.watchnmsn.com/basketball/pontotoc",
+      "published_at": null
+    },
+    {
+      "id": "warriors",
+      "title": "Pontotoc girls results and schedule",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-27T15:05:18.758591+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "bulldogs",
+      "title": "Terry girls results and schedule",
+      "url": "https://www.maxpreps.com/ms/terry/terry-bulldogs/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-27T15:05:18.758591+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/terry/terry-bulldogs/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "nw",
+      "title": "Northwest Rankin at Terry, Nov. 20",
+      "url": "https://www.maxpreps.com/ms/basketball/girls/game/northwest-rankin-brandon-vs-terry/11-20-2026/?c=8019050d-3442-480c-a85f-f73865b23a3f",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-27T15:05:18.758591+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/girls/game/northwest-rankin-brandon-vs-terry/11-20-2026/?c=8019050d-3442-480c-a85f-f73865b23a3f",
+      "published_at": null
+    },
+    {
+      "id": "pearl",
+      "title": "Pearl vs. Terry, Dec. 21",
+      "url": "https://www.maxpreps.com/ms/basketball/girls/game/pearl-vs-terry/12-21-2026/?c=1ded8e2d-8a91-42bb-badb-b817de3cd826",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-27T15:05:18.758591+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/girls/game/pearl-vs-terry/12-21-2026/?c=1ded8e2d-8a91-42bb-badb-b817de3cd826",
+      "published_at": null
+    },
+    {
+      "id": "shoals",
+      "title": "Pontotoc at Muscle Shoals, Dec. 11",
+      "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/muscle-shoals-al-vs-pontotoc-ms/12-11-2026/?c=5a763cd0-26f4-46f3-9944-02da012958f9",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-27T15:05:18.758591+00:00",
+      "verification_url": "https://www.maxpreps.com/inter-state/basketball/girls/game/muscle-shoals-al-vs-pontotoc-ms/12-11-2026/?c=5a763cd0-26f4-46f3-9944-02da012958f9",
+      "published_at": null
+    },
+    {
+      "id": "marion",
+      "title": "Pontotoc vs. Marion County, Dec. 22",
+      "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/marion-county-guin-al-vs-pontotoc-ms/12-22-2026/?c=2248127d-0732-4206-b902-a5ca79b85bcc",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-27T15:05:18.758591+00:00",
+      "verification_url": "https://www.maxpreps.com/inter-state/basketball/girls/game/marion-county-guin-al-vs-pontotoc-ms/12-22-2026/?c=2248127d-0732-4206-b902-a5ca79b85bcc",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The Pontotoc girls have scored at least 50 points in 12 of their first 13 basketball games. Terry, their first scheduled opponent of 2027, has beaten just one of the six teams that scored 50 or more against it.",
+      "source_ids": [
+        "warriors",
+        "bulldogs",
+        "game"
+      ],
+      "evidence": "Calculated from 13 completed results per school. The sole Pontotoc total under 50 was 43. Terry gave up 50 or more to Meridian, Madison Central, Northwest Rankin, Germantown, Forest Hill and Pearl.",
+      "statistics": "12 of 13 and 1 of 6, as of Dec. 27.",
+      "date_context": "Results through Sunday morning, Dec. 27, 2026, before the holiday tournaments. Matchup scheduled Saturday, Jan. 2, 2027, Central time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc Warriors and Terry Bulldogs varsity girls basketball teams"
+    },
+    {
+      "id": "f2",
+      "statement": "The Warriors and Bulldogs are scheduled to play at 3:45 p.m. Saturday, Jan. 2, in Pontotoc at the Non-District Tangle. The two teams have played 13 games apiece, with Pontotoc at 11\u20132 and Terry at 8\u20135 through Christmas.",
+      "source_ids": [
+        "game",
+        "school",
+        "warriors",
+        "bulldogs"
+      ],
+      "evidence": "The match page and both schedules agree on time and home team. The Pontotoc network schedule also lists Terry at 3:45 p.m. at the Tangle.",
+      "statistics": "Jan. 2, 2027. Records 11\u20132 and 8\u20135.",
+      "date_context": "Results through Sunday morning, Dec. 27, 2026, before the holiday tournaments. Matchup scheduled Saturday, Jan. 2, 2027, Central time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc Warriors and Terry Bulldogs varsity girls basketball teams"
+    },
+    {
+      "id": "f3",
+      "statement": "Terry is 7\u20130 when it holds an opponent below 50. The only team to reach 50 and lose to Terry was Northwest Rankin. The Bulldogs won that game 59\u201351 on Nov. 20.",
+      "source_ids": [
+        "bulldogs",
+        "nw"
+      ],
+      "evidence": "Terry allowed 35, 47, 26, 30, 21, 12 and 22 in its other wins. Nov. 20 game sheet checked against both schedules.",
+      "statistics": "Seven wins in seven games below 50. Nov. 20 final 59\u201351.",
+      "date_context": "Results through Sunday morning, Dec. 27, 2026, before the holiday tournaments. Matchup scheduled Saturday, Jan. 2, 2027, Central time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc Warriors and Terry Bulldogs varsity girls basketball teams"
+    },
+    {
+      "id": "f4",
+      "statement": "Twice in December, Terry scored 44 and lost by single digits. Forest Hill beat the Bulldogs 51\u201344 on Dec. 11 and Pearl edged them 50\u201344 on Dec. 21.",
+      "source_ids": [
+        "bulldogs",
+        "pearl"
+      ],
+      "evidence": "Terry scored 44 in losses by seven to Forest Hill and six to Pearl. Each sheet matches both schools\u2019 results.",
+      "statistics": "Dec. 11 and 21 scores 51\u201344 and 50\u201344.",
+      "date_context": "Results through Sunday morning, Dec. 27, 2026, before the holiday tournaments. Matchup scheduled Saturday, Jan. 2, 2027, Central time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc Warriors and Terry Bulldogs varsity girls basketball teams"
+    },
+    {
+      "id": "f5",
+      "statement": "Dec. 11 was also the only time Pontotoc fell short of 50. Muscle Shoals beat the Warriors 57\u201343. Pontotoc followed that loss with wins over Lake Cormorant, 71\u201340, West Point, 61\u201328, and Marion County, 72\u201332.",
+      "source_ids": [
+        "warriors",
+        "shoals",
+        "marion"
+      ],
+      "evidence": "The Warriors last four posted finals were compared with the four dated game sheets and opposing calendars.",
+      "statistics": "Dec. 11, 15, 17 and 22. Finals 57\u201343, 71\u201340, 61\u201328 and 72\u201332.",
+      "date_context": "Results through Sunday morning, Dec. 27, 2026, before the holiday tournaments. Matchup scheduled Saturday, Jan. 2, 2027, Central time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc Warriors and Terry Bulldogs varsity girls basketball teams"
+    },
+    {
+      "id": "f6",
+      "statement": "Pontotoc has scored 775 points, an average of 59.6 a game. The Warriors are scheduled to play Forrest City on Monday, Dec. 28. Terry has games listed against Denham Springs on Dec. 29 and Hahnville on Dec. 30.",
+      "source_ids": [
+        "warriors",
+        "bulldogs"
+      ],
+      "evidence": "Sum of the 13 Pontotoc scores divided by 13 and rounded to one decimal. These December games remain ahead of the Jan. 2 meeting.",
+      "statistics": "775 divided by 13 is 59.615. Dec. 28\u201330, 2026.",
+      "date_context": "Results through Sunday morning, Dec. 27, 2026, before the holiday tournaments. Matchup scheduled Saturday, Jan. 2, 2027, Central time.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc Warriors and Terry Bulldogs varsity girls basketball teams"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The Pontotoc girls have scored at least 50 points in 12 of their first 13 basketball games. Terry, their first scheduled opponent of 2027, has beaten just one of the six teams that scored 50 or more against it.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Warriors and Bulldogs are scheduled to play at 3:45 p.m. Saturday, Jan. 2, in Pontotoc at the Non-District Tangle. The two teams have played 13 games apiece, with Pontotoc at 11\u20132 and Terry at 8\u20135 through Christmas.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Terry is 7\u20130 when it holds an opponent below 50. The only team to reach 50 and lose to Terry was Northwest Rankin. The Bulldogs won that game 59\u201351 on Nov. 20.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Twice in December, Terry scored 44 and lost by single digits. Forest Hill beat the Bulldogs 51\u201344 on Dec. 11 and Pearl edged them 50\u201344 on Dec. 21.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Dec. 11 was also the only time Pontotoc fell short of 50. Muscle Shoals beat the Warriors 57\u201343. Pontotoc followed that loss with wins over Lake Cormorant, 71\u201340, West Point, 61\u201328, and Marion County, 72\u201332.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Pontotoc has scored 775 points, an average of 59.6 a game. The Warriors are scheduled to play Forrest City on Monday, Dec. 28. Terry has games listed against Denham Springs on Dec. 29 and Hahnville on Dec. 30.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-terry-girls-basketball-january-2-scoring.png",
+    "sha256": "b250213cfd51f6f1b3847097164727441788914ff5256f10352d7184c08aedba",
+    "alt_text": "Terry is 7\u20130 when allowing fewer than 50 points and 1\u20135 when allowing 50 or more. Terry and Pontotoc meet Jan. 2 at 3:45 p.m. Central.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-27T15:05:18.758591+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 27, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
