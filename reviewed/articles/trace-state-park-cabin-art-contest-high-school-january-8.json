@@ -1,0 +1,128 @@
+{
+  "title": "Trace State Park seeks local high school art for cabin walls by Jan. 8",
+  "excerpt": "Selected pieces will replace older photographs in the lakeside cabins. The park plans to have the student artwork in place by March 2027.",
+  "locality": "Trace State Park, Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:trace-state-park:2027-01-08:student-art-competition"
+  ],
+  "sources": [
+    {
+      "id": "notice",
+      "title": "Trace State Park art contest and entry contact",
+      "url": "https://www.mdwfp.com/events/trace-state-park-art-contest",
+      "publisher": "Mississippi Department of Wildlife, Fisheries, and Parks",
+      "role": "event",
+      "verified_at": "2026-12-27T15:08:44.197957+00:00",
+      "verification_url": "https://www.mdwfp.com/events/trace-state-park-art-contest",
+      "published_at": null
+    },
+    {
+      "id": "park",
+      "title": "Trace State Park location and cabins",
+      "url": "https://www.mdwfp.com/parks-destinations/park/trace-state-park",
+      "publisher": "Mississippi Department of Wildlife, Fisheries, and Parks",
+      "role": "background",
+      "verified_at": "2026-12-27T15:08:44.197957+00:00",
+      "verification_url": "https://www.mdwfp.com/parks-destinations/park/trace-state-park",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Trace State Park is giving local high school students until Friday, Jan. 8, to submit artwork that could take the place of older photographs on its cabin walls.",
+      "source_ids": [
+        "notice"
+      ],
+      "evidence": "The state parks listing limits the contest to local high school students and specifies the deadline and planned replacement of older photographs.",
+      "statistics": "Jan. 8, 2027.",
+      "date_context": "Entry window Oct. 1, 2026, through Friday, Jan. 8, 2027. Installation planned by March 2027. The contest opening is not an announcement date.",
+      "locality": "Trace State Park, Pontotoc County, Mississippi",
+      "identities": "Trace State Park, Mississippi Department of Wildlife, Fisheries, and Parks and contest contact Kayla Hopper"
+    },
+    {
+      "id": "f2",
+      "statement": "The park plans to install the winning pieces by March 2027, according to the Mississippi Department of Wildlife, Fisheries, and Parks. The cabins overlook Trace Lake at the park, which has a Belden mailing address at 2139 Faulkner Road.",
+      "source_ids": [
+        "notice",
+        "park"
+      ],
+      "evidence": "The contest listing gives a planned installation date. The department\u2019s separate park page supplies the address and describes the lakeside setting. The address identifies the park, not an entry drop-off.",
+      "statistics": "By March 2027. 2139 Faulkner Road.",
+      "date_context": "Entry window Oct. 1, 2026, through Friday, Jan. 8, 2027. Installation planned by March 2027. The contest opening is not an announcement date.",
+      "locality": "Trace State Park, Pontotoc County, Mississippi",
+      "identities": "Trace State Park, Mississippi Department of Wildlife, Fisheries, and Parks and contest contact Kayla Hopper"
+    },
+    {
+      "id": "f3",
+      "statement": "The competition opened Oct. 1 and is limited to eligible local high school students. Students can check whether their school qualifies and ask how to submit a piece by contacting Kayla Hopper at 662-488-8182 or kayla.hopper@wfp.ms.gov.",
+      "source_ids": [
+        "notice"
+      ],
+      "evidence": "The official contest description asks entrants to contact Hopper for submission information. No entry medium, fee, school boundary, clock time or drop-off arrangement has been inferred.",
+      "statistics": "Oct. 1, 2026, through Jan. 8, 2027. Contact 662-488-8182.",
+      "date_context": "Entry window Oct. 1, 2026, through Friday, Jan. 8, 2027. Installation planned by March 2027. The contest opening is not an announcement date.",
+      "locality": "Trace State Park, Pontotoc County, Mississippi",
+      "identities": "Trace State Park, Mississippi Department of Wildlife, Fisheries, and Parks and contest contact Kayla Hopper"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Trace State Park is giving local high school students until Friday, Jan. 8, to submit artwork that could take the place of older photographs on its cabin walls.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The park plans to install the winning pieces by March 2027, according to the Mississippi Department of Wildlife, Fisheries, and Parks. The cabins overlook Trace Lake at the park, which has a Belden mailing address at 2139 Faulkner Road.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The competition opened Oct. 1 and is limited to eligible local high school students. Students can check whether their school qualifies and ask how to submit a piece by contacting Kayla Hopper at 662-488-8182 or kayla.hopper@wfp.ms.gov.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/trace-state-park-cabin-art-contest-high-school-january-8.png",
+    "sha256": "e9366e326af767862c86e350290f8acdf7d3010701b718cfa2f45d8b1cb1e35e",
+    "alt_text": "Trace State Park art contest for local high school students. Entries are due Friday, Jan. 8, 2027. Contact Kayla Hopper at 662-488-8182.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-27T15:08:44.197957+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 27, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
