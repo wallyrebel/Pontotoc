@@ -1,0 +1,247 @@
+{
+  "title": "Pontotoc forecast cuts freeze stretch from four nights to two, with fog possible Tuesday",
+  "excerpt": "The National Weather Service forecast puts Pontotoc at 32 degrees at 3 a.m. Tuesday and 31 at 4 a.m., with patchy fog possible both hours.",
+  "locality": "Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:weather:2026-12-27:morning-forecast"
+  ],
+  "sources": [
+    {
+      "id": "discussion",
+      "title": "Dec. 27 forecast discussion for the Mid-South",
+      "url": "https://api.weather.gov/products/681147b8-39a1-46b6-92a8-cc285b6ad770",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-27T15:02:43.437626+00:00",
+      "verification_url": "https://api.weather.gov/products/681147b8-39a1-46b6-92a8-cc285b6ad770",
+      "published_at": "2026-12-27T12:35:00+00:00"
+    },
+    {
+      "id": "local",
+      "title": "Pontotoc point forecast",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "publisher": "National Weather Service Memphis",
+      "role": "background",
+      "verified_at": "2026-12-27T15:02:43.437626+00:00",
+      "verification_url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "published_at": null
+    },
+    {
+      "id": "hour",
+      "title": "Hour-by-hour temperatures and fog in Pontotoc",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "publisher": "National Weather Service Memphis",
+      "role": "background",
+      "verified_at": "2026-12-27T15:02:43.437626+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "published_at": null
+    },
+    {
+      "id": "days",
+      "title": "Daily forecasts for the Pontotoc grid point",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "publisher": "National Weather Service Memphis",
+      "role": "background",
+      "verified_at": "2026-12-27T15:02:43.437626+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "published_at": null
+    },
+    {
+      "id": "guide",
+      "title": "Driving in fog",
+      "url": "https://www.weather.gov/safety/fog-driving",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-27T15:02:43.437626+00:00",
+      "verification_url": "https://www.weather.gov/safety/fog-driving",
+      "published_at": null
+    },
+    {
+      "id": "previous",
+      "title": "Saturday morning forecast for Pontotoc",
+      "url": "https://pontotocnews.com/pontotoc-news/pontotoc-four-freezing-nights-new-years-day-forecast-2027/",
+      "publisher": "Pontotoc News",
+      "role": "background",
+      "verified_at": "2026-12-27T15:02:43.437626+00:00",
+      "verification_url": "https://pontotocnews.com/pontotoc-news/pontotoc-four-freezing-nights-new-years-day-forecast-2027/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The National Weather Service now expects two nights below freezing in Pontotoc this week, down from four in its Saturday morning forecast. The colder stretch is expected to begin Monday night and last through Wednesday morning.",
+      "source_ids": [
+        "local",
+        "days",
+        "previous"
+      ],
+      "evidence": "The Dec. 26 morning grid archived by Pontotoc News had four lows below 32 from Sunday through Wednesday. The Dec. 27 morning grid keeps only Monday and Tuesday nights below freezing.",
+      "statistics": "Sunday through Wednesday nights, Dec. 27-30, 2026.",
+      "date_context": "Sunday, Dec. 27, 2026, through Saturday, Jan. 2, 2027. All local times Central. Forecast issued at 6:26 a.m. Sunday.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service Memphis and its Pontotoc point forecast"
+    },
+    {
+      "id": "f2",
+      "statement": "The forecast low for Sunday night has climbed from 30 degrees to 33. The outlook for Wednesday night has also warmed by three degrees, from 31 to 34. The forecast calls for lows of 30 Monday night and 29 Tuesday night.",
+      "source_ids": [
+        "days",
+        "previous"
+      ],
+      "evidence": "Compare the same four overnight periods from the Saturday 5:15 a.m. and Sunday 6:26 a.m. Central forecasts.",
+      "statistics": "Saturday forecast 30, 29, 28, 31. Sunday forecast 33, 30, 29, 34 degrees Fahrenheit.",
+      "date_context": "Sunday, Dec. 27, 2026, through Saturday, Jan. 2, 2027. All local times Central. Forecast issued at 6:26 a.m. Sunday.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service Memphis and its Pontotoc point forecast"
+    },
+    {
+      "id": "f3",
+      "statement": "Drivers in Pontotoc could encounter patchy fog and temperatures at or below freezing before daybreak Tuesday, Dec. 29, according to the National Weather Service in Memphis.",
+      "source_ids": [
+        "local",
+        "hour",
+        "days"
+      ],
+      "evidence": "Monday night point forecast mentions patchy fog. The hourly grid pairs fog with temperatures of 32 and 31 degrees on Tuesday.",
+      "statistics": "Dec. 29, 2026.",
+      "date_context": "Sunday, Dec. 27, 2026, through Saturday, Jan. 2, 2027. All local times Central. Forecast issued at 6:26 a.m. Sunday.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service Memphis and its Pontotoc point forecast"
+    },
+    {
+      "id": "f4",
+      "statement": "The agency\u2019s 6:26 a.m. Sunday update shows patchy fog at 3 a.m. Tuesday, when the temperature is forecast to be 32 degrees, and at 4 a.m., when it drops to 31. The hourly forecast puts the temperature at 30 by 6 a.m. and back above freezing at 33 by 7 a.m.",
+      "source_ids": [
+        "hour",
+        "local"
+      ],
+      "evidence": "The four hourly entries for the Pontotoc point have Central offsets. Both early hours show patchy fog.",
+      "statistics": "3, 4, 6 and 7 a.m. CST, 32, 31, 30 and 33 degrees Fahrenheit.",
+      "date_context": "Sunday, Dec. 27, 2026, through Saturday, Jan. 2, 2027. All local times Central. Forecast issued at 6:26 a.m. Sunday.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service Memphis and its Pontotoc point forecast"
+    },
+    {
+      "id": "f5",
+      "statement": "If visibility drops in fog, the Weather Service advises slowing down, using low beams and leaving extra room behind the vehicle ahead. High beams can create glare.",
+      "source_ids": [
+        "guide"
+      ],
+      "evidence": "The agency\u2019s fog driving guidance recommends lower speed, low beams and increased following distance, and cautions against high-beam glare.",
+      "statistics": "None asserted.",
+      "date_context": "Sunday, Dec. 27, 2026, through Saturday, Jan. 2, 2027. All local times Central. Forecast issued at 6:26 a.m. Sunday.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service Memphis and its Pontotoc point forecast"
+    },
+    {
+      "id": "f6",
+      "statement": "Wednesday morning could stay cold later into the commute. The hourly forecast holds at 29 degrees from 4 through 6 a.m., then rises to 31 at 7 a.m. and 34 at 8 a.m.",
+      "source_ids": [
+        "hour"
+      ],
+      "evidence": "Dec. 30 hourly forecast for the same location remains below 32 at 7 a.m., one hour later than Tuesday.",
+      "statistics": "4\u20138 a.m. Wednesday, 29, 29, 29, 31 and 34 degrees.",
+      "date_context": "Sunday, Dec. 27, 2026, through Saturday, Jan. 2, 2027. All local times Central. Forecast issued at 6:26 a.m. Sunday.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service Memphis and its Pontotoc point forecast"
+    },
+    {
+      "id": "f7",
+      "statement": "Memphis forecasters expect a warmer end to the week. Pontotoc\u2019s forecast calls for a high near 61 on New Year\u2019s Day and a 20% chance of showers after noon Saturday, Jan. 2.",
+      "source_ids": [
+        "discussion",
+        "days"
+      ],
+      "evidence": "The Dec. 27 area discussion projects warming late in the week. The local Friday high and Saturday precipitation come from the daily grid.",
+      "statistics": "Jan. 1 high 61. Jan. 2 chance of showers 20%.",
+      "date_context": "Sunday, Dec. 27, 2026, through Saturday, Jan. 2, 2027. All local times Central. Forecast issued at 6:26 a.m. Sunday.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service Memphis and its Pontotoc point forecast"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The National Weather Service now expects two nights below freezing in Pontotoc this week, down from four in its Saturday morning forecast. The colder stretch is expected to begin Monday night and last through Wednesday morning.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The forecast low for Sunday night has climbed from 30 degrees to 33. The outlook for Wednesday night has also warmed by three degrees, from 31 to 34. The forecast calls for lows of 30 Monday night and 29 Tuesday night.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Drivers in Pontotoc could encounter patchy fog and temperatures at or below freezing before daybreak Tuesday, Dec. 29, according to the National Weather Service in Memphis.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The agency\u2019s 6:26 a.m. Sunday update shows patchy fog at 3 a.m. Tuesday, when the temperature is forecast to be 32 degrees, and at 4 a.m., when it drops to 31. The hourly forecast puts the temperature at 30 by 6 a.m. and back above freezing at 33 by 7 a.m.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "If visibility drops in fog, the Weather Service advises slowing down, using low beams and leaving extra room behind the vehicle ahead. High beams can create glare.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Wednesday morning could stay cold later into the commute. The hourly forecast holds at 29 degrees from 4 through 6 a.m., then rises to 31 at 7 a.m. and 34 at 8 a.m.",
+      "fact_ids": [
+        "f6"
+      ]
+    },
+    {
+      "text": "Memphis forecasters expect a warmer end to the week. Pontotoc\u2019s forecast calls for a high near 61 on New Year\u2019s Day and a 20% chance of showers after noon Saturday, Jan. 2.",
+      "fact_ids": [
+        "f7"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-patchy-fog-freezing-temperatures-tuesday-december-29.png",
+    "sha256": "e8b8cd9e26e98bc7ddcd80c9e356e2824b61a90c813e414a21eb7f41824b20ee",
+    "alt_text": "Pontotoc forecast for Dec. 29. Patchy fog is possible at 3 a.m. at 32 degrees and at 4 a.m. at 31 degrees. The forecast falls to 30 at 6 a.m.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-27T15:02:43.437626+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 27, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
