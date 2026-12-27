@@ -1,0 +1,249 @@
+{
+  "title": "North Pontotoc and Smithville girls are a combined 7\u20131 in games decided by five points or fewer",
+  "excerpt": "North Pontotoc visits Smithville on Jan. 7. The Vikings have played eight boys games decided by five points or fewer. Smithville has played none.",
+  "locality": "Ecru and Smithville, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:north:varsity-basketball:2027-01-07:smithville-preview"
+  ],
+  "sources": [
+    {
+      "id": "girls",
+      "title": "Jan. 7 girls game",
+      "url": "https://www.maxpreps.com/ms/basketball/girls/game/north-pontotoc-ecru-vs-smithville/1-7-2027/?c=335990f2-4ea8-418b-a465-9c04ad069d41",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-27T19:55:03.448483+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/girls/game/north-pontotoc-ecru-vs-smithville/1-7-2027/?c=335990f2-4ea8-418b-a465-9c04ad069d41",
+      "published_at": null
+    },
+    {
+      "id": "boys",
+      "title": "Jan. 7 boys game",
+      "url": "https://www.maxpreps.com/ms/basketball/game/north-pontotoc-ecru-vs-smithville/1-7-2027/?c=a7a7f823-0b2d-454f-939d-2511dc5550ec",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-27T19:55:03.448483+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/game/north-pontotoc-ecru-vs-smithville/1-7-2027/?c=a7a7f823-0b2d-454f-939d-2511dc5550ec",
+      "published_at": null
+    },
+    {
+      "id": "northgirls",
+      "title": "North Pontotoc girls results",
+      "url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-27T19:55:03.448483+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "northboys",
+      "title": "North Pontotoc boys results",
+      "url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-27T19:55:03.448483+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "smithgirls",
+      "title": "Smithville girls results",
+      "url": "https://www.maxpreps.com/ms/smithville/smithville-seminoles/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-27T19:55:03.448483+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/smithville/smithville-seminoles/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "smithboys",
+      "title": "Smithville boys results",
+      "url": "https://www.maxpreps.com/ms/smithville/smithville-seminoles/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-27T19:55:03.448483+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/smithville/smithville-seminoles/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "local",
+      "title": "Smithville home schedule",
+      "url": "https://www.watchnmsn.com/basketball/smithville",
+      "publisher": "North Mississippi Sports Network",
+      "role": "background",
+      "verified_at": "2026-12-27T19:55:03.448483+00:00",
+      "verification_url": "https://www.watchnmsn.com/basketball/smithville",
+      "published_at": null
+    },
+    {
+      "id": "vikes",
+      "title": "Vikings schedule",
+      "url": "https://www.watchnmsn.com/basketball/north-pontotoc",
+      "publisher": "North Mississippi Sports Network",
+      "role": "background",
+      "verified_at": "2026-12-27T19:55:03.448483+00:00",
+      "verification_url": "https://www.watchnmsn.com/basketball/north-pontotoc",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "North Pontotoc and Smithville have played eight girls basketball games between them decided by five points or fewer this season. The only loss came when New Albany edged North Pontotoc 52\u201349 on Dec. 8.",
+      "source_ids": [
+        "northgirls",
+        "smithgirls"
+      ],
+      "evidence": "Five close finishes for North, three for Smithville. Dated finals were matched against both schools\u2019 schedules.",
+      "statistics": "North 4\u20131, Smithville 3\u20130.",
+      "date_context": "Schedules checked Dec. 27, 2026. Times Central on Jan. 5 and Jan. 7, 2027. Results from the 2026\u201327 season.",
+      "locality": "Ecru and Smithville, Mississippi",
+      "identities": "North Pontotoc Vikings and Smithville Seminoles varsity girls and boys"
+    },
+    {
+      "id": "f2",
+      "statement": "The Vikings visit Smithville High School on Thursday, Jan. 7, 2027. The girls play at 6 p.m. and the boys follow at 7:30, according to both schools\u2019 schedules on the North Mississippi Sports Network and MaxPreps.",
+      "source_ids": [
+        "girls",
+        "boys",
+        "local",
+        "vikes"
+      ],
+      "evidence": "Both game pages and both network team listings agree on the date, times and site.",
+      "statistics": "Jan. 7 at 6 and 7:30 p.m.",
+      "date_context": "Schedules checked Dec. 27, 2026. Times Central on Jan. 5 and Jan. 7, 2027. Results from the 2026\u201327 season.",
+      "locality": "Ecru and Smithville, Mississippi",
+      "identities": "North Pontotoc Vikings and Smithville Seminoles varsity girls and boys"
+    },
+    {
+      "id": "f3",
+      "statement": "The North Pontotoc girls won two of those close games on back-to-back days. They beat West Union 38\u201336 on Dec. 18 and Magnolia Heights 53\u201349 the next afternoon. The Vikings also beat Biggersville 54\u201349 and Corinth 47\u201342.",
+      "source_ids": [
+        "northgirls"
+      ],
+      "evidence": "The West Union and Magnolia Heights games started at 4 and 1 p.m. respectively on consecutive days. Only final scores are used.",
+      "statistics": "Winning margins of 2, 4, 5 and 5 points.",
+      "date_context": "Schedules checked Dec. 27, 2026. Times Central on Jan. 5 and Jan. 7, 2027. Results from the 2026\u201327 season.",
+      "locality": "Ecru and Smithville, Mississippi",
+      "identities": "North Pontotoc Vikings and Smithville Seminoles varsity girls and boys"
+    },
+    {
+      "id": "f4",
+      "statement": "Smithville won on consecutive days in November, 50\u201347 at Oak Hill Academy and 56\u201352 against Amory. The Seminoles added a 48\u201344 win at Baldwyn on Dec. 5.",
+      "source_ids": [
+        "smithgirls"
+      ],
+      "evidence": "All three finals matched both team calendars and the dated box scores.",
+      "statistics": "Nov. 9, Nov. 10 and Dec. 5.",
+      "date_context": "Schedules checked Dec. 27, 2026. Times Central on Jan. 5 and Jan. 7, 2027. Results from the 2026\u201327 season.",
+      "locality": "Ecru and Smithville, Mississippi",
+      "identities": "North Pontotoc Vikings and Smithville Seminoles varsity girls and boys"
+    },
+    {
+      "id": "f5",
+      "statement": "The boys have taken different routes to the same matchup. Eight of North Pontotoc\u2019s first 17 games came down to five points or fewer. The Vikings went 4\u20134 in those games. None of Smithville\u2019s first 10 finished that close.",
+      "source_ids": [
+        "northboys",
+        "smithboys"
+      ],
+      "evidence": "Compared all 27 posted boys finals with each dated sheet and opposing team calendar.",
+      "statistics": "Eight of 17 and zero of 10.",
+      "date_context": "Schedules checked Dec. 27, 2026. Times Central on Jan. 5 and Jan. 7, 2027. Results from the 2026\u201327 season.",
+      "locality": "Ecru and Smithville, Mississippi",
+      "identities": "North Pontotoc Vikings and Smithville Seminoles varsity girls and boys"
+    },
+    {
+      "id": "f6",
+      "statement": "North Pontotoc\u2019s narrowest win came at Mooreville, 55\u201354 on Nov. 5. Smithville\u2019s closest game was a 43\u201337 win at Hatley on Nov. 17. Hatley visits North Pontotoc on Jan. 5, two nights before the trip to Smithville.",
+      "source_ids": [
+        "northboys",
+        "smithboys",
+        "vikes"
+      ],
+      "evidence": "One point was the smallest winning margin for North, six for Smithville. North lists Hatley at home Jan. 5.",
+      "statistics": "55\u201354, 43\u201337. Jan. 5 and 7.",
+      "date_context": "Schedules checked Dec. 27, 2026. Times Central on Jan. 5 and Jan. 7, 2027. Results from the 2026\u201327 season.",
+      "locality": "Ecru and Smithville, Mississippi",
+      "identities": "North Pontotoc Vikings and Smithville Seminoles varsity girls and boys"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "North Pontotoc and Smithville have played eight girls basketball games between them decided by five points or fewer this season. The only loss came when New Albany edged North Pontotoc 52\u201349 on Dec. 8.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Vikings visit Smithville High School on Thursday, Jan. 7, 2027. The girls play at 6 p.m. and the boys follow at 7:30, according to both schools\u2019 schedules on the North Mississippi Sports Network and MaxPreps.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The North Pontotoc girls won two of those close games on back-to-back days. They beat West Union 38\u201336 on Dec. 18 and Magnolia Heights 53\u201349 the next afternoon. The Vikings also beat Biggersville 54\u201349 and Corinth 47\u201342.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Smithville won on consecutive days in November, 50\u201347 at Oak Hill Academy and 56\u201352 against Amory. The Seminoles added a 48\u201344 win at Baldwyn on Dec. 5.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The boys have taken different routes to the same matchup. Eight of North Pontotoc\u2019s first 17 games came down to five points or fewer. The Vikings went 4\u20134 in those games. None of Smithville\u2019s first 10 finished that close.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "North Pontotoc\u2019s narrowest win came at Mooreville, 55\u201354 on Nov. 5. Smithville\u2019s closest game was a 43\u201337 win at Hatley on Nov. 17. Hatley visits North Pontotoc on Jan. 5, two nights before the trip to Smithville.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/north-pontotoc-smithville-january-7-close-games.png",
+    "sha256": "1743b3b8767301a333c9387aa088be78a1f4167dc14c7e598b2f399df6397444",
+    "alt_text": "North Pontotoc is 4\u20131 and Smithville 3\u20130 in girls games decided by five points or fewer. The teams meet Jan. 7 at Smithville.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-27T19:55:03.448483+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3",
+      "f4"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f5"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental edition on December 27, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
