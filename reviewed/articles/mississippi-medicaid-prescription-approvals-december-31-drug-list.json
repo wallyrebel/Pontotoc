@@ -1,0 +1,205 @@
+{
+  "title": "Mississippi Medicaid approvals for Humira, Jardiance and other drugs expire Dec. 31",
+  "excerpt": "The state names five drugs moving off its preferred list Jan. 1. Patients who need to stay on one will need a new request from their provider.",
+  "locality": "Mississippi Medicaid members and providers in Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:medicaid:pharmacy:2027-01-01:preferred-drug-changes"
+  ],
+  "sources": [
+    {
+      "id": "notice",
+      "title": "Dec. 4 notice on expiring authorizations",
+      "url": "https://www.medicaid.ms.gov/node/72",
+      "publisher": "Mississippi Division of Medicaid",
+      "role": "event",
+      "verified_at": "2026-12-27T22:05:38.697837+00:00",
+      "verification_url": "https://www.medicaid.ms.gov/node/72",
+      "published_at": "2026-12-04T00:00:00-06:00"
+    },
+    {
+      "id": "formulary",
+      "title": "January 2027 preferred drug list (PDF)",
+      "url": "https://www.medicaid.ms.gov/sites/dom/files/Pharmacy/MS%20Medicaid%20PDL_FUTURE%20January%202027_FINAL.pdf",
+      "publisher": "Mississippi Division of Medicaid",
+      "role": "background",
+      "verified_at": "2026-12-27T22:05:38.697837+00:00",
+      "verification_url": "https://www.medicaid.ms.gov/sites/dom/files/Pharmacy/MS%20Medicaid%20PDL_FUTURE%20January%202027_FINAL.pdf",
+      "published_at": null
+    },
+    {
+      "id": "providers",
+      "title": "Pharmacy submissions beginning Jan. 1",
+      "url": "https://www.medicaid.ms.gov/node/77",
+      "publisher": "Mississippi Division of Medicaid",
+      "role": "background",
+      "verified_at": "2026-12-27T22:05:38.697837+00:00",
+      "verification_url": "https://www.medicaid.ms.gov/node/77",
+      "published_at": "2026-12-16T00:00:00-06:00"
+    },
+    {
+      "id": "offices",
+      "title": "Medicaid offices by county",
+      "url": "https://www.medicaid.ms.gov/regional-office-locations",
+      "publisher": "Mississippi Division of Medicaid",
+      "role": "background",
+      "verified_at": "2026-12-27T22:05:38.697837+00:00",
+      "verification_url": "https://www.medicaid.ms.gov/regional-office-locations",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Mississippi Medicaid members in Pontotoc County who have approval for Humira, Jardiance, Haegarda, Saxenda or Trelegy Ellipta will need a new request from their provider to continue coverage for that drug in January.",
+      "source_ids": [
+        "notice"
+      ],
+      "evidence": "The Dec. 4 notice names these five drugs and specifies a new prior authorization request for patients who need to continue a non-preferred drug. It does not supply a count of local patients or promise approval.",
+      "statistics": "Five named examples. January 2027.",
+      "date_context": "Dec. 4 and Dec. 16, 2026 state notices. Existing authorizations expire Thursday, Dec. 31, 2026. New list takes effect Friday, Jan. 1, 2027.",
+      "locality": "Mississippi Medicaid members and providers in Pontotoc County, Mississippi",
+      "identities": "Mississippi Division of Medicaid, its New Albany regional office serving Pontotoc County and Mississippi Medicaid providers"
+    },
+    {
+      "id": "f2",
+      "statement": "The current approvals expire Thursday, Dec. 31. All five medicines move to nonpreferred status Friday, Jan. 1, according to the Mississippi Division of Medicaid.",
+      "source_ids": [
+        "notice",
+        "formulary"
+      ],
+      "evidence": "The Dec. 4 notice gives the two dates. The five entries were also visually verified in the non-preferred column of the January list.",
+      "statistics": "Dec. 31, 2026, and Jan. 1, 2027.",
+      "date_context": "Dec. 4 and Dec. 16, 2026 state notices. Existing authorizations expire Thursday, Dec. 31, 2026. New list takes effect Friday, Jan. 1, 2027.",
+      "locality": "Mississippi Medicaid members and providers in Pontotoc County, Mississippi",
+      "identities": "Mississippi Division of Medicaid, its New Albany regional office serving Pontotoc County and Mississippi Medicaid providers"
+    },
+    {
+      "id": "f3",
+      "statement": "The state asks providers to consider a preferred alternative when it is clinically appropriate. If a patient needs to stay on the same medicine, the provider must submit a new request for Medicaid to review. The agency calls that process prior authorization.",
+      "source_ids": [
+        "notice"
+      ],
+      "evidence": "The state distinguishes a clinically appropriate alternative from the submission required for continued use. This reports the administrative process and gives no individual treatment instructions.",
+      "statistics": "None asserted.",
+      "date_context": "Dec. 4 and Dec. 16, 2026 state notices. Existing authorizations expire Thursday, Dec. 31, 2026. New list takes effect Friday, Jan. 1, 2027.",
+      "locality": "Mississippi Medicaid members and providers in Pontotoc County, Mississippi",
+      "identities": "Mississippi Division of Medicaid, its New Albany regional office serving Pontotoc County and Mississippi Medicaid providers"
+    },
+    {
+      "id": "f4",
+      "statement": "Families can look up the five drugs in the state\u2019s 56-page January list. Saxenda appears on page 14, Trelegy Ellipta on page 22, Humira on page 25, Haegarda on page 33 and Jardiance on page 36. Each appears in the middle column for nonpreferred drugs.",
+      "source_ids": [
+        "formulary",
+        "notice"
+      ],
+      "evidence": "Checked the printed page numbers and the actual column headings in version 2027_1. Trelegy Ellipta also appears in explanatory criteria. The row in the middle column confirms its status.",
+      "statistics": "56 pages. Printed pages 14, 22, 25, 33 and 36.",
+      "date_context": "Dec. 4 and Dec. 16, 2026 state notices. Existing authorizations expire Thursday, Dec. 31, 2026. New list takes effect Friday, Jan. 1, 2027.",
+      "locality": "Mississippi Medicaid members and providers in Pontotoc County, Mississippi",
+      "identities": "Mississippi Division of Medicaid, its New Albany regional office serving Pontotoc County and Mississippi Medicaid providers"
+    },
+    {
+      "id": "f5",
+      "statement": "For clinics, Jan. 1 also marks a change in how to send the paperwork. The state will require providers to submit pharmacy prior authorization requests electronically through its MESA provider portal.",
+      "source_ids": [
+        "providers"
+      ],
+      "evidence": "The pharmacy section of the Dec. 16 state notice specifies the provider portal and mandatory electronic submission. It is background to the drug-specific deadline.",
+      "statistics": "Jan. 1, 2027.",
+      "date_context": "Dec. 4 and Dec. 16, 2026 state notices. Existing authorizations expire Thursday, Dec. 31, 2026. New list takes effect Friday, Jan. 1, 2027.",
+      "locality": "Mississippi Medicaid members and providers in Pontotoc County, Mississippi",
+      "identities": "Mississippi Division of Medicaid, its New Albany regional office serving Pontotoc County and Mississippi Medicaid providers"
+    },
+    {
+      "id": "f6",
+      "statement": "Mississippi Medicaid lists 800-421-2408 for members. For questions about applying for Medicaid, the regional office serving Pontotoc County is at 850 Denmill Road in New Albany. Its number is 662-534-0441.",
+      "source_ids": [
+        "offices",
+        "notice"
+      ],
+      "evidence": "The state lists separate member and provider numbers. The directory specifies that residents can contact their regional office for application information and assigns Pontotoc County to New Albany. The local office is not described as handling pharmacy approvals.",
+      "statistics": "800-421-2408 for members. 850 Denmill Road. 662-534-0441 for New Albany.",
+      "date_context": "Dec. 4 and Dec. 16, 2026 state notices. Existing authorizations expire Thursday, Dec. 31, 2026. New list takes effect Friday, Jan. 1, 2027.",
+      "locality": "Mississippi Medicaid members and providers in Pontotoc County, Mississippi",
+      "identities": "Mississippi Division of Medicaid, its New Albany regional office serving Pontotoc County and Mississippi Medicaid providers"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Mississippi Medicaid members in Pontotoc County who have approval for Humira, Jardiance, Haegarda, Saxenda or Trelegy Ellipta will need a new request from their provider to continue coverage for that drug in January.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The current approvals expire Thursday, Dec. 31. All five medicines move to nonpreferred status Friday, Jan. 1, according to the Mississippi Division of Medicaid.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The state asks providers to consider a preferred alternative when it is clinically appropriate. If a patient needs to stay on the same medicine, the provider must submit a new request for Medicaid to review. The agency calls that process prior authorization.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Families can look up the five drugs in the state\u2019s 56-page January list. Saxenda appears on page 14, Trelegy Ellipta on page 22, Humira on page 25, Haegarda on page 33 and Jardiance on page 36. Each appears in the middle column for nonpreferred drugs.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "For clinics, Jan. 1 also marks a change in how to send the paperwork. The state will require providers to submit pharmacy prior authorization requests electronically through its MESA provider portal.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Mississippi Medicaid lists 800-421-2408 for members. For questions about applying for Medicaid, the regional office serving Pontotoc County is at 850 Denmill Road in New Albany. Its number is 662-534-0441.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-medicaid-prescription-approvals-december-31-drug-list.png",
+    "sha256": "bb482af8d51e40d7754d3f616c7744587d155ece7521b4a7006d7d13b02d3da9",
+    "alt_text": "For the medicines in the Dec. 4 Medicaid notice, existing approvals expire Dec. 31. The new list takes effect Jan. 1. Member line 800-421-2408.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-27T22:05:38.697837+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 27, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
