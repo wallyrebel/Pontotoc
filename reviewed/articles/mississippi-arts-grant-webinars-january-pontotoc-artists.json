@@ -1,0 +1,237 @@
+{
+  "title": "Five free January webinars explain Mississippi arts grants for artists and organizations",
+  "excerpt": "Pontotoc artists can learn how to apply for up to $2,000 for community projects. A separate program for organizations requires a dollar-for-dollar cash match.",
+  "locality": "Pontotoc County and Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:arts-commission:2027-01:grant-webinars"
+  ],
+  "sources": [
+    {
+      "id": "calendar",
+      "title": "Meet the MAC schedule and webinar registration",
+      "url": "https://arts.ms.gov/grants/meet-the-mac/",
+      "publisher": "Mississippi Arts Commission",
+      "role": "event",
+      "verified_at": "2026-12-27T15:06:48.292674+00:00",
+      "verification_url": "https://arts.ms.gov/grants/meet-the-mac/",
+      "published_at": null
+    },
+    {
+      "id": "artist",
+      "title": "Individual project grant guidelines",
+      "url": "https://arts.ms.gov/grants/grants-for-individuals/project-grants-for-individuals/",
+      "publisher": "Mississippi Arts Commission",
+      "role": "background",
+      "verified_at": "2026-12-27T15:06:48.292674+00:00",
+      "verification_url": "https://arts.ms.gov/grants/grants-for-individuals/project-grants-for-individuals/",
+      "published_at": null
+    },
+    {
+      "id": "org",
+      "title": "Organization project grant guidelines",
+      "url": "https://arts.ms.gov/grants-for-organizations/project-grants/",
+      "publisher": "Mississippi Arts Commission",
+      "role": "background",
+      "verified_at": "2026-12-27T15:06:48.292674+00:00",
+      "verification_url": "https://arts.ms.gov/grants-for-organizations/project-grants/",
+      "published_at": null
+    },
+    {
+      "id": "fellow",
+      "title": "Artist fellowship guidelines",
+      "url": "https://arts.ms.gov/grants/grants-for-individuals/artist-fellowships/",
+      "publisher": "Mississippi Arts Commission",
+      "role": "background",
+      "verified_at": "2026-12-27T15:06:48.292674+00:00",
+      "verification_url": "https://arts.ms.gov/grants/grants-for-individuals/artist-fellowships/",
+      "published_at": null
+    },
+    {
+      "id": "prior",
+      "title": "Fiscal 2027 grant recipients by county",
+      "url": "https://arts.ms.gov/grant-recipients/",
+      "publisher": "Mississippi Arts Commission",
+      "role": "background",
+      "verified_at": "2026-12-27T15:06:48.292674+00:00",
+      "verification_url": "https://arts.ms.gov/grant-recipients/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "A Pontotoc artist seeking $1,000 for a community project can apply to the Mississippi Arts Commission without putting up matching cash. A local organization seeking the same amount through the commission\u2019s project grant program must have another $1,000 in cash for the project.",
+      "source_ids": [
+        "artist",
+        "org"
+      ],
+      "evidence": "Individual projects need no cash match. The organization guidelines give a $1,000 example with an equal cash contribution. These are separate grant programs.",
+      "statistics": "A hypothetical $1,000 grant for either applicant type.",
+      "date_context": "January 2027 webinars for the upcoming application cycle. Published program guidelines and registration links checked Dec. 27, 2026. Prior award covers fiscal 2027.",
+      "locality": "Pontotoc County and Mississippi",
+      "identities": "Mississippi Arts Commission and its fiscal 2027 Pontotoc recipient Britney McDonald"
+    },
+    {
+      "id": "f2",
+      "statement": "The commission has scheduled five free online sessions in January to explain its grants. The Meet the MAC sessions are open to the public, including first-time applicants.",
+      "source_ids": [
+        "calendar"
+      ],
+      "evidence": "The agency lists five 2027 webinars in January and explicitly welcomes first-time attendees.",
+      "statistics": "Five sessions.",
+      "date_context": "January 2027 webinars for the upcoming application cycle. Published program guidelines and registration links checked Dec. 27, 2026. Prior award covers fiscal 2027.",
+      "locality": "Pontotoc County and Mississippi",
+      "identities": "Mississippi Arts Commission and its fiscal 2027 Pontotoc recipient Britney McDonald"
+    },
+    {
+      "id": "f3",
+      "statement": "Artists can join the individual project session at 6:30 p.m. Jan. 19 for help with proposals, budgets and required uploads. The grants provide up to $2,000. Applicants must be older than 18, be permanent legal residents of Mississippi when they apply and throughout the grant period and meet the program\u2019s artist or organizer requirements. Full-time students are ineligible.",
+      "source_ids": [
+        "calendar",
+        "artist"
+      ],
+      "evidence": "The Jan. 19 workshop covers the application and budget. The commission sets a maximum award and lists residency, age, artist or organizer and enrollment conditions.",
+      "statistics": "Jan. 19, 2027, 6:30 p.m. Maximum $2,000. Older than 18.",
+      "date_context": "January 2027 webinars for the upcoming application cycle. Published program guidelines and registration links checked Dec. 27, 2026. Prior award covers fiscal 2027.",
+      "locality": "Pontotoc County and Mississippi",
+      "identities": "Mississippi Arts Commission and its fiscal 2027 Pontotoc recipient Britney McDonald"
+    },
+    {
+      "id": "f4",
+      "statement": "The organization project session is at noon Jan. 25. Grants range from $250 to $5,000 for eligible Mississippi 501(c)(3) nonprofits and local government units, including schools and libraries. Donated goods and services do not count toward the cash match.",
+      "source_ids": [
+        "org",
+        "calendar"
+      ],
+      "evidence": "The commission names schools and libraries as examples of local government units and excludes in-kind support from the cash match.",
+      "statistics": "Jan. 25 at noon. $250 to $5,000.",
+      "date_context": "January 2027 webinars for the upcoming application cycle. Published program guidelines and registration links checked Dec. 27, 2026. Prior award covers fiscal 2027.",
+      "locality": "Pontotoc County and Mississippi",
+      "identities": "Mississippi Arts Commission and its fiscal 2027 Pontotoc recipient Britney McDonald"
+    },
+    {
+      "id": "f5",
+      "statement": "Artists seeking recognition for their work can attend the fellowship session at 6 p.m. Jan. 26. The commission awards fellowships of up to $5,000 without a cash match. The session will cover artist statements and selecting work samples.",
+      "source_ids": [
+        "calendar",
+        "fellow"
+      ],
+      "evidence": "The fellowship program recognizes artistic work and requires no cash match. The webinar description covers statements and samples.",
+      "statistics": "Jan. 26 at 6 p.m. Up to $5,000.",
+      "date_context": "January 2027 webinars for the upcoming application cycle. Published program guidelines and registration links checked Dec. 27, 2026. Prior award covers fiscal 2027.",
+      "locality": "Pontotoc County and Mississippi",
+      "identities": "Mississippi Arts Commission and its fiscal 2027 Pontotoc recipient Britney McDonald"
+    },
+    {
+      "id": "f6",
+      "statement": "The series opens Jan. 13 at 10 a.m. with a session on creative aging grants and ends Jan. 29 at noon with one on operating grants for organizations. The commission\u2019s schedule links to registration for the first four webinars. As of Dec. 27, it listed registration for Jan. 29 as coming soon. The commission takes questions at 601-359-6030.",
+      "source_ids": [
+        "calendar"
+      ],
+      "evidence": "January registration page links to four Zoom forms. The fifth session lists registration as forthcoming. Main grants phone number appears below the listings.",
+      "statistics": "Jan. 13 at 10 a.m. and Jan. 29 at noon. Four posted registration links.",
+      "date_context": "January 2027 webinars for the upcoming application cycle. Published program guidelines and registration links checked Dec. 27, 2026. Prior award covers fiscal 2027.",
+      "locality": "Pontotoc County and Mississippi",
+      "identities": "Mississippi Arts Commission and its fiscal 2027 Pontotoc recipient Britney McDonald"
+    },
+    {
+      "id": "f7",
+      "statement": "A separate grant program has already reached Pontotoc County. The commission\u2019s fiscal 2027 recipient list shows a $500 individual mini-grant to Britney McDonald for mixed media art supplies.",
+      "source_ids": [
+        "prior"
+      ],
+      "evidence": "The commission lists McDonald under FY27 Individual Mini-Grant and gives Pontotoc as the county. This is a separate award.",
+      "statistics": "Fiscal 2027 award of $500.",
+      "date_context": "January 2027 webinars for the upcoming application cycle. Published program guidelines and registration links checked Dec. 27, 2026. Prior award covers fiscal 2027.",
+      "locality": "Pontotoc County and Mississippi",
+      "identities": "Mississippi Arts Commission and its fiscal 2027 Pontotoc recipient Britney McDonald"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "A Pontotoc artist seeking $1,000 for a community project can apply to the Mississippi Arts Commission without putting up matching cash. A local organization seeking the same amount through the commission\u2019s project grant program must have another $1,000 in cash for the project.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The commission has scheduled five free online sessions in January to explain its grants. The Meet the MAC sessions are open to the public, including first-time applicants.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Artists can join the individual project session at 6:30 p.m. Jan. 19 for help with proposals, budgets and required uploads. The grants provide up to $2,000. Applicants must be older than 18, be permanent legal residents of Mississippi when they apply and throughout the grant period and meet the program\u2019s artist or organizer requirements. Full-time students are ineligible.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The organization project session is at noon Jan. 25. Grants range from $250 to $5,000 for eligible Mississippi 501(c)(3) nonprofits and local government units, including schools and libraries. Donated goods and services do not count toward the cash match.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Artists seeking recognition for their work can attend the fellowship session at 6 p.m. Jan. 26. The commission awards fellowships of up to $5,000 without a cash match. The session will cover artist statements and selecting work samples.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "The series opens Jan. 13 at 10 a.m. with a session on creative aging grants and ends Jan. 29 at noon with one on operating grants for organizations. The commission\u2019s schedule links to registration for the first four webinars. As of Dec. 27, it listed registration for Jan. 29 as coming soon. The commission takes questions at 601-359-6030.",
+      "fact_ids": [
+        "f6"
+      ]
+    },
+    {
+      "text": "A separate grant program has already reached Pontotoc County. The commission\u2019s fiscal 2027 recipient list shows a $500 individual mini-grant to Britney McDonald for mixed media art supplies.",
+      "fact_ids": [
+        "f7"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-arts-grant-webinars-january-pontotoc-artists.png",
+    "sha256": "71c31699b64fa186a16874f7712c3262177b0dbd2bb815319472491b771054a4",
+    "alt_text": "Individual project grants up to $2,000 and fellowships up to $5,000 require no cash match. Organization project grants of $250 to $5,000 require an equal cash match.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-27T15:06:48.292674+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f2",
+      "f3",
+      "f4",
+      "f5",
+      "f6"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 27, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
