@@ -1,0 +1,298 @@
+{
+  "title": "South Pontotoc and Tishomingo County girls are 27\u20131 combined, but schedules differ on where they play",
+  "excerpt": "Both teams list a 6 p.m. girls game Jan. 8. MaxPreps puts it at South Pontotoc, while the North Mississippi Sports Network lists Iuka.",
+  "locality": "Pontotoc and Iuka, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:south:varsity-basketball:2027-01-08:tishomingo-county-series",
+    "ms:pontotoc:south:varsity-basketball:2027-01-29:tishomingo-county-series"
+  ],
+  "sources": [
+    {
+      "id": "girls",
+      "title": "Jan. 8 girls game",
+      "url": "https://www.maxpreps.com/ms/basketball/girls/game/south-pontotoc-vs-tishomingo-county-iuka/1-8-2027/?c=f22e7980-a7cf-473b-bd0a-48f4f14fd035",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-27T19:59:47.367431+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/girls/game/south-pontotoc-vs-tishomingo-county-iuka/1-8-2027/?c=f22e7980-a7cf-473b-bd0a-48f4f14fd035",
+      "published_at": null
+    },
+    {
+      "id": "boys",
+      "title": "Jan. 8 boys game",
+      "url": "https://www.maxpreps.com/ms/basketball/game/south-pontotoc-vs-tishomingo-county-iuka/1-8-2027/?c=0851cc32-9d88-4626-bb9a-e810c29a8715",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-27T19:59:47.367431+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/game/south-pontotoc-vs-tishomingo-county-iuka/1-8-2027/?c=0851cc32-9d88-4626-bb9a-e810c29a8715",
+      "published_at": null
+    },
+    {
+      "id": "returngirls",
+      "title": "Jan. 29 girls game",
+      "url": "https://www.maxpreps.com/ms/basketball/girls/game/south-pontotoc-vs-tishomingo-county-iuka/1-29-2027/?c=f4719219-f17a-48ba-9a9a-236ae220cf90",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-27T19:59:47.367431+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/girls/game/south-pontotoc-vs-tishomingo-county-iuka/1-29-2027/?c=f4719219-f17a-48ba-9a9a-236ae220cf90",
+      "published_at": null
+    },
+    {
+      "id": "returnboys",
+      "title": "Jan. 29 boys game",
+      "url": "https://www.maxpreps.com/ms/basketball/game/south-pontotoc-vs-tishomingo-county-iuka/1-29-2027/?c=355c971f-de87-433c-b7e2-931e472f1941",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-27T19:59:47.367431+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/game/south-pontotoc-vs-tishomingo-county-iuka/1-29-2027/?c=355c971f-de87-433c-b7e2-931e472f1941",
+      "published_at": null
+    },
+    {
+      "id": "sg",
+      "title": "South Pontotoc girls results",
+      "url": "https://www.maxpreps.com/ms/pontotoc/south-pontotoc-cougars/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-27T19:59:47.367431+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/south-pontotoc-cougars/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "tg",
+      "title": "Tishomingo County girls results",
+      "url": "https://www.maxpreps.com/ms/iuka/tishomingo-county-braves/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-27T19:59:47.367431+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/iuka/tishomingo-county-braves/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "sb",
+      "title": "South Pontotoc boys results",
+      "url": "https://www.maxpreps.com/ms/pontotoc/south-pontotoc-cougars/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-27T19:59:47.367431+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/south-pontotoc-cougars/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "tb",
+      "title": "Tishomingo County boys results",
+      "url": "https://www.maxpreps.com/ms/iuka/tishomingo-county-braves/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-27T19:59:47.367431+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/iuka/tishomingo-county-braves/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "cougars",
+      "title": "South Pontotoc network schedule",
+      "url": "https://www.watchnmsn.com/basketball/south-pontotoc",
+      "publisher": "North Mississippi Sports Network",
+      "role": "background",
+      "verified_at": "2026-12-27T19:59:47.367431+00:00",
+      "verification_url": "https://www.watchnmsn.com/basketball/south-pontotoc",
+      "published_at": null
+    },
+    {
+      "id": "braves",
+      "title": "Tishomingo County network schedule",
+      "url": "https://www.watchnmsn.com/basketball/tishomingo-county",
+      "publisher": "North Mississippi Sports Network",
+      "role": "background",
+      "verified_at": "2026-12-27T19:59:47.367431+00:00",
+      "verification_url": "https://www.watchnmsn.com/basketball/tishomingo-county",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The South Pontotoc and Tishomingo County girls have won 27 of their first 28 basketball games between them. The two teams are scheduled to meet at 6 p.m. Friday, Jan. 8, but families checking the schedules will find two different gyms.",
+      "source_ids": [
+        "sg",
+        "tg",
+        "girls",
+        "cougars",
+        "braves"
+      ],
+      "evidence": "South Pontotoc has 16 wins in 16 games and Tishomingo County has 11 in 12. Both listings give the same time.",
+      "statistics": "16 plus 11 equals 27. Jan. 8, 2027.",
+      "date_context": "Records as of Dec. 27, 2026. Scheduled Jan. 8 and 29, 2027. Times Central. Sites in dispute are attributed to their respective listings.",
+      "locality": "Pontotoc and Iuka, Mississippi",
+      "identities": "South Pontotoc Cougars and Tishomingo County Braves varsity girls and boys"
+    },
+    {
+      "id": "f2",
+      "statement": "MaxPreps lists South Pontotoc as the home team on both girls schedules. The North Mississippi Sports Network lists the game at Tishomingo County High School in Iuka on both of its team pages. Fans should confirm the site with their school before traveling.",
+      "source_ids": [
+        "sg",
+        "tg",
+        "girls",
+        "cougars",
+        "braves"
+      ],
+      "evidence": "The Jan. 8 girls game page and two team calendars put the game at South. The two network lists put it at Tishomingo County. No assumption as to the correct gym.",
+      "statistics": "6 p.m. on Jan. 8.",
+      "date_context": "Records as of Dec. 27, 2026. Scheduled Jan. 8 and 29, 2027. Times Central. Sites in dispute are attributed to their respective listings.",
+      "locality": "Pontotoc and Iuka, Mississippi",
+      "identities": "South Pontotoc Cougars and Tishomingo County Braves varsity girls and boys"
+    },
+    {
+      "id": "f3",
+      "statement": "The boys listings agree for Jan. 8. South Pontotoc travels to Iuka for a 7:30 p.m. game against the Braves.",
+      "source_ids": [
+        "boys",
+        "sb",
+        "tb",
+        "cougars",
+        "braves"
+      ],
+      "evidence": "Both boys schedules, game sheet and network list the Braves as hosts.",
+      "statistics": "7:30 p.m.",
+      "date_context": "Records as of Dec. 27, 2026. Scheduled Jan. 8 and 29, 2027. Times Central. Sites in dispute are attributed to their respective listings.",
+      "locality": "Pontotoc and Iuka, Mississippi",
+      "identities": "South Pontotoc Cougars and Tishomingo County Braves varsity girls and boys"
+    },
+    {
+      "id": "f4",
+      "statement": "Both girls teams scored 57 points against North Pontotoc in December. Tishomingo County won 57\u201322 in Ecru on Dec. 4. South Pontotoc beat the Vikings 57\u201319 there on Dec. 15.",
+      "source_ids": [
+        "sg",
+        "tg"
+      ],
+      "evidence": "Each final and away designation checked against the dated game record and the Vikings schedule.",
+      "statistics": "Dec. 4 and Dec. 15. Margins of 35 and 38.",
+      "date_context": "Records as of Dec. 27, 2026. Scheduled Jan. 8 and 29, 2027. Times Central. Sites in dispute are attributed to their respective listings.",
+      "locality": "Pontotoc and Iuka, Mississippi",
+      "identities": "South Pontotoc Cougars and Tishomingo County Braves varsity girls and boys"
+    },
+    {
+      "id": "f5",
+      "statement": "New Albany gave South Pontotoc a closer game. The Cougars won 58\u201344 on Dec. 11. Three days later, Tishomingo County beat New Albany 80\u201343. The Braves have won 11 straight since losing their opener 65\u201354 to Leake Academy.",
+      "source_ids": [
+        "sg",
+        "tg"
+      ],
+      "evidence": "The Bulldogs were a common opponent. Matched both finals and the Braves season opener to the game sheets and both schedules.",
+      "statistics": "Margins of 14 and 37. Tishomingo County 11\u20131.",
+      "date_context": "Records as of Dec. 27, 2026. Scheduled Jan. 8 and 29, 2027. Times Central. Sites in dispute are attributed to their respective listings.",
+      "locality": "Pontotoc and Iuka, Mississippi",
+      "identities": "South Pontotoc Cougars and Tishomingo County Braves varsity girls and boys"
+    },
+    {
+      "id": "f6",
+      "statement": "South Pontotoc\u2019s boys are 6\u201310 after beating Bruce 55\u201341 on Dec. 17. Tishomingo County\u2019s boys are 1\u201312. Their win came against Biggersville, 72\u201355.",
+      "source_ids": [
+        "sb",
+        "tb"
+      ],
+      "evidence": "All 29 boys finals checked with opponents and dated sheets.",
+      "statistics": "6\u201310 and 1\u201312 as of Dec. 27.",
+      "date_context": "Records as of Dec. 27, 2026. Scheduled Jan. 8 and 29, 2027. Times Central. Sites in dispute are attributed to their respective listings.",
+      "locality": "Pontotoc and Iuka, Mississippi",
+      "identities": "South Pontotoc Cougars and Tishomingo County Braves varsity girls and boys"
+    },
+    {
+      "id": "f7",
+      "statement": "The teams meet again Friday, Jan. 29. MaxPreps lists the girls in Iuka at 6 p.m. and the boys at South Pontotoc at 7:30. The network lists the same times with the sites reversed.",
+      "source_ids": [
+        "returnboys",
+        "returngirls",
+        "cougars",
+        "braves"
+      ],
+      "evidence": "Both MaxPreps game sheets and both NMSN pages checked. No venue presented as settled.",
+      "statistics": "Jan. 29 at 6 and 7:30 p.m.",
+      "date_context": "Records as of Dec. 27, 2026. Scheduled Jan. 8 and 29, 2027. Times Central. Sites in dispute are attributed to their respective listings.",
+      "locality": "Pontotoc and Iuka, Mississippi",
+      "identities": "South Pontotoc Cougars and Tishomingo County Braves varsity girls and boys"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The South Pontotoc and Tishomingo County girls have won 27 of their first 28 basketball games between them. The two teams are scheduled to meet at 6 p.m. Friday, Jan. 8, but families checking the schedules will find two different gyms.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "MaxPreps lists South Pontotoc as the home team on both girls schedules. The North Mississippi Sports Network lists the game at Tishomingo County High School in Iuka on both of its team pages. Fans should confirm the site with their school before traveling.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The boys listings agree for Jan. 8. South Pontotoc travels to Iuka for a 7:30 p.m. game against the Braves.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Both girls teams scored 57 points against North Pontotoc in December. Tishomingo County won 57\u201322 in Ecru on Dec. 4. South Pontotoc beat the Vikings 57\u201319 there on Dec. 15.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "New Albany gave South Pontotoc a closer game. The Cougars won 58\u201344 on Dec. 11. Three days later, Tishomingo County beat New Albany 80\u201343. The Braves have won 11 straight since losing their opener 65\u201354 to Leake Academy.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "South Pontotoc\u2019s boys are 6\u201310 after beating Bruce 55\u201341 on Dec. 17. Tishomingo County\u2019s boys are 1\u201312. Their win came against Biggersville, 72\u201355.",
+      "fact_ids": [
+        "f6"
+      ]
+    },
+    {
+      "text": "The teams meet again Friday, Jan. 29. MaxPreps lists the girls in Iuka at 6 p.m. and the boys at South Pontotoc at 7:30. The network lists the same times with the sites reversed.",
+      "fact_ids": [
+        "f7"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/south-pontotoc-tishomingo-county-january-basketball-venues.png",
+    "sha256": "da8b0f36bf3dc265dc60bf92c3294e3066afd556d87235e7c2a0ca22d03eac83",
+    "alt_text": "South Pontotoc is 16\u20130 and Tishomingo County is 11\u20131. Confirm the venue for the Jan. 8 girls game before traveling.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-27T19:59:47.367431+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental edition on December 27, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
