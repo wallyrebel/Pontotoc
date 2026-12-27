@@ -1,0 +1,192 @@
+{
+  "title": "Pontotoc softball asks parents to meet Jan. 4, five weeks before the opener at Houston",
+  "excerpt": "At least one parent or guardian should be at the Pontotoc High School gym at 5:30 p.m. The Lady Warriors have three games in four days to start the season.",
+  "locality": "Pontotoc High School, Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:phs:softball:2027-01-04:parent-meeting"
+  ],
+  "sources": [
+    {
+      "id": "notice",
+      "title": "Pontotoc softball meeting flyer and attendance notice",
+      "url": "https://www.facebook.com/1409956404473934/posts/1746796790789892",
+      "publisher": "Pontotoc Athletics",
+      "role": "event",
+      "verified_at": "2026-12-27T22:01:26.881928+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7kh8MV2fT.rss",
+      "published_at": "2026-12-27T18:47:27+00:00"
+    },
+    {
+      "id": "calendar",
+      "title": "MHSAA sports calendar updated Dec. 15",
+      "url": "https://www.misshsaa.com/wp-content/uploads/2026/12/2026-27-MHSAA-Sports-Calendar-10-2-26v6.pdf",
+      "publisher": "Mississippi High School Activities Association",
+      "role": "background",
+      "verified_at": "2026-12-27T22:01:26.881928+00:00",
+      "verification_url": "https://www.misshsaa.com/wp-content/uploads/2026/12/2026-27-MHSAA-Sports-Calendar-10-2-26v6.pdf",
+      "published_at": null
+    },
+    {
+      "id": "schedule",
+      "title": "Pontotoc varsity softball schedule",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/softball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-27T22:01:26.881928+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/softball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "game1",
+      "title": "Feb. 8 game with Houston",
+      "url": "https://www.maxpreps.com/ms/softball/game/houston-vs-pontotoc/2-8-2027/?c=96a673f4-6461-434f-87c5-a7342868a0e0",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-27T22:01:26.881928+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/softball/game/houston-vs-pontotoc/2-8-2027/?c=96a673f4-6461-434f-87c5-a7342868a0e0",
+      "published_at": null
+    },
+    {
+      "id": "game2",
+      "title": "Feb. 9 game with Amory",
+      "url": "https://www.maxpreps.com/ms/softball/game/amory-vs-pontotoc/2-9-2027/?c=50bd3691-058f-47eb-a832-a63fda41460b",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-27T22:01:26.881928+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/softball/game/amory-vs-pontotoc/2-9-2027/?c=50bd3691-058f-47eb-a832-a63fda41460b",
+      "published_at": null
+    },
+    {
+      "id": "game3",
+      "title": "Feb. 11 game with New Albany",
+      "url": "https://www.maxpreps.com/ms/softball/game/new-albany-vs-pontotoc/2-11-2027/?c=382705ad-a791-4bc9-9774-6cb37362039b",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-27T22:01:26.881928+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/softball/game/new-albany-vs-pontotoc/2-11-2027/?c=382705ad-a791-4bc9-9774-6cb37362039b",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc\u2019s Lady Warriors softball team is asking at least one parent or guardian to attend a meeting at 5:30 p.m. Monday, Jan. 4, in the Pontotoc High School gym.",
+      "source_ids": [
+        "notice"
+      ],
+      "evidence": "Inspected the original Dec. 27 graphic. It names the Pontotoc Lady Warrior softball parent meeting, Monday, Jan. 4, 2027, 5:30 p.m., PHS Gym. The accompanying post specifies at least one parent or guardian.",
+      "statistics": "At least one parent or guardian. Jan. 4 at 5:30 p.m.",
+      "date_context": "Dec. 27, 2026 announcement. Meeting Monday, Jan. 4, 2027. Scheduled varsity games Feb. 8, 9 and 11, 2027. All times Central.",
+      "locality": "Pontotoc High School, Pontotoc, Mississippi",
+      "identities": "Pontotoc Lady Warriors softball, Pontotoc Athletics, MHSAA, Houston, Amory and New Albany"
+    },
+    {
+      "id": "f2",
+      "statement": "The meeting falls five weeks before the first game on Pontotoc\u2019s varsity schedule. The Lady Warriors open on the road at Houston on Monday, Feb. 8, then play their home opener against Amory the next night.",
+      "source_ids": [
+        "notice",
+        "schedule",
+        "game1",
+        "game2"
+      ],
+      "evidence": "The flyer and varsity listing put the meeting 35 days before the first listed game. The Houston and Amory schedules agree with the game pages on dates, times and hosts.",
+      "statistics": "35 days from Jan. 4 to Feb. 8. Home opener Feb. 9.",
+      "date_context": "Dec. 27, 2026 announcement. Meeting Monday, Jan. 4, 2027. Scheduled varsity games Feb. 8, 9 and 11, 2027. All times Central.",
+      "locality": "Pontotoc High School, Pontotoc, Mississippi",
+      "identities": "Pontotoc Lady Warriors softball, Pontotoc Athletics, MHSAA, Houston, Amory and New Albany"
+    },
+    {
+      "id": "f3",
+      "statement": "A trip to New Albany on Thursday, Feb. 11, gives Pontotoc three games in four days. All three are scheduled for 6:30 p.m., according to the teams\u2019 listings on MaxPreps.",
+      "source_ids": [
+        "schedule",
+        "game1",
+        "game2",
+        "game3"
+      ],
+      "evidence": "The first three dated varsity pages match the corresponding rows on all four schools\u2019 schedules. The dates span Feb. 8 through 11 inclusive.",
+      "statistics": "Three games in four days, each at 6:30 p.m.",
+      "date_context": "Dec. 27, 2026 announcement. Meeting Monday, Jan. 4, 2027. Scheduled varsity games Feb. 8, 9 and 11, 2027. All times Central.",
+      "locality": "Pontotoc High School, Pontotoc, Mississippi",
+      "identities": "Pontotoc Lady Warriors softball, Pontotoc Athletics, MHSAA, Houston, Amory and New Albany"
+    },
+    {
+      "id": "f4",
+      "statement": "Feb. 8 is the first day the Mississippi High School Activities Association lists for fast-pitch games statewide. Its calendar allows teams to start practice when second-semester classes begin.",
+      "source_ids": [
+        "calendar"
+      ],
+      "evidence": "Both fast-pitch rows in the Dec. 15 calendar show Feb. 8 under First Game. The footnote allows practice at the start of second-semester classes. No local practice time or student return date is inferred.",
+      "statistics": "Feb. 8, 2027.",
+      "date_context": "Dec. 27, 2026 announcement. Meeting Monday, Jan. 4, 2027. Scheduled varsity games Feb. 8, 9 and 11, 2027. All times Central.",
+      "locality": "Pontotoc High School, Pontotoc, Mississippi",
+      "identities": "Pontotoc Lady Warriors softball, Pontotoc Athletics, MHSAA, Houston, Amory and New Albany"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc\u2019s Lady Warriors softball team is asking at least one parent or guardian to attend a meeting at 5:30 p.m. Monday, Jan. 4, in the Pontotoc High School gym.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The meeting falls five weeks before the first game on Pontotoc\u2019s varsity schedule. The Lady Warriors open on the road at Houston on Monday, Feb. 8, then play their home opener against Amory the next night.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "A trip to New Albany on Thursday, Feb. 11, gives Pontotoc three games in four days. All three are scheduled for 6:30 p.m., according to the teams\u2019 listings on MaxPreps.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Feb. 8 is the first day the Mississippi High School Activities Association lists for fast-pitch games statewide. Its calendar allows teams to start practice when second-semester classes begin.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-softball-parent-meeting-january-4-varsity-schedule.png",
+    "sha256": "0319f88536ada806d6a7000a28cb046889911008063f0f0ea5deec6b2ce40ce2",
+    "alt_text": "Pontotoc softball parent meeting at 5:30 p.m. Monday, Jan. 4, 2027, in the Pontotoc High School gym.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-27T22:01:26.881928+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 27, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
