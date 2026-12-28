@@ -1,0 +1,195 @@
+{
+  "title": "ICC tuition and fees differ by $35 between 11 and 12 hours",
+  "excerpt": "For Pontotoc County students, ICC\u2019s spring tuition and standard fee come to $1,775 at 11 hours and $1,810 at 12. Online and course charges can add to the bill.",
+  "locality": "Pontotoc County, Mississippi, in the Itawamba Community College district",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:icc:2027-spring:resident-tuition-and-student-fees"
+  ],
+  "sources": [
+    {
+      "id": "rates",
+      "title": "2026\u201327 tuition, student fees and course charges",
+      "url": "https://www.iccms.edu/CollegeCost",
+      "publisher": "Itawamba Community College",
+      "role": "event",
+      "verified_at": "2026-12-28T19:39:08.914544+00:00",
+      "verification_url": "https://www.iccms.edu/CollegeCost",
+      "published_at": null
+    },
+    {
+      "id": "spring",
+      "title": "Spring registration and payment dates",
+      "url": "https://www.iccms.edu/RegistrationInformation",
+      "publisher": "Itawamba Community College",
+      "role": "background",
+      "verified_at": "2026-12-28T19:39:08.914544+00:00",
+      "verification_url": "https://www.iccms.edu/RegistrationInformation",
+      "published_at": null
+    },
+    {
+      "id": "district",
+      "title": "ICC service district and campus addresses, page 4",
+      "url": "https://www.iccms.edu/Portals/0/Docs/Information/HR/EmployeeHandbook.pdf",
+      "publisher": "Itawamba Community College",
+      "role": "background",
+      "verified_at": "2026-12-28T19:39:08.914544+00:00",
+      "verification_url": "https://www.iccms.edu/Portals/0/Docs/Information/HR/EmployeeHandbook.pdf",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "For Pontotoc County residents comparing spring schedules at Itawamba Community College, the difference between 11 and 12 credit hours comes to $35 in tuition and the standard student fee. The cost of the extra class can vary once course charges are included.",
+      "source_ids": [
+        "rates",
+        "district",
+        "spring"
+      ],
+      "evidence": "The district includes Pontotoc County. Resident tuition at 11 hours equals the in-state tuition rate. The semester fee changes by $35 at the full-time threshold.",
+      "statistics": "11 times $150 equals $1,650. The two fees are $125 and $160.",
+      "date_context": "2026\u201327 rates for spring 2027. Registration opens Jan. 4. Payment deadline Jan. 8. Times Central.",
+      "locality": "Pontotoc County, Mississippi, in the Itawamba Community College district",
+      "identities": "Itawamba Community College and its Mississippi resident students"
+    },
+    {
+      "id": "f2",
+      "statement": "ICC\u2019s 2026\u201327 rate sheet lists $150 per semester hour for Mississippi residents taking fewer than 12 hours. A nine-hour schedule works out to $1,350 in tuition. Adding the $125 part-time student fee brings that figure to $1,475.",
+      "source_ids": [
+        "rates"
+      ],
+      "evidence": "Resident part-time rate and standard part-time fee in the annual cost table.",
+      "statistics": "9 times $150 plus $125 equals $1,475.",
+      "date_context": "2026\u201327 rates for spring 2027. Registration opens Jan. 4. Payment deadline Jan. 8. Times Central.",
+      "locality": "Pontotoc County, Mississippi, in the Itawamba Community College district",
+      "identities": "Itawamba Community College and its Mississippi resident students"
+    },
+    {
+      "id": "f3",
+      "statement": "At 11 hours, tuition reaches $1,650. With the part-time fee, that comes to $1,775. A student taking 12 hours pays the same $1,650 in tuition plus the $160 full-time fee, for a combined $1,810.",
+      "source_ids": [
+        "rates"
+      ],
+      "evidence": "The part-time rate applies below 12 hours. The table lists in-state tuition and separate full-time and part-time fees.",
+      "statistics": "$1,650 plus $125 equals $1,775. $1,650 plus $160 equals $1,810.",
+      "date_context": "2026\u201327 rates for spring 2027. Registration opens Jan. 4. Payment deadline Jan. 8. Times Central.",
+      "locality": "Pontotoc County, Mississippi, in the Itawamba Community College district",
+      "identities": "Itawamba Community College and its Mississippi resident students"
+    },
+    {
+      "id": "f4",
+      "statement": "Those examples cover only tuition and the student fee, before any financial aid. ICC lists a separate eLearning charge of $10 per online credit hour. A three-hour online course adds $30 in eLearning fees. The college also lists course material fees starting at $30 and a yearly vehicle registration charge of $20 per decal.",
+      "source_ids": [
+        "rates"
+      ],
+      "evidence": "The eLearning fee applies per hour. Materials and vehicle decals have separate entries. These charges are excluded from all three examples.",
+      "statistics": "3 times $10 equals $30.",
+      "date_context": "2026\u201327 rates for spring 2027. Registration opens Jan. 4. Payment deadline Jan. 8. Times Central.",
+      "locality": "Pontotoc County, Mississippi, in the Itawamba Community College district",
+      "identities": "Itawamba Community College and its Mississippi resident students"
+    },
+    {
+      "id": "f5",
+      "statement": "Open registration begins Monday, Jan. 4. ICC says students who did not complete early registration should register during that period and pay when they register. The college lists Friday, Jan. 8, as the spring payment deadline. Students can make payments through myTribe.",
+      "source_ids": [
+        "spring"
+      ],
+      "evidence": "Spring instructions give Jan. 4 as the first day, require payment during open registration and separately set the general deadline.",
+      "statistics": "Jan. 4 and 8, 2027.",
+      "date_context": "2026\u201327 rates for spring 2027. Registration opens Jan. 4. Payment deadline Jan. 8. Times Central.",
+      "locality": "Pontotoc County, Mississippi, in the Itawamba Community College district",
+      "identities": "Itawamba Community College and its Mississippi resident students"
+    },
+    {
+      "id": "f6",
+      "statement": "The Tupelo Advising Center is in the Academic and Student Center at 2176 South Eason Blvd. ICC lists registration hours of 8:30 a.m. to 4:30 p.m. and gives 662-620-5000 for questions.",
+      "source_ids": [
+        "spring",
+        "district"
+      ],
+      "evidence": "Location and hours from the open registration notice. Campus address and phone match the district handbook.",
+      "statistics": "8:30 a.m. to 4:30 p.m. Central.",
+      "date_context": "2026\u201327 rates for spring 2027. Registration opens Jan. 4. Payment deadline Jan. 8. Times Central.",
+      "locality": "Pontotoc County, Mississippi, in the Itawamba Community College district",
+      "identities": "Itawamba Community College and its Mississippi resident students"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "For Pontotoc County residents comparing spring schedules at Itawamba Community College, the difference between 11 and 12 credit hours comes to $35 in tuition and the standard student fee. The cost of the extra class can vary once course charges are included.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "ICC\u2019s 2026\u201327 rate sheet lists $150 per semester hour for Mississippi residents taking fewer than 12 hours. A nine-hour schedule works out to $1,350 in tuition. Adding the $125 part-time student fee brings that figure to $1,475.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "At 11 hours, tuition reaches $1,650. With the part-time fee, that comes to $1,775. A student taking 12 hours pays the same $1,650 in tuition plus the $160 full-time fee, for a combined $1,810.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Those examples cover only tuition and the student fee, before any financial aid. ICC lists a separate eLearning charge of $10 per online credit hour. A three-hour online course adds $30 in eLearning fees. The college also lists course material fees starting at $30 and a yearly vehicle registration charge of $20 per decal.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Open registration begins Monday, Jan. 4. ICC says students who did not complete early registration should register during that period and pay when they register. The college lists Friday, Jan. 8, as the spring payment deadline. Students can make payments through myTribe.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "The Tupelo Advising Center is in the Academic and Student Center at 2176 South Eason Blvd. ICC lists registration hours of 8:30 a.m. to 4:30 p.m. and gives 662-620-5000 for questions.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/icc-spring-2027-costs-pontotoc-eleven-twelve-hours.png",
+    "sha256": "99f807fef7364935b9ad75a930f7cf30e3275df5af442f2beaf9ce4e82a8fcbd",
+    "alt_text": "Tuition and the standard student fee at ICC total $1,475 at nine hours, $1,775 at 11 and $1,810 at 12, before course charges and aid.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-28T19:39:08.914544+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental edition on December 28, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
