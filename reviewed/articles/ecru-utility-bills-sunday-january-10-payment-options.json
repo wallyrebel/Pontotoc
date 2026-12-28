@@ -1,0 +1,175 @@
+{
+  "title": "Ecru utility bills are due Sunday, Jan. 10. Here are three ways to pay",
+  "excerpt": "Ecru offers a Town Hall drop box and online payments. Jan. 8 is the last regular business day before the Sunday deadline.",
+  "locality": "Ecru, Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:ecru:2026-12-22:january-utility-bills"
+  ],
+  "sources": [
+    {
+      "id": "notice",
+      "title": "Ecru\u2019s December mailing and utility payment dates",
+      "url": "https://www.facebook.com/1204361708550928/posts/1510003311320098",
+      "publisher": "Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-12-28T14:59:03.093454+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-12-27T22:36:26+00:00"
+    },
+    {
+      "id": "directory",
+      "title": "Ecru Town Hall address, hours and telephone number",
+      "url": "https://www.mmlonline.com/members/municipalities/Ecru/",
+      "publisher": "Mississippi Municipal League",
+      "role": "background",
+      "verified_at": "2026-12-28T14:59:03.093454+00:00",
+      "verification_url": "https://www.mmlonline.com/members/municipalities/Ecru/",
+      "published_at": null
+    },
+    {
+      "id": "portal",
+      "title": "Mississippi EZPay utility providers",
+      "url": "https://msezpay.com/",
+      "publisher": "Mississippi EZPay",
+      "role": "background",
+      "verified_at": "2026-12-28T14:59:03.093454+00:00",
+      "verification_url": "https://msezpay.com/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Ecru\u2019s next utility bill due date falls on a Sunday, Jan. 10. For customers who pay at the counter, Friday, Jan. 8, is the last regular business day before the deadline.",
+      "source_ids": [
+        "notice",
+        "directory"
+      ],
+      "evidence": "The town gives the 10th as its monthly due date. The office lists Monday through Friday hours. Calendar check for January 2027.",
+      "statistics": "Jan. 8 and 10, 2027.",
+      "date_context": "Mailed Dec. 22 and announced Dec. 27, 2026. January 2027 dates, Central time.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "Town of Ecru, Mississippi Municipal League and Mississippi EZPay"
+    },
+    {
+      "id": "f2",
+      "statement": "The town said Sunday that it mailed the bills Tuesday, Dec. 22. Its reminder says customers can avoid a late fee by paying on time. It does not say the due date moves to Monday when the 10th falls on a weekend.",
+      "source_ids": [
+        "notice"
+      ],
+      "evidence": "Dec. 27 town post dates mailing to Dec. 22 and specifies the monthly deadline without a weekend extension. The accompanying utility reminder graphic adds no dates.",
+      "statistics": "Dec. 22 and 27, 2026. Monthly payments due on the 10th.",
+      "date_context": "Mailed Dec. 22 and announced Dec. 27, 2026. January 2027 dates, Central time.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "Town of Ecru, Mississippi Municipal League and Mississippi EZPay"
+    },
+    {
+      "id": "f3",
+      "statement": "Customers can also leave a payment in the drop box at Town Hall or pay online through Mississippi EZPay. The payment site lists the provider as Town of Ecru.",
+      "source_ids": [
+        "notice",
+        "portal"
+      ],
+      "evidence": "Town notice links to Mississippi EZPay and lists its drop box. Confirmed the town name in the provider list.",
+      "statistics": "None asserted.",
+      "date_context": "Mailed Dec. 22 and announced Dec. 27, 2026. January 2027 dates, Central time.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "Town of Ecru, Mississippi Municipal League and Mississippi EZPay"
+    },
+    {
+      "id": "f4",
+      "statement": "The town gives a separate deadline for avoiding disconnection and a reconnect fee. It says payment must be in before 5 p.m. on the 19th of the month. In January, that falls on Tuesday, Jan. 19.",
+      "source_ids": [
+        "notice"
+      ],
+      "evidence": "The announcement distinguishes the late fee from disconnection and reconnection charges. The cutoff is before 5 p.m., not by the end of the day.",
+      "statistics": "Before 5 p.m. Jan. 19, 2027.",
+      "date_context": "Mailed Dec. 22 and announced Dec. 27, 2026. January 2027 dates, Central time.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "Town of Ecru, Mississippi Municipal League and Mississippi EZPay"
+    },
+    {
+      "id": "f5",
+      "statement": "Town Hall is at 176 Main Street. The Mississippi Municipal League lists office hours of 8 a.m. to 5 p.m. Monday through Friday. Customers with questions about when a payment will be credited can call 662-489-3881.",
+      "source_ids": [
+        "directory"
+      ],
+      "evidence": "The Town of Ecru directory lists its Main Street address, weekday hours and phone. No processing time is assumed.",
+      "statistics": "176 Main Street, 8 a.m. to 5 p.m., 662-489-3881.",
+      "date_context": "Mailed Dec. 22 and announced Dec. 27, 2026. January 2027 dates, Central time.",
+      "locality": "Ecru, Pontotoc County, Mississippi",
+      "identities": "Town of Ecru, Mississippi Municipal League and Mississippi EZPay"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Ecru\u2019s next utility bill due date falls on a Sunday, Jan. 10. For customers who pay at the counter, Friday, Jan. 8, is the last regular business day before the deadline.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The town said Sunday that it mailed the bills Tuesday, Dec. 22. Its reminder says customers can avoid a late fee by paying on time. It does not say the due date moves to Monday when the 10th falls on a weekend.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Customers can also leave a payment in the drop box at Town Hall or pay online through Mississippi EZPay. The payment site lists the provider as Town of Ecru.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The town gives a separate deadline for avoiding disconnection and a reconnect fee. It says payment must be in before 5 p.m. on the 19th of the month. In January, that falls on Tuesday, Jan. 19.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Town Hall is at 176 Main Street. The Mississippi Municipal League lists office hours of 8 a.m. to 5 p.m. Monday through Friday. Customers with questions about when a payment will be credited can call 662-489-3881.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ecru-utility-bills-sunday-january-10-payment-options.png",
+    "sha256": "a34d23abb7a4fc4a7a3350a5acb6e0290279916d998f4f3d4ba868580a948c57",
+    "alt_text": "Ecru utility bills are due Jan. 10. Payment before 5 p.m. Jan. 19 avoids disconnection.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-28T14:59:03.093454+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 28, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
