@@ -1,0 +1,247 @@
+{
+  "title": "ICC tuition grant opens Jan. 1 for Pontotoc County high school seniors",
+  "excerpt": "ICC lists Aug. 15 for fall scholarships, a month before the county tuition grant deadline. Students can get help for four semesters.",
+  "locality": "Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:icc:2027:county-guaranteed-tuition-applications"
+  ],
+  "sources": [
+    {
+      "id": "program",
+      "title": "County Guaranteed Tuition Program and application dates",
+      "url": "https://www.iccms.edu/FinancialAidPrograms",
+      "publisher": "Itawamba Community College",
+      "role": "event",
+      "verified_at": "2026-12-28T22:17:38.629771+00:00",
+      "verification_url": "https://www.iccms.edu/FinancialAidPrograms",
+      "published_at": null
+    },
+    {
+      "id": "guide",
+      "title": "ICC application checklist and renewal rules (PDF)",
+      "url": "https://www.iccms.edu/Portals/0/Docs/Financialaid/CGTP_Handout.pdf",
+      "publisher": "Itawamba Community College",
+      "role": "background",
+      "verified_at": "2026-12-28T22:17:38.629771+00:00",
+      "verification_url": "https://www.iccms.edu/Portals/0/Docs/Financialaid/CGTP_Handout.pdf",
+      "published_at": null
+    },
+    {
+      "id": "apply",
+      "title": "Apply to ICC",
+      "url": "https://apply.iccms.edu/",
+      "publisher": "Itawamba Community College",
+      "role": "background",
+      "verified_at": "2026-12-28T22:17:38.629771+00:00",
+      "verification_url": "https://apply.iccms.edu/",
+      "published_at": null
+    },
+    {
+      "id": "mtag",
+      "title": "Mississippi Tuition Assistance Grant application dates",
+      "url": "https://www.msfinancialaid.org/programs/mtag-mississippi-tuition-assistance-grant/",
+      "publisher": "Mississippi Office of Student Financial Aid",
+      "role": "background",
+      "verified_at": "2026-12-28T22:17:38.629771+00:00",
+      "verification_url": "https://www.msfinancialaid.org/programs/mtag-mississippi-tuition-assistance-grant/",
+      "published_at": null
+    },
+    {
+      "id": "help",
+      "title": "ICC financial aid offices",
+      "url": "https://www.iccms.edu/FinancialAid",
+      "publisher": "Itawamba Community College",
+      "role": "background",
+      "verified_at": "2026-12-28T22:17:38.629771+00:00",
+      "verification_url": "https://www.iccms.edu/FinancialAid",
+      "published_at": null
+    },
+    {
+      "id": "awards",
+      "title": "Fall scholarship deadline",
+      "url": "https://www.iccms.edu/Scholarships",
+      "publisher": "Itawamba Community College",
+      "role": "background",
+      "verified_at": "2026-12-28T22:17:38.629771+00:00",
+      "verification_url": "https://www.iccms.edu/Scholarships",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County high school seniors planning to attend Itawamba Community College can apply starting Friday, Jan. 1, for a grant that can cover the tuition left after other aid. The college lists no income limit for the county grant.",
+      "source_ids": [
+        "program",
+        "guide"
+      ],
+      "evidence": "ICC lists Pontotoc among its eligible counties and Jan. 1 as the start of the application window. The linked handout says there is no income requirement.",
+      "statistics": "Jan. 1, 2027, falls on Friday.",
+      "date_context": "Annual Jan. 1 through Sept. 15 application window, checked Dec. 28, 2026, Central time. Next window opens in 2027.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Itawamba Community College, Pontotoc County high school seniors and Mississippi Office of Student Financial Aid"
+    },
+    {
+      "id": "f2",
+      "statement": "The County Guaranteed Tuition Program can help for four consecutive fall and spring semesters. Summer classes, books, supplies, housing and meals fall outside the program.",
+      "source_ids": [
+        "program",
+        "guide"
+      ],
+      "evidence": "Four consecutive regular academic terms. The college excludes summer school, room and board, books and supplies.",
+      "statistics": "Four semesters.",
+      "date_context": "Annual Jan. 1 through Sept. 15 application window, checked Dec. 28, 2026, Central time. Next window opens in 2027.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Itawamba Community College, Pontotoc County high school seniors and Mississippi Office of Student Financial Aid"
+    },
+    {
+      "id": "f3",
+      "statement": "ICC counts federal and state grants and scholarships first. If they cover the full amount allowed, the county grant pays nothing. If they fall short, the grant can make up the difference, subject to available funding.",
+      "source_ids": [
+        "program",
+        "guide"
+      ],
+      "evidence": "The college describes an award limited to the remaining eligible balance after other grants and scholarships, subject to funding. No fixed award is promised.",
+      "statistics": "None asserted.",
+      "date_context": "Annual Jan. 1 through Sept. 15 application window, checked Dec. 28, 2026, Central time. Next window opens in 2027.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Itawamba Community College, Pontotoc County high school seniors and Mississippi Office of Student Financial Aid"
+    },
+    {
+      "id": "f4",
+      "statement": "The county application window runs through Sept. 15, but one step on ICC\u2019s checklist has an earlier deadline. The college lists Aug. 15 for fall scholarship applications. Students need to complete both an ICC admission application and the county grant application. The college also asks them to take the national ACT, apply for ICC scholarships and fill out the Free Application for Federal Student Aid.",
+      "source_ids": [
+        "program",
+        "guide",
+        "apply",
+        "awards"
+      ],
+      "evidence": "The fall scholarship deadline is Aug. 15. The grant page lists its own window. Checked the college application portal and the ACT, FAFSA, scholarship and admission steps in the linked handout.",
+      "statistics": "Aug. 15 and Sept. 15.",
+      "date_context": "Annual Jan. 1 through Sept. 15 application window, checked Dec. 28, 2026, Central time. Next window opens in 2027.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Itawamba Community College, Pontotoc County high school seniors and Mississippi Office of Student Financial Aid"
+    },
+    {
+      "id": "f5",
+      "statement": "There\u2019s a separate state application for the Mississippi Tuition Assistance Grant. ICC includes that step on its checklist, and the state lists Sept. 15 as the application deadline.",
+      "source_ids": [
+        "guide",
+        "mtag"
+      ],
+      "evidence": "ICC directs applicants to file for MTAG. The state gives Sept. 15 for applications and a later date for supporting documents.",
+      "statistics": "Sept. 15 application deadline.",
+      "date_context": "Annual Jan. 1 through Sept. 15 application window, checked Dec. 28, 2026, Central time. Next window opens in 2027.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Itawamba Community College, Pontotoc County high school seniors and Mississippi Office of Student Financial Aid"
+    },
+    {
+      "id": "f6",
+      "statement": "For graduating seniors, ICC says to start with 15 credit hours the semester immediately after high school. To keep the grant, students must pass at least 15 hours each semester with a 2.0 grade point average. Retaking a course they already passed won\u2019t count toward those 15 hours.",
+      "source_ids": [
+        "guide"
+      ],
+      "evidence": "ICC handout revised Sept. 12, 2024, still linked from the program page. Initial enrollment and continuation are separate requirements. This paragraph addresses high school seniors.",
+      "statistics": "15 hours, 2.0 GPA.",
+      "date_context": "Annual Jan. 1 through Sept. 15 application window, checked Dec. 28, 2026, Central time. Next window opens in 2027.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Itawamba Community College, Pontotoc County high school seniors and Mississippi Office of Student Financial Aid"
+    },
+    {
+      "id": "f7",
+      "statement": "ICC says it may ask for proof of county residency. Students can check the requirements with the financial aid office at 662-620-5319 in Tupelo or 662-862-8220 in Fulton.",
+      "source_ids": [
+        "guide",
+        "help"
+      ],
+      "evidence": "The handout notes county residency verification and that rules can change. The financial aid page gives both office numbers.",
+      "statistics": "Tupelo 662-620-5319. Fulton 662-862-8220.",
+      "date_context": "Annual Jan. 1 through Sept. 15 application window, checked Dec. 28, 2026, Central time. Next window opens in 2027.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Itawamba Community College, Pontotoc County high school seniors and Mississippi Office of Student Financial Aid"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County high school seniors planning to attend Itawamba Community College can apply starting Friday, Jan. 1, for a grant that can cover the tuition left after other aid. The college lists no income limit for the county grant.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The County Guaranteed Tuition Program can help for four consecutive fall and spring semesters. Summer classes, books, supplies, housing and meals fall outside the program.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "ICC counts federal and state grants and scholarships first. If they cover the full amount allowed, the county grant pays nothing. If they fall short, the grant can make up the difference, subject to available funding.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The county application window runs through Sept. 15, but one step on ICC\u2019s checklist has an earlier deadline. The college lists Aug. 15 for fall scholarship applications. Students need to complete both an ICC admission application and the county grant application. The college also asks them to take the national ACT, apply for ICC scholarships and fill out the Free Application for Federal Student Aid.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "There\u2019s a separate state application for the Mississippi Tuition Assistance Grant. ICC includes that step on its checklist, and the state lists Sept. 15 as the application deadline.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "For graduating seniors, ICC says to start with 15 credit hours the semester immediately after high school. To keep the grant, students must pass at least 15 hours each semester with a 2.0 grade point average. Retaking a course they already passed won\u2019t count toward those 15 hours.",
+      "fact_ids": [
+        "f6"
+      ]
+    },
+    {
+      "text": "ICC says it may ask for proof of county residency. Students can check the requirements with the financial aid office at 662-620-5319 in Tupelo or 662-862-8220 in Fulton.",
+      "fact_ids": [
+        "f7"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-county-icc-tuition-grant-january-application.png",
+    "sha256": "3719b3b08689551b89334ac9abfd41e4a63ec10c9a90476cf6f1ccdc674d33e8",
+    "alt_text": "ICC lists Jan. 1 to Sept. 15 for county grant applications. To keep the grant, pass 15 hours with a 2.0 GPA each semester.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-28T22:17:38.629771+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 28, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
