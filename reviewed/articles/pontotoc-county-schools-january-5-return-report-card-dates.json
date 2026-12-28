@@ -1,0 +1,193 @@
+{
+  "title": "Pontotoc County and city students return Jan. 5, with report cards a day apart",
+  "excerpt": "Pontotoc City schools list report cards for Jan. 6 and county schools for Jan. 7. Both districts have a teacher workday Jan. 4.",
+  "locality": "Pontotoc County, Mississippi, including the city school district",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:county-schools:2027-01-05:second-semester-return",
+    "ms:pontotoc:county-schools:2027-01-07:report-cards"
+  ],
+  "sources": [
+    {
+      "id": "start",
+      "title": "County schools\u2019 second-semester start date",
+      "url": "https://www.pcsd.ms/calendar/9121147/classes-resume-begin-2nd-semester",
+      "publisher": "Pontotoc County School District",
+      "role": "event",
+      "verified_at": "2026-12-28T15:05:33.258682+00:00",
+      "verification_url": "https://www.pcsd.ms/calendar/9121147/classes-resume-begin-2nd-semester",
+      "published_at": null
+    },
+    {
+      "id": "calendar",
+      "title": "January 2027 schedule for students and staff",
+      "url": "https://www.pcsd.ms/calendar/monthly/2027/01",
+      "publisher": "Pontotoc County School District",
+      "role": "event",
+      "verified_at": "2026-12-28T15:05:33.258682+00:00",
+      "verification_url": "https://www.pcsd.ms/calendar/monthly/2027/01",
+      "published_at": null
+    },
+    {
+      "id": "county",
+      "title": "County student handbook, calendar on page 6",
+      "url": "https://campussuite-storage.s3.amazonaws.com/prod/1559325/e879b6d6-64d1-11f1-aef4-0a58a9feac02/3124886/13c25a72-86b6-11f1-92eb-0226f35e3f99/file/2026-2027%20Student%20Handbook.pdf",
+      "publisher": "Pontotoc County School District",
+      "role": "background",
+      "verified_at": "2026-12-28T15:05:33.258682+00:00",
+      "verification_url": "https://campussuite-storage.s3.amazonaws.com/prod/1559325/e879b6d6-64d1-11f1-aef4-0a58a9feac02/3124886/13c25a72-86b6-11f1-92eb-0226f35e3f99/file/2026-2027%20Student%20Handbook.pdf",
+      "published_at": null
+    },
+    {
+      "id": "city",
+      "title": "City student handbook, calendar on page 4",
+      "url": "https://4.files.edl.io/31ad/07/17/26/182828-b7fea764-3e92-45dc-ae85-e8e8adc09141.pdf",
+      "publisher": "Pontotoc City School District",
+      "role": "background",
+      "verified_at": "2026-12-28T15:05:33.258682+00:00",
+      "verification_url": "https://4.files.edl.io/31ad/07/17/26/182828-b7fea764-3e92-45dc-ae85-e8e8adc09141.pdf",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County students return to class Tuesday, Jan. 5, the same day as students in the city district. Families with children in both districts have two report card dates to keep track of that week.",
+      "source_ids": [
+        "start",
+        "calendar",
+        "county",
+        "city"
+      ],
+      "evidence": "The county event marks Jan. 5 as the second semester start. Both printed calendars show Jan. 5 for students and different report card dates.",
+      "statistics": "Jan. 5, 2027. Two report card dates.",
+      "date_context": "Spring semester, January and February 2027. Dates are local to both school districts.",
+      "locality": "Pontotoc County, Mississippi, including the city school district",
+      "identities": "Pontotoc County School District and Pontotoc City School District"
+    },
+    {
+      "id": "f2",
+      "statement": "Pontotoc City schools list first-semester report cards for Wednesday, Jan. 6. The county calendar lists report cards for the second nine weeks on Thursday, Jan. 7.",
+      "source_ids": [
+        "county",
+        "city"
+      ],
+      "evidence": "County handbook page 6 pairs Jan. 7 with report cards and the second nine weeks. City handbook page 4 lists the first semester report card on Jan. 6.",
+      "statistics": "Jan. 6 in the city and Jan. 7 in the county.",
+      "date_context": "Spring semester, January and February 2027. Dates are local to both school districts.",
+      "locality": "Pontotoc County, Mississippi, including the city school district",
+      "identities": "Pontotoc County School District and Pontotoc City School District"
+    },
+    {
+      "id": "f3",
+      "statement": "For county teachers, Christmas break ends before it does for students and assistants. Teachers have professional development Monday, Jan. 4. Students and assistants have that day off. The city district also sets aside Monday for staff training, with no classes for students.",
+      "source_ids": [
+        "calendar",
+        "county",
+        "city"
+      ],
+      "evidence": "County January calendar and handbook designate Jan. 1\u20134 for students and assistants and Jan. 4 for teacher development. The city calendar marks Jan. 4 as professional development with no students.",
+      "statistics": "Jan. 4, 2027.",
+      "date_context": "Spring semester, January and February 2027. Dates are local to both school districts.",
+      "locality": "Pontotoc County, Mississippi, including the city school district",
+      "identities": "Pontotoc County School District and Pontotoc City School District"
+    },
+    {
+      "id": "f4",
+      "statement": "The two calendars leave nine weekdays for classes before the next scheduled holiday. Both districts will be out Monday, Jan. 18, for Martin Luther King Jr. Day.",
+      "source_ids": [
+        "calendar",
+        "county",
+        "city"
+      ],
+      "evidence": "Four weekdays from Jan. 5 through 8 and five from Jan. 11 through 15. Both calendars mark Jan. 18 as a holiday.",
+      "statistics": "4 + 5 = 9 weekdays before the Jan. 18 holiday.",
+      "date_context": "Spring semester, January and February 2027. Dates are local to both school districts.",
+      "locality": "Pontotoc County, Mississippi, including the city school district",
+      "identities": "Pontotoc County School District and Pontotoc City School District"
+    },
+    {
+      "id": "f5",
+      "statement": "The dates split again in February. The city district lists its next progress report for Wednesday, Feb. 10, and county schools list theirs for Thursday, Feb. 11.",
+      "source_ids": [
+        "county",
+        "city"
+      ],
+      "evidence": "The February sections of the school calendars list progress reports a day apart, Feb. 10 in the city and Feb. 11 in the county.",
+      "statistics": "Feb. 10 and 11, 2027.",
+      "date_context": "Spring semester, January and February 2027. Dates are local to both school districts.",
+      "locality": "Pontotoc County, Mississippi, including the city school district",
+      "identities": "Pontotoc County School District and Pontotoc City School District"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County students return to class Tuesday, Jan. 5, the same day as students in the city district. Families with children in both districts have two report card dates to keep track of that week.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Pontotoc City schools list first-semester report cards for Wednesday, Jan. 6. The county calendar lists report cards for the second nine weeks on Thursday, Jan. 7.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For county teachers, Christmas break ends before it does for students and assistants. Teachers have professional development Monday, Jan. 4. Students and assistants have that day off. The city district also sets aside Monday for staff training, with no classes for students.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The two calendars leave nine weekdays for classes before the next scheduled holiday. Both districts will be out Monday, Jan. 18, for Martin Luther King Jr. Day.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The dates split again in February. The city district lists its next progress report for Wednesday, Feb. 10, and county schools list theirs for Thursday, Feb. 11.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-county-schools-january-5-return-report-card-dates.png",
+    "sha256": "4c62bdf7162fee78d71f5cfafb85307a48bd0b5641342939e9af361447e674c0",
+    "alt_text": "Both Pontotoc districts resume classes Jan. 5. Report cards follow Jan. 6 in city schools and Jan. 7 in county schools.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-28T15:05:33.258682+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 28, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
