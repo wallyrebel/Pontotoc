@@ -1,0 +1,193 @@
+{
+  "title": "Mississippi unemployment phone line will close Jan. 1 as online filing remains down",
+  "excerpt": "Workers can call 601-493-9427 about claims. Employers still cannot report wages or submit payments online during Mississippi\u2019s outage.",
+  "locality": "Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:mdes:2027-01-01:new-year-phone-closure"
+  ],
+  "sources": [
+    {
+      "id": "notice",
+      "title": "Unemployment phone hours and guidance for workers and employers",
+      "url": "https://www.mdes.ms.gov/important-update",
+      "publisher": "Mississippi Department of Employment Security",
+      "role": "event",
+      "verified_at": "2026-12-28T22:00:02.026082+00:00",
+      "verification_url": "https://www.mdes.ms.gov/important-update",
+      "published_at": null
+    },
+    {
+      "id": "calendar",
+      "title": "State holiday proclamation for New Year\u2019s Day (PDF)",
+      "url": "https://www.sos.ms.gov/content/documents/ed_pubs/2026.thanksgiving.christmas.newyears.pdf",
+      "publisher": "Office of the Governor of Mississippi",
+      "role": "background",
+      "verified_at": "2026-12-28T22:00:02.026082+00:00",
+      "verification_url": "https://www.sos.ms.gov/content/documents/ed_pubs/2026.thanksgiving.christmas.newyears.pdf",
+      "published_at": null
+    },
+    {
+      "id": "county",
+      "title": "Pontotoc County labor force, page 58 (PDF)",
+      "url": "https://www.mdes.ms.gov/sites/mdes2026/files/files/LMI%20PDFs/quickcounty.pdf",
+      "publisher": "Mississippi Department of Employment Security",
+      "role": "background",
+      "verified_at": "2026-12-28T22:00:02.026082+00:00",
+      "verification_url": "https://www.mdes.ms.gov/sites/mdes2026/files/files/LMI%20PDFs/quickcounty.pdf",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County workers who need to file an unemployment claim or certify for the week by phone will have one fewer day to call this week. Mississippi\u2019s unemployment support line will close Friday, Jan. 1, for New Year\u2019s Day.",
+      "source_ids": [
+        "notice",
+        "calendar"
+      ],
+      "evidence": "The agency lists Jan. 1 as a phone closure. The governor\u2019s holiday proclamation specifies Friday, Jan. 1, 2027.",
+      "statistics": "Jan. 1, 2027.",
+      "date_context": "Dec. 28, 2026, Central time. Jan. 1, 2027 holiday and November 2026 labor force.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Mississippi Department of Employment Security, Pontotoc County workers and employers"
+    },
+    {
+      "id": "f2",
+      "statement": "The Mississippi Department of Employment Security says callers can reach staff at 601-493-9427 during regular business hours. The agency warns that waits may be longer than usual. As of Monday afternoon, Dec. 28, it had given no date for restoring online filing.",
+      "source_ids": [
+        "notice"
+      ],
+      "evidence": "The agency directs both types of filings to the same number while the system is offline and reports no restoration timetable.",
+      "statistics": "601-493-9427. Status checked Dec. 28, 2026.",
+      "date_context": "Dec. 28, 2026, Central time. Jan. 1, 2027 holiday and November 2026 labor force.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Mississippi Department of Employment Security, Pontotoc County workers and employers"
+    },
+    {
+      "id": "f3",
+      "statement": "Workers who need to backdate a claim can ask for help at that number. The department says the outage will not count against claimants, though payments could arrive late.",
+      "source_ids": [
+        "notice"
+      ],
+      "evidence": "The backdating and penalty answers are distinct from the agency\u2019s warning about possible delays in payment.",
+      "statistics": "None asserted.",
+      "date_context": "Dec. 28, 2026, Central time. Jan. 1, 2027 holiday and November 2026 labor force.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Mississippi Department of Employment Security, Pontotoc County workers and employers"
+    },
+    {
+      "id": "f4",
+      "statement": "Employers can call the same line with questions. They still cannot use their online accounts to pay the department, report wages or respond to requests about a worker\u2019s earnings or why a job ended.",
+      "source_ids": [
+        "notice"
+      ],
+      "evidence": "The answer for employer accounts lists payments, wage reporting, separation details and earnings verification as unavailable. It offers telephone assistance.",
+      "statistics": "None asserted.",
+      "date_context": "Dec. 28, 2026, Central time. Jan. 1, 2027 holiday and November 2026 labor force.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Mississippi Department of Employment Security, Pontotoc County workers and employers"
+    },
+    {
+      "id": "f5",
+      "statement": "The department asks employers to keep using any services they can access and to finish outstanding work as soon as the system comes back online.",
+      "source_ids": [
+        "notice"
+      ],
+      "evidence": "The instructions apply to tasks employers cannot complete during the outage. No replacement deadline is stated.",
+      "statistics": "None asserted.",
+      "date_context": "Dec. 28, 2026, Central time. Jan. 1, 2027 holiday and November 2026 labor force.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Mississippi Department of Employment Security, Pontotoc County workers and employers"
+    },
+    {
+      "id": "f6",
+      "statement": "The state counted 430 Pontotoc County residents as unemployed in November. That figure measures unemployment among residents. It does not show how many people filed claims or experienced a delay.",
+      "source_ids": [
+        "county"
+      ],
+      "evidence": "Page 58, Pontotoc County, shows the November resident labor force and its unemployed component. It contains no count of affected claims.",
+      "statistics": "430 residents in November 2026.",
+      "date_context": "Dec. 28, 2026, Central time. Jan. 1, 2027 holiday and November 2026 labor force.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "Mississippi Department of Employment Security, Pontotoc County workers and employers"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County workers who need to file an unemployment claim or certify for the week by phone will have one fewer day to call this week. Mississippi\u2019s unemployment support line will close Friday, Jan. 1, for New Year\u2019s Day.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Mississippi Department of Employment Security says callers can reach staff at 601-493-9427 during regular business hours. The agency warns that waits may be longer than usual. As of Monday afternoon, Dec. 28, it had given no date for restoring online filing.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Workers who need to backdate a claim can ask for help at that number. The department says the outage will not count against claimants, though payments could arrive late.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Employers can call the same line with questions. They still cannot use their online accounts to pay the department, report wages or respond to requests about a worker\u2019s earnings or why a job ended.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The department asks employers to keep using any services they can access and to finish outstanding work as soon as the system comes back online.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "The state counted 430 Pontotoc County residents as unemployed in November. That figure measures unemployment among residents. It does not show how many people filed claims or experienced a delay.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-unemployment-phone-closure-january-1-employer-wage-reports.png",
+    "sha256": "9fe1c8bd509dcfd4e9f6eed30f94a983efb4e2dc756e023df538c5eefefe0826",
+    "alt_text": "Call 601-493-9427 for Mississippi unemployment claims and weekly certifications. The line closes Jan. 1.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-28T22:00:02.026082+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 28, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
