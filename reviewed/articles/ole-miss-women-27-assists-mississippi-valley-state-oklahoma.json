@@ -1,0 +1,269 @@
+{
+  "title": "Ole Miss women had 22 assists in three games, then 27 in a win over Mississippi Valley State",
+  "excerpt": "Knisha Godfrey led Ole Miss with six assists in a 94\u201351 win. The Rebels host Oklahoma in their SEC opener at 7 p.m. Thursday in Oxford.",
+  "locality": "Oxford and Itta Bena, Mississippi. Statewide college sports coverage for Pontotoc County.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ole-miss:womens-basketball:2026-12-27:mississippi-valley-state-final"
+  ],
+  "sources": [
+    {
+      "id": "wbox",
+      "title": "Dec. 27 box score",
+      "url": "https://olemisssports.com/sports/womens-basketball/stats/2026-27/mississippi-valley-state/boxscore/16575",
+      "publisher": "Ole Miss Athletics",
+      "role": "event",
+      "verified_at": "2026-12-28T22:06:37.068669+00:00",
+      "verification_url": "https://olemisssports.com/sports/womens-basketball/stats/2026-27/mississippi-valley-state/boxscore/16575",
+      "published_at": null
+    },
+    {
+      "id": "wgame",
+      "title": "Ole Miss game report and SEC opener",
+      "url": "https://olemisssports.com/news/2026/12/27/womens-basketball-caps-non-conference-play-with-dominant-victory-against-mississippi-valley",
+      "publisher": "Ole Miss Athletics",
+      "role": "event",
+      "verified_at": "2026-12-28T22:06:37.068669+00:00",
+      "verification_url": "https://olemisssports.com/news/2026/12/27/womens-basketball-caps-non-conference-play-with-dominant-victory-against-mississippi-valley",
+      "published_at": null
+    },
+    {
+      "id": "mvsugame",
+      "title": "Mississippi Valley State game report",
+      "url": "https://mvsusports.com/news/2026/12/27/womens-basketball-reed-jones-leads-delta-devils-in-nonconference-battle-at-ole-miss.aspx",
+      "publisher": "Mississippi Valley State Athletics",
+      "role": "event",
+      "verified_at": "2026-12-28T22:06:37.068669+00:00",
+      "verification_url": "https://mvsusports.com/news/2026/12/27/womens-basketball-reed-jones-leads-delta-devils-in-nonconference-battle-at-ole-miss.aspx",
+      "published_at": null
+    },
+    {
+      "id": "rebels",
+      "title": "Season totals and game-by-game assists",
+      "url": "https://olemisssports.com/sports/womens-basketball/stats/2026-27",
+      "publisher": "Ole Miss Athletics",
+      "role": "background",
+      "verified_at": "2026-12-28T22:06:37.068669+00:00",
+      "verification_url": "https://olemisssports.com/sports/womens-basketball/stats/2026-27",
+      "published_at": null
+    },
+    {
+      "id": "sooners",
+      "title": "Oklahoma\u2019s schedule",
+      "url": "https://soonersports.com/sports/womens-basketball/schedule",
+      "publisher": "Oklahoma Athletics",
+      "role": "background",
+      "verified_at": "2026-12-28T22:06:37.068669+00:00",
+      "verification_url": "https://soonersports.com/sports/womens-basketball/schedule",
+      "published_at": null
+    },
+    {
+      "id": "boards",
+      "title": "Oklahoma team statistics",
+      "url": "https://soonersports.com/sports/womens-basketball/stats/2026-27",
+      "publisher": "Oklahoma Athletics",
+      "role": "background",
+      "verified_at": "2026-12-28T22:06:37.068669+00:00",
+      "verification_url": "https://soonersports.com/sports/womens-basketball/stats/2026-27",
+      "published_at": null
+    },
+    {
+      "id": "devils",
+      "title": "Mississippi Valley State schedule",
+      "url": "https://mvsusports.com/sports/womens-basketball/schedule",
+      "publisher": "Mississippi Valley State Athletics",
+      "role": "background",
+      "verified_at": "2026-12-28T22:06:37.068669+00:00",
+      "verification_url": "https://mvsusports.com/sports/womens-basketball/schedule",
+      "published_at": null
+    },
+    {
+      "id": "hornets",
+      "title": "Alabama State schedule",
+      "url": "https://bamastatesports.com/sports/womens-basketball/schedule",
+      "publisher": "Alabama State Athletics",
+      "role": "background",
+      "verified_at": "2026-12-28T22:06:37.068669+00:00",
+      "verification_url": "https://bamastatesports.com/sports/womens-basketball/schedule",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Ole Miss had more assists Sunday against Mississippi Valley State than in its previous three women\u2019s basketball games combined. The Rebels set up 27 of their 33 baskets in a 94\u201351 win in Oxford.",
+      "source_ids": [
+        "wbox",
+        "rebels"
+      ],
+      "evidence": "Dec. 27 final and totals line. Dec. 15, 20 and 21 assist totals add to 22.",
+      "statistics": "27 assists on 33 field goals, 94\u201351.",
+      "date_context": "Dec. 27, 2026 final with December game logs and next games Dec. 31 and Jan. 2, 2027, Central time.",
+      "locality": "Oxford and Itta Bena, Mississippi. Statewide college sports coverage for Pontotoc County.",
+      "identities": "Ole Miss Rebels and Mississippi Valley State Delta Devils women\u2019s basketball, Oklahoma Sooners and Alabama State Hornets"
+    },
+    {
+      "id": "f2",
+      "statement": "Knisha Godfrey led the Rebels with six assists in 19 minutes off the bench. She missed all three of her shots from the floor, but her assist total matched what the entire team had in a loss to South Dakota State six days earlier.",
+      "source_ids": [
+        "wbox",
+        "rebels"
+      ],
+      "evidence": "Godfrey has the highest assist figure on the box score and no starter mark. The Dec. 21 game row shows a loss with six assists.",
+      "statistics": "19 minutes, 0 for 3, six assists, six days.",
+      "date_context": "Dec. 27, 2026 final with December game logs and next games Dec. 31 and Jan. 2, 2027, Central time.",
+      "locality": "Oxford and Itta Bena, Mississippi. Statewide college sports coverage for Pontotoc County.",
+      "identities": "Ole Miss Rebels and Mississippi Valley State Delta Devils women\u2019s basketball, Oklahoma Sooners and Alabama State Hornets"
+    },
+    {
+      "id": "f3",
+      "statement": "Ole Miss had six assists at Norfolk State and 10 against Temple before the South Dakota State game. That made 22 over the three games. Only once in 14 games have the Rebels topped Sunday\u2019s total. They had 28 assists against ULM on Dec. 6.",
+      "source_ids": [
+        "rebels",
+        "wbox"
+      ],
+      "evidence": "Compared all 14 team game logs, checked prior assist totals with each dated box score and confirmed the season high.",
+      "statistics": "6 + 10 + 6 = 22. Season high 28 on Dec. 6.",
+      "date_context": "Dec. 27, 2026 final with December game logs and next games Dec. 31 and Jan. 2, 2027, Central time.",
+      "locality": "Oxford and Itta Bena, Mississippi. Statewide college sports coverage for Pontotoc County.",
+      "identities": "Ole Miss Rebels and Mississippi Valley State Delta Devils women\u2019s basketball, Oklahoma Sooners and Alabama State Hornets"
+    },
+    {
+      "id": "f4",
+      "statement": "Jaida Civil scored 17 points, pulled down seven rebounds and had five assists without a turnover. Talaysia Cooper and Jada Richard added five assists apiece. Those three and Godfrey accounted for 21 of the 27 assists.",
+      "source_ids": [
+        "wbox",
+        "wgame"
+      ],
+      "evidence": "Individual points, rebounds, assists and turnovers. Civil had zero turnovers.",
+      "statistics": "17 points, 7 rebounds, 5 assists. 5 + 5 + 5 + 6 = 21.",
+      "date_context": "Dec. 27, 2026 final with December game logs and next games Dec. 31 and Jan. 2, 2027, Central time.",
+      "locality": "Oxford and Itta Bena, Mississippi. Statewide college sports coverage for Pontotoc County.",
+      "identities": "Ole Miss Rebels and Mississippi Valley State Delta Devils women\u2019s basketball, Oklahoma Sooners and Alabama State Hornets"
+    },
+    {
+      "id": "f5",
+      "statement": "Both teams took 59 shots from the field. Ole Miss made 13 more baskets and outscored Valley 22\u20136 at the free throw line. Mariah Reed-Jones led the Delta Devils with 10 points and five rebounds.",
+      "source_ids": [
+        "wbox",
+        "mvsugame"
+      ],
+      "evidence": "Team shooting lines and Valley\u2019s scoring and rebounding leaders.",
+      "statistics": "33 minus 20 makes on 59 attempts each. Free throws 22 and 6. Reed-Jones 10 points and 5 rebounds.",
+      "date_context": "Dec. 27, 2026 final with December game logs and next games Dec. 31 and Jan. 2, 2027, Central time.",
+      "locality": "Oxford and Itta Bena, Mississippi. Statewide college sports coverage for Pontotoc County.",
+      "identities": "Ole Miss Rebels and Mississippi Valley State Delta Devils women\u2019s basketball, Oklahoma Sooners and Alabama State Hornets"
+    },
+    {
+      "id": "f6",
+      "statement": "The Rebels finished nonconference play 12\u20132, including 10\u20130 at home. They open SEC play against Oklahoma at 7 p.m. Thursday, Dec. 31, at the SJB Pavilion in Oxford. The Sooners average 51.2 rebounds a game to the Rebels\u2019 41.1.",
+      "source_ids": [
+        "wgame",
+        "rebels",
+        "sooners",
+        "boards"
+      ],
+      "evidence": "Ole Miss season and home records, venue and SEC opener confirmed against Oklahoma\u2019s schedule. Both teams\u2019 rebounding averages cover 14 games.",
+      "statistics": "12\u20132, 10\u20130 at home. Dec. 31 at 7 p.m. Central. 51.2 and 41.1 rebounds per game.",
+      "date_context": "Dec. 27, 2026 final with December game logs and next games Dec. 31 and Jan. 2, 2027, Central time.",
+      "locality": "Oxford and Itta Bena, Mississippi. Statewide college sports coverage for Pontotoc County.",
+      "identities": "Ole Miss Rebels and Mississippi Valley State Delta Devils women\u2019s basketball, Oklahoma Sooners and Alabama State Hornets"
+    },
+    {
+      "id": "f7",
+      "statement": "Mississippi Valley State travels to Montgomery to play Alabama State at 1 p.m. Saturday, Jan. 2.",
+      "source_ids": [
+        "devils",
+        "hornets"
+      ],
+      "evidence": "Both schedules list the same opponent, location and tipoff.",
+      "statistics": "Jan. 2, 2027, 1 p.m. Central.",
+      "date_context": "Dec. 27, 2026 final with December game logs and next games Dec. 31 and Jan. 2, 2027, Central time.",
+      "locality": "Oxford and Itta Bena, Mississippi. Statewide college sports coverage for Pontotoc County.",
+      "identities": "Ole Miss Rebels and Mississippi Valley State Delta Devils women\u2019s basketball, Oklahoma Sooners and Alabama State Hornets"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Ole Miss had more assists Sunday against Mississippi Valley State than in its previous three women\u2019s basketball games combined. The Rebels set up 27 of their 33 baskets in a 94\u201351 win in Oxford.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Knisha Godfrey led the Rebels with six assists in 19 minutes off the bench. She missed all three of her shots from the floor, but her assist total matched what the entire team had in a loss to South Dakota State six days earlier.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Ole Miss had six assists at Norfolk State and 10 against Temple before the South Dakota State game. That made 22 over the three games. Only once in 14 games have the Rebels topped Sunday\u2019s total. They had 28 assists against ULM on Dec. 6.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Jaida Civil scored 17 points, pulled down seven rebounds and had five assists without a turnover. Talaysia Cooper and Jada Richard added five assists apiece. Those three and Godfrey accounted for 21 of the 27 assists.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Both teams took 59 shots from the field. Ole Miss made 13 more baskets and outscored Valley 22\u20136 at the free throw line. Mariah Reed-Jones led the Delta Devils with 10 points and five rebounds.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "The Rebels finished nonconference play 12\u20132, including 10\u20130 at home. They open SEC play against Oklahoma at 7 p.m. Thursday, Dec. 31, at the SJB Pavilion in Oxford. The Sooners average 51.2 rebounds a game to the Rebels\u2019 41.1.",
+      "fact_ids": [
+        "f6"
+      ]
+    },
+    {
+      "text": "Mississippi Valley State travels to Montgomery to play Alabama State at 1 p.m. Saturday, Jan. 2.",
+      "fact_ids": [
+        "f7"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ole-miss-women-27-assists-mississippi-valley-state-oklahoma.png",
+    "sha256": "ffcb16c5418b214ac23db701a4a9ab97f7f0fb6ab652b26c2248f2c9d8f71517",
+    "alt_text": "Ole Miss had 27 assists against Mississippi Valley State after 22 over the previous three games.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-28T22:06:37.068669+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f6"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 28, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
