@@ -1,0 +1,248 @@
+{
+  "title": "Pontotoc soccer teams scored 37 of their 41 district goals against two opponents",
+  "excerpt": "Both Warriors teams are 3\u20132 at the district midpoint. Columbus and West Point visit Pontotoc for doubleheaders Jan. 12 and 14.",
+  "locality": "Pontotoc High School, Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:phs:soccer:2026-12-28:district-midpoint-analysis",
+    "ms:pontotoc:phs:soccer:2027-01-12:columbus-doubleheader",
+    "ms:pontotoc:phs:soccer:2027-01-14:west-point-doubleheader"
+  ],
+  "sources": [
+    {
+      "id": "gameg12",
+      "title": "Columbus at Pontotoc, Jan. 12 girls match",
+      "url": "https://www.maxpreps.com/ms/soccer/girls/match/columbus-vs-pontotoc/1-12-2027/?c=f54d8aae-2637-4973-a86d-9093aaa644eb",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-28T15:10:18.629187+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/soccer/girls/match/columbus-vs-pontotoc/1-12-2027/?c=f54d8aae-2637-4973-a86d-9093aaa644eb",
+      "published_at": null
+    },
+    {
+      "id": "gameb12",
+      "title": "Columbus at Pontotoc, Jan. 12 boys match",
+      "url": "https://www.maxpreps.com/ms/soccer/match/columbus-vs-pontotoc/1-12-2027/?c=985d16f2-b597-4c80-b56c-237c40b91438",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-28T15:10:18.629187+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/soccer/match/columbus-vs-pontotoc/1-12-2027/?c=985d16f2-b597-4c80-b56c-237c40b91438",
+      "published_at": null
+    },
+    {
+      "id": "gameg14",
+      "title": "West Point at Pontotoc, Jan. 14 girls match",
+      "url": "https://www.maxpreps.com/ms/soccer/girls/match/pontotoc-vs-west-point/1-14-2027/?c=a82268cb-74ae-4624-aaf5-8931634c3943",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-28T15:10:18.629187+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/soccer/girls/match/pontotoc-vs-west-point/1-14-2027/?c=a82268cb-74ae-4624-aaf5-8931634c3943",
+      "published_at": null
+    },
+    {
+      "id": "gameb14",
+      "title": "West Point at Pontotoc, Jan. 14 boys match",
+      "url": "https://www.maxpreps.com/ms/soccer/match/pontotoc-vs-west-point/1-14-2027/?c=04e38830-521a-47de-9194-89cee7ff36f6",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-28T15:10:18.629187+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/soccer/match/pontotoc-vs-west-point/1-14-2027/?c=04e38830-521a-47de-9194-89cee7ff36f6",
+      "published_at": null
+    },
+    {
+      "id": "gs",
+      "title": "Pontotoc girls\u2019 district results",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/soccer/girls/winter/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-28T15:10:18.629187+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/soccer/girls/winter/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "bs",
+      "title": "Pontotoc boys\u2019 district results",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/soccer/winter/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-28T15:10:18.629187+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/soccer/winter/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "kicks",
+      "title": "Dec. 4 boys\u2019 match and shootout totals",
+      "url": "https://www.maxpreps.com/ms/soccer/match/lafayette-oxford-vs-pontotoc/12-4-2026/?c=55c8570a-4ed1-4293-9592-de732ca37880",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-28T15:10:18.629187+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/soccer/match/lafayette-oxford-vs-pontotoc/12-4-2026/?c=55c8570a-4ed1-4293-9592-de732ca37880",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc\u2019s varsity soccer teams have scored 37 of their 41 district goals against Columbus and West Point. Both opponents come to Pontotoc in the same week in January.",
+      "source_ids": [
+        "gs",
+        "bs",
+        "gameg12",
+        "gameb12",
+        "gameg14",
+        "gameb14"
+      ],
+      "evidence": "Added all five district scores for each team through December. Girls scored 1, 13, 10, 0 and 2. Boys scored 0, 5, 9, 0 and 1. Both visitors are scheduled in the week of Jan. 11.",
+      "statistics": "26 + 15 = 41 goals. The Columbus and West Point games account for 18 + 19 = 37.",
+      "date_context": "December 2026 results through Dec. 17, reviewed Dec. 28. Home rematches in January 2027. Central time.",
+      "locality": "Pontotoc High School, Pontotoc, Mississippi",
+      "identities": "Pontotoc, Columbus, West Point, Lafayette, Caledonia and New Hope varsity soccer teams"
+    },
+    {
+      "id": "f2",
+      "statement": "The girls and boys each went 3\u20132 in the first half of the Region 1-5A schedule. The girls scored 26 goals in those five matches and the boys scored 15, according to a Pontotoc News tally of MaxPreps results.",
+      "source_ids": [
+        "gs",
+        "bs"
+      ],
+      "evidence": "District records on both schedules show three wins in five games out of ten district matches on each schedule. Totals include match goals only.",
+      "statistics": "Girls 26 goals and boys 15 goals, both 3\u20132.",
+      "date_context": "December 2026 results through Dec. 17, reviewed Dec. 28. Home rematches in January 2027. Central time.",
+      "locality": "Pontotoc High School, Pontotoc, Mississippi",
+      "identities": "Pontotoc, Columbus, West Point, Lafayette, Caledonia and New Hope varsity soccer teams"
+    },
+    {
+      "id": "f3",
+      "statement": "On Dec. 8 in Columbus, the girls won 13\u20130 and the boys won 5\u20130. Two days later at West Point, the Warriors scored one more goal between them. The girls won 10\u20130 and the boys won 9\u20130.",
+      "source_ids": [
+        "gs",
+        "bs"
+      ],
+      "evidence": "The Dec. 8 and 10 schedule entries match the four individual box scores and the opposing schedules.",
+      "statistics": "13 + 5 = 18 at Columbus. 10 + 9 = 19 at West Point. All four were shutouts.",
+      "date_context": "December 2026 results through Dec. 17, reviewed Dec. 28. Home rematches in January 2027. Central time.",
+      "locality": "Pontotoc High School, Pontotoc, Mississippi",
+      "identities": "Pontotoc, Columbus, West Point, Lafayette, Caledonia and New Hope varsity soccer teams"
+    },
+    {
+      "id": "f4",
+      "statement": "The other four district goals came against Lafayette and Caledonia. The girls scored once against Lafayette and twice against Caledonia. The boys scored once against Caledonia. New Hope shut out both teams.",
+      "source_ids": [
+        "gs",
+        "bs"
+      ],
+      "evidence": "The two schedules list one girls goal at Lafayette and three combined goals at home against Caledonia. New Hope won both matches 1\u20130.",
+      "statistics": "1 + 2 + 1 = 4 goals in six matches.",
+      "date_context": "December 2026 results through Dec. 17, reviewed Dec. 28. Home rematches in January 2027. Central time.",
+      "locality": "Pontotoc High School, Pontotoc, Mississippi",
+      "identities": "Pontotoc, Columbus, West Point, Lafayette, Caledonia and New Hope varsity soccer teams"
+    },
+    {
+      "id": "f5",
+      "statement": "That count leaves out the kicks that decided the boys\u2019 Dec. 4 win at Lafayette. MaxPreps lists a 0\u20130 score for the match and a 5\u20134 edge for Pontotoc in the shootout.",
+      "source_ids": [
+        "kicks",
+        "bs"
+      ],
+      "evidence": "The box score has separate columns for the final and the shootout. The five successful kicks did not enter the 41-goal calculation.",
+      "statistics": "0\u20130 match and 5\u20134 shootout.",
+      "date_context": "December 2026 results through Dec. 17, reviewed Dec. 28. Home rematches in January 2027. Central time.",
+      "locality": "Pontotoc High School, Pontotoc, Mississippi",
+      "identities": "Pontotoc, Columbus, West Point, Lafayette, Caledonia and New Hope varsity soccer teams"
+    },
+    {
+      "id": "f6",
+      "statement": "Columbus visits Tuesday, Jan. 12, and West Point follows Thursday, Jan. 14. Both doubleheaders are scheduled to start with the girls at 5 p.m. and the boys at 7 p.m.",
+      "source_ids": [
+        "gameg12",
+        "gameb12",
+        "gameg14",
+        "gameb14"
+      ],
+      "evidence": "Confirmed the two dates and four times on individual match pages and all six team schedules, with home dates also on the city district calendar.",
+      "statistics": "Jan. 12 and 14, 2027 at 5 and 7 p.m. Central.",
+      "date_context": "December 2026 results through Dec. 17, reviewed Dec. 28. Home rematches in January 2027. Central time.",
+      "locality": "Pontotoc High School, Pontotoc, Mississippi",
+      "identities": "Pontotoc, Columbus, West Point, Lafayette, Caledonia and New Hope varsity soccer teams"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc\u2019s varsity soccer teams have scored 37 of their 41 district goals against Columbus and West Point. Both opponents come to Pontotoc in the same week in January.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The girls and boys each went 3\u20132 in the first half of the Region 1-5A schedule. The girls scored 26 goals in those five matches and the boys scored 15, according to a Pontotoc News tally of MaxPreps results.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "On Dec. 8 in Columbus, the girls won 13\u20130 and the boys won 5\u20130. Two days later at West Point, the Warriors scored one more goal between them. The girls won 10\u20130 and the boys won 9\u20130.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The other four district goals came against Lafayette and Caledonia. The girls scored once against Lafayette and twice against Caledonia. The boys scored once against Caledonia. New Hope shut out both teams.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "That count leaves out the kicks that decided the boys\u2019 Dec. 4 win at Lafayette. MaxPreps lists a 0\u20130 score for the match and a 5\u20134 edge for Pontotoc in the shootout.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Columbus visits Tuesday, Jan. 12, and West Point follows Thursday, Jan. 14. Both doubleheaders are scheduled to start with the girls at 5 p.m. and the boys at 7 p.m.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-soccer-district-goals-columbus-west-point-rematches.png",
+    "sha256": "85119486f1db2133dcd14a6f025bc2641bbda40ba8fff0fe15e53290ef96cd10",
+    "alt_text": "Pontotoc scored 18 district goals against Columbus, 19 against West Point and four against the other three teams.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-28T15:10:18.629187+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2",
+      "f3",
+      "f4",
+      "f5"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f6"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 28, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
