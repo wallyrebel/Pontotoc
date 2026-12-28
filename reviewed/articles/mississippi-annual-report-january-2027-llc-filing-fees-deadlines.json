@@ -1,0 +1,220 @@
+{
+  "title": "Mississippi annual reports open Jan. 1. Why one LLC pays $250 and another files free",
+  "excerpt": "The state lists April 15 for LLCs and for-profit corporations and May 15 for nonprofits. Where an LLC was formed determines its filing fee.",
+  "locality": "Pontotoc County businesses and nonprofit corporations, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:sos:2027:annual-report-filing-window"
+  ],
+  "sources": [
+    {
+      "id": "annual",
+      "title": "Annual report dates, business ID search and online filing",
+      "url": "https://www.sos.ms.gov/business-services/annual-reports",
+      "publisher": "Mississippi Secretary of State",
+      "role": "event",
+      "verified_at": "2026-12-28T22:02:17.247076+00:00",
+      "verification_url": "https://www.sos.ms.gov/business-services/annual-reports",
+      "published_at": null
+    },
+    {
+      "id": "fees",
+      "title": "State filing fees, pages 1, 3 and 4 (PDF)",
+      "url": "https://www.sos.ms.gov/sites/default/files/business-services/FeeSchedule.pdf",
+      "publisher": "Mississippi Secretary of State",
+      "role": "background",
+      "verified_at": "2026-12-28T22:02:17.247076+00:00",
+      "verification_url": "https://www.sos.ms.gov/sites/default/files/business-services/FeeSchedule.pdf",
+      "published_at": null
+    },
+    {
+      "id": "entities",
+      "title": "Where a company was formed, page 3 (PDF)",
+      "url": "https://www.sos.ms.gov/sites/default/files/business-services/Business%20Entities%20%28Clean%29.pdf",
+      "publisher": "Mississippi Secretary of State",
+      "role": "background",
+      "verified_at": "2026-12-28T22:02:17.247076+00:00",
+      "verification_url": "https://www.sos.ms.gov/sites/default/files/business-services/Business%20Entities%20%28Clean%29.pdf",
+      "published_at": null
+    },
+    {
+      "id": "nonprofit",
+      "title": "Nonprofit reports and charity registration",
+      "url": "https://www.sos.ms.gov/news/new-nonprofit-annual-report-filing-requirement",
+      "publisher": "Mississippi Secretary of State",
+      "role": "background",
+      "verified_at": "2026-12-28T22:02:17.247076+00:00",
+      "verification_url": "https://www.sos.ms.gov/news/new-nonprofit-annual-report-filing-requirement",
+      "published_at": null
+    },
+    {
+      "id": "faq",
+      "title": "How to file and check acceptance, questions 8 and 9",
+      "url": "https://www.sos.ms.gov/business-services/business-faqs",
+      "publisher": "Mississippi Secretary of State",
+      "role": "background",
+      "verified_at": "2026-12-28T22:02:17.247076+00:00",
+      "verification_url": "https://www.sos.ms.gov/business-services/business-faqs",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Two limited liability companies doing business on the same street in Pontotoc could face a $250 difference in state filing fees when Mississippi opens its 2027 annual reports Friday, Jan. 1.",
+      "source_ids": [
+        "annual",
+        "fees",
+        "entities"
+      ],
+      "evidence": "Annual reports open Jan. 1. The two fee schedule entries for LLC annual reports differ by $250. The opening example is hypothetical.",
+      "statistics": "$250 minus $0 equals $250. Jan. 1, 2027 is Friday.",
+      "date_context": "2027 annual report calendar and posted fees checked Dec. 28, 2026, Central time.",
+      "locality": "Pontotoc County businesses and nonprofit corporations, Mississippi",
+      "identities": "Mississippi Secretary of State and organizations operating in Mississippi"
+    },
+    {
+      "id": "f2",
+      "statement": "The difference comes down to where the owners formed the company. The Mississippi secretary of state lists no filing fee for an LLC formed in Mississippi. For an LLC formed under another state\u2019s laws and registered here, the fee is $250.",
+      "source_ids": [
+        "fees",
+        "entities"
+      ],
+      "evidence": "State guide page 3 defines domestic and foreign companies. Fee schedule pages 3 and 4 list forms F0108 and F0208.",
+      "statistics": "$0 for a Mississippi LLC and $250 for a foreign LLC.",
+      "date_context": "2027 annual report calendar and posted fees checked Dec. 28, 2026, Central time.",
+      "locality": "Pontotoc County businesses and nonprofit corporations, Mississippi",
+      "identities": "Mississippi Secretary of State and organizations operating in Mississippi"
+    },
+    {
+      "id": "f3",
+      "statement": "Both kinds of LLCs have until April 15 to file. For-profit corporations share that deadline. The state lists a $25 annual report fee for a for-profit corporation formed in Mississippi.",
+      "source_ids": [
+        "annual",
+        "fees",
+        "faq"
+      ],
+      "evidence": "The annual reports page and FAQ 8 list April 15. Fee schedule page 1 lists form F0008 under Mississippi Business Corporations.",
+      "statistics": "April 15, 2027. $25.",
+      "date_context": "2027 annual report calendar and posted fees checked Dec. 28, 2026, Central time.",
+      "locality": "Pontotoc County businesses and nonprofit corporations, Mississippi",
+      "identities": "Mississippi Secretary of State and organizations operating in Mississippi"
+    },
+    {
+      "id": "f4",
+      "statement": "Nonprofit corporations have a separate deadline of May 15. The state charges no fee for their annual report. A nonprofit that also has to register as a charity still needs to complete that filing separately.",
+      "source_ids": [
+        "annual",
+        "faq",
+        "nonprofit"
+      ],
+      "evidence": "The annual report overview and FAQ 8 distinguish the nonprofit deadline. The nonprofit notice explains cost and separate charity filings.",
+      "statistics": "May 15, 2027. No annual report fee.",
+      "date_context": "2027 annual report calendar and posted fees checked Dec. 28, 2026, Central time.",
+      "locality": "Pontotoc County businesses and nonprofit corporations, Mississippi",
+      "identities": "Mississippi Secretary of State and organizations operating in Mississippi"
+    },
+    {
+      "id": "f5",
+      "statement": "Filers need the organization\u2019s Mississippi business ID number. The secretary of state\u2019s annual reports page links to both the business name search and the online filing system.",
+      "source_ids": [
+        "annual"
+      ],
+      "evidence": "The state directs filers to its entity lookup and online portal. All annual reports are filed online.",
+      "statistics": "None asserted.",
+      "date_context": "2027 annual report calendar and posted fees checked Dec. 28, 2026, Central time.",
+      "locality": "Pontotoc County businesses and nonprofit corporations, Mississippi",
+      "identities": "Mississippi Secretary of State and organizations operating in Mississippi"
+    },
+    {
+      "id": "f6",
+      "statement": "After signing in, choose the annual report option under Business Filings and enter the ID. The form shows what the state has on file. Review the information, update it and submit the report online. Watch for an email saying whether the state accepted it or sent it back for corrections.",
+      "source_ids": [
+        "faq",
+        "annual"
+      ],
+      "evidence": "FAQ items 8 and 9 explain the information already on the form, submission and acceptance or correction by email.",
+      "statistics": "None asserted.",
+      "date_context": "2027 annual report calendar and posted fees checked Dec. 28, 2026, Central time.",
+      "locality": "Pontotoc County businesses and nonprofit corporations, Mississippi",
+      "identities": "Mississippi Secretary of State and organizations operating in Mississippi"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Two limited liability companies doing business on the same street in Pontotoc could face a $250 difference in state filing fees when Mississippi opens its 2027 annual reports Friday, Jan. 1.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The difference comes down to where the owners formed the company. The Mississippi secretary of state lists no filing fee for an LLC formed in Mississippi. For an LLC formed under another state\u2019s laws and registered here, the fee is $250.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Both kinds of LLCs have until April 15 to file. For-profit corporations share that deadline. The state lists a $25 annual report fee for a for-profit corporation formed in Mississippi.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Nonprofit corporations have a separate deadline of May 15. The state charges no fee for their annual report. A nonprofit that also has to register as a charity still needs to complete that filing separately.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Filers need the organization\u2019s Mississippi business ID number. The secretary of state\u2019s annual reports page links to both the business name search and the online filing system.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "After signing in, choose the annual report option under Business Filings and enter the ID. The form shows what the state has on file. Review the information, update it and submit the report online. Watch for an email saying whether the state accepted it or sent it back for corrections.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-annual-report-january-2027-llc-filing-fees-deadlines.png",
+    "sha256": "d75e4f3615c001c9cba47ed77513ab717f737aefcb85cc88d87d899ae3d3a836",
+    "alt_text": "Mississippi lists April 15 for LLCs and for-profit corporations and May 15 for nonprofit corporations.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-28T22:02:17.247076+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 28, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
