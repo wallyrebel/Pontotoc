@@ -1,0 +1,188 @@
+{
+  "title": "Pontotoc could see 43 degrees at midnight on New Year\u2019s Eve, with showers possible later",
+  "excerpt": "The chance of precipitation in Pontotoc rises from 14% Thursday evening to 21% at midnight. New Year\u2019s Day could reach 60 degrees.",
+  "locality": "Pontotoc, Mississippi, with a regional outlook from Memphis",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:nws:2026-12-28:new-years-eve-hourly-outlook"
+  ],
+  "sources": [
+    {
+      "id": "outlook",
+      "title": "Memphis weather office\u2019s New Year\u2019s Eve outlook",
+      "url": "https://www.facebook.com/373092268193391/posts/1614090360760236",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-28T15:01:16.557141+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vdUpJ5VAA1j.rss",
+      "published_at": "2026-12-28T12:00:05+00:00"
+    },
+    {
+      "id": "forecast",
+      "title": "Pontotoc seven-day forecast",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-28T15:01:16.557141+00:00",
+      "verification_url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "published_at": null
+    },
+    {
+      "id": "hourly",
+      "title": "Hourly weather data for Pontotoc",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-28T15:01:16.557141+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "published_at": "2026-12-28T11:11:17+00:00"
+    },
+    {
+      "id": "periods",
+      "title": "Pontotoc daytime and overnight forecast data",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-28T15:01:16.557141+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "published_at": "2026-12-28T11:11:17+00:00"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc could ring in 2027 at 43 degrees, with a slight chance of showers after midnight, according to the National Weather Service\u2019s Monday morning forecast.",
+      "source_ids": [
+        "hourly",
+        "periods"
+      ],
+      "evidence": "The Jan. 1 midnight forecast for the Pontotoc grid point is 43 degrees. The Dec. 31 night forecast calls for a slight chance of showers after midnight.",
+      "statistics": "43 degrees Fahrenheit at midnight Jan. 1, 2027.",
+      "date_context": "Forecast issued Monday, Dec. 28, 2026 for Dec. 31, 2026 and Jan. 1, 2027. Central time.",
+      "locality": "Pontotoc, Mississippi, with a regional outlook from Memphis",
+      "identities": "National Weather Service Memphis and the Pontotoc forecast point"
+    },
+    {
+      "id": "f2",
+      "statement": "The forecast calls for sunshine and a high near 56 on Thursday, Dec. 31. By 6 p.m., the temperature is expected to fall to 50, then to 44 by 9 p.m.",
+      "source_ids": [
+        "hourly",
+        "forecast",
+        "periods"
+      ],
+      "evidence": "Sunny Thursday, 56 for the high. Local hourly series at 18:00 and 21:00 Central shows 50 and 44.",
+      "statistics": "High 56, then 50 at 6 p.m. and 44 at 9 p.m.",
+      "date_context": "Forecast issued Monday, Dec. 28, 2026 for Dec. 31, 2026 and Jan. 1, 2027. Central time.",
+      "locality": "Pontotoc, Mississippi, with a regional outlook from Memphis",
+      "identities": "National Weather Service Memphis and the Pontotoc forecast point"
+    },
+    {
+      "id": "f3",
+      "statement": "The weather service puts Pontotoc\u2019s chance of precipitation at 14% for the hours from 6 p.m. through 11 p.m. That rises to 21% at midnight and holds there through 5 a.m. Friday.",
+      "source_ids": [
+        "hourly"
+      ],
+      "evidence": "The point forecast lists 14 percent at all six evening hours and 21 percent in each of the first six hours of Jan. 1. These are hourly readings for Pontotoc.",
+      "statistics": "14% at 6\u201311 p.m. and 21% at midnight\u20135 a.m. Central.",
+      "date_context": "Forecast issued Monday, Dec. 28, 2026 for Dec. 31, 2026 and Jan. 1, 2027. Central time.",
+      "locality": "Pontotoc, Mississippi, with a regional outlook from Memphis",
+      "identities": "National Weather Service Memphis and the Pontotoc forecast point"
+    },
+    {
+      "id": "f4",
+      "statement": "In a separate New Year\u2019s Eve outlook for the Mid-South, the weather service\u2019s Memphis office said any light showers would be most likely along and east of the Mississippi River. It put the risk of heavy rain or thunderstorms very low.",
+      "source_ids": [
+        "outlook"
+      ],
+      "evidence": "Read both caption and Dec. 28 graphic. The graphic locates light showers mainly along and east of the river. The regional graphic lists nearby cities, so local numbers come from Pontotoc\u2019s own hourly data.",
+      "statistics": "None asserted.",
+      "date_context": "Forecast issued Monday, Dec. 28, 2026 for Dec. 31, 2026 and Jan. 1, 2027. Central time.",
+      "locality": "Pontotoc, Mississippi, with a regional outlook from Memphis",
+      "identities": "National Weather Service Memphis and the Pontotoc forecast point"
+    },
+    {
+      "id": "f5",
+      "statement": "The overnight low in Pontotoc is forecast near 41. New Year\u2019s Day is expected to be partly sunny with a high near 60.",
+      "source_ids": [
+        "forecast",
+        "periods"
+      ],
+      "evidence": "The local Thursday night and Friday forecast entries show 41 and 60. Friday is partly sunny.",
+      "statistics": "Low near 41, high near 60 degrees.",
+      "date_context": "Forecast issued Monday, Dec. 28, 2026 for Dec. 31, 2026 and Jan. 1, 2027. Central time.",
+      "locality": "Pontotoc, Mississippi, with a regional outlook from Memphis",
+      "identities": "National Weather Service Memphis and the Pontotoc forecast point"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc could ring in 2027 at 43 degrees, with a slight chance of showers after midnight, according to the National Weather Service\u2019s Monday morning forecast.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The forecast calls for sunshine and a high near 56 on Thursday, Dec. 31. By 6 p.m., the temperature is expected to fall to 50, then to 44 by 9 p.m.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The weather service puts Pontotoc\u2019s chance of precipitation at 14% for the hours from 6 p.m. through 11 p.m. That rises to 21% at midnight and holds there through 5 a.m. Friday.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "In a separate New Year\u2019s Eve outlook for the Mid-South, the weather service\u2019s Memphis office said any light showers would be most likely along and east of the Mississippi River. It put the risk of heavy rain or thunderstorms very low.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The overnight low in Pontotoc is forecast near 41. New Year\u2019s Day is expected to be partly sunny with a high near 60.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-new-years-eve-midnight-temperature-shower-chance.png",
+    "sha256": "d7cc963ac5230aa709c409e9b1db5ec8fa6e9fb54fc6cc7a1af5f853e01c99c1",
+    "alt_text": "Pontotoc forecast drops from 50 degrees at 6 p.m. to 43 at midnight as precipitation chances rise from 14% to 21%.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-28T15:01:16.557141+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f3",
+      "f5"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 28, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
