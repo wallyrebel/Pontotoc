@@ -1,0 +1,229 @@
+{
+  "title": "Pontotoc girls end Forrest City\u2019s 11-game winning streak, advance to semifinals",
+  "excerpt": "The Warriors beat Forrest City 52\u201347 in their closest win of the season. Pontotoc will play for a spot in the Big River Steel Lion Classic final Tuesday at 7 p.m.",
+  "locality": "Pontotoc High School in Pontotoc, Mississippi, playing at Manila, Arkansas",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:warriors:girls-basketball:2026-12-28:forrest-city-final"
+  ],
+  "sources": [
+    {
+      "id": "score",
+      "title": "Dec. 28 Big River Steel Lion Classic scoreboard",
+      "url": "https://www.kait8.com/2026/12/28/k8-sports-basketball-scoreboard-122826/",
+      "publisher": "KAIT Sports",
+      "role": "event",
+      "verified_at": "2026-12-29T01:50:35.938454+00:00",
+      "verification_url": "https://www.kait8.com/2026/12/28/k8-sports-basketball-scoreboard-122826/",
+      "published_at": null
+    },
+    {
+      "id": "report",
+      "title": "Pontotoc varsity girls, Dec. 28 game report and record",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/girls/",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-29T01:50:35.938454+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/girls/",
+      "published_at": null
+    },
+    {
+      "id": "season",
+      "title": "Pontotoc girls season results",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-29T01:50:35.938454+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "opponent",
+      "title": "Forrest City girls season results",
+      "url": "https://www.maxpreps.com/ar/forrest-city/forrest-city-mustangs/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-29T01:50:35.938454+00:00",
+      "verification_url": "https://www.maxpreps.com/ar/forrest-city/forrest-city-mustangs/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "bracket",
+      "title": "Girls bracket released by the tournament and shared by Pontotoc Athletics",
+      "url": "https://pontotocnews.com/pontotoc-news/pontotoc-girls-forrest-city-big-river-steel-lion-classic/",
+      "publisher": "Pontotoc News",
+      "role": "background",
+      "verified_at": "2026-12-29T01:50:35.938454+00:00",
+      "verification_url": "https://pontotocnews.com/pontotoc-news/pontotoc-girls-forrest-city-big-river-steel-lion-classic/",
+      "published_at": null
+    },
+    {
+      "id": "pair",
+      "title": "Manila and Yazoo City first-round pairing",
+      "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/manila-ar-vs-yazoo-city-ms/12-28-2026/?c=e73ff379-e8c7-4aec-85ea-80104d4b5b9d",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-29T01:50:35.938454+00:00",
+      "verification_url": "https://www.maxpreps.com/inter-state/basketball/girls/game/manila-ar-vs-yazoo-city-ms/12-28-2026/?c=e73ff379-e8c7-4aec-85ea-80104d4b5b9d",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc\u2019s girls earned a spot in the Big River Steel Lion Classic semifinals Monday with a 52\u201347 win over Forrest City in Manila, Arkansas. The Warriors ended an 11-game winning streak for the Mustangs.",
+      "source_ids": [
+        "score",
+        "report",
+        "opponent",
+        "bracket"
+      ],
+      "evidence": "KAIT\u2019s tournament scoreboard, the Pontotoc game report, dated game sheet and both schedules agree. The Mustangs won every game from Nov. 23 through Dec. 19. Game 4 feeds Game 15.",
+      "statistics": "52\u201347 on Dec. 28. Eleven wins for Forrest City between losses.",
+      "date_context": "Dec. 28\u201330, 2026, Central time. Season comparisons through Dec. 28.",
+      "locality": "Pontotoc High School in Pontotoc, Mississippi, playing at Manila, Arkansas",
+      "identities": "Pontotoc Warriors and Forrest City Mustangs varsity girls basketball teams"
+    },
+    {
+      "id": "f2",
+      "statement": "The five-point win was Pontotoc\u2019s closest of the season. The Warriors, now 12\u20132, had won 10 games by double digits. Their only other single-digit win came Nov. 17, when they beat Louisville 59\u201353.",
+      "source_ids": [
+        "season",
+        "report"
+      ],
+      "evidence": "Compared all winning margins from the 14 dated finals and opposing schedules. A narrower loss is excluded.",
+      "statistics": "Ten wins by at least 10, one by six and one by five.",
+      "date_context": "Dec. 28\u201330, 2026, Central time. Season comparisons through Dec. 28.",
+      "locality": "Pontotoc High School in Pontotoc, Mississippi, playing at Manila, Arkansas",
+      "identities": "Pontotoc Warriors and Forrest City Mustangs varsity girls basketball teams"
+    },
+    {
+      "id": "f3",
+      "statement": "Pontotoc had won its previous three games by a combined 104 points. The Warriors beat Lake Cormorant by 31, West Point by 33 and Marion County by 40 before heading to Arkansas.",
+      "source_ids": [
+        "season"
+      ],
+      "evidence": "The three results preceding Monday were 71\u201340, 61\u201328 and 72\u201332.",
+      "statistics": "31 plus 33 plus 40 is 104.",
+      "date_context": "Dec. 28\u201330, 2026, Central time. Season comparisons through Dec. 28.",
+      "locality": "Pontotoc High School in Pontotoc, Mississippi, playing at Manila, Arkansas",
+      "identities": "Pontotoc Warriors and Forrest City Mustangs varsity girls basketball teams"
+    },
+    {
+      "id": "f4",
+      "statement": "Forrest City fell to 14\u20132. The Mustangs had gone more than a month without a loss, and no team had scored 50 against them during that stretch. Paragould came closest with 45 on Dec. 11.",
+      "source_ids": [
+        "opponent",
+        "score"
+      ],
+      "evidence": "Fourteen wins in 16 games. The first loss came Nov. 20. Paragould had the most points of any opponent in the run of 11 wins.",
+      "statistics": "Paragould scored 45 in the Dec. 11 game.",
+      "date_context": "Dec. 28\u201330, 2026, Central time. Season comparisons through Dec. 28.",
+      "locality": "Pontotoc High School in Pontotoc, Mississippi, playing at Manila, Arkansas",
+      "identities": "Pontotoc Warriors and Forrest City Mustangs varsity girls basketball teams"
+    },
+    {
+      "id": "f5",
+      "statement": "The girls bracket pairs Pontotoc with the winner of Monday\u2019s game between host Manila and Yazoo City. The semifinal is scheduled for 7 p.m. Tuesday, Dec. 29.",
+      "source_ids": [
+        "bracket",
+        "pair",
+        "score"
+      ],
+      "evidence": "Read the original girls bracket shared by Pontotoc Athletics. Games 4 and 8 feed semifinal Game 15. Both teams list the same Game 8 pairing.",
+      "statistics": "7 p.m. Dec. 29.",
+      "date_context": "Dec. 28\u201330, 2026, Central time. Season comparisons through Dec. 28.",
+      "locality": "Pontotoc High School in Pontotoc, Mississippi, playing at Manila, Arkansas",
+      "identities": "Pontotoc Warriors and Forrest City Mustangs varsity girls basketball teams"
+    },
+    {
+      "id": "f6",
+      "statement": "A win Tuesday would put the Warriors in the championship game at 7 p.m. Wednesday. The two semifinal losers play for third place at 4 p.m. Wednesday.",
+      "source_ids": [
+        "bracket"
+      ],
+      "evidence": "Game 23 takes the winners and Game 21 takes the losers of the two girls semifinals.",
+      "statistics": "Dec. 30 at 7 p.m. and 4 p.m., respectively.",
+      "date_context": "Dec. 28\u201330, 2026, Central time. Season comparisons through Dec. 28.",
+      "locality": "Pontotoc High School in Pontotoc, Mississippi, playing at Manila, Arkansas",
+      "identities": "Pontotoc Warriors and Forrest City Mustangs varsity girls basketball teams"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc\u2019s girls earned a spot in the Big River Steel Lion Classic semifinals Monday with a 52\u201347 win over Forrest City in Manila, Arkansas. The Warriors ended an 11-game winning streak for the Mustangs.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The five-point win was Pontotoc\u2019s closest of the season. The Warriors, now 12\u20132, had won 10 games by double digits. Their only other single-digit win came Nov. 17, when they beat Louisville 59\u201353.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Pontotoc had won its previous three games by a combined 104 points. The Warriors beat Lake Cormorant by 31, West Point by 33 and Marion County by 40 before heading to Arkansas.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Forrest City fell to 14\u20132. The Mustangs had gone more than a month without a loss, and no team had scored 50 against them during that stretch. Paragould came closest with 45 on Dec. 11.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The girls bracket pairs Pontotoc with the winner of Monday\u2019s game between host Manila and Yazoo City. The semifinal is scheduled for 7 p.m. Tuesday, Dec. 29.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "A win Tuesday would put the Warriors in the championship game at 7 p.m. Wednesday. The two semifinal losers play for third place at 4 p.m. Wednesday.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-girls-forrest-city-11-game-streak-manila-semifinal.png",
+    "sha256": "c4d83aaa89cf7908eac3ff0ff79ac6b0bda6da47eebb27be858055333578e3c7",
+    "alt_text": "Pontotoc beat Forrest City 52\u201347 in Manila, Arkansas, and advances to the girls semifinal Tuesday at 7 p.m.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-29T01:50:35.938454+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f5",
+      "f6"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental edition on December 28, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
