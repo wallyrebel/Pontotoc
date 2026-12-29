@@ -1,0 +1,211 @@
+{
+  "title": "Pontotoc and Manila girls are a combined 20\u20130 when holding opponents under 50",
+  "excerpt": "The Warriors meet host Manila at 7 p.m. Tuesday for a spot in the Big River Steel Lion Classic championship game.",
+  "locality": "Pontotoc, Mississippi, and Manila, Arkansas",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:warriors-girls:2026-12-29:manila-semifinal-preview"
+  ],
+  "sources": [
+    {
+      "id": "game",
+      "title": "Pontotoc vs. Manila, Dec. 29 girls matchup",
+      "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/manila-ar-vs-pontotoc-ms/12-29-2026/?c=5cfc2bd9-6092-4920-bb37-e53258c3ff1b",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-29T15:06:29.680908+00:00",
+      "verification_url": "https://www.maxpreps.com/inter-state/basketball/girls/game/manila-ar-vs-pontotoc-ms/12-29-2026/?c=5cfc2bd9-6092-4920-bb37-e53258c3ff1b",
+      "published_at": null
+    },
+    {
+      "id": "warriors",
+      "title": "Pontotoc girls season results",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-29T15:06:29.680908+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "lions",
+      "title": "Manila girls season results",
+      "url": "https://www.maxpreps.com/ar/manila/manila-lions/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-29T15:06:29.680908+00:00",
+      "verification_url": "https://www.maxpreps.com/ar/manila/manila-lions/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "score",
+      "title": "Dec. 28 Big River Steel Lion Classic girls scores",
+      "url": "https://www.kait8.com/2026/12/28/k8-sports-basketball-scoreboard-122826/",
+      "publisher": "KAIT K8 Sports",
+      "role": "background",
+      "verified_at": "2026-12-29T15:06:29.680908+00:00",
+      "verification_url": "https://www.kait8.com/2026/12/28/k8-sports-basketball-scoreboard-122826/",
+      "published_at": null
+    },
+    {
+      "id": "draw",
+      "title": "Girls tournament bracket and placement games",
+      "url": "https://pontotocnews.com/pontotoc-news/pontotoc-girls-forrest-city-big-river-steel-lion-classic/",
+      "publisher": "Pontotoc News",
+      "role": "background",
+      "verified_at": "2026-12-29T15:06:29.680908+00:00",
+      "verification_url": "https://pontotocnews.com/pontotoc-news/pontotoc-girls-forrest-city-big-river-steel-lion-classic/",
+      "published_at": null
+    },
+    {
+      "id": "time",
+      "title": "Pontotoc Athletics update on the 7 p.m. game",
+      "url": "https://www.facebook.com/1409956404473934/posts/1748453383957566",
+      "publisher": "Pontotoc Athletics",
+      "role": "background",
+      "verified_at": "2026-12-29T15:06:29.680908+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7kh8MV2fT.rss",
+      "published_at": "2026-12-29T05:50:41+00:00"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc and Manila have a combined 20\u20130 record when they hold opponents under 50 points this season. The two girls basketball teams meet at 7 p.m. Tuesday, Dec. 29, in the Big River Steel Lion Classic semifinals in Manila, Arkansas.",
+      "source_ids": [
+        "game",
+        "warriors",
+        "lions",
+        "score",
+        "draw",
+        "time"
+      ],
+      "evidence": "The Dec. 29 matchup is listed on both team schedules. The tournament bracket gives 7 p.m. and Pontotoc Athletics confirmed the time. Counts from the two schedules plus the Manila score on K8 give 11 and nine wins allowing fewer than 50 points.",
+      "statistics": "11\u20130 plus 9\u20130 equals 20\u20130. 7 p.m. Central.",
+      "date_context": "Records through Monday, Dec. 28, 2026. Semifinal Tuesday, Dec. 29. Placement games Wednesday, Dec. 30. All times Central.",
+      "locality": "Pontotoc, Mississippi, and Manila, Arkansas",
+      "identities": "Pontotoc Warriors and Manila Lions varsity girls basketball teams"
+    },
+    {
+      "id": "f2",
+      "statement": "The Warriors are 11\u20130 when they allow fewer than 50 and 1\u20132 when opponents reach that mark. Their one win in the latter group was a 59\u201353 victory over Louisville on Nov. 17.",
+      "source_ids": [
+        "warriors"
+      ],
+      "evidence": "Counted all 14 Pontotoc finals. Decatur scored 55 and Muscle Shoals 57 in wins over the Warriors. Louisville was the only other team to reach 50.",
+      "statistics": "11\u20130 and 1\u20132. Pontotoc 59, Louisville 53.",
+      "date_context": "Records through Monday, Dec. 28, 2026. Semifinal Tuesday, Dec. 29. Placement games Wednesday, Dec. 30. All times Central.",
+      "locality": "Pontotoc, Mississippi, and Manila, Arkansas",
+      "identities": "Pontotoc Warriors and Manila Lions varsity girls basketball teams"
+    },
+    {
+      "id": "f3",
+      "statement": "Manila is 9\u20130 when it holds teams below 50 and 4\u20133 otherwise. The Lions beat Yazoo City 55\u201340 on Monday, according to K8 Sports. Pontotoc News included that result with the 15 earlier finals on Manila\u2019s MaxPreps schedule to calculate the records.",
+      "source_ids": [
+        "lions",
+        "score"
+      ],
+      "evidence": "K8 reported the 55\u201340 result. The Manila schedule lists 15 prior scores, eight wins under 50 allowed and four wins and three losses allowing at least 50. The Monday result is counted exactly once.",
+      "statistics": "Nine wins allowing 49 or fewer. Four wins and three losses allowing 50 or more.",
+      "date_context": "Records through Monday, Dec. 28, 2026. Semifinal Tuesday, Dec. 29. Placement games Wednesday, Dec. 30. All times Central.",
+      "locality": "Pontotoc, Mississippi, and Manila, Arkansas",
+      "identities": "Pontotoc Warriors and Manila Lions varsity girls basketball teams"
+    },
+    {
+      "id": "f4",
+      "statement": "Pontotoc has won four straight, giving up 40 points to Lake Cormorant, 28 to West Point, 32 to Marion County and 47 to Forrest City. The Warriors scored 256 points in those games and allowed 147.",
+      "source_ids": [
+        "warriors",
+        "score"
+      ],
+      "evidence": "Pontotoc won 71\u201340, 61\u201328, 72\u201332 and 52\u201347 from Dec. 15 through Dec. 28. The fourth result is also in the K8 scoreboard.",
+      "statistics": "71 + 61 + 72 + 52 = 256. 40 + 28 + 32 + 47 = 147.",
+      "date_context": "Records through Monday, Dec. 28, 2026. Semifinal Tuesday, Dec. 29. Placement games Wednesday, Dec. 30. All times Central.",
+      "locality": "Pontotoc, Mississippi, and Manila, Arkansas",
+      "identities": "Pontotoc Warriors and Manila Lions varsity girls basketball teams"
+    },
+    {
+      "id": "f5",
+      "statement": "Tuesday\u2019s winner will play for the championship at 7 p.m. Wednesday, Dec. 30. The loser will play for third place at 4 p.m. Wednesday.",
+      "source_ids": [
+        "draw"
+      ],
+      "evidence": "Followed the winning and losing semifinal paths on the published girls bracket.",
+      "statistics": "Dec. 30 at 7 p.m. and 4 p.m. Central.",
+      "date_context": "Records through Monday, Dec. 28, 2026. Semifinal Tuesday, Dec. 29. Placement games Wednesday, Dec. 30. All times Central.",
+      "locality": "Pontotoc, Mississippi, and Manila, Arkansas",
+      "identities": "Pontotoc Warriors and Manila Lions varsity girls basketball teams"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc and Manila have a combined 20\u20130 record when they hold opponents under 50 points this season. The two girls basketball teams meet at 7 p.m. Tuesday, Dec. 29, in the Big River Steel Lion Classic semifinals in Manila, Arkansas.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Warriors are 11\u20130 when they allow fewer than 50 and 1\u20132 when opponents reach that mark. Their one win in the latter group was a 59\u201353 victory over Louisville on Nov. 17.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Manila is 9\u20130 when it holds teams below 50 and 4\u20133 otherwise. The Lions beat Yazoo City 55\u201340 on Monday, according to K8 Sports. Pontotoc News included that result with the 15 earlier finals on Manila\u2019s MaxPreps schedule to calculate the records.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Pontotoc has won four straight, giving up 40 points to Lake Cormorant, 28 to West Point, 32 to Marion County and 47 to Forrest City. The Warriors scored 256 points in those games and allowed 147.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Tuesday\u2019s winner will play for the championship at 7 p.m. Wednesday, Dec. 30. The loser will play for third place at 4 p.m. Wednesday.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-manila-girls-lion-classic-semifinal-defense.png",
+    "sha256": "9b545e9e83220dbd56ffbe4a57cf2b412a1bce232ef9901c659f375d7e751302",
+    "alt_text": "Pontotoc is 11\u20130 and Manila is 9\u20130 when allowing fewer than 50 points. Their semifinal starts at 7 p.m. Tuesday.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-29T15:06:29.680908+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f5"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 29, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
