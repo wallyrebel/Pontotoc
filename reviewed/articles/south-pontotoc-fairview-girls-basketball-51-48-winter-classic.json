@@ -1,0 +1,178 @@
+{
+  "title": "Fairview edges South Pontotoc girls 51\u201348 at Smoky Mountain Winter Classic",
+  "excerpt": "The Cougars have lost twice by a combined seven points in Gatlinburg. South Pontotoc plays for seventh place Wednesday at 10:30 a.m. Central.",
+  "locality": "South Pontotoc High School in Pontotoc County, Mississippi, playing in Gatlinburg, Tennessee",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:south:girls-basketball:2026-12-29:fairview-final"
+  ],
+  "sources": [
+    {
+      "id": "fair",
+      "title": "Fairview tournament results, Girls Blue Game 9",
+      "url": "https://basketball.exposureevents.com/263181/fairview-al/documents/schedulestandingsbrackets?divisionteamid=5722359&divisionid=1352696",
+      "publisher": "Smoky Mountain Winter Classic",
+      "role": "event",
+      "verified_at": "2026-12-29T19:44:48.696451+00:00",
+      "verification_url": "https://basketball.exposureevents.com/263181/fairview-al/documents/schedulestandingsbrackets?divisionteamid=5722359&divisionid=1352696",
+      "published_at": null
+    },
+    {
+      "id": "south",
+      "title": "South Pontotoc bracket and Wednesday schedule",
+      "url": "https://basketball.exposureevents.com/263181/south-pontotoc-ms/documents/schedulestandingsbrackets?divisionteamid=5722353&divisionid=1352696",
+      "publisher": "Smoky Mountain Winter Classic",
+      "role": "background",
+      "verified_at": "2026-12-29T19:44:48.696451+00:00",
+      "verification_url": "https://basketball.exposureevents.com/263181/south-pontotoc-ms/documents/schedulestandingsbrackets?divisionteamid=5722353&divisionid=1352696",
+      "published_at": null
+    },
+    {
+      "id": "gym",
+      "title": "Rocky Top Sports World courts and address",
+      "url": "https://crossbar.s3.amazonaws.com/organizations/1115/uploads/a3d74d33-3090-40e1-8a29-6fcce9836283.pdf",
+      "publisher": "Smoky Mountain Winter Classic",
+      "role": "background",
+      "verified_at": "2026-12-29T19:44:48.696451+00:00",
+      "verification_url": "https://crossbar.s3.amazonaws.com/organizations/1115/uploads/a3d74d33-3090-40e1-8a29-6fcce9836283.pdf",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Fairview of Alabama beat South Pontotoc 51\u201348 Tuesday, Dec. 29, in the Girls Blue consolation bracket at the Smoky Mountain Winter Classic in Gatlinburg, Tennessee.",
+      "source_ids": [
+        "fair",
+        "south"
+      ],
+      "evidence": "The two teams\u2019 tournament sheets show the Game 9 final at Rocky Top on Dec. 29. Fairview advanced to Game 11 and South Pontotoc to Game 12.",
+      "statistics": "Fairview 51, South Pontotoc 48.",
+      "date_context": "Dec. 28\u201330, 2026. Gatlinburg times are Eastern. Mississippi times are Central.",
+      "locality": "South Pontotoc High School in Pontotoc County, Mississippi, playing in Gatlinburg, Tennessee",
+      "identities": "South Pontotoc girls varsity basketball and Fairview of Alabama, Smoky Mountain Winter Classic Girls Blue bracket"
+    },
+    {
+      "id": "f2",
+      "statement": "The Cougars have lost two games in two days by a combined seven points. Father Ryan of Tennessee beat South Pontotoc 53\u201349 in the first round Monday. Fairview opened with a 58\u201356 loss to Obion Central of Tennessee.",
+      "source_ids": [
+        "fair",
+        "south"
+      ],
+      "evidence": "The Dec. 28 results in Games 1 and 2 and Dec. 29 result in Game 9 confirm both teams\u2019 paths.",
+      "statistics": "Four points against Father Ryan and three against Fairview total seven.",
+      "date_context": "Dec. 28\u201330, 2026. Gatlinburg times are Eastern. Mississippi times are Central.",
+      "locality": "South Pontotoc High School in Pontotoc County, Mississippi, playing in Gatlinburg, Tennessee",
+      "identities": "South Pontotoc girls varsity basketball and Fairview of Alabama, Smoky Mountain Winter Classic Girls Blue bracket"
+    },
+    {
+      "id": "f3",
+      "statement": "South Pontotoc will play for seventh place at 10:30 a.m. Central on Wednesday, Dec. 30. The Cougars will face the loser of Tuesday\u2019s game between John S. Battle of Virginia and Oakman of Alabama, scheduled for 4:30 p.m. Central.",
+      "source_ids": [
+        "south",
+        "fair"
+      ],
+      "evidence": "The Game 12 line pairs South Pontotoc with L10. Game 10 is John S. Battle against Oakman on Tuesday at 5:30 p.m. Eastern.",
+      "statistics": "Game 12 is at 11:30 a.m. Eastern, or 10:30 a.m. Central.",
+      "date_context": "Dec. 28\u201330, 2026. Gatlinburg times are Eastern. Mississippi times are Central.",
+      "locality": "South Pontotoc High School in Pontotoc County, Mississippi, playing in Gatlinburg, Tennessee",
+      "identities": "South Pontotoc girls varsity basketball and Fairview of Alabama, Smoky Mountain Winter Classic Girls Blue bracket"
+    },
+    {
+      "id": "f4",
+      "statement": "Wednesday\u2019s game is on Court 3 at Rocky Top Sports World, 1870 Sports World Blvd. Tipoff in Gatlinburg is at 11:30 a.m. Eastern.",
+      "source_ids": [
+        "south",
+        "gym"
+      ],
+      "evidence": "Wednesday Game 12 shows RTSW RT3. Tournament venue key identifies RT3 at Rocky Top Sports World in Gatlinburg.",
+      "statistics": "Court 3, 11:30 a.m. Eastern, 1870 Sports World Blvd.",
+      "date_context": "Dec. 28\u201330, 2026. Gatlinburg times are Eastern. Mississippi times are Central.",
+      "locality": "South Pontotoc High School in Pontotoc County, Mississippi, playing in Gatlinburg, Tennessee",
+      "identities": "South Pontotoc girls varsity basketball and Fairview of Alabama, Smoky Mountain Winter Classic Girls Blue bracket"
+    },
+    {
+      "id": "f5",
+      "statement": "Fairview will play the winner of the Battle\u2013Oakman game for fifth place at noon Central Wednesday on Court 4.",
+      "source_ids": [
+        "fair",
+        "south"
+      ],
+      "evidence": "The winner of Game 10 meets Fairview in Game 11, the higher of the two consolation games.",
+      "statistics": "1 p.m. Eastern at RT4 is noon Central.",
+      "date_context": "Dec. 28\u201330, 2026. Gatlinburg times are Eastern. Mississippi times are Central.",
+      "locality": "South Pontotoc High School in Pontotoc County, Mississippi, playing in Gatlinburg, Tennessee",
+      "identities": "South Pontotoc girls varsity basketball and Fairview of Alabama, Smoky Mountain Winter Classic Girls Blue bracket"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Fairview of Alabama beat South Pontotoc 51\u201348 Tuesday, Dec. 29, in the Girls Blue consolation bracket at the Smoky Mountain Winter Classic in Gatlinburg, Tennessee.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Cougars have lost two games in two days by a combined seven points. Father Ryan of Tennessee beat South Pontotoc 53\u201349 in the first round Monday. Fairview opened with a 58\u201356 loss to Obion Central of Tennessee.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "South Pontotoc will play for seventh place at 10:30 a.m. Central on Wednesday, Dec. 30. The Cougars will face the loser of Tuesday\u2019s game between John S. Battle of Virginia and Oakman of Alabama, scheduled for 4:30 p.m. Central.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Wednesday\u2019s game is on Court 3 at Rocky Top Sports World, 1870 Sports World Blvd. Tipoff in Gatlinburg is at 11:30 a.m. Eastern.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Fairview will play the winner of the Battle\u2013Oakman game for fifth place at noon Central Wednesday on Court 4.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/south-pontotoc-fairview-girls-basketball-51-48-winter-classic.png",
+    "sha256": "5534c0e0c5ca8d8617d98bed31aa676a44ba3e3fbe3e0acb40e63b2fdaadcfae",
+    "alt_text": "Fairview beat South Pontotoc 51\u201348. The Cougars play Dec. 30 at 10:30 a.m. Central.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-29T19:44:48.696451+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental edition on December 29, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
