@@ -1,0 +1,218 @@
+{
+  "title": "South Pontotoc girls draw Fairview, boys face Powell County in Gatlinburg",
+  "excerpt": "Fairview lost by two in the Girls Blue opener. Powell County scored 85, the most of any team in the Boys White first round.",
+  "locality": "South Pontotoc, Mississippi, and Gatlinburg, Tennessee",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:south-pontotoc-girls:2026-12-29:fairview-preview",
+    "ms:pontotoc:south-pontotoc-boys:2026-12-29:powell-county-preview"
+  ],
+  "sources": [
+    {
+      "id": "fairview",
+      "title": "Fairview vs. South Pontotoc, Girls Blue game 9",
+      "url": "https://basketball.exposureevents.com/263181/smoky-mountain-winter-classic/teams/fairview-al?divisionteamid=5722359",
+      "publisher": "Smoky Mountain Winter Classic",
+      "role": "event",
+      "verified_at": "2026-12-29T15:13:40.566927+00:00",
+      "verification_url": "https://basketball.exposureevents.com/263181/smoky-mountain-winter-classic/teams/fairview-al?divisionteamid=5722359",
+      "published_at": null
+    },
+    {
+      "id": "powell",
+      "title": "Powell County vs. South Pontotoc, Boys White game 6",
+      "url": "https://basketball.exposureevents.com/263181/smoky-mountain-winter-classic/teams/powell-county-ky-b?divisionteamid=5722556",
+      "publisher": "Smoky Mountain Winter Classic",
+      "role": "event",
+      "verified_at": "2026-12-29T15:13:40.566927+00:00",
+      "verification_url": "https://basketball.exposureevents.com/263181/smoky-mountain-winter-classic/teams/powell-county-ky-b?divisionteamid=5722556",
+      "published_at": null
+    },
+    {
+      "id": "girls0",
+      "title": "Girls Blue results and bracket",
+      "url": "https://basketball.exposureevents.com/263181/south-pontotoc-ms/documents/schedulestandingsbrackets?divisionteamid=5722353&divisionid=1352696",
+      "publisher": "Smoky Mountain Winter Classic",
+      "role": "background",
+      "verified_at": "2026-12-29T15:13:40.566927+00:00",
+      "verification_url": "https://basketball.exposureevents.com/263181/south-pontotoc-ms/documents/schedulestandingsbrackets?divisionteamid=5722353&divisionid=1352696",
+      "published_at": null
+    },
+    {
+      "id": "boys0",
+      "title": "Boys White results and bracket",
+      "url": "https://basketball.exposureevents.com/263181/south-pontotoc-ms-b/documents/schedulestandingsbrackets?divisionteamid=5722554&divisionid=1352704",
+      "publisher": "Smoky Mountain Winter Classic",
+      "role": "background",
+      "verified_at": "2026-12-29T15:13:40.566927+00:00",
+      "verification_url": "https://basketball.exposureevents.com/263181/south-pontotoc-ms-b/documents/schedulestandingsbrackets?divisionteamid=5722554&divisionid=1352704",
+      "published_at": null
+    },
+    {
+      "id": "boys3",
+      "title": "Tournament gym addresses and court key",
+      "url": "https://crossbar.s3.amazonaws.com/organizations/1115/uploads/a3d74d33-3090-40e1-8a29-6fcce9836283.pdf",
+      "publisher": "Smoky Mountain Winter Classic",
+      "role": "background",
+      "verified_at": "2026-12-29T15:13:40.566927+00:00",
+      "verification_url": "https://crossbar.s3.amazonaws.com/organizations/1115/uploads/a3d74d33-3090-40e1-8a29-6fcce9836283.pdf",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "South Pontotoc will face the highest-scoring team from the first round of the Boys White bracket when the Cougars meet Powell County of Kentucky at 6 p.m. Central Tuesday, Dec. 29, in the Smoky Mountain Winter Classic semifinals.",
+      "source_ids": [
+        "powell",
+        "boys0"
+      ],
+      "evidence": "The event schedule pairs South Pontotoc and Powell County in Game 6 at 7 p.m. EST. Monday\u2019s four winners scored 78, 76, 61 and 85. The highest total by a losing team was 71.",
+      "statistics": "Powell County led all eight teams with 85. 7 p.m. Eastern is 6 p.m. Central.",
+      "date_context": "Games on Tuesday, Dec. 29, and Wednesday, Dec. 30, 2026. Results from Monday, Dec. 28. Central times with Tuesday venue times in Eastern.",
+      "locality": "South Pontotoc, Mississippi, and Gatlinburg, Tennessee",
+      "identities": "South Pontotoc varsity girls and boys basketball teams"
+    },
+    {
+      "id": "f2",
+      "statement": "The South Pontotoc girls play Fairview of Alabama at 10:30 a.m. Central on Court 1. Both games are at Rocky Top Sports World, 1870 Sports World Blvd. in Gatlinburg, Tennessee. The boys play on Court 6. In Gatlinburg, tipoff is at 11:30 a.m. Eastern for the girls and 7 p.m. Eastern for the boys.",
+      "source_ids": [
+        "fairview",
+        "powell",
+        "boys3"
+      ],
+      "evidence": "Both interactive team schedules list Tuesday, Dec. 29, Eastern time, at Rocky Top. The gym directory identifies RT1 and RT6 at the same complex.",
+      "statistics": "11:30 a.m. Eastern is 10:30 a.m. Central. RT1 and RT6 are courts 1 and 6.",
+      "date_context": "Games on Tuesday, Dec. 29, and Wednesday, Dec. 30, 2026. Results from Monday, Dec. 28. Central times with Tuesday venue times in Eastern.",
+      "locality": "South Pontotoc, Mississippi, and Gatlinburg, Tennessee",
+      "identities": "South Pontotoc varsity girls and boys basketball teams"
+    },
+    {
+      "id": "f3",
+      "statement": "The girls meet after the two closest games in the Girls Blue opening round. Obion Central of Tennessee edged Fairview 58\u201356, and Father Ryan beat South Pontotoc 53\u201349. The other two games ended in margins of 44 and 33 points.",
+      "source_ids": [
+        "girls0",
+        "fairview"
+      ],
+      "evidence": "The updated Girls Blue bracket and Fairview\u2019s team schedule show the 58\u201356 final. The updated bracket has Father Ryan 53, South Pontotoc 49, Gatlinburg-Pittman 74, John S. Battle 30, Bath County 67 and Oakman 34.",
+      "statistics": "58 \u2212 56 = 2, 53 \u2212 49 = 4, 74 \u2212 30 = 44 and 67 \u2212 34 = 33.",
+      "date_context": "Games on Tuesday, Dec. 29, and Wednesday, Dec. 30, 2026. Results from Monday, Dec. 28. Central times with Tuesday venue times in Eastern.",
+      "locality": "South Pontotoc, Mississippi, and Gatlinburg, Tennessee",
+      "identities": "South Pontotoc varsity girls and boys basketball teams"
+    },
+    {
+      "id": "f4",
+      "statement": "A win over Fairview would send South Pontotoc to the fifth-place game at noon Central Wednesday on Court 4. A loss would put the Cougars in the seventh-place game at 10:30 a.m. Central on Court 3. Their opponent will come from Tuesday\u2019s game between John S. Battle of Virginia and Oakman of Alabama.",
+      "source_ids": [
+        "girls0"
+      ],
+      "evidence": "Games 9 and 10 feed games 11 and 12 on Dec. 30, both at Rocky Top. John S. Battle faces Oakman in Game 10.",
+      "statistics": "1 p.m. and 11:30 a.m. Eastern on Wednesday convert to noon and 10:30 a.m. Central.",
+      "date_context": "Games on Tuesday, Dec. 29, and Wednesday, Dec. 30, 2026. Results from Monday, Dec. 28. Central times with Tuesday venue times in Eastern.",
+      "locality": "South Pontotoc, Mississippi, and Gatlinburg, Tennessee",
+      "identities": "South Pontotoc varsity girls and boys basketball teams"
+    },
+    {
+      "id": "f5",
+      "statement": "Powell County beat Brewer of Alabama 85\u201367 on Monday. South Pontotoc advanced with a 61\u201354 win over Crescent of South Carolina. Boyle County of Kentucky and Community of Tennessee meet in the other boys semifinal.",
+      "source_ids": [
+        "boys0",
+        "powell"
+      ],
+      "evidence": "Powell County\u2019s team schedule confirms the final against Brewer. The Boys White bracket lists Crescent and South Pontotoc in Game 3 and the other semifinal in Game 5.",
+      "statistics": "85\u201367 and 61\u201354.",
+      "date_context": "Games on Tuesday, Dec. 29, and Wednesday, Dec. 30, 2026. Results from Monday, Dec. 28. Central times with Tuesday venue times in Eastern.",
+      "locality": "South Pontotoc, Mississippi, and Gatlinburg, Tennessee",
+      "identities": "South Pontotoc varsity girls and boys basketball teams"
+    },
+    {
+      "id": "f6",
+      "statement": "The boys will play at 1:30 p.m. Central Wednesday, Dec. 30, either way. A win Tuesday sends them to Gatlinburg-Pittman Junior High, 150 Proffitt Road, for the championship. A loss keeps them at Rocky Top for the third-place game on Court 5.",
+      "source_ids": [
+        "boys0",
+        "boys3"
+      ],
+      "evidence": "Winners of Games 5 and 6 meet at GP2. The losers meet at RT5 at the same time. The gym key identifies GP2 as the junior high.",
+      "statistics": "Both games start at 2:30 p.m. Eastern, or 1:30 p.m. Central.",
+      "date_context": "Games on Tuesday, Dec. 29, and Wednesday, Dec. 30, 2026. Results from Monday, Dec. 28. Central times with Tuesday venue times in Eastern.",
+      "locality": "South Pontotoc, Mississippi, and Gatlinburg, Tennessee",
+      "identities": "South Pontotoc varsity girls and boys basketball teams"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "South Pontotoc will face the highest-scoring team from the first round of the Boys White bracket when the Cougars meet Powell County of Kentucky at 6 p.m. Central Tuesday, Dec. 29, in the Smoky Mountain Winter Classic semifinals.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The South Pontotoc girls play Fairview of Alabama at 10:30 a.m. Central on Court 1. Both games are at Rocky Top Sports World, 1870 Sports World Blvd. in Gatlinburg, Tennessee. The boys play on Court 6. In Gatlinburg, tipoff is at 11:30 a.m. Eastern for the girls and 7 p.m. Eastern for the boys.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The girls meet after the two closest games in the Girls Blue opening round. Obion Central of Tennessee edged Fairview 58\u201356, and Father Ryan beat South Pontotoc 53\u201349. The other two games ended in margins of 44 and 33 points.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "A win over Fairview would send South Pontotoc to the fifth-place game at noon Central Wednesday on Court 4. A loss would put the Cougars in the seventh-place game at 10:30 a.m. Central on Court 3. Their opponent will come from Tuesday\u2019s game between John S. Battle of Virginia and Oakman of Alabama.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Powell County beat Brewer of Alabama 85\u201367 on Monday. South Pontotoc advanced with a 61\u201354 win over Crescent of South Carolina. Boyle County of Kentucky and Community of Tennessee meet in the other boys semifinal.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "The boys will play at 1:30 p.m. Central Wednesday, Dec. 30, either way. A win Tuesday sends them to Gatlinburg-Pittman Junior High, 150 Proffitt Road, for the championship. A loss keeps them at Rocky Top for the third-place game on Court 5.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/south-pontotoc-fairview-powell-county-gatlinburg-tuesday-schedule.png",
+    "sha256": "7f8634586c4b2108379919fcce66ca15ad690ad473312127912ca65ba14e36e1",
+    "alt_text": "South Pontotoc plays Fairview at 10:30 a.m. and Powell County at 6 p.m. Central on Dec. 29. Gatlinburg is one hour ahead.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-29T15:13:40.566927+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f3",
+      "f5"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 29, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
