@@ -1,0 +1,200 @@
+{
+  "title": "Pontotoc rain chances climb to 90% Sunday night, with showers likely Monday morning",
+  "excerpt": "The hourly forecast puts Pontotoc\u2019s rain chance at 19% at 5 p.m. Sunday and 70% at 6 p.m. Showers could linger into the Monday commute.",
+  "locality": "Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:nws:2027-01-03:weekend-rain-sunday-night"
+  ],
+  "sources": [
+    {
+      "id": "update",
+      "title": "Dec. 29 regional outlook for the holiday weekend",
+      "url": "https://www.facebook.com/373092268193391/posts/1615021227333816",
+      "publisher": "National Weather Service in Memphis",
+      "role": "event",
+      "verified_at": "2026-12-29T15:03:14.227073+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vdUpJ5VAA1j.rss",
+      "published_at": "2026-12-29T09:14:16+00:00"
+    },
+    {
+      "id": "discussion",
+      "title": "Dec. 29 Memphis area forecast discussion",
+      "url": "https://api.weather.gov/products/ef288b68-9417-42ab-b9c3-21cd6f60f068",
+      "publisher": "National Weather Service in Memphis",
+      "role": "event",
+      "verified_at": "2026-12-29T15:03:14.227073+00:00",
+      "verification_url": "https://api.weather.gov/products/ef288b68-9417-42ab-b9c3-21cd6f60f068",
+      "published_at": "2026-12-29T11:27:00+00:00"
+    },
+    {
+      "id": "hourly",
+      "title": "Hourly temperatures and precipitation chances in Pontotoc",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "publisher": "National Weather Service in Memphis",
+      "role": "background",
+      "verified_at": "2026-12-29T15:03:14.227073+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "published_at": "2026-12-29T11:15:29+00:00"
+    },
+    {
+      "id": "point",
+      "title": "Pontotoc daily and overnight forecast",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "publisher": "National Weather Service in Memphis",
+      "role": "background",
+      "verified_at": "2026-12-29T15:03:14.227073+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "published_at": "2026-12-29T11:15:29+00:00"
+    },
+    {
+      "id": "local",
+      "title": "Local forecast and updates for Pontotoc",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "publisher": "National Weather Service in Memphis",
+      "role": "background",
+      "verified_at": "2026-12-29T15:03:14.227073+00:00",
+      "verification_url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc\u2019s chance of showers rises to 90% Sunday night, Jan. 3, after a mostly cloudy day with a high near 62 degrees, according to the National Weather Service in Memphis.",
+      "source_ids": [
+        "point",
+        "update",
+        "local"
+      ],
+      "evidence": "The Pontotoc point forecast shows mostly cloudy skies, a high of 62 and a 20% chance of showers Sunday, then a 90% chance overnight. The regional forecast identifies late Sunday as the next significant rain chance.",
+      "statistics": "Jan. 3, 2027. High 62 degrees. 90% Sunday night.",
+      "date_context": "Tuesday, Dec. 29, 2026, 5:15 a.m. Central point forecast. Jan. 1\u20134, 2027. Midnight is the start of Monday, Jan. 4. All times Central.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service in Memphis, Pontotoc forecast point"
+    },
+    {
+      "id": "f2",
+      "statement": "For people planning the last day of the holiday weekend, the biggest change comes in the early evening. Tuesday morning\u2019s hourly forecast puts the chance of precipitation at 19% at noon and 5 p.m. Sunday, then 70% at 6 p.m. and 87% at midnight.",
+      "source_ids": [
+        "hourly"
+      ],
+      "evidence": "The hourly table for local Sunday afternoon, evening and the first hour of Monday gives distinct probabilities at each time.",
+      "statistics": "Noon and 5 p.m. 19%, 6 p.m. 70%, midnight 87%.",
+      "date_context": "Tuesday, Dec. 29, 2026, 5:15 a.m. Central point forecast. Jan. 1\u20134, 2027. Midnight is the start of Monday, Jan. 4. All times Central.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service in Memphis, Pontotoc forecast point"
+    },
+    {
+      "id": "f3",
+      "statement": "Showers could carry into the Monday morning commute. At 6 a.m. Jan. 4, the forecast calls for 49 degrees and a 64% chance of precipitation. By noon, the temperature could reach 56 degrees and the chance of precipitation drops to 49%.",
+      "source_ids": [
+        "hourly",
+        "point"
+      ],
+      "evidence": "Monday starts with showers likely. Grid values at 6 a.m. and noon show rising temperatures and decreasing precipitation chances.",
+      "statistics": "6 a.m. 49 degrees and 64%. Noon 56 degrees and 49%.",
+      "date_context": "Tuesday, Dec. 29, 2026, 5:15 a.m. Central point forecast. Jan. 1\u20134, 2027. Midnight is the start of Monday, Jan. 4. All times Central.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service in Memphis, Pontotoc forecast point"
+    },
+    {
+      "id": "f4",
+      "statement": "Forecasters said Tuesday they were increasingly confident that showers would spread across the Mid-South late in the weekend and early next week. The exact path of the weather system remains uncertain.",
+      "source_ids": [
+        "discussion",
+        "update"
+      ],
+      "evidence": "Memphis discussion notes that the trough and front develop over the Rockies and that confidence in widespread showers exceeds confidence about the track.",
+      "statistics": "None asserted.",
+      "date_context": "Tuesday, Dec. 29, 2026, 5:15 a.m. Central point forecast. Jan. 1\u20134, 2027. Midnight is the start of Monday, Jan. 4. All times Central.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service in Memphis, Pontotoc forecast point"
+    },
+    {
+      "id": "f5",
+      "statement": "Earlier in the weekend, Pontotoc could reach 61 degrees on New Year\u2019s Day and 63 on Saturday. The weather service puts the chance of showers at 30% Friday. Saturday\u2019s hourly forecast shows a 10% chance of precipitation at noon.",
+      "source_ids": [
+        "point",
+        "hourly",
+        "discussion"
+      ],
+      "evidence": "Friday high and daytime chance are from the point forecast. Saturday high is 63 with 10% in the hourly table at noon.",
+      "statistics": "Friday 61 and 30%. Saturday 63 and 10% at noon.",
+      "date_context": "Tuesday, Dec. 29, 2026, 5:15 a.m. Central point forecast. Jan. 1\u20134, 2027. Midnight is the start of Monday, Jan. 4. All times Central.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "National Weather Service in Memphis, Pontotoc forecast point"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc\u2019s chance of showers rises to 90% Sunday night, Jan. 3, after a mostly cloudy day with a high near 62 degrees, according to the National Weather Service in Memphis.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "For people planning the last day of the holiday weekend, the biggest change comes in the early evening. Tuesday morning\u2019s hourly forecast puts the chance of precipitation at 19% at noon and 5 p.m. Sunday, then 70% at 6 p.m. and 87% at midnight.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Showers could carry into the Monday morning commute. At 6 a.m. Jan. 4, the forecast calls for 49 degrees and a 64% chance of precipitation. By noon, the temperature could reach 56 degrees and the chance of precipitation drops to 49%.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Forecasters said Tuesday they were increasingly confident that showers would spread across the Mid-South late in the weekend and early next week. The exact path of the weather system remains uncertain.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Earlier in the weekend, Pontotoc could reach 61 degrees on New Year\u2019s Day and 63 on Saturday. The weather service puts the chance of showers at 30% Friday. Saturday\u2019s hourly forecast shows a 10% chance of precipitation at noon.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-sunday-night-rain-january-weekend-forecast.png",
+    "sha256": "ee07f8063b9e9d7fc6f3d34026cdab9a5fbee11f81820607819520f5b84d1cbd",
+    "alt_text": "Pontotoc precipitation chances rise from 19% at 5 p.m. to 70% at 6 p.m. Sunday, then reach 64% at 6 a.m. Monday.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-29T15:03:14.227073+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 29, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
