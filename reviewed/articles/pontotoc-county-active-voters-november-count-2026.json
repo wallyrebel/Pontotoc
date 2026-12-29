@@ -1,0 +1,229 @@
+{
+  "title": "Pontotoc County gains 89 active voters in November but trails last year by 464",
+  "excerpt": "A review of all 82 counties found 22 with fewer active voters than a year earlier. Pontotoc County had 20,364 in November, up from 20,275 in October.",
+  "locality": "Pontotoc County, Mississippi, and neighboring counties. Statewide comparison.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:active-voter-count:2026-11:county-comparison"
+  ],
+  "sources": [
+    {
+      "id": "new",
+      "title": "November 2026 active voters by county (PDF)",
+      "url": "https://www.sos.ms.gov/sites/default/files/active-voter-count-reports/2026November%20Voter%20Count%20Red.pdf",
+      "publisher": "Mississippi Secretary of State",
+      "role": "event",
+      "verified_at": "2026-12-29T22:06:24.014940+00:00",
+      "verification_url": "https://www.sos.ms.gov/sites/default/files/active-voter-count-reports/2026November%20Voter%20Count%20Red.pdf",
+      "published_at": null
+    },
+    {
+      "id": "old",
+      "title": "November 2025 active voters by county (PDF)",
+      "url": "https://www.sos.ms.gov/sites/default/files/active-voter-count-reports/2025November%20Voter%20Count%20Red.pdf",
+      "publisher": "Mississippi Secretary of State",
+      "role": "background",
+      "verified_at": "2026-12-29T22:06:24.014940+00:00",
+      "verification_url": "https://www.sos.ms.gov/sites/default/files/active-voter-count-reports/2025November%20Voter%20Count%20Red.pdf",
+      "published_at": null
+    },
+    {
+      "id": "oct",
+      "title": "October 2026 report (PDF)",
+      "url": "https://www.sos.ms.gov/sites/default/files/active-voter-count-reports/2026October%20Voter%20Count%20Red.pdf",
+      "publisher": "Mississippi Secretary of State",
+      "role": "background",
+      "verified_at": "2026-12-29T22:06:24.014940+00:00",
+      "verification_url": "https://www.sos.ms.gov/sites/default/files/active-voter-count-reports/2026October%20Voter%20Count%20Red.pdf",
+      "published_at": null
+    },
+    {
+      "id": "aug",
+      "title": "August 2026 report (PDF)",
+      "url": "https://www.sos.ms.gov/sites/default/files/active-voter-count-reports/2026August%20Voter%20Count%20Red.pdf",
+      "publisher": "Mississippi Secretary of State",
+      "role": "background",
+      "verified_at": "2026-12-29T22:06:24.014940+00:00",
+      "verification_url": "https://www.sos.ms.gov/sites/default/files/active-voter-count-reports/2026August%20Voter%20Count%20Red.pdf",
+      "published_at": null
+    },
+    {
+      "id": "list",
+      "title": "Monthly voter count archive",
+      "url": "https://www.sos.ms.gov/elections-voting/active-voter-count-reports",
+      "publisher": "Mississippi Secretary of State",
+      "role": "background",
+      "verified_at": "2026-12-29T22:06:24.014940+00:00",
+      "verification_url": "https://www.sos.ms.gov/elections-voting/active-voter-count-reports",
+      "published_at": null
+    },
+    {
+      "id": "check",
+      "title": "Y\u2019all Vote registration tools",
+      "url": "https://www.sos.ms.gov/yall-vote",
+      "publisher": "Mississippi Secretary of State",
+      "role": "background",
+      "verified_at": "2026-12-29T22:06:24.014940+00:00",
+      "verification_url": "https://www.sos.ms.gov/yall-vote",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County had 20,364 active voters in November, up 89 from October but down 464 from a year earlier, according to the Mississippi secretary of state\u2019s latest county figures.",
+      "source_ids": [
+        "new",
+        "old",
+        "oct",
+        "list"
+      ],
+      "evidence": "Line 58 in the three county tables. The latest month in the state archive is November 2026.",
+      "statistics": "20,364 minus 20,275 is 89. A year earlier the count was 20,828.",
+      "date_context": "November 2026, latest published monthly record as of Dec. 29. Comparisons with August and October 2026 and November 2025.",
+      "locality": "Pontotoc County, Mississippi, and neighboring counties. Statewide comparison.",
+      "identities": "Pontotoc County active voter counts in the Mississippi secretary of state\u2019s reports"
+    },
+    {
+      "id": "f2",
+      "statement": "Pontotoc was one of 22 Mississippi counties with fewer active voters than in November 2025. The county\u2019s total fell 2.2%. Only five counties had a larger decline by number of voters, a Pontotoc News comparison of all 82 counties found.",
+      "source_ids": [
+        "new",
+        "old"
+      ],
+      "evidence": "Matched the active voter column by county in both reports. DeSoto, Harrison, Jones, Lowndes and Coahoma had larger declines by count.",
+      "statistics": "464 divided by 20,828 is 2.23%. Five counties had larger numeric losses.",
+      "date_context": "November 2026, latest published monthly record as of Dec. 29. Comparisons with August and October 2026 and November 2025.",
+      "locality": "Pontotoc County, Mississippi, and neighboring counties. Statewide comparison.",
+      "identities": "Pontotoc County active voter counts in the Mississippi secretary of state\u2019s reports"
+    },
+    {
+      "id": "f3",
+      "statement": "The statewide count rose by 11,420 over the same period. Adding the county figures gives 1,906,701 active voters in November 2026, up from 1,895,281 in November 2025.",
+      "source_ids": [
+        "new",
+        "old"
+      ],
+      "evidence": "Each report contains 82 rows. Checked each active count against the column in the original PDF before adding them.",
+      "statistics": "1,906,701 minus 1,895,281 is 11,420.",
+      "date_context": "November 2026, latest published monthly record as of Dec. 29. Comparisons with August and October 2026 and November 2025.",
+      "locality": "Pontotoc County, Mississippi, and neighboring counties. Statewide comparison.",
+      "identities": "Pontotoc County active voter counts in the Mississippi secretary of state\u2019s reports"
+    },
+    {
+      "id": "f4",
+      "statement": "Among neighboring counties, Lee gained 2,515 active voters and Lafayette gained 904. Union added 369 and Chickasaw added 319. Calhoun\u2019s count fell by 93.",
+      "source_ids": [
+        "new",
+        "old"
+      ],
+      "evidence": "November year-over-year differences in the five named county rows.",
+      "statistics": "Lee 51,428 vs. 48,913. Lafayette 33,336 vs. 32,432. Union 17,151 vs. 16,782. Chickasaw 11,146 vs. 10,827. Calhoun 9,020 vs. 9,113.",
+      "date_context": "November 2026, latest published monthly record as of Dec. 29. Comparisons with August and October 2026 and November 2025.",
+      "locality": "Pontotoc County, Mississippi, and neighboring counties. Statewide comparison.",
+      "identities": "Pontotoc County active voter counts in the Mississippi secretary of state\u2019s reports"
+    },
+    {
+      "id": "f5",
+      "statement": "Pontotoc County has made up some ground since late summer. The county had 20,020 active voters in August, 344 fewer than in November.",
+      "source_ids": [
+        "aug",
+        "new"
+      ],
+      "evidence": "Pontotoc County is row 58 in August and November.",
+      "statistics": "20,364 minus 20,020 is 344.",
+      "date_context": "November 2026, latest published monthly record as of Dec. 29. Comparisons with August and October 2026 and November 2025.",
+      "locality": "Pontotoc County, Mississippi, and neighboring counties. Statewide comparison.",
+      "identities": "Pontotoc County active voter counts in the Mississippi secretary of state\u2019s reports"
+    },
+    {
+      "id": "f6",
+      "statement": "The reports count people listed as active in the state\u2019s registration system. They do not measure turnout or explain why a county\u2019s total changed. Residents can check their own status by selecting \u201cVoter Registration Verification\u201d on the state\u2019s Y\u2019all Vote page.",
+      "source_ids": [
+        "new",
+        "list",
+        "check"
+      ],
+      "evidence": "The table describes the Statewide Election Management System and provides aggregate active counts only. Verified that the named link opens the registration lookup.",
+      "statistics": "None asserted",
+      "date_context": "November 2026, latest published monthly record as of Dec. 29. Comparisons with August and October 2026 and November 2025.",
+      "locality": "Pontotoc County, Mississippi, and neighboring counties. Statewide comparison.",
+      "identities": "Pontotoc County active voter counts in the Mississippi secretary of state\u2019s reports"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County had 20,364 active voters in November, up 89 from October but down 464 from a year earlier, according to the Mississippi secretary of state\u2019s latest county figures.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Pontotoc was one of 22 Mississippi counties with fewer active voters than in November 2025. The county\u2019s total fell 2.2%. Only five counties had a larger decline by number of voters, a Pontotoc News comparison of all 82 counties found.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The statewide count rose by 11,420 over the same period. Adding the county figures gives 1,906,701 active voters in November 2026, up from 1,895,281 in November 2025.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Among neighboring counties, Lee gained 2,515 active voters and Lafayette gained 904. Union added 369 and Chickasaw added 319. Calhoun\u2019s count fell by 93.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Pontotoc County has made up some ground since late summer. The county had 20,020 active voters in August, 344 fewer than in November.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "The reports count people listed as active in the state\u2019s registration system. They do not measure turnout or explain why a county\u2019s total changed. Residents can check their own status by selecting \u201cVoter Registration Verification\u201d on the state\u2019s Y\u2019all Vote page.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-county-active-voters-november-count-2026.png",
+    "sha256": "d810a80d37594f7313fcde22523af1cc7dbc7c6b7172c3d8189a283473bfd672",
+    "alt_text": "Pontotoc County had 20,828 active voters in November 2025, 20,275 in October 2026 and 20,364 in November 2026.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-29T22:06:24.014940+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental edition on December 29, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
