@@ -1,0 +1,166 @@
+{
+  "title": "Pontotoc Community Theater sets Jan. 28 for full run of \u201cMouse in the House\u201d",
+  "excerpt": "Rehearsals resume Jan. 4 with pages 11 through 20. The theater lists three January blocking sessions before the cast starts running full acts.",
+  "locality": "Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:community-theater:2027-01:mouse-in-the-house-blocking-calendar"
+  ],
+  "sources": [
+    {
+      "id": "calendar",
+      "title": "January rehearsal calendar and cast instructions",
+      "url": "https://www.facebook.com/1413015530835728/posts/1750687433735201",
+      "publisher": "Pontotoc Community Theater",
+      "role": "event",
+      "verified_at": "2026-12-29T15:00:21.939647+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7jv1zDFal.rss",
+      "published_at": "2026-12-29T00:57:01+00:00"
+    },
+    {
+      "id": "show",
+      "title": "Theater announcement of March performance dates",
+      "url": "https://www.facebook.com/1413015530835728/posts/1736820308455247",
+      "publisher": "Pontotoc Community Theater",
+      "role": "background",
+      "verified_at": "2026-12-29T15:00:21.939647+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7jv1zDFal.rss",
+      "published_at": "2026-12-17T02:42:41+00:00"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc Community Theater will skip rehearsal on New Year\u2019s Eve and resume work on \u201cMouse in the House\u201d on Monday, Jan. 4, with pages 11 through 20 of the script.",
+      "source_ids": [
+        "calendar"
+      ],
+      "evidence": "The January 2027 calendar marks Dec. 31 as no practice and Jan. 4 for blocking pages 11 through 20.",
+      "statistics": "Dec. 31, 2026, and Jan. 4, 2027. Pages 11\u201320.",
+      "date_context": "Posted Dec. 28, 2026, Central time. Rehearsals in January 2027 and performances in March 2027. All times Central.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc Community Theater and the cast of Mouse in the House"
+    },
+    {
+      "id": "f2",
+      "statement": "Rehearsals run from 6 to 8 p.m. The theater asks cast members to check the page numbers before coming to a blocking rehearsal. They need to attend only when their characters appear on the pages scheduled for that night.",
+      "source_ids": [
+        "calendar"
+      ],
+      "evidence": "The theater gives the two-hour time window and limits its page-by-page attendance instruction to blocking sessions.",
+      "statistics": "6\u20138 p.m. Central.",
+      "date_context": "Posted Dec. 28, 2026, Central time. Rehearsals in January 2027 and performances in March 2027. All times Central.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc Community Theater and the cast of Mouse in the House"
+    },
+    {
+      "id": "f3",
+      "statement": "The cast will work on pages 21 through 30 on Thursday, Jan. 7, and pages 31 through 37 on Monday, Jan. 11.",
+      "source_ids": [
+        "calendar"
+      ],
+      "evidence": "The Jan. 7 and 11 boxes on the theater\u2019s graphic list the remaining blocking assignments.",
+      "statistics": "Pages 21\u201330 and 31\u201337.",
+      "date_context": "Posted Dec. 28, 2026, Central time. Rehearsals in January 2027 and performances in March 2027. All times Central.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc Community Theater and the cast of Mouse in the House"
+    },
+    {
+      "id": "f4",
+      "statement": "The schedule then shifts to full acts. The cast will run Act One on Jan. 14 and Jan. 21 and Act Two on Jan. 18 and Jan. 25. The first full run of the play on the January calendar is Thursday, Jan. 28.",
+      "source_ids": [
+        "calendar"
+      ],
+      "evidence": "The January grid assigns Act One to two Thursdays and Act Two to two Mondays. Jan. 28 reads Run Entire Play.",
+      "statistics": "Jan. 14, 18, 21, 25 and 28, 2027.",
+      "date_context": "Posted Dec. 28, 2026, Central time. Rehearsals in January 2027 and performances in March 2027. All times Central.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc Community Theater and the cast of Mouse in the House"
+    },
+    {
+      "id": "f5",
+      "statement": "The theater has scheduled performances for March 5\u20137 at 106A North Main St. in Pontotoc. It asks cast members to check its Facebook page for rehearsal changes.",
+      "source_ids": [
+        "show",
+        "calendar"
+      ],
+      "evidence": "The prior cast announcement includes the March dates and the theater address. The current notice directs cast members to the theater\u2019s Facebook page for updates.",
+      "statistics": "March 5\u20137, 2027. 106A North Main St.",
+      "date_context": "Posted Dec. 28, 2026, Central time. Rehearsals in January 2027 and performances in March 2027. All times Central.",
+      "locality": "Pontotoc, Mississippi",
+      "identities": "Pontotoc Community Theater and the cast of Mouse in the House"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc Community Theater will skip rehearsal on New Year\u2019s Eve and resume work on \u201cMouse in the House\u201d on Monday, Jan. 4, with pages 11 through 20 of the script.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Rehearsals run from 6 to 8 p.m. The theater asks cast members to check the page numbers before coming to a blocking rehearsal. They need to attend only when their characters appear on the pages scheduled for that night.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The cast will work on pages 21 through 30 on Thursday, Jan. 7, and pages 31 through 37 on Monday, Jan. 11.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The schedule then shifts to full acts. The cast will run Act One on Jan. 14 and Jan. 21 and Act Two on Jan. 18 and Jan. 25. The first full run of the play on the January calendar is Thursday, Jan. 28.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The theater has scheduled performances for March 5\u20137 at 106A North Main St. in Pontotoc. It asks cast members to check its Facebook page for rehearsal changes.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-theater-mouse-house-january-rehearsal-calendar.png",
+    "sha256": "6251384c0bff5ad422ddd9741752b807ba608d168ce2b81eb6faeb4928fb2495",
+    "alt_text": "Blocking rehearsals run from 6 to 8 p.m. Jan. 4 for pages 11\u201320, Jan. 7 for pages 21\u201330 and Jan. 11 for pages 31\u201337.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-29T15:00:21.939647+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f4"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 29, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
