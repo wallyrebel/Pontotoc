@@ -1,0 +1,229 @@
+{
+  "title": "South Pontotoc boys beat Crescent 61\u201354 to reach Winter Classic semifinals",
+  "excerpt": "South Pontotoc reached 60 points for the first time since Nov. 19. The Cougars play Tuesday at 6 p.m. Central on Court 6 at Rocky Top Sports World.",
+  "locality": "South Pontotoc High School in Pontotoc County, Mississippi, playing in Gatlinburg, Tennessee",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:south:boys-basketball:2026-12-28:crescent-final"
+  ],
+  "sources": [
+    {
+      "id": "result",
+      "title": "Boys White results and semifinal bracket",
+      "url": "https://basketball.exposureevents.com/263181/south-pontotoc-ms-b/documents/schedulestandingsbrackets?divisionteamid=5722554&divisionid=1352704",
+      "publisher": "Smoky Mountain Sports",
+      "role": "event",
+      "verified_at": "2026-12-29T02:06:30.448539+00:00",
+      "verification_url": "https://basketball.exposureevents.com/263181/south-pontotoc-ms-b/documents/schedulestandingsbrackets?divisionteamid=5722554&divisionid=1352704",
+      "published_at": null
+    },
+    {
+      "id": "cougars",
+      "title": "South Pontotoc game times and courts",
+      "url": "https://basketball.exposureevents.com/263181/smoky-mountain-winter-classic/teams/south-pontotoc-ms-b?divisionteamid=5722554",
+      "publisher": "Smoky Mountain Sports",
+      "role": "event",
+      "verified_at": "2026-12-29T02:06:30.448539+00:00",
+      "verification_url": "https://basketball.exposureevents.com/263181/smoky-mountain-winter-classic/teams/south-pontotoc-ms-b?divisionteamid=5722554",
+      "published_at": null
+    },
+    {
+      "id": "tigers",
+      "title": "Crescent tournament results",
+      "url": "https://basketball.exposureevents.com/263181/smoky-mountain-winter-classic/teams/crescent-sc-b?divisionteamid=5722555",
+      "publisher": "Smoky Mountain Sports",
+      "role": "event",
+      "verified_at": "2026-12-29T02:06:30.448539+00:00",
+      "verification_url": "https://basketball.exposureevents.com/263181/smoky-mountain-winter-classic/teams/crescent-sc-b?divisionteamid=5722555",
+      "published_at": null
+    },
+    {
+      "id": "gym",
+      "title": "Boys White bracket and gym addresses",
+      "url": "https://crossbar.s3.amazonaws.com/organizations/1115/uploads/a3d74d33-3090-40e1-8a29-6fcce9836283.pdf",
+      "publisher": "Smoky Mountain Sports",
+      "role": "background",
+      "verified_at": "2026-12-29T02:06:30.448539+00:00",
+      "verification_url": "https://crossbar.s3.amazonaws.com/organizations/1115/uploads/a3d74d33-3090-40e1-8a29-6fcce9836283.pdf",
+      "published_at": null
+    },
+    {
+      "id": "ms",
+      "title": "South Pontotoc boys season schedule",
+      "url": "https://www.maxpreps.com/ms/pontotoc/south-pontotoc-cougars/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-29T02:06:30.448539+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/south-pontotoc-cougars/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "sc",
+      "title": "Crescent boys season schedule",
+      "url": "https://www.maxpreps.com/sc/iva/crescent-tigers/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-29T02:06:30.448539+00:00",
+      "verification_url": "https://www.maxpreps.com/sc/iva/crescent-tigers/basketball/schedule/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "South Pontotoc\u2019s boys reached 60 points for the first time in more than a month Monday, beating Crescent of South Carolina 61\u201354 in the Smoky Mountain Winter Classic in Gatlinburg, Tennessee.",
+      "source_ids": [
+        "result",
+        "cougars",
+        "tigers",
+        "ms"
+      ],
+      "evidence": "The tournament results and both team schedules show the Cougars winning Game 3. The last South Pontotoc game at or above 60 was Nov. 19.",
+      "statistics": "61\u201354 on Dec. 28.",
+      "date_context": "Dec. 28\u201330, 2026. Tournament times Eastern, converted to Central for Mississippi readers.",
+      "locality": "South Pontotoc High School in Pontotoc County, Mississippi, playing in Gatlinburg, Tennessee",
+      "identities": "South Pontotoc Cougars and Crescent Tigers varsity boys basketball teams"
+    },
+    {
+      "id": "f2",
+      "statement": "The Cougars had gone 10 games without reaching 60 since a 66\u201354 win over Lafayette on Nov. 19. South Pontotoc scored at least 60 three times during a four-game winning streak that month.",
+      "source_ids": [
+        "ms"
+      ],
+      "evidence": "The Cougars scored 54, 66, 63 and 66 from Nov. 10 to Nov. 19. The next ten scores were all 55 or lower.",
+      "statistics": "Three games of 60 or more in the four wins.",
+      "date_context": "Dec. 28\u201330, 2026. Tournament times Eastern, converted to Central for Mississippi readers.",
+      "locality": "South Pontotoc High School in Pontotoc County, Mississippi, playing in Gatlinburg, Tennessee",
+      "identities": "South Pontotoc Cougars and Crescent Tigers varsity boys basketball teams"
+    },
+    {
+      "id": "f3",
+      "statement": "Monday\u2019s seven-point win was South Pontotoc\u2019s narrowest of the season. The Cougars improved to 7\u201310. Each of their previous six wins came by at least nine points. They beat Bruce 55\u201341 on Dec. 17 in their last outing before the trip to Tennessee.",
+      "source_ids": [
+        "result",
+        "ms"
+      ],
+      "evidence": "The first six victories came by 9, 36, 29, 12, 22 and 14. One more win after a 6\u201310 start.",
+      "statistics": "61 minus 54 is 7.",
+      "date_context": "Dec. 28\u201330, 2026. Tournament times Eastern, converted to Central for Mississippi readers.",
+      "locality": "South Pontotoc High School in Pontotoc County, Mississippi, playing in Gatlinburg, Tennessee",
+      "identities": "South Pontotoc Cougars and Crescent Tigers varsity boys basketball teams"
+    },
+    {
+      "id": "f4",
+      "statement": "Crescent had scored at least 65 points in seven straight games before losing 62\u201358 at Franklin County on Dec. 19. The Tigers opened the tournament with a 7\u20133 record.",
+      "source_ids": [
+        "sc"
+      ],
+      "evidence": "Reviewed all ten results against the game sheets and both teams\u2019 schedules.",
+      "statistics": "Crescent scored 67, 75, 86, 80, 78, 66 and 73 in the seven games.",
+      "date_context": "Dec. 28\u201330, 2026. Tournament times Eastern, converted to Central for Mississippi readers.",
+      "locality": "South Pontotoc High School in Pontotoc County, Mississippi, playing in Gatlinburg, Tennessee",
+      "identities": "South Pontotoc Cougars and Crescent Tigers varsity boys basketball teams"
+    },
+    {
+      "id": "f5",
+      "statement": "The Cougars advance to the Boys White semifinals. They will play the winner of Monday\u2019s game between Powell County of Kentucky and Brewer of Alabama. Tipoff is set for 7 p.m. Eastern, or 6 p.m. Central, Tuesday on Court 6 at Rocky Top Sports World, 1870 Sports World Blvd.",
+      "source_ids": [
+        "result",
+        "cougars",
+        "gym"
+      ],
+      "evidence": "Winners of Games 3 and 4 advance to Game 6. Tournament schedule specifies EST. RT6 is at Rocky Top.",
+      "statistics": "Dec. 29 at 7 p.m. Eastern, 6 p.m. Central.",
+      "date_context": "Dec. 28\u201330, 2026. Tournament times Eastern, converted to Central for Mississippi readers.",
+      "locality": "South Pontotoc High School in Pontotoc County, Mississippi, playing in Gatlinburg, Tennessee",
+      "identities": "South Pontotoc Cougars and Crescent Tigers varsity boys basketball teams"
+    },
+    {
+      "id": "f6",
+      "statement": "Wednesday\u2019s championship and third-place games both start at 2:30 p.m. Eastern, or 1:30 p.m. Central. The finalists play at Gatlinburg-Pittman Junior High, 150 Proffitt Road. The third-place game is on Court 5 at Rocky Top.",
+      "source_ids": [
+        "result",
+        "gym"
+      ],
+      "evidence": "Game 7 for the semifinal winners is at GP2. The losers meet in Game 8 at RT5. The tournament facility key gives both addresses.",
+      "statistics": "Dec. 30 at 2:30 p.m. Eastern, 1:30 p.m. Central.",
+      "date_context": "Dec. 28\u201330, 2026. Tournament times Eastern, converted to Central for Mississippi readers.",
+      "locality": "South Pontotoc High School in Pontotoc County, Mississippi, playing in Gatlinburg, Tennessee",
+      "identities": "South Pontotoc Cougars and Crescent Tigers varsity boys basketball teams"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "South Pontotoc\u2019s boys reached 60 points for the first time in more than a month Monday, beating Crescent of South Carolina 61\u201354 in the Smoky Mountain Winter Classic in Gatlinburg, Tennessee.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Cougars had gone 10 games without reaching 60 since a 66\u201354 win over Lafayette on Nov. 19. South Pontotoc scored at least 60 three times during a four-game winning streak that month.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Monday\u2019s seven-point win was South Pontotoc\u2019s narrowest of the season. The Cougars improved to 7\u201310. Each of their previous six wins came by at least nine points. They beat Bruce 55\u201341 on Dec. 17 in their last outing before the trip to Tennessee.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Crescent had scored at least 65 points in seven straight games before losing 62\u201358 at Franklin County on Dec. 19. The Tigers opened the tournament with a 7\u20133 record.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The Cougars advance to the Boys White semifinals. They will play the winner of Monday\u2019s game between Powell County of Kentucky and Brewer of Alabama. Tipoff is set for 7 p.m. Eastern, or 6 p.m. Central, Tuesday on Court 6 at Rocky Top Sports World, 1870 Sports World Blvd.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Wednesday\u2019s championship and third-place games both start at 2:30 p.m. Eastern, or 1:30 p.m. Central. The finalists play at Gatlinburg-Pittman Junior High, 150 Proffitt Road. The third-place game is on Court 5 at Rocky Top.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/south-pontotoc-boys-crescent-61-54-winter-classic-semifinal.png",
+    "sha256": "70dfa0da9403acbf5b591783396faa2097dae113a5ddab10e9feeb756a1783d2",
+    "alt_text": "South Pontotoc defeated Crescent 61\u201354 in Gatlinburg. The Cougars play in the Boys White semifinal Tuesday at 6 p.m. Central.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-29T02:06:30.448539+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f5"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f5"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental edition on December 28, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
