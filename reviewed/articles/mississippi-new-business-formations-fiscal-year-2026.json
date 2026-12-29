@@ -1,0 +1,199 @@
+{
+  "title": "Mississippi records 63,606 new businesses in fiscal 2026, up 28.2%",
+  "excerpt": "New business formations rose by 13,988 in a year. The previous annual increase was 342, a comparison of three Mississippi reports shows.",
+  "locality": "Mississippi statewide totals and county market information for Pontotoc County readers",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:sos:fy2026:business-formations:2026-12-29"
+  ],
+  "sources": [
+    {
+      "id": "release",
+      "title": "Dec. 29 release from the secretary of state",
+      "url": "https://www.sos.ms.gov/news/fy2026-annual-report-secretary-states-office",
+      "publisher": "Mississippi Secretary of State",
+      "role": "event",
+      "verified_at": "2026-12-29T22:08:31.679863+00:00",
+      "verification_url": "https://www.sos.ms.gov/news/fy2026-annual-report-secretary-states-office",
+      "published_at": null
+    },
+    {
+      "id": "current",
+      "title": "FY2026 report download, see page 5",
+      "url": "https://mailchi.mp/e1eb2154451c/press-release-fy2026-annual-report-of-the-secretary-of-states-office",
+      "publisher": "Mississippi Secretary of State",
+      "role": "event",
+      "verified_at": "2026-12-29T22:08:31.679863+00:00",
+      "verification_url": "https://mailchi.mp/e1eb2154451c/press-release-fy2026-annual-report-of-the-secretary-of-states-office",
+      "published_at": null
+    },
+    {
+      "id": "prior",
+      "title": "FY2025 report download, page 5",
+      "url": "https://www.sos.ms.gov/news/fy2025-annual-report-secretary-states-office",
+      "publisher": "Mississippi Secretary of State",
+      "role": "background",
+      "verified_at": "2026-12-29T22:08:31.679863+00:00",
+      "verification_url": "https://www.sos.ms.gov/news/fy2025-annual-report-secretary-states-office",
+      "published_at": null
+    },
+    {
+      "id": "older",
+      "title": "FY2024 report download, page 5",
+      "url": "https://www.sos.ms.gov/news/fy2024-annual-report-secretary-states-office",
+      "publisher": "Mississippi Secretary of State",
+      "role": "background",
+      "verified_at": "2026-12-29T22:08:31.679863+00:00",
+      "verification_url": "https://www.sos.ms.gov/news/fy2024-annual-report-secretary-states-office",
+      "published_at": null
+    },
+    {
+      "id": "map",
+      "title": "Y\u2019all Business county map and free reports",
+      "url": "https://yallbusiness.sos.ms.gov/",
+      "publisher": "Mississippi Secretary of State",
+      "role": "background",
+      "verified_at": "2026-12-29T22:08:31.679863+00:00",
+      "verification_url": "https://yallbusiness.sos.ms.gov/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Mississippi recorded 63,606 new businesses in fiscal 2026, up 13,988 from the year before, according to the annual report the secretary of state\u2019s office released Tuesday, Dec. 29.",
+      "source_ids": [
+        "release",
+        "current",
+        "prior"
+      ],
+      "evidence": "The state\u2019s release links to the 2026 report. Page 5 of both reports lists new businesses formed, statewide.",
+      "statistics": "63,606 in FY2026 minus 49,618 in FY2025 gives 13,988.",
+      "date_context": "Fiscal 2024 through fiscal 2026. Release dated Dec. 29, 2026. Fiscal years are identified on the three report covers.",
+      "locality": "Mississippi statewide totals and county market information for Pontotoc County readers",
+      "identities": "Mississippi secretary of state, Business Services and Y\u2019all Business"
+    },
+    {
+      "id": "f2",
+      "statement": "The 28.2% increase followed a year in which the number barely changed. The state recorded 49,276 new businesses in fiscal 2024 and 49,618 in fiscal 2025, a gain of 342.",
+      "source_ids": [
+        "current",
+        "prior",
+        "older"
+      ],
+      "evidence": "Compared the same Business Services figure on printed page 5 of the three reports.",
+      "statistics": "13,988 divided by 49,618 gives 28.2% rounded. 49,618 minus 49,276 is 342.",
+      "date_context": "Fiscal 2024 through fiscal 2026. Release dated Dec. 29, 2026. Fiscal years are identified on the three report covers.",
+      "locality": "Mississippi statewide totals and county market information for Pontotoc County readers",
+      "identities": "Mississippi secretary of state, Business Services and Y\u2019all Business"
+    },
+    {
+      "id": "f3",
+      "statement": "The figures count business formations across Mississippi. The table gives no separate count for Pontotoc County and does not show how many of the new businesses hired employees or how many existing businesses closed.",
+      "source_ids": [
+        "current"
+      ],
+      "evidence": "The business formation figure is an aggregate reported by the state. Page 5 does not measure county jobs or business closures.",
+      "statistics": "None asserted",
+      "date_context": "Fiscal 2024 through fiscal 2026. Release dated Dec. 29, 2026. Fiscal years are identified on the three report covers.",
+      "locality": "Mississippi statewide totals and county market information for Pontotoc County readers",
+      "identities": "Mississippi secretary of state, Business Services and Y\u2019all Business"
+    },
+    {
+      "id": "f4",
+      "statement": "The office also collected $6,161,750 in annual report fees from limited liability companies, up $556,500 from fiscal 2025. The report lists that income separately from new business formations.",
+      "source_ids": [
+        "current",
+        "prior"
+      ],
+      "evidence": "The fee tables on page 5 label this line LLC Annual Reports. It is separate from the count of new firms.",
+      "statistics": "$6,161,750 in fiscal 2026 minus $5,605,250 a year earlier equals $556,500.",
+      "date_context": "Fiscal 2024 through fiscal 2026. Release dated Dec. 29, 2026. Fiscal years are identified on the three report covers.",
+      "locality": "Mississippi statewide totals and county market information for Pontotoc County readers",
+      "identities": "Mississippi secretary of state, Business Services and Y\u2019all Business"
+    },
+    {
+      "id": "f5",
+      "statement": "For a closer look at a potential market in Pontotoc County, the state\u2019s Y\u2019all Business website lets users search a map for local population and consumer data. Registered users can download free reports on buying trends.",
+      "source_ids": [
+        "current",
+        "map"
+      ],
+      "evidence": "Page 6 describes the state\u2019s business resource. The portal explains how to explore county data and register for free downloads.",
+      "statistics": "None asserted",
+      "date_context": "Fiscal 2024 through fiscal 2026. Release dated Dec. 29, 2026. Fiscal years are identified on the three report covers.",
+      "locality": "Mississippi statewide totals and county market information for Pontotoc County readers",
+      "identities": "Mississippi secretary of state, Business Services and Y\u2019all Business"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Mississippi recorded 63,606 new businesses in fiscal 2026, up 13,988 from the year before, according to the annual report the secretary of state\u2019s office released Tuesday, Dec. 29.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The 28.2% increase followed a year in which the number barely changed. The state recorded 49,276 new businesses in fiscal 2024 and 49,618 in fiscal 2025, a gain of 342.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The figures count business formations across Mississippi. The table gives no separate count for Pontotoc County and does not show how many of the new businesses hired employees or how many existing businesses closed.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The office also collected $6,161,750 in annual report fees from limited liability companies, up $556,500 from fiscal 2025. The report lists that income separately from new business formations.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "For a closer look at a potential market in Pontotoc County, the state\u2019s Y\u2019all Business website lets users search a map for local population and consumer data. Registered users can download free reports on buying trends.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-new-business-formations-fiscal-year-2026.png",
+    "sha256": "e05799ce9366820a5a3fc82e8ae14cd05e68096eaefeab6b40e7d930f3c28103",
+    "alt_text": "Mississippi recorded 49,276 new businesses in fiscal 2024, 49,618 in 2025 and 63,606 in 2026.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-29T22:08:31.679863+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental edition on December 29, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
