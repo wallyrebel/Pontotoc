@@ -1,0 +1,317 @@
+{
+  "title": "Two battlefields near Pontotoc open at sunrise on New Year\u2019s Day",
+  "excerpt": "Tupelo and Brices Cross Roads keep daylight hours Jan. 1. The Natchez Trace Parkway Visitor Center closes for the holiday.",
+  "locality": "Pontotoc, Tupelo and the Baldwyn area in northeast Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:tupelo:2027-01-01:battlefield-holiday-hours",
+    "ms:brices-cross-roads:2027-01-01:battlefield-holiday-hours"
+  ],
+  "sources": [
+    {
+      "id": "nps2",
+      "title": "Tupelo hours",
+      "url": "https://www.nps.gov/tupe/planyourvisit/hours.htm",
+      "publisher": "National Park Service",
+      "role": "event",
+      "verified_at": "2026-12-29T15:23:12.201161+00:00",
+      "verification_url": "https://www.nps.gov/tupe/planyourvisit/hours.htm",
+      "published_at": null
+    },
+    {
+      "id": "nps4",
+      "title": "Brices Cross Roads hours",
+      "url": "https://www.nps.gov/brcr/planyourvisit/hours.htm",
+      "publisher": "National Park Service",
+      "role": "event",
+      "verified_at": "2026-12-29T15:23:12.201161+00:00",
+      "verification_url": "https://www.nps.gov/brcr/planyourvisit/hours.htm",
+      "published_at": null
+    },
+    {
+      "id": "tupelo-visit",
+      "title": "Visitor center holiday schedule",
+      "url": "https://www.nps.gov/tupe/planyourvisit/index.htm",
+      "publisher": "National Park Service",
+      "role": "event",
+      "verified_at": "2026-12-29T15:23:12.201161+00:00",
+      "verification_url": "https://www.nps.gov/tupe/planyourvisit/index.htm",
+      "published_at": null
+    },
+    {
+      "id": "tupelo-sun",
+      "title": "Jan. 1 sun times in Tupelo",
+      "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-01-01&coords=34.25574,-88.73724&tz=-6",
+      "publisher": "U.S. Naval Observatory",
+      "role": "event",
+      "verified_at": "2026-12-29T15:23:12.201161+00:00",
+      "verification_url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-01-01&coords=34.25574,-88.73724&tz=-6",
+      "published_at": null
+    },
+    {
+      "id": "brices-sun",
+      "title": "Jan. 1 sun times at Brices Cross Roads",
+      "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-01-01&coords=34.50596,-88.72918&tz=-6",
+      "publisher": "U.S. Naval Observatory",
+      "role": "event",
+      "verified_at": "2026-12-29T15:23:12.201161+00:00",
+      "verification_url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-01-01&coords=34.50596,-88.72918&tz=-6",
+      "published_at": null
+    },
+    {
+      "id": "tupelo-directions",
+      "title": "Tupelo directions",
+      "url": "https://www.nps.gov/tupe/planyourvisit/directions.htm",
+      "publisher": "National Park Service",
+      "role": "background",
+      "verified_at": "2026-12-29T15:23:12.201161+00:00",
+      "verification_url": "https://www.nps.gov/tupe/planyourvisit/directions.htm",
+      "published_at": null
+    },
+    {
+      "id": "tupelo-parking",
+      "title": "Tupelo parking and paths",
+      "url": "https://www.nps.gov/tupe/planyourvisit/physical-mobility.htm",
+      "publisher": "National Park Service",
+      "role": "background",
+      "verified_at": "2026-12-29T15:23:12.201161+00:00",
+      "verification_url": "https://www.nps.gov/tupe/planyourvisit/physical-mobility.htm",
+      "published_at": null
+    },
+    {
+      "id": "brices-directions",
+      "title": "Brices Cross Roads directions",
+      "url": "https://www.nps.gov/brcr/planyourvisit/directions.htm",
+      "publisher": "National Park Service",
+      "role": "background",
+      "verified_at": "2026-12-29T15:23:12.201161+00:00",
+      "verification_url": "https://www.nps.gov/brcr/planyourvisit/directions.htm",
+      "published_at": null
+    },
+    {
+      "id": "brices-parking",
+      "title": "Brices Cross Roads parking and paths",
+      "url": "https://www.nps.gov/brcr/planyourvisit/physical-mobility.htm",
+      "publisher": "National Park Service",
+      "role": "background",
+      "verified_at": "2026-12-29T15:23:12.201161+00:00",
+      "verification_url": "https://www.nps.gov/brcr/planyourvisit/physical-mobility.htm",
+      "published_at": null
+    },
+    {
+      "id": "trust",
+      "title": "Smith\u2019s march from Pontotoc",
+      "url": "https://www.battlefields.org/learn/civil-war/battles/tupelo",
+      "publisher": "American Battlefield Trust",
+      "role": "background",
+      "verified_at": "2026-12-29T15:23:12.201161+00:00",
+      "verification_url": "https://www.battlefields.org/learn/civil-war/battles/tupelo",
+      "published_at": null
+    },
+    {
+      "id": "bricesfight",
+      "title": "Battle of Brices Cross Roads",
+      "url": "https://www.battlefields.org/learn/civil-war/battles/brices-cross-roads",
+      "publisher": "American Battlefield Trust",
+      "role": "background",
+      "verified_at": "2026-12-29T15:23:12.201161+00:00",
+      "verification_url": "https://www.battlefields.org/learn/civil-war/battles/brices-cross-roads",
+      "published_at": null
+    },
+    {
+      "id": "tupelo-info",
+      "title": "Tupelo and Harrisburg",
+      "url": "https://www.nps.gov/tupe/faqs.htm",
+      "publisher": "National Park Service",
+      "role": "background",
+      "verified_at": "2026-12-29T15:23:12.201161+00:00",
+      "verification_url": "https://www.nps.gov/tupe/faqs.htm",
+      "published_at": null
+    },
+    {
+      "id": "tupelo-conditions",
+      "title": "Tupelo alerts",
+      "url": "https://www.nps.gov/tupe/planyourvisit/conditions.htm",
+      "publisher": "National Park Service",
+      "role": "background",
+      "verified_at": "2026-12-29T15:23:12.201161+00:00",
+      "verification_url": "https://www.nps.gov/tupe/planyourvisit/conditions.htm",
+      "published_at": null
+    },
+    {
+      "id": "brices-conditions",
+      "title": "Brices Cross Roads alerts",
+      "url": "https://www.nps.gov/brcr/planyourvisit/conditions.htm",
+      "publisher": "National Park Service",
+      "role": "background",
+      "verified_at": "2026-12-29T15:23:12.201161+00:00",
+      "verification_url": "https://www.nps.gov/brcr/planyourvisit/conditions.htm",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc families can visit two Civil War battlefields on New Year\u2019s Day, but they\u2019ll need to plan for a trip without a stop at the Natchez Trace Parkway Visitor Center. The center near Tupelo closes Friday, Jan. 1. Both battlefield grounds follow a sunrise-to-sunset schedule.",
+      "source_ids": [
+        "nps2",
+        "nps4",
+        "tupelo-visit"
+      ],
+      "evidence": "Tupelo National Battlefield lists year-round daylight hours. Brices Cross Roads lists the same hours every day of the year. The visitor center at milepost 266 lists Jan. 1 as a closure.",
+      "statistics": "Friday, Jan. 1, 2027.",
+      "date_context": "Friday, Jan. 1, 2027. All times Central. History from June and July 1864.",
+      "locality": "Pontotoc, Tupelo and the Baldwyn area in northeast Mississippi",
+      "identities": "Tupelo National Battlefield, Brices Cross Roads National Battlefield Site, Natchez Trace Parkway Visitor Center and Maj. Gen. Andrew J. Smith"
+    },
+    {
+      "id": "f2",
+      "statement": "At Tupelo National Battlefield, sunrise is at 7:01 a.m. and sunset at 4:56 p.m. At Brices Cross Roads National Battlefield Site, the day starts a minute later and ends a minute earlier. Those times come from U.S. Naval Observatory calculations for the locations listed by the National Park Service.",
+      "source_ids": [
+        "tupelo-sun",
+        "brices-sun",
+        "tupelo-conditions",
+        "brices-conditions",
+        "nps2",
+        "nps4"
+      ],
+      "evidence": "Used the park coordinates rounded to five decimal places with the observatory\u2019s Jan. 1 daily service at UTC minus six. Used sunrise and sunset, excluding the additional twilight minutes.",
+      "statistics": "Tupelo 07:01\u201316:56. Brices Cross Roads 07:02\u201316:55 Central.",
+      "date_context": "Friday, Jan. 1, 2027. All times Central. History from June and July 1864.",
+      "locality": "Pontotoc, Tupelo and the Baldwyn area in northeast Mississippi",
+      "identities": "Tupelo National Battlefield, Brices Cross Roads National Battlefield Site, Natchez Trace Parkway Visitor Center and Maj. Gen. Andrew J. Smith"
+    },
+    {
+      "id": "f3",
+      "statement": "The road to the Battle of Tupelo ran through Pontotoc. Union Maj. Gen. Andrew J. Smith reached Pontotoc on July 11, 1864, then turned east two days later. Fighting began July 14 at Harrisburg, now part of Tupelo. The battle came just over a month after Confederate forces drove Union troops back at Brices Cross Roads on June 10.",
+      "source_ids": [
+        "trust",
+        "bricesfight",
+        "tupelo-info"
+      ],
+      "evidence": "The American Battlefield Trust dates Smith\u2019s arrival in Pontotoc to July 11, the eastward move two days later and the fighting to July 14\u201315, 1864. Its Brices account dates the Union retreat to June 10. The park FAQ identifies Harrisburg. Used the Trust accounts for dates because years differ in park photo captions.",
+      "statistics": "June 10 and July 11, 13 and 14, 1864.",
+      "date_context": "Friday, Jan. 1, 2027. All times Central. History from June and July 1864.",
+      "locality": "Pontotoc, Tupelo and the Baldwyn area in northeast Mississippi",
+      "identities": "Tupelo National Battlefield, Brices Cross Roads National Battlefield Site, Natchez Trace Parkway Visitor Center and Maj. Gen. Andrew J. Smith"
+    },
+    {
+      "id": "f4",
+      "statement": "To find the one-acre Tupelo memorial, follow Main Street east from the Natchez Trace Parkway for a mile. The monument is on the right. Parking is parallel to the street, and there is no curb cut. The two interpretive signs stand in the grass.",
+      "source_ids": [
+        "tupelo-directions",
+        "tupelo-parking"
+      ],
+      "evidence": "The park directions give a one-mile distance east on Main Street. Its mobility guide identifies on-street parking, the curb and two waysides in grass. Street numbers differ across park pages, so the directions use the landmark.",
+      "statistics": "One acre. One mile east. Two signs.",
+      "date_context": "Friday, Jan. 1, 2027. All times Central. History from June and July 1864.",
+      "locality": "Pontotoc, Tupelo and the Baldwyn area in northeast Mississippi",
+      "identities": "Tupelo National Battlefield, Brices Cross Roads National Battlefield Site, Natchez Trace Parkway Visitor Center and Maj. Gen. Andrew J. Smith"
+    },
+    {
+      "id": "f5",
+      "statement": "For Brices Cross Roads, take Mississippi 370 west from U.S. 45 at Baldwyn and go six miles. The lot has seven parking spaces. Visitors must cross a drainage ditch to reach the paved path to the central memorial.",
+      "source_ids": [
+        "brices-directions",
+        "brices-parking"
+      ],
+      "evidence": "The park places the site six miles west of Baldwyn and U.S. 45. The mobility guide specifies seven spaces and a ditch before the paved path.",
+      "statistics": "Six miles on Mississippi 370. Seven spaces.",
+      "date_context": "Friday, Jan. 1, 2027. All times Central. History from June and July 1864.",
+      "locality": "Pontotoc, Tupelo and the Baldwyn area in northeast Mississippi",
+      "identities": "Tupelo National Battlefield, Brices Cross Roads National Battlefield Site, Natchez Trace Parkway Visitor Center and Maj. Gen. Andrew J. Smith"
+    },
+    {
+      "id": "f6",
+      "statement": "Neither stop has public restrooms or designated accessible parking. Check the park service\u2019s alerts for each site before leaving home.",
+      "source_ids": [
+        "tupelo-parking",
+        "brices-parking",
+        "tupelo-conditions",
+        "brices-conditions"
+      ],
+      "evidence": "The two site mobility guides list no restrooms and no designated accessible spaces. Both park alert pages are linked for changes.",
+      "statistics": "None asserted.",
+      "date_context": "Friday, Jan. 1, 2027. All times Central. History from June and July 1864.",
+      "locality": "Pontotoc, Tupelo and the Baldwyn area in northeast Mississippi",
+      "identities": "Tupelo National Battlefield, Brices Cross Roads National Battlefield Site, Natchez Trace Parkway Visitor Center and Maj. Gen. Andrew J. Smith"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc families can visit two Civil War battlefields on New Year\u2019s Day, but they\u2019ll need to plan for a trip without a stop at the Natchez Trace Parkway Visitor Center. The center near Tupelo closes Friday, Jan. 1. Both battlefield grounds follow a sunrise-to-sunset schedule.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "At Tupelo National Battlefield, sunrise is at 7:01 a.m. and sunset at 4:56 p.m. At Brices Cross Roads National Battlefield Site, the day starts a minute later and ends a minute earlier. Those times come from U.S. Naval Observatory calculations for the locations listed by the National Park Service.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The road to the Battle of Tupelo ran through Pontotoc. Union Maj. Gen. Andrew J. Smith reached Pontotoc on July 11, 1864, then turned east two days later. Fighting began July 14 at Harrisburg, now part of Tupelo. The battle came just over a month after Confederate forces drove Union troops back at Brices Cross Roads on June 10.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "To find the one-acre Tupelo memorial, follow Main Street east from the Natchez Trace Parkway for a mile. The monument is on the right. Parking is parallel to the street, and there is no curb cut. The two interpretive signs stand in the grass.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "For Brices Cross Roads, take Mississippi 370 west from U.S. 45 at Baldwyn and go six miles. The lot has seven parking spaces. Visitors must cross a drainage ditch to reach the paved path to the central memorial.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Neither stop has public restrooms or designated accessible parking. Check the park service\u2019s alerts for each site before leaving home.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-new-years-day-tupelo-brices-cross-roads-battlefield-hours.png",
+    "sha256": "5886723009a5b8aa5daf53f948e1a90341414cd65a8302f4ad36711531effbfa",
+    "alt_text": "New Year\u2019s Day daylight hours are 7:01 a.m. to 4:56 p.m. at Tupelo and 7:02 a.m. to 4:55 p.m. at Brices Cross Roads. The parkway visitor center is closed.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-29T15:23:12.201161+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 29, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
