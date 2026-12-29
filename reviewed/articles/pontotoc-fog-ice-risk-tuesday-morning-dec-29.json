@@ -1,0 +1,236 @@
+{
+  "title": "Patchy fog and 29 degrees could bring ice to Pontotoc\u2019s Tuesday commute",
+  "excerpt": "The forecast for 5 to 7 a.m. Tuesday now calls for 29 degrees and patchy fog in Pontotoc. The Weather Service says ice could form on exposed surfaces.",
+  "locality": "Pontotoc, Mississippi, in the Memphis National Weather Service forecast area",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:weather:2026-12-29:commute-freezing-fog-ice-risk"
+  ],
+  "sources": [
+    {
+      "id": "notice",
+      "title": "Tuesday morning fog and ice outlook for commuters",
+      "url": "https://www.facebook.com/373092268193391/posts/1614526107383328",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-29T01:45:28.417878+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vdUpJ5VAA1j.rss",
+      "published_at": "2026-12-28T20:33:29+00:00"
+    },
+    {
+      "id": "discussion",
+      "title": "Monday evening Memphis forecast discussion",
+      "url": "https://api.weather.gov/products/3fc5349d-651d-4e66-9d1d-9acb3896b76c",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-29T01:45:28.417878+00:00",
+      "verification_url": "https://api.weather.gov/products/3fc5349d-651d-4e66-9d1d-9acb3896b76c",
+      "published_at": "2026-12-29T00:16:00+00:00"
+    },
+    {
+      "id": "hourly",
+      "title": "Pontotoc hourly forecast",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-29T01:45:28.417878+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "published_at": "2026-12-28T23:15:38+00:00"
+    },
+    {
+      "id": "forecast",
+      "title": "Pontotoc forecast for tonight and Tuesday",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-29T01:45:28.417878+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "published_at": "2026-12-28T23:15:38+00:00"
+    },
+    {
+      "id": "earlier",
+      "title": "Sunday evening forecast for Pontotoc",
+      "url": "https://pontotocnews.com/pontotoc-news/pontotoc-fog-forecast-monday-through-wednesday-december-28-30/",
+      "publisher": "Pontotoc News",
+      "role": "background",
+      "verified_at": "2026-12-29T01:45:28.417878+00:00",
+      "verification_url": "https://pontotocnews.com/pontotoc-news/pontotoc-fog-forecast-monday-through-wednesday-december-28-30/",
+      "published_at": null
+    },
+    {
+      "id": "freezing",
+      "title": "Where freezing fog can leave ice",
+      "url": "https://www.weather.gov/safety/fog-freezing",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-29T01:45:28.417878+00:00",
+      "verification_url": "https://www.weather.gov/safety/fog-freezing",
+      "published_at": null
+    },
+    {
+      "id": "driving",
+      "title": "Driving in fog",
+      "url": "https://www.weather.gov/safety/fog-driving",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-29T01:45:28.417878+00:00",
+      "verification_url": "https://www.weather.gov/safety/fog-driving",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc commuters could face a combination of patchy fog and 29-degree temperatures Tuesday morning. The National Weather Service in Memphis says a thin layer of ice could form on exposed surfaces where fog develops.",
+      "source_ids": [
+        "notice",
+        "discussion",
+        "hourly"
+      ],
+      "evidence": "The regional Tuesday commuter graphic explicitly identifies possible thin ice. Pontotoc\u2019s local hourly data shows patchy fog at 29 degrees from 5 to 7 a.m. This is a forecast, not an observed road condition.",
+      "statistics": "29 degrees Fahrenheit on Dec. 29.",
+      "date_context": "Monday evening Dec. 28 through Tuesday morning Dec. 29, 2026. Central time. Temperatures in degrees Fahrenheit.",
+      "locality": "Pontotoc, Mississippi, in the Memphis National Weather Service forecast area",
+      "identities": "National Weather Service Memphis and the Pontotoc forecast grid"
+    },
+    {
+      "id": "f2",
+      "statement": "The latest forecast puts Pontotoc three degrees colder at 5 and 6 a.m. than forecasters expected Sunday evening. It also keeps patchy fog in the forecast at 7 a.m., when the earlier outlook had it clearing.",
+      "source_ids": [
+        "hourly",
+        "earlier"
+      ],
+      "evidence": "The prior forecast showed 32 and patchy fog at 5 and 6, then 31 without fog at 7. The latest grid shows 29 and patchy fog for all three hours.",
+      "statistics": "32 minus 29 is 3 degrees.",
+      "date_context": "Monday evening Dec. 28 through Tuesday morning Dec. 29, 2026. Central time. Temperatures in degrees Fahrenheit.",
+      "locality": "Pontotoc, Mississippi, in the Memphis National Weather Service forecast area",
+      "identities": "National Weather Service Memphis and the Pontotoc forecast grid"
+    },
+    {
+      "id": "f3",
+      "statement": "The Weather Service expects temperatures in Pontotoc to fall to 32 degrees at 11 p.m. Monday and 31 at midnight. Areas of fog are possible as the temperature drops to 29 by 3 a.m.",
+      "source_ids": [
+        "hourly"
+      ],
+      "evidence": "Central time forecast grid for Pontotoc shows areas of fog at all three times.",
+      "statistics": "32 at 11 p.m., 31 at midnight, 29 at 3 a.m.",
+      "date_context": "Monday evening Dec. 28 through Tuesday morning Dec. 29, 2026. Central time. Temperatures in degrees Fahrenheit.",
+      "locality": "Pontotoc, Mississippi, in the Memphis National Weather Service forecast area",
+      "identities": "National Weather Service Memphis and the Pontotoc forecast grid"
+    },
+    {
+      "id": "f4",
+      "statement": "In its 6:16 p.m. update Monday, the Memphis office said conditions could warrant a freezing fog advisory. It listed no advisories for Mississippi at the time.",
+      "source_ids": [
+        "discussion"
+      ],
+      "evidence": "The discussion considers a possible advisory. Its Mississippi advisory list is empty. This describes the status of the bulletin at issuance.",
+      "statistics": "6:16 p.m. CST, Dec. 28.",
+      "date_context": "Monday evening Dec. 28 through Tuesday morning Dec. 29, 2026. Central time. Temperatures in degrees Fahrenheit.",
+      "locality": "Pontotoc, Mississippi, in the Memphis National Weather Service forecast area",
+      "identities": "National Weather Service Memphis and the Pontotoc forecast grid"
+    },
+    {
+      "id": "f5",
+      "statement": "Droplets in freezing fog can turn to ice on contact with surfaces at or below freezing. The Weather Service says that can happen on steps, handrails and sidewalks as well as roads. It advises drivers in fog to slow down, use low beams and leave extra space behind the vehicle ahead.",
+      "source_ids": [
+        "freezing",
+        "driving"
+      ],
+      "evidence": "Weather Service guidance explains freezing on exposed surfaces and explains how drivers can reduce glare and allow stopping distance.",
+      "statistics": "No local ice accumulation forecast.",
+      "date_context": "Monday evening Dec. 28 through Tuesday morning Dec. 29, 2026. Central time. Temperatures in degrees Fahrenheit.",
+      "locality": "Pontotoc, Mississippi, in the Memphis National Weather Service forecast area",
+      "identities": "National Weather Service Memphis and the Pontotoc forecast grid"
+    },
+    {
+      "id": "f6",
+      "statement": "By 9 a.m. Tuesday, the temperature in Pontotoc is forecast to reach 37 degrees. Patches of fog could linger until 10 a.m. before a sunny day with a high near 52.",
+      "source_ids": [
+        "hourly",
+        "forecast"
+      ],
+      "evidence": "Hourly temperature and fog at 9. The Tuesday forecast calls for patchy fog before 10, sunshine and a high near 52.",
+      "statistics": "37 degrees at 9 a.m., high near 52.",
+      "date_context": "Monday evening Dec. 28 through Tuesday morning Dec. 29, 2026. Central time. Temperatures in degrees Fahrenheit.",
+      "locality": "Pontotoc, Mississippi, in the Memphis National Weather Service forecast area",
+      "identities": "National Weather Service Memphis and the Pontotoc forecast grid"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc commuters could face a combination of patchy fog and 29-degree temperatures Tuesday morning. The National Weather Service in Memphis says a thin layer of ice could form on exposed surfaces where fog develops.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The latest forecast puts Pontotoc three degrees colder at 5 and 6 a.m. than forecasters expected Sunday evening. It also keeps patchy fog in the forecast at 7 a.m., when the earlier outlook had it clearing.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The Weather Service expects temperatures in Pontotoc to fall to 32 degrees at 11 p.m. Monday and 31 at midnight. Areas of fog are possible as the temperature drops to 29 by 3 a.m.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "In its 6:16 p.m. update Monday, the Memphis office said conditions could warrant a freezing fog advisory. It listed no advisories for Mississippi at the time.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Droplets in freezing fog can turn to ice on contact with surfaces at or below freezing. The Weather Service says that can happen on steps, handrails and sidewalks as well as roads. It advises drivers in fog to slow down, use low beams and leave extra space behind the vehicle ahead.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "By 9 a.m. Tuesday, the temperature in Pontotoc is forecast to reach 37 degrees. Patches of fog could linger until 10 a.m. before a sunny day with a high near 52.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-fog-ice-risk-tuesday-morning-dec-29.png",
+    "sha256": "0c507095722a29a9ceba090f9b4764a48d99892a1c884b1d5078c9c6c50e6cf7",
+    "alt_text": "Pontotoc could see areas of fog at 31 degrees at midnight, followed by patchy fog at 29 from 5 to 7 a.m. and at 37 at 9 a.m. Tuesday.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-29T01:45:28.417878+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f5"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental edition on December 28, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
