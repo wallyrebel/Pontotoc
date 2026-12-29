@@ -1,0 +1,191 @@
+{
+  "title": "Pontotoc forecast turns dry for midnight on New Year\u2019s Eve, with fog possible that morning",
+  "excerpt": "The weather service now expects 40 degrees as 2027 begins. Patchy fog is possible earlier Thursday when Pontotoc could drop to 27 degrees.",
+  "locality": "Pontotoc, Mississippi, National Weather Service grid MEG 82,28",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:nws:2026-12-29:midweek-fog-dry-midnight-update"
+  ],
+  "sources": [
+    {
+      "id": "outlook",
+      "title": "Dec. 29 Memphis forecast discussion for the rest of the week",
+      "url": "https://api.weather.gov/products/84825cbc-f74a-402f-9495-ddd905b97c0d",
+      "publisher": "National Weather Service in Memphis",
+      "role": "event",
+      "verified_at": "2026-12-29T22:17:39.280492+00:00",
+      "verification_url": "https://api.weather.gov/products/84825cbc-f74a-402f-9495-ddd905b97c0d",
+      "published_at": "2026-12-29T17:55:00+00:00"
+    },
+    {
+      "id": "hourly",
+      "title": "Pontotoc hourly forecast",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "publisher": "National Weather Service in Memphis",
+      "role": "background",
+      "verified_at": "2026-12-29T22:17:39.280492+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "published_at": "2026-12-29T21:05:37+00:00"
+    },
+    {
+      "id": "local",
+      "title": "Pontotoc daily forecast",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "publisher": "National Weather Service in Memphis",
+      "role": "background",
+      "verified_at": "2026-12-29T22:17:39.280492+00:00",
+      "verification_url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "published_at": null
+    },
+    {
+      "id": "prior",
+      "title": "Monday\u2019s New Year\u2019s Eve forecast",
+      "url": "https://pontotocnews.com/pontotoc-news/pontotoc-new-years-eve-midnight-temperature-shower-chance/",
+      "publisher": "Pontotoc News",
+      "role": "background",
+      "verified_at": "2026-12-29T22:17:39.280492+00:00",
+      "verification_url": "https://pontotocnews.com/pontotoc-news/pontotoc-new-years-eve-midnight-temperature-shower-chance/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The National Weather Service now expects a dry start to 2027 in Pontotoc. Tuesday afternoon\u2019s forecast puts the chance of rain at midnight at 0%, down from 21% on Monday. The temperature forecast for midnight dropped from 43 degrees to 40.",
+      "source_ids": [
+        "hourly",
+        "prior",
+        "outlook"
+      ],
+      "evidence": "Tuesday afternoon\u2019s local hourly forecast shows partly cloudy skies and 0% at midnight Friday. The Memphis discussion says dry conditions will persist into late week. Monday\u2019s archived hourly grid and published forecast agree.",
+      "statistics": "Midnight Jan. 1 was 43 degrees and 21% in Monday\u2019s forecast. Tuesday\u2019s update shows 40 and 0%.",
+      "date_context": "Tuesday, Dec. 29, 2026, 3:05 p.m. Central forecast for Dec. 30\u201331 and Jan. 1, 2027. Midnight starts Friday.",
+      "locality": "Pontotoc, Mississippi, National Weather Service grid MEG 82,28",
+      "identities": "National Weather Service in Memphis. Local temperatures and precipitation forecast."
+    },
+    {
+      "id": "f2",
+      "statement": "For anyone heading out Thursday evening, the forecast calls for 47 degrees at 6 p.m., 42 at 9 p.m. and 40 by 11 p.m. The hourly rain chance stays at zero from 6 p.m. through 5 a.m. Friday.",
+      "source_ids": [
+        "hourly",
+        "local"
+      ],
+      "evidence": "Reviewed all 12 local hourly precipitation entries from 6 p.m. Dec. 31 to 5 a.m. Jan. 1.",
+      "statistics": "47, 42 and 40 degrees at 6, 9 and 11 p.m., respectively.",
+      "date_context": "Tuesday, Dec. 29, 2026, 3:05 p.m. Central forecast for Dec. 30\u201331 and Jan. 1, 2027. Midnight starts Friday.",
+      "locality": "Pontotoc, Mississippi, National Weather Service grid MEG 82,28",
+      "identities": "National Weather Service in Memphis. Local temperatures and precipitation forecast."
+    },
+    {
+      "id": "f3",
+      "statement": "New Year\u2019s Eve could start with patchy fog and a temperature of 27 degrees at 7 a.m. The forecast puts Pontotoc back at the freezing mark by 8 a.m. and at 55 degrees by 2 p.m. Thursday, Dec. 31.",
+      "source_ids": [
+        "hourly",
+        "local",
+        "outlook"
+      ],
+      "evidence": "The local forecast puts fog between 7 and 8 a.m. Thursday. Memphis forecasters expect chilly mornings through Thursday.",
+      "statistics": "27 degrees at 7 a.m., 32 at 8 a.m. and 55 at 2 p.m. Central.",
+      "date_context": "Tuesday, Dec. 29, 2026, 3:05 p.m. Central forecast for Dec. 30\u201331 and Jan. 1, 2027. Midnight starts Friday.",
+      "locality": "Pontotoc, Mississippi, National Weather Service grid MEG 82,28",
+      "identities": "National Weather Service in Memphis. Local temperatures and precipitation forecast."
+    },
+    {
+      "id": "f4",
+      "statement": "Wednesday morning\u2019s fog could last longer. The weather service expects areas of fog in Pontotoc between 7 and 9 a.m. Dec. 30, with temperatures of 28 degrees at 7 and 31 at 8.",
+      "source_ids": [
+        "local",
+        "hourly",
+        "outlook"
+      ],
+      "evidence": "Pontotoc\u2019s Wednesday forecast shows a two-hour window for fog. The Memphis discussion anticipates fog lifting by midmorning.",
+      "statistics": "7 to 9 a.m. Wednesday. 28 and 31 degrees at 7 and 8 a.m.",
+      "date_context": "Tuesday, Dec. 29, 2026, 3:05 p.m. Central forecast for Dec. 30\u201331 and Jan. 1, 2027. Midnight starts Friday.",
+      "locality": "Pontotoc, Mississippi, National Weather Service grid MEG 82,28",
+      "identities": "National Weather Service in Memphis. Local temperatures and precipitation forecast."
+    },
+    {
+      "id": "f5",
+      "statement": "The Memphis office expects scattered showers in parts of the Mid-South on New Year\u2019s Day, mainly east of the Mississippi River. The local forecast issued Tuesday afternoon calls for a high near 62 in Pontotoc on Friday and a 30% chance of showers Friday night.",
+      "source_ids": [
+        "local",
+        "outlook"
+      ],
+      "evidence": "Memphis forecasters discuss isolated to scattered Friday showers with the best chances east of the river. The Pontotoc forecast lists a 30% chance Friday night.",
+      "statistics": "62 degrees Friday. 30% Friday night.",
+      "date_context": "Tuesday, Dec. 29, 2026, 3:05 p.m. Central forecast for Dec. 30\u201331 and Jan. 1, 2027. Midnight starts Friday.",
+      "locality": "Pontotoc, Mississippi, National Weather Service grid MEG 82,28",
+      "identities": "National Weather Service in Memphis. Local temperatures and precipitation forecast."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The National Weather Service now expects a dry start to 2027 in Pontotoc. Tuesday afternoon\u2019s forecast puts the chance of rain at midnight at 0%, down from 21% on Monday. The temperature forecast for midnight dropped from 43 degrees to 40.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "For anyone heading out Thursday evening, the forecast calls for 47 degrees at 6 p.m., 42 at 9 p.m. and 40 by 11 p.m. The hourly rain chance stays at zero from 6 p.m. through 5 a.m. Friday.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "New Year\u2019s Eve could start with patchy fog and a temperature of 27 degrees at 7 a.m. The forecast puts Pontotoc back at the freezing mark by 8 a.m. and at 55 degrees by 2 p.m. Thursday, Dec. 31.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Wednesday morning\u2019s fog could last longer. The weather service expects areas of fog in Pontotoc between 7 and 9 a.m. Dec. 30, with temperatures of 28 degrees at 7 and 31 at 8.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The Memphis office expects scattered showers in parts of the Mid-South on New Year\u2019s Day, mainly east of the Mississippi River. The local forecast issued Tuesday afternoon calls for a high near 62 in Pontotoc on Friday and a 30% chance of showers Friday night.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-new-years-eve-fog-midnight-forecast-turns-dry.png",
+    "sha256": "bc97263fa37e3f1d8a2868f46487b2e0b0495c3dbe14989745b2f89c8a4107f2",
+    "alt_text": "Pontotoc forecast for Dec. 31, 27 degrees at 7 a.m. and 47 at 6 p.m. At midnight, 40 degrees and a 0% rain chance.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-29T22:17:39.280492+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental edition on December 29, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
