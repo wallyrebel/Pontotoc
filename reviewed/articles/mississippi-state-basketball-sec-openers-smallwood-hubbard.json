@@ -1,0 +1,271 @@
+{
+  "title": "Smallwood and Hubbard score 23 apiece as Mississippi State teams finish 15\u20130 at home before SEC play",
+  "excerpt": "The women visit Missouri at 3 p.m. Thursday on SEC Network+. The men host Alabama at 5 p.m. Saturday on SEC Network.",
+  "locality": "Starkville, Mississippi. Statewide doubleheader and SEC viewing guide for Mississippi readers.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:msu:womens-basketball:2026-12-28:jackson-state-final",
+    "ms:msu:mens-basketball:2026-12-28:campbell-final"
+  ],
+  "sources": [
+    {
+      "id": "women",
+      "title": "Jackson State box score",
+      "url": "https://hailstate.com/sports/womens-basketball/stats/2026-27/jackson-state/boxscore/28010",
+      "publisher": "Mississippi State Athletics",
+      "role": "event",
+      "verified_at": "2026-12-29T22:02:07.136853+00:00",
+      "verification_url": "https://hailstate.com/sports/womens-basketball/stats/2026-27/jackson-state/boxscore/28010",
+      "published_at": null
+    },
+    {
+      "id": "men",
+      "title": "Campbell box score",
+      "url": "https://hailstate.com/sports/mens-basketball/stats/2026-27/campbell/boxscore/27813",
+      "publisher": "Mississippi State Athletics",
+      "role": "event",
+      "verified_at": "2026-12-29T22:02:07.136853+00:00",
+      "verification_url": "https://hailstate.com/sports/mens-basketball/stats/2026-27/campbell/boxscore/27813",
+      "published_at": null
+    },
+    {
+      "id": "wg",
+      "title": "Women\u2019s game report and SEC opener",
+      "url": "https://hailstate.com/news/2026/12/28/womens-basketball-bulldogs-move-to-13-1-with-win-over-jackson-state",
+      "publisher": "Mississippi State Athletics",
+      "role": "event",
+      "verified_at": "2026-12-29T22:02:07.136853+00:00",
+      "verification_url": "https://hailstate.com/news/2026/12/28/womens-basketball-bulldogs-move-to-13-1-with-win-over-jackson-state",
+      "published_at": null
+    },
+    {
+      "id": "mg",
+      "title": "Men\u2019s game report and SEC opener",
+      "url": "https://hailstate.com/news/2026/12/28/mens-basketball-dawgs-down-campbell-89-67",
+      "publisher": "Mississippi State Athletics",
+      "role": "event",
+      "verified_at": "2026-12-29T22:02:07.136853+00:00",
+      "verification_url": "https://hailstate.com/news/2026/12/28/mens-basketball-dawgs-down-campbell-89-67",
+      "published_at": null
+    },
+    {
+      "id": "ws",
+      "title": "Mississippi State women\u2019s schedule",
+      "url": "https://hailstate.com/sports/womens-basketball/schedule",
+      "publisher": "Mississippi State Athletics",
+      "role": "background",
+      "verified_at": "2026-12-29T22:02:07.136853+00:00",
+      "verification_url": "https://hailstate.com/sports/womens-basketball/schedule",
+      "published_at": null
+    },
+    {
+      "id": "ms",
+      "title": "Mississippi State men\u2019s schedule",
+      "url": "https://hailstate.com/sports/mens-basketball/schedule",
+      "publisher": "Mississippi State Athletics",
+      "role": "background",
+      "verified_at": "2026-12-29T22:02:07.136853+00:00",
+      "verification_url": "https://hailstate.com/sports/mens-basketball/schedule",
+      "published_at": null
+    },
+    {
+      "id": "mizz",
+      "title": "Missouri women\u2019s schedule",
+      "url": "https://mutigers.com/sports/womens-basketball/schedule",
+      "publisher": "Missouri Athletics",
+      "role": "background",
+      "verified_at": "2026-12-29T22:02:07.136853+00:00",
+      "verification_url": "https://mutigers.com/sports/womens-basketball/schedule",
+      "published_at": null
+    },
+    {
+      "id": "bama",
+      "title": "Alabama men\u2019s schedule",
+      "url": "https://rolltide.com/sports/mens-basketball/schedule",
+      "publisher": "Alabama Athletics",
+      "role": "background",
+      "verified_at": "2026-12-29T22:02:07.136853+00:00",
+      "verification_url": "https://rolltide.com/sports/mens-basketball/schedule",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Cali Smallwood and Josh Hubbard each scored 23 points Monday as Mississippi State\u2019s basketball teams finished nonconference play with a combined 15\u20130 record at home.",
+      "source_ids": [
+        "women",
+        "men",
+        "ws",
+        "ms",
+        "mg",
+        "wg"
+      ],
+      "evidence": "Both Mississippi State game reports and final scoring lines confirm the leaders. The women are 8\u20130 at home and the men are 7\u20130.",
+      "statistics": "23 points apiece. Eight home wins plus seven equal 15.",
+      "date_context": "Games Dec. 28, 2026. SEC openers Dec. 31, 2026, and Jan. 2, 2027. Central time.",
+      "locality": "Starkville, Mississippi. Statewide doubleheader and SEC viewing guide for Mississippi readers.",
+      "identities": "Mississippi State, Jackson State and Campbell basketball. SEC opponents Missouri and Alabama."
+    },
+    {
+      "id": "f2",
+      "statement": "The women beat Jackson State 85\u201344 and the men beat Campbell 89\u201367 at Humphrey Coliseum in Starkville on Dec. 28. The Bulldogs made 24 of 47 shots from 3-point range across the two games. Smallwood and Hubbard hit 11 of those 24.",
+      "source_ids": [
+        "women",
+        "men"
+      ],
+      "evidence": "The two box scores list the site, date, finals and long-range shooting by team and by player.",
+      "statistics": "10 of 20 plus 14 of 27 is 24 of 47. Six for Smallwood and five for Hubbard.",
+      "date_context": "Games Dec. 28, 2026. SEC openers Dec. 31, 2026, and Jan. 2, 2027. Central time.",
+      "locality": "Starkville, Mississippi. Statewide doubleheader and SEC viewing guide for Mississippi readers.",
+      "identities": "Mississippi State, Jackson State and Campbell basketball. SEC opponents Missouri and Alabama."
+    },
+    {
+      "id": "f3",
+      "statement": "Jackson State cut a 12-point first-quarter deficit to nine at halftime. Mississippi State then outscored the Tigers 30\u201312 in the third quarter and 22\u20138 in the fourth.",
+      "source_ids": [
+        "women"
+      ],
+      "evidence": "Quarter lines were 16, 17, 30 and 22 for State and 4, 20, 12 and 8 for Jackson State.",
+      "statistics": "16\u20134 after one quarter and 33\u201324 at halftime.",
+      "date_context": "Games Dec. 28, 2026. SEC openers Dec. 31, 2026, and Jan. 2, 2027. Central time.",
+      "locality": "Starkville, Mississippi. Statewide doubleheader and SEC viewing guide for Mississippi readers.",
+      "identities": "Mississippi State, Jackson State and Campbell basketball. SEC opponents Missouri and Alabama."
+    },
+    {
+      "id": "f4",
+      "statement": "Cali Smallwood made six of her eight 3-point attempts. Her sister Lani hit both of hers in the fourth quarter. Madison Francis added 13 points, 10 rebounds, five steals and three blocks for the Bulldogs.",
+      "source_ids": [
+        "women",
+        "wg"
+      ],
+      "evidence": "The official recap identifies the sisters, the timing of Lani Smallwood\u2019s two threes and Francis\u2019 double-double. The box score confirms the shooting and defensive totals.",
+      "statistics": "The sisters combined to go 8 of 10 from long range. Francis had 13 points and 10 rebounds.",
+      "date_context": "Games Dec. 28, 2026. SEC openers Dec. 31, 2026, and Jan. 2, 2027. Central time.",
+      "locality": "Starkville, Mississippi. Statewide doubleheader and SEC viewing guide for Mississippi readers.",
+      "identities": "Mississippi State, Jackson State and Campbell basketball. SEC opponents Missouri and Alabama."
+    },
+    {
+      "id": "f5",
+      "statement": "In the nightcap, Hubbard and Kimani Hamilton accounted for 43 of Mississippi State\u2019s 89 points. Hubbard made five of nine 3-point attempts and Hamilton went four for six. The Bulldogs led Campbell 42\u201336 at halftime and won the second half 47\u201331.",
+      "source_ids": [
+        "men",
+        "mg"
+      ],
+      "evidence": "The box score lists Hubbard with 23 points and Hamilton with 20. The recap and box score agree on the halftime score.",
+      "statistics": "23 plus 20 is 43. Second-half margin was 16.",
+      "date_context": "Games Dec. 28, 2026. SEC openers Dec. 31, 2026, and Jan. 2, 2027. Central time.",
+      "locality": "Starkville, Mississippi. Statewide doubleheader and SEC viewing guide for Mississippi readers.",
+      "identities": "Mississippi State, Jackson State and Campbell basketball. SEC opponents Missouri and Alabama."
+    },
+    {
+      "id": "f6",
+      "statement": "The women take a 13\u20131 record to Columbia, Missouri, for their Southeastern Conference opener at 3 p.m. Thursday, Dec. 31. SEC Network+ will stream the game against Missouri.",
+      "source_ids": [
+        "ws",
+        "wg",
+        "mizz"
+      ],
+      "evidence": "Both schools list the same tipoff. The host lists Mizzou Arena in Columbia and SECN+.",
+      "statistics": "13 wins and one loss. Dec. 31 at 3 p.m. Central.",
+      "date_context": "Games Dec. 28, 2026. SEC openers Dec. 31, 2026, and Jan. 2, 2027. Central time.",
+      "locality": "Starkville, Mississippi. Statewide doubleheader and SEC viewing guide for Mississippi readers.",
+      "identities": "Mississippi State, Jackson State and Campbell basketball. SEC opponents Missouri and Alabama."
+    },
+    {
+      "id": "f7",
+      "statement": "The men, now 10\u20134, open SEC play at home against Alabama at 5 p.m. Saturday, Jan. 2, on SEC Network. Both times are Central.",
+      "source_ids": [
+        "ms",
+        "mg",
+        "bama"
+      ],
+      "evidence": "Mississippi State\u2019s game report and both team schedules identify the date, site and time. Alabama lists SEC Network.",
+      "statistics": "10 wins and four losses. Jan. 2 at 5 p.m. Central.",
+      "date_context": "Games Dec. 28, 2026. SEC openers Dec. 31, 2026, and Jan. 2, 2027. Central time.",
+      "locality": "Starkville, Mississippi. Statewide doubleheader and SEC viewing guide for Mississippi readers.",
+      "identities": "Mississippi State, Jackson State and Campbell basketball. SEC opponents Missouri and Alabama."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Cali Smallwood and Josh Hubbard each scored 23 points Monday as Mississippi State\u2019s basketball teams finished nonconference play with a combined 15\u20130 record at home.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The women beat Jackson State 85\u201344 and the men beat Campbell 89\u201367 at Humphrey Coliseum in Starkville on Dec. 28. The Bulldogs made 24 of 47 shots from 3-point range across the two games. Smallwood and Hubbard hit 11 of those 24.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Jackson State cut a 12-point first-quarter deficit to nine at halftime. Mississippi State then outscored the Tigers 30\u201312 in the third quarter and 22\u20138 in the fourth.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Cali Smallwood made six of her eight 3-point attempts. Her sister Lani hit both of hers in the fourth quarter. Madison Francis added 13 points, 10 rebounds, five steals and three blocks for the Bulldogs.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "In the nightcap, Hubbard and Kimani Hamilton accounted for 43 of Mississippi State\u2019s 89 points. Hubbard made five of nine 3-point attempts and Hamilton went four for six. The Bulldogs led Campbell 42\u201336 at halftime and won the second half 47\u201331.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "The women take a 13\u20131 record to Columbia, Missouri, for their Southeastern Conference opener at 3 p.m. Thursday, Dec. 31. SEC Network+ will stream the game against Missouri.",
+      "fact_ids": [
+        "f6"
+      ]
+    },
+    {
+      "text": "The men, now 10\u20134, open SEC play at home against Alabama at 5 p.m. Saturday, Jan. 2, on SEC Network. Both times are Central.",
+      "fact_ids": [
+        "f7"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-state-basketball-sec-openers-smallwood-hubbard.png",
+    "sha256": "2d6c6a270ea793852ae51078939e95232bc6332f4d5c9e15bc9936d8aeb5fe13",
+    "alt_text": "Mississippi State women visit Missouri Dec. 31 at 3 p.m. and the men host Alabama Jan. 2 at 5 p.m. Central.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-29T22:02:07.136853+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f6",
+      "f7"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental edition on December 29, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
