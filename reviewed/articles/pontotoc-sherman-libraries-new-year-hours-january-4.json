@@ -1,0 +1,204 @@
+{
+  "title": "Pontotoc and Sherman libraries close Thursday for New Year\u2019s and reopen Jan. 4",
+  "excerpt": "Wednesday hours end at 4 p.m. in Sherman and 6 p.m. in Pontotoc. Both branches will be closed Dec. 31 through Jan. 3.",
+  "locality": "Pontotoc and Sherman, Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:dixie-libraries:2026-12-31:new-year-closure"
+  ],
+  "sources": [
+    {
+      "id": "pn",
+      "title": "Pontotoc holiday announcement",
+      "url": "https://www.dixie.lib.ms.us/announcements-pontotoc/",
+      "publisher": "Dixie Regional Library System",
+      "role": "event",
+      "verified_at": "2026-12-29T19:48:57.404507+00:00",
+      "verification_url": "https://www.dixie.lib.ms.us/announcements-pontotoc/",
+      "published_at": null
+    },
+    {
+      "id": "sn",
+      "title": "Sherman holiday announcement",
+      "url": "https://www.dixie.lib.ms.us/announcements-sherman-2/",
+      "publisher": "Dixie Regional Library System",
+      "role": "event",
+      "verified_at": "2026-12-29T19:48:57.404507+00:00",
+      "verification_url": "https://www.dixie.lib.ms.us/announcements-sherman-2/",
+      "published_at": null
+    },
+    {
+      "id": "p",
+      "title": "Pontotoc hours and services",
+      "url": "https://www.dixie.lib.ms.us/locations/pontotoc-county-library/",
+      "publisher": "Dixie Regional Library System",
+      "role": "background",
+      "verified_at": "2026-12-29T19:48:57.404507+00:00",
+      "verification_url": "https://www.dixie.lib.ms.us/locations/pontotoc-county-library/",
+      "published_at": null
+    },
+    {
+      "id": "s",
+      "title": "Sherman hours and services",
+      "url": "https://www.dixie.lib.ms.us/locations/sherman-library/",
+      "publisher": "Dixie Regional Library System",
+      "role": "background",
+      "verified_at": "2026-12-29T19:48:57.404507+00:00",
+      "verification_url": "https://www.dixie.lib.ms.us/locations/sherman-library/",
+      "published_at": null
+    },
+    {
+      "id": "use",
+      "title": "Public computer access and borrowing information",
+      "url": "https://www.dixie.lib.ms.us/using-the-library/",
+      "publisher": "Dixie Regional Library System",
+      "role": "background",
+      "verified_at": "2026-12-29T19:48:57.404507+00:00",
+      "verification_url": "https://www.dixie.lib.ms.us/using-the-library/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Wednesday, Dec. 30, is the last day to visit the public libraries in Pontotoc and Sherman before the new year. Sherman closes at 4 p.m. and Pontotoc stays open until 6 p.m.",
+      "source_ids": [
+        "pn",
+        "sn",
+        "p",
+        "s"
+      ],
+      "evidence": "Both notices put the start of the closure on Thursday. Regular Wednesday hours give visitors two more hours in Pontotoc.",
+      "statistics": "Dec. 30 closing times are 4 p.m. in Sherman and 6 p.m. in Pontotoc.",
+      "date_context": "Dec. 30, 2026, through Jan. 4, 2027, local time.",
+      "locality": "Pontotoc and Sherman, Pontotoc County, Mississippi",
+      "identities": "Pontotoc County Library and Sherman Public Library, Dixie Regional Library System"
+    },
+    {
+      "id": "f2",
+      "statement": "The Dixie Regional Library System announced that both branches will close Thursday, Dec. 31, through Sunday, Jan. 3. That includes Saturday morning in Pontotoc, when the library normally opens from 9 a.m. to 1 p.m.",
+      "source_ids": [
+        "pn",
+        "sn",
+        "p"
+      ],
+      "evidence": "The notices cover the entire weekend. Pontotoc normally has Saturday hours.",
+      "statistics": "Dec. 31 through Jan. 3 includes Saturday, Jan. 2.",
+      "date_context": "Dec. 30, 2026, through Jan. 4, 2027, local time.",
+      "locality": "Pontotoc and Sherman, Pontotoc County, Mississippi",
+      "identities": "Pontotoc County Library and Sherman Public Library, Dixie Regional Library System"
+    },
+    {
+      "id": "f3",
+      "statement": "Regular hours resume Monday, Jan. 4. The Pontotoc County Library at 111 N. Main St. opens at 9 a.m. The Sherman Public Library at 20 W. Lamar opens at 11 a.m.",
+      "source_ids": [
+        "pn",
+        "sn",
+        "p",
+        "s"
+      ],
+      "evidence": "Both branches resume regular hours on the same Monday. The branch pages give street addresses and Monday opening times.",
+      "statistics": "9 a.m. in Pontotoc and 11 a.m. in Sherman on Jan. 4.",
+      "date_context": "Dec. 30, 2026, through Jan. 4, 2027, local time.",
+      "locality": "Pontotoc and Sherman, Pontotoc County, Mississippi",
+      "identities": "Pontotoc County Library and Sherman Public Library, Dixie Regional Library System"
+    },
+    {
+      "id": "f4",
+      "statement": "For anyone printing documents before the break, both locations charge 15 cents per side for black and white. Color printing costs 25 cents per side in Sherman and 50 cents in Pontotoc.",
+      "source_ids": [
+        "p",
+        "s"
+      ],
+      "evidence": "The branches publish separate price lists for black-and-white and color printing.",
+      "statistics": "15 cents for black and white. Color is 25 cents in Sherman, 50 cents in Pontotoc.",
+      "date_context": "Dec. 30, 2026, through Jan. 4, 2027, local time.",
+      "locality": "Pontotoc and Sherman, Pontotoc County, Mississippi",
+      "identities": "Pontotoc County Library and Sherman Public Library, Dixie Regional Library System"
+    },
+    {
+      "id": "f5",
+      "statement": "To use a library computer, patrons need a valid library card and must first return overdue items and pay outstanding fines and fees. For help, call the Pontotoc branch at 662-489-3960 or the Sherman branch at 662-840-2513.",
+      "source_ids": [
+        "use",
+        "p",
+        "s"
+      ],
+      "evidence": "The system lists requirements for public computers. The telephone numbers are the branch lines.",
+      "statistics": "Pontotoc 662-489-3960 and Sherman 662-840-2513.",
+      "date_context": "Dec. 30, 2026, through Jan. 4, 2027, local time.",
+      "locality": "Pontotoc and Sherman, Pontotoc County, Mississippi",
+      "identities": "Pontotoc County Library and Sherman Public Library, Dixie Regional Library System"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Wednesday, Dec. 30, is the last day to visit the public libraries in Pontotoc and Sherman before the new year. Sherman closes at 4 p.m. and Pontotoc stays open until 6 p.m.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Dixie Regional Library System announced that both branches will close Thursday, Dec. 31, through Sunday, Jan. 3. That includes Saturday morning in Pontotoc, when the library normally opens from 9 a.m. to 1 p.m.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Regular hours resume Monday, Jan. 4. The Pontotoc County Library at 111 N. Main St. opens at 9 a.m. The Sherman Public Library at 20 W. Lamar opens at 11 a.m.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "For anyone printing documents before the break, both locations charge 15 cents per side for black and white. Color printing costs 25 cents per side in Sherman and 50 cents in Pontotoc.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "To use a library computer, patrons need a valid library card and must first return overdue items and pay outstanding fines and fees. For help, call the Pontotoc branch at 662-489-3960 or the Sherman branch at 662-840-2513.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-sherman-libraries-new-year-hours-january-4.png",
+    "sha256": "eb4cdce632893289c0a7472e514070a106bb0ef2a5c38e5f858390cdeb42b42c",
+    "alt_text": "Both libraries close Dec. 31 through Jan. 3. On Jan. 4, Pontotoc opens at 9 a.m. and Sherman opens at 11 a.m.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-29T19:48:57.404507+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f2",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental edition on December 29, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
