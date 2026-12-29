@@ -1,0 +1,208 @@
+{
+  "title": "Father Ryan ends South Pontotoc girls\u2019 16-game winning streak, 53\u201349",
+  "excerpt": "South Pontotoc moves to the consolation bracket in Gatlinburg. The Cougars play Tuesday on Court 1 at Rocky Top Sports World.",
+  "locality": "South Pontotoc High School in Pontotoc County, Mississippi, playing in Gatlinburg, Tennessee",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:south:girls-basketball:2026-12-28:father-ryan-final"
+  ],
+  "sources": [
+    {
+      "id": "final",
+      "title": "South Pontotoc varsity girls basketball, latest game report and record",
+      "url": "https://www.maxpreps.com/ms/pontotoc/south-pontotoc-cougars/basketball/girls/",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-29T01:36:14.236504+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/south-pontotoc-cougars/basketball/girls/",
+      "published_at": null
+    },
+    {
+      "id": "draw",
+      "title": "Updated Girls Blue bracket, Games 1, 2, 9, 11 and 12",
+      "url": "https://crossbar.s3.amazonaws.com/organizations/1115/uploads/8661d5c3-b22a-4fad-a2d0-b4cba5a4076d.pdf",
+      "publisher": "Smoky Mountain Sports",
+      "role": "event",
+      "verified_at": "2026-12-29T01:36:14.236504+00:00",
+      "verification_url": "https://crossbar.s3.amazonaws.com/organizations/1115/uploads/8661d5c3-b22a-4fad-a2d0-b4cba5a4076d.pdf",
+      "published_at": null
+    },
+    {
+      "id": "season",
+      "title": "South Pontotoc season schedule and results",
+      "url": "https://www.maxpreps.com/ms/pontotoc/south-pontotoc-cougars/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-29T01:36:14.236504+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/south-pontotoc-cougars/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "teams",
+      "title": "Winter Classic dates and Girls Blue teams",
+      "url": "https://www.smokymountainsports.org/program/smoky-mountain-winter-classic/20128",
+      "publisher": "Smoky Mountain Sports",
+      "role": "background",
+      "verified_at": "2026-12-29T01:36:14.236504+00:00",
+      "verification_url": "https://www.smokymountainsports.org/program/smoky-mountain-winter-classic/20128",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Father Ryan handed South Pontotoc its first loss after 16 straight wins, beating the Cougars 53\u201349 Monday in the teams\u2019 first game at the Smoky Mountain Winter Classic in Gatlinburg, Tennessee.",
+      "source_ids": [
+        "final",
+        "draw",
+        "season",
+        "teams"
+      ],
+      "evidence": "The latest game report lists Father Ryan as the winner. The dated Dec. 28 game sheet and both teams\u2019 schedules agree. The Blue draw identifies Game 1 and the venue.",
+      "statistics": "53\u201349 on Dec. 28. Sixteen wins before the loss.",
+      "date_context": "Dec. 28\u201330, 2026. Times as printed on the tournament bracket, which gives no time zone.",
+      "locality": "South Pontotoc High School in Pontotoc County, Mississippi, playing in Gatlinburg, Tennessee",
+      "identities": "South Pontotoc Cougars and Father Ryan Irish varsity girls basketball teams"
+    },
+    {
+      "id": "f2",
+      "statement": "The Irish scored more points than any of South Pontotoc\u2019s first 16 opponents. Only Mooreville had reached 50 against the Cougars, in a 60\u201351 South Pontotoc win Nov. 24.",
+      "source_ids": [
+        "final",
+        "season"
+      ],
+      "evidence": "Checked the first 16 results against game sheets and both schedules, with Mooreville the only opponent over 49.",
+      "statistics": "Previous high 51. Father Ryan scored 53.",
+      "date_context": "Dec. 28\u201330, 2026. Times as printed on the tournament bracket, which gives no time zone.",
+      "locality": "South Pontotoc High School in Pontotoc County, Mississippi, playing in Gatlinburg, Tennessee",
+      "identities": "South Pontotoc Cougars and Father Ryan Irish varsity girls basketball teams"
+    },
+    {
+      "id": "f3",
+      "statement": "Monday\u2019s four-point margin made it the Cougars\u2019 second-closest game of the season. They beat Germantown 45\u201342 on Dec. 12. Every other South Pontotoc win came by at least nine points.",
+      "source_ids": [
+        "season",
+        "final"
+      ],
+      "evidence": "Ordered the margins across the complete schedule through the first loss.",
+      "statistics": "Three points against Germantown, four against Father Ryan and nine against Mooreville.",
+      "date_context": "Dec. 28\u201330, 2026. Times as printed on the tournament bracket, which gives no time zone.",
+      "locality": "South Pontotoc High School in Pontotoc County, Mississippi, playing in Gatlinburg, Tennessee",
+      "identities": "South Pontotoc Cougars and Father Ryan Irish varsity girls basketball teams"
+    },
+    {
+      "id": "f4",
+      "statement": "South Pontotoc, now 16\u20131, moves to the consolation side of the Girls Blue bracket. The Cougars will play the loser of Monday\u2019s game between Tennessee\u2019s Obion Central and Alabama\u2019s Fairview.",
+      "source_ids": [
+        "final",
+        "draw",
+        "teams"
+      ],
+      "evidence": "Games 1 and 2 feed consolation Game 9. The tournament roster confirms the spelling of Fairview.",
+      "statistics": "16\u20131 overall.",
+      "date_context": "Dec. 28\u201330, 2026. Times as printed on the tournament bracket, which gives no time zone.",
+      "locality": "South Pontotoc High School in Pontotoc County, Mississippi, playing in Gatlinburg, Tennessee",
+      "identities": "South Pontotoc Cougars and Father Ryan Irish varsity girls basketball teams"
+    },
+    {
+      "id": "f5",
+      "statement": "The tournament lists that game for 11:30 a.m. Tuesday, Dec. 29, on Court 1 at Rocky Top Sports World, 1870 Sports World Blvd. The bracket does not specify a time zone. Fans traveling from Mississippi should confirm tipoff with the team.",
+      "source_ids": [
+        "draw"
+      ],
+      "evidence": "Game 9 is marked RT1. The court key gives the facility and street address. No time zone is printed.",
+      "statistics": "11:30 a.m. as printed on the Dec. 29 bracket.",
+      "date_context": "Dec. 28\u201330, 2026. Times as printed on the tournament bracket, which gives no time zone.",
+      "locality": "South Pontotoc High School in Pontotoc County, Mississippi, playing in Gatlinburg, Tennessee",
+      "identities": "South Pontotoc Cougars and Father Ryan Irish varsity girls basketball teams"
+    },
+    {
+      "id": "f6",
+      "statement": "A win Tuesday would put South Pontotoc on Court 4 at 1 p.m. Wednesday for the consolation final. With a loss, the Cougars would play at 11:30 a.m. Wednesday on Court 3. Both games are at Rocky Top.",
+      "source_ids": [
+        "draw"
+      ],
+      "evidence": "The Game 9 winner advances to Game 11 and the loser to Game 12, both on Dec. 30.",
+      "statistics": "RT4 at 1 p.m. or RT3 at 11:30 a.m., as printed.",
+      "date_context": "Dec. 28\u201330, 2026. Times as printed on the tournament bracket, which gives no time zone.",
+      "locality": "South Pontotoc High School in Pontotoc County, Mississippi, playing in Gatlinburg, Tennessee",
+      "identities": "South Pontotoc Cougars and Father Ryan Irish varsity girls basketball teams"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Father Ryan handed South Pontotoc its first loss after 16 straight wins, beating the Cougars 53\u201349 Monday in the teams\u2019 first game at the Smoky Mountain Winter Classic in Gatlinburg, Tennessee.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Irish scored more points than any of South Pontotoc\u2019s first 16 opponents. Only Mooreville had reached 50 against the Cougars, in a 60\u201351 South Pontotoc win Nov. 24.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Monday\u2019s four-point margin made it the Cougars\u2019 second-closest game of the season. They beat Germantown 45\u201342 on Dec. 12. Every other South Pontotoc win came by at least nine points.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "South Pontotoc, now 16\u20131, moves to the consolation side of the Girls Blue bracket. The Cougars will play the loser of Monday\u2019s game between Tennessee\u2019s Obion Central and Alabama\u2019s Fairview.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The tournament lists that game for 11:30 a.m. Tuesday, Dec. 29, on Court 1 at Rocky Top Sports World, 1870 Sports World Blvd. The bracket does not specify a time zone. Fans traveling from Mississippi should confirm tipoff with the team.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "A win Tuesday would put South Pontotoc on Court 4 at 1 p.m. Wednesday for the consolation final. With a loss, the Cougars would play at 11:30 a.m. Wednesday on Court 3. Both games are at Rocky Top.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/south-pontotoc-girls-first-loss-father-ryan-winter-classic.png",
+    "sha256": "ed6c4546696f77b5431603ccb277ab363ef1dbf9e6f1e1e93d24c609f075dd4b",
+    "alt_text": "Father Ryan beat South Pontotoc 53\u201349 in the first round of the Girls Blue bracket on Dec. 28. The Cougars are 16\u20131.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-29T01:36:14.236504+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f4",
+      "f5"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental edition on December 28, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
