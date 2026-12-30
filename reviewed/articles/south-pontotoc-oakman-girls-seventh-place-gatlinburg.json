@@ -1,0 +1,189 @@
+{
+  "title": "South Pontotoc girls draw Oakman for seventh place in Gatlinburg",
+  "excerpt": "John S. Battle beat Oakman 47\u201341 to set up Wednesday\u2019s game against South Pontotoc. Tipoff is at 10:30 a.m. Central at Rocky Top Sports World.",
+  "locality": "South Pontotoc High School in Pontotoc County, Mississippi, playing in Gatlinburg, Tennessee",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:south:girls-basketball:2026-12-30:oakman-seventh-place-draw"
+  ],
+  "sources": [
+    {
+      "id": "oak",
+      "title": "Oakman results and Wednesday draw, pages 3\u20135",
+      "url": "https://basketball.exposureevents.com/263181/oakman-al/documents/schedulestandingsbrackets?divisionteamid=5722363&divisionid=1352696",
+      "publisher": "Smoky Mountain Winter Classic",
+      "role": "event",
+      "verified_at": "2026-12-30T01:43:53.550436+00:00",
+      "verification_url": "https://basketball.exposureevents.com/263181/oakman-al/documents/schedulestandingsbrackets?divisionteamid=5722363&divisionid=1352696",
+      "published_at": null
+    },
+    {
+      "id": "battle",
+      "title": "John S. Battle results, Game 10",
+      "url": "https://basketball.exposureevents.com/263181/john-s-battle-va/documents/schedulestandingsbrackets?divisionteamid=5722362&divisionid=1352696",
+      "publisher": "Smoky Mountain Winter Classic",
+      "role": "background",
+      "verified_at": "2026-12-30T01:43:53.550436+00:00",
+      "verification_url": "https://basketball.exposureevents.com/263181/john-s-battle-va/documents/schedulestandingsbrackets?divisionteamid=5722362&divisionid=1352696",
+      "published_at": null
+    },
+    {
+      "id": "sp",
+      "title": "South Pontotoc schedule, Girls Blue Game 12",
+      "url": "https://basketball.exposureevents.com/263181/south-pontotoc-ms/documents/schedulestandingsbrackets?divisionteamid=5722353&divisionid=1352696",
+      "publisher": "Smoky Mountain Winter Classic",
+      "role": "background",
+      "verified_at": "2026-12-30T01:43:53.550436+00:00",
+      "verification_url": "https://basketball.exposureevents.com/263181/south-pontotoc-ms/documents/schedulestandingsbrackets?divisionteamid=5722353&divisionid=1352696",
+      "published_at": null
+    },
+    {
+      "id": "gym",
+      "title": "Rocky Top Sports World address and court key",
+      "url": "https://crossbar.s3.amazonaws.com/organizations/1115/uploads/a3d74d33-3090-40e1-8a29-6fcce9836283.pdf",
+      "publisher": "Smoky Mountain Winter Classic",
+      "role": "background",
+      "verified_at": "2026-12-30T01:43:53.550436+00:00",
+      "verification_url": "https://crossbar.s3.amazonaws.com/organizations/1115/uploads/a3d74d33-3090-40e1-8a29-6fcce9836283.pdf",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "South Pontotoc will face Oakman of Alabama for seventh place at the Smoky Mountain Winter Classic after John S. Battle of Virginia beat Oakman 47\u201341 Tuesday evening in Gatlinburg, Tennessee.",
+      "source_ids": [
+        "oak",
+        "battle",
+        "sp"
+      ],
+      "evidence": "The updated Girls Blue bracket shows both Game 10 scores and pairs the losers of Games 9 and 10 in Game 12.",
+      "statistics": "John S. Battle 47, Oakman 41 on Dec. 29.",
+      "date_context": "Dec. 28\u201330, 2026. Gatlinburg uses Eastern time and Mississippi uses Central time.",
+      "locality": "South Pontotoc High School in Pontotoc County, Mississippi, playing in Gatlinburg, Tennessee",
+      "identities": "South Pontotoc and Oakman girls varsity basketball. Girls Blue seventh-place game at the Smoky Mountain Winter Classic."
+    },
+    {
+      "id": "f2",
+      "statement": "The girls play at 10:30 a.m. Central on Wednesday, Dec. 30. For fans in Gatlinburg, that\u2019s 11:30 a.m. Eastern on Court 3 at Rocky Top Sports World, 1870 Sports World Blvd.",
+      "source_ids": [
+        "sp",
+        "oak",
+        "gym"
+      ],
+      "evidence": "The tournament lists Game 12 at 11:30 a.m. Eastern on RTSW RT3. The court directory gives the street address.",
+      "statistics": "11:30 a.m. Eastern is 10:30 a.m. Central.",
+      "date_context": "Dec. 28\u201330, 2026. Gatlinburg uses Eastern time and Mississippi uses Central time.",
+      "locality": "South Pontotoc High School in Pontotoc County, Mississippi, playing in Gatlinburg, Tennessee",
+      "identities": "South Pontotoc and Oakman girls varsity basketball. Girls Blue seventh-place game at the Smoky Mountain Winter Classic."
+    },
+    {
+      "id": "f3",
+      "statement": "Oakman lost by six Tuesday after a 33-point loss Monday. Bath County of Kentucky beat Oakman 67\u201334 in the opening round. Against Battle, Oakman scored seven more points and gave up 20 fewer.",
+      "source_ids": [
+        "oak",
+        "battle"
+      ],
+      "evidence": "The Oakman bracket shows a 33-point loss in Game 4 and a six-point loss in Game 10.",
+      "statistics": "67 minus 34 is 33. 47 minus 41 is six.",
+      "date_context": "Dec. 28\u201330, 2026. Gatlinburg uses Eastern time and Mississippi uses Central time.",
+      "locality": "South Pontotoc High School in Pontotoc County, Mississippi, playing in Gatlinburg, Tennessee",
+      "identities": "South Pontotoc and Oakman girls varsity basketball. Girls Blue seventh-place game at the Smoky Mountain Winter Classic."
+    },
+    {
+      "id": "f4",
+      "statement": "South Pontotoc has scored 97 points in two games and allowed 104. The Cougars lost 53\u201349 to Father Ryan of Tennessee on Monday and 51\u201348 to Fairview of Alabama on Tuesday.",
+      "source_ids": [
+        "sp",
+        "oak"
+      ],
+      "evidence": "Both teams\u2019 printed brackets show Games 1 and 9.",
+      "statistics": "49 plus 48 equals 97. 53 plus 51 equals 104.",
+      "date_context": "Dec. 28\u201330, 2026. Gatlinburg uses Eastern time and Mississippi uses Central time.",
+      "locality": "South Pontotoc High School in Pontotoc County, Mississippi, playing in Gatlinburg, Tennessee",
+      "identities": "South Pontotoc and Oakman girls varsity basketball. Girls Blue seventh-place game at the Smoky Mountain Winter Classic."
+    },
+    {
+      "id": "f5",
+      "statement": "Fairview and Battle will play for fifth place at noon Central Wednesday on Court 4. Father Ryan will meet Gatlinburg-Pittman for the Girls Blue championship at 3 p.m. Central.",
+      "source_ids": [
+        "battle",
+        "sp"
+      ],
+      "evidence": "The two consolation winners play Game 11 at 1 p.m. Eastern. The two semifinal winners play Game 7 at 4 p.m. Eastern.",
+      "statistics": "Noon and 3 p.m. Central, respectively.",
+      "date_context": "Dec. 28\u201330, 2026. Gatlinburg uses Eastern time and Mississippi uses Central time.",
+      "locality": "South Pontotoc High School in Pontotoc County, Mississippi, playing in Gatlinburg, Tennessee",
+      "identities": "South Pontotoc and Oakman girls varsity basketball. Girls Blue seventh-place game at the Smoky Mountain Winter Classic."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "South Pontotoc will face Oakman of Alabama for seventh place at the Smoky Mountain Winter Classic after John S. Battle of Virginia beat Oakman 47\u201341 Tuesday evening in Gatlinburg, Tennessee.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The girls play at 10:30 a.m. Central on Wednesday, Dec. 30. For fans in Gatlinburg, that\u2019s 11:30 a.m. Eastern on Court 3 at Rocky Top Sports World, 1870 Sports World Blvd.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Oakman lost by six Tuesday after a 33-point loss Monday. Bath County of Kentucky beat Oakman 67\u201334 in the opening round. Against Battle, Oakman scored seven more points and gave up 20 fewer.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "South Pontotoc has scored 97 points in two games and allowed 104. The Cougars lost 53\u201349 to Father Ryan of Tennessee on Monday and 51\u201348 to Fairview of Alabama on Tuesday.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Fairview and Battle will play for fifth place at noon Central Wednesday on Court 4. Father Ryan will meet Gatlinburg-Pittman for the Girls Blue championship at 3 p.m. Central.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/south-pontotoc-oakman-girls-seventh-place-gatlinburg.png",
+    "sha256": "8454c9d51d2b1cc9df15eb099c8e10a380a80d2505db1a3b80c7bd9f6af9aa2b",
+    "alt_text": "South Pontotoc plays Oakman on Court 3 on Wednesday, Dec. 30, at 10:30 a.m. Central, 11:30 a.m. Eastern.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-30T01:43:53.550436+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental edition on December 29, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
