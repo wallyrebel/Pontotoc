@@ -1,0 +1,201 @@
+{
+  "title": "Pontotoc girls beat Manila 81\u201377 in double overtime to reach Lion Classic final",
+  "excerpt": "The Lady Warriors face Pulaski Academy at 7 p.m. Wednesday in Manila, Arkansas, after their closest win of the season.",
+  "locality": "Pontotoc High School of Pontotoc, Mississippi, at the Big River Steel Lion Classic in Manila, Arkansas",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:phs:girls-basketball:2026-12-29:manila-semifinal-result"
+  ],
+  "sources": [
+    {
+      "id": "team",
+      "title": "Lady Warriors final score and championship announcement",
+      "url": "https://www.facebook.com/1409956404473934/posts/1749566653846239",
+      "publisher": "Pontotoc Lady Warrior Basketball",
+      "role": "event",
+      "verified_at": "2026-12-30T15:01:16.870092+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7kh8MV2fT.rss",
+      "published_at": "2026-12-30T06:06:50+00:00"
+    },
+    {
+      "id": "pont",
+      "title": "Pontotoc results",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-30T15:01:16.870092+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "host",
+      "title": "Manila results",
+      "url": "https://www.maxpreps.com/ar/manila/manila-lions/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-30T15:01:16.870092+00:00",
+      "verification_url": "https://www.maxpreps.com/ar/manila/manila-lions/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "final",
+      "title": "Dec. 30 tournament game in Manila",
+      "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/pontotoc-ms-vs-pulaski-academy-little-rock-ar/12-30-2026/?c=b85a82a2-45a3-4608-9655-bfea803c6653",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-30T15:01:16.870092+00:00",
+      "verification_url": "https://www.maxpreps.com/inter-state/basketball/girls/game/pontotoc-ms-vs-pulaski-academy-little-rock-ar/12-30-2026/?c=b85a82a2-45a3-4608-9655-bfea803c6653",
+      "published_at": null
+    },
+    {
+      "id": "opp",
+      "title": "Pulaski Academy results",
+      "url": "https://www.maxpreps.com/ar/little-rock/pulaski-academy-bruins/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-30T15:01:16.870092+00:00",
+      "verification_url": "https://www.maxpreps.com/ar/little-rock/pulaski-academy-bruins/basketball/girls/schedule/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc needed two overtimes to get past host Manila 81\u201377 on Tuesday night and earn a spot in the Big River Steel Lion Classic championship game in Manila, Arkansas.",
+      "source_ids": [
+        "team",
+        "pont",
+        "host",
+        "final"
+      ],
+      "evidence": "The Lady Warriors\u2019 second image labels the final 2OT and announces the title game. Both teams list the Dec. 29 score.",
+      "statistics": "Pontotoc 81, Manila 77 in two overtimes.",
+      "date_context": "Dec. 28\u201330, 2026. The result is from Dec. 29. The team posted its graphic after midnight Central on Dec. 30.",
+      "locality": "Pontotoc High School of Pontotoc, Mississippi, at the Big River Steel Lion Classic in Manila, Arkansas",
+      "identities": "Pontotoc Lady Warriors, Manila Lady Lions and Pulaski Academy Bruins, girls basketball"
+    },
+    {
+      "id": "f2",
+      "statement": "The Lady Warriors will face Pulaski Academy of Little Rock at 7 p.m. Wednesday, Dec. 30, according to the team\u2019s announcement. Both schools list the same tipoff time.",
+      "source_ids": [
+        "team",
+        "final",
+        "opp",
+        "pont"
+      ],
+      "evidence": "The team graphic identifies the championship matchup. The dated listing confirms 7 p.m. Central in Manila and the Pulaski Academy schedule identifies Little Rock.",
+      "statistics": "Dec. 30 at 7 p.m. Central.",
+      "date_context": "Dec. 28\u201330, 2026. The result is from Dec. 29. The team posted its graphic after midnight Central on Dec. 30.",
+      "locality": "Pontotoc High School of Pontotoc, Mississippi, at the Big River Steel Lion Classic in Manila, Arkansas",
+      "identities": "Pontotoc Lady Warriors, Manila Lady Lions and Pulaski Academy Bruins, girls basketball"
+    },
+    {
+      "id": "f3",
+      "statement": "The four-point win was Pontotoc\u2019s closest of the season. The Lady Warriors had set that mark a night earlier, beating Forrest City 52\u201347 in the opening round.",
+      "source_ids": [
+        "pont",
+        "team"
+      ],
+      "evidence": "Checked all 15 score sheets against the season schedule. Before Manila the smallest winning margin was five on Dec. 28.",
+      "statistics": "81 minus 77 is four. 52 minus 47 is five.",
+      "date_context": "Dec. 28\u201330, 2026. The result is from Dec. 29. The team posted its graphic after midnight Central on Dec. 30.",
+      "locality": "Pontotoc High School of Pontotoc, Mississippi, at the Big River Steel Lion Classic in Manila, Arkansas",
+      "identities": "Pontotoc Lady Warriors, Manila Lady Lions and Pulaski Academy Bruins, girls basketball"
+    },
+    {
+      "id": "f4",
+      "statement": "Pontotoc also set a season high for points in the double-overtime win. The Lady Warriors, now 13\u20132, had scored 72 in a win at Marion County on Dec. 22.",
+      "source_ids": [
+        "team",
+        "pont"
+      ],
+      "evidence": "Pontotoc posted its record on the graphic. The previous high across 14 dated finals was 72 at Marion County.",
+      "statistics": "13 wins and two losses. Previous high 72, now 81.",
+      "date_context": "Dec. 28\u201330, 2026. The result is from Dec. 29. The team posted its graphic after midnight Central on Dec. 30.",
+      "locality": "Pontotoc High School of Pontotoc, Mississippi, at the Big River Steel Lion Classic in Manila, Arkansas",
+      "identities": "Pontotoc Lady Warriors, Manila Lady Lions and Pulaski Academy Bruins, girls basketball"
+    },
+    {
+      "id": "f5",
+      "statement": "Pulaski Academy won its first two games this week by a combined 79 points. The Bruins beat East Poinsett County 69\u201317 on Monday and Mountain View 70\u201343 on Tuesday.",
+      "source_ids": [
+        "opp"
+      ],
+      "evidence": "Pulaski Academy\u2019s schedule lists both results, corroborated by the individual game sheets.",
+      "statistics": "Margins of 52 and 27 total 79.",
+      "date_context": "Dec. 28\u201330, 2026. The result is from Dec. 29. The team posted its graphic after midnight Central on Dec. 30.",
+      "locality": "Pontotoc High School of Pontotoc, Mississippi, at the Big River Steel Lion Classic in Manila, Arkansas",
+      "identities": "Pontotoc Lady Warriors, Manila Lady Lions and Pulaski Academy Bruins, girls basketball"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc needed two overtimes to get past host Manila 81\u201377 on Tuesday night and earn a spot in the Big River Steel Lion Classic championship game in Manila, Arkansas.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Lady Warriors will face Pulaski Academy of Little Rock at 7 p.m. Wednesday, Dec. 30, according to the team\u2019s announcement. Both schools list the same tipoff time.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The four-point win was Pontotoc\u2019s closest of the season. The Lady Warriors had set that mark a night earlier, beating Forrest City 52\u201347 in the opening round.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Pontotoc also set a season high for points in the double-overtime win. The Lady Warriors, now 13\u20132, had scored 72 in a win at Marion County on Dec. 22.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Pulaski Academy won its first two games this week by a combined 79 points. The Bruins beat East Poinsett County 69\u201317 on Monday and Mountain View 70\u201343 on Tuesday.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-manila-double-overtime-pulaski-academy-title-game.png",
+    "sha256": "04a8b011dc6af7b3913ee15830aefdbb5e835bc6795e323c8ce3c7612c3c12c2",
+    "alt_text": "Pontotoc beat Manila 81\u201377 in double overtime and plays Pulaski Academy for the title at 7 p.m. Dec. 30.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-30T15:01:16.870092+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 30, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
