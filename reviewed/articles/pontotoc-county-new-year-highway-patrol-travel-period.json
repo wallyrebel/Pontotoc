@@ -1,0 +1,179 @@
+{
+  "title": "New Year\u2019s patrols start at 6 p.m. Wednesday for Pontotoc County drivers",
+  "excerpt": "Mississippi troopers will watch for impaired drivers and check seat belt use through 11:59 p.m. Sunday, Jan. 3.",
+  "locality": "Pontotoc County, Mississippi, in the Mississippi Highway Patrol\u2019s District 4",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:mhp:2026-12-30:new-year-travel-period"
+  ],
+  "sources": [
+    {
+      "id": "interview",
+      "title": "WTVA interview with Sgt. Daniel Tucker on holiday patrols",
+      "url": "https://www.wtva.com/2026/12/29/next-mhp-travel-period-begins-wednesday/",
+      "publisher": "WTVA",
+      "role": "event",
+      "verified_at": "2026-12-30T22:12:11.882564+00:00",
+      "verification_url": "https://www.wtva.com/2026/12/29/next-mhp-travel-period-begins-wednesday/",
+      "published_at": "2026-12-29T14:17:00-05:00"
+    },
+    {
+      "id": "start",
+      "title": "Wednesday start of New Year\u2019s enforcement",
+      "url": "https://www.wlox.com/video/2026/12/30/mississippi-highway-patrol-begin-new-years-travel-enforcement/",
+      "publisher": "WLOX",
+      "role": "event",
+      "verified_at": "2026-12-30T22:12:11.882564+00:00",
+      "verification_url": "https://www.wlox.com/video/2026/12/30/mississippi-highway-patrol-begin-new-years-travel-enforcement/",
+      "published_at": null
+    },
+    {
+      "id": "map",
+      "title": "Highway Patrol district map",
+      "url": "https://www.dps.ms.gov/highway-patrol/district-offices",
+      "publisher": "Mississippi Department of Public Safety",
+      "role": "background",
+      "verified_at": "2026-12-30T22:12:11.882564+00:00",
+      "verification_url": "https://www.dps.ms.gov/highway-patrol/district-offices",
+      "published_at": null
+    },
+    {
+      "id": "troop",
+      "title": "Troop F public affairs office",
+      "url": "https://www.dps.ms.gov/highway-patrol/public-affairs-division",
+      "publisher": "Mississippi Department of Public Safety",
+      "role": "background",
+      "verified_at": "2026-12-30T22:12:11.882564+00:00",
+      "verification_url": "https://www.dps.ms.gov/highway-patrol/public-affairs-division",
+      "published_at": null
+    },
+    {
+      "id": "roads",
+      "title": "Road conditions and route alerts",
+      "url": "https://www.mdottraffic.com/landing.aspx",
+      "publisher": "Mississippi Department of Transportation",
+      "role": "background",
+      "verified_at": "2026-12-30T22:12:11.882564+00:00",
+      "verification_url": "https://www.mdottraffic.com/landing.aspx",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County drivers can expect extra state troopers and safety checkpoints over the New Year\u2019s holiday, starting at 6 p.m. Wednesday, Dec. 30. The Mississippi Highway Patrol\u2019s enforcement period runs through 11:59 p.m. Sunday, Jan. 3.",
+      "source_ids": [
+        "interview",
+        "start",
+        "map"
+      ],
+      "evidence": "WTVA\u2019s report gives both dates and times and describes extra patrols and checkpoints. WLOX independently lists the Wednesday start. The state map shows Pontotoc County in District 4.",
+      "statistics": "6 p.m. Dec. 30 to 11:59 p.m. Jan. 3.",
+      "date_context": "Wednesday, Dec. 30, 2026, through Sunday, Jan. 3, 2027. Local times in Mississippi.",
+      "locality": "Pontotoc County, Mississippi, in the Mississippi Highway Patrol\u2019s District 4",
+      "identities": "Mississippi Highway Patrol, Troop F, Sgt. Daniel Tucker and the Mississippi Department of Transportation."
+    },
+    {
+      "id": "f2",
+      "statement": "The patrol will focus on impaired driving and seat belt use. The state Department of Public Safety lists Pontotoc County in District 4, home to Troop F. Its public affairs office is in New Albany.",
+      "source_ids": [
+        "interview",
+        "map",
+        "troop"
+      ],
+      "evidence": "The state district map places Pontotoc in the northeast Mississippi district. The directory lists Troop F in New Albany. WTVA identifies the enforcement priorities.",
+      "statistics": "District 4.",
+      "date_context": "Wednesday, Dec. 30, 2026, through Sunday, Jan. 3, 2027. Local times in Mississippi.",
+      "locality": "Pontotoc County, Mississippi, in the Mississippi Highway Patrol\u2019s District 4",
+      "identities": "Mississippi Highway Patrol, Troop F, Sgt. Daniel Tucker and the Mississippi Department of Transportation."
+    },
+    {
+      "id": "f3",
+      "statement": "Troop F\u2019s Sgt. Daniel Tucker told WTVA that New Year\u2019s celebrations often put people on the road later at night than Thanksgiving or Christmas gatherings do. He urged people who plan to drink to arrange a sober ride before they go out.",
+      "source_ids": [
+        "interview",
+        "troop"
+      ],
+      "evidence": "Tucker describes the difference in travel times and the need to plan for a sober driver. DPS confirms his name, rank and assignment.",
+      "statistics": "None asserted.",
+      "date_context": "Wednesday, Dec. 30, 2026, through Sunday, Jan. 3, 2027. Local times in Mississippi.",
+      "locality": "Pontotoc County, Mississippi, in the Mississippi Highway Patrol\u2019s District 4",
+      "identities": "Mississippi Highway Patrol, Troop F, Sgt. Daniel Tucker and the Mississippi Department of Transportation."
+    },
+    {
+      "id": "f4",
+      "statement": "Drivers can check construction zones, road conditions and traffic cameras before leaving home through MDOT Traffic. The Mississippi Department of Transportation also offers email and text alerts that drivers can set up for the routes they use.",
+      "source_ids": [
+        "roads"
+      ],
+      "evidence": "The state traffic page lists cameras, road conditions, construction zones and notifications tailored to a commute.",
+      "statistics": "None asserted.",
+      "date_context": "Wednesday, Dec. 30, 2026, through Sunday, Jan. 3, 2027. Local times in Mississippi.",
+      "locality": "Pontotoc County, Mississippi, in the Mississippi Highway Patrol\u2019s District 4",
+      "identities": "Mississippi Highway Patrol, Troop F, Sgt. Daniel Tucker and the Mississippi Department of Transportation."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County drivers can expect extra state troopers and safety checkpoints over the New Year\u2019s holiday, starting at 6 p.m. Wednesday, Dec. 30. The Mississippi Highway Patrol\u2019s enforcement period runs through 11:59 p.m. Sunday, Jan. 3.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The patrol will focus on impaired driving and seat belt use. The state Department of Public Safety lists Pontotoc County in District 4, home to Troop F. Its public affairs office is in New Albany.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Troop F\u2019s Sgt. Daniel Tucker told WTVA that New Year\u2019s celebrations often put people on the road later at night than Thanksgiving or Christmas gatherings do. He urged people who plan to drink to arrange a sober ride before they go out.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Drivers can check construction zones, road conditions and traffic cameras before leaving home through MDOT Traffic. The Mississippi Department of Transportation also offers email and text alerts that drivers can set up for the routes they use.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-county-new-year-highway-patrol-travel-period.png",
+    "sha256": "8ecddd424de20644105104dd363a9999af4f50c360f8ebef857f3e0189dc7374",
+    "alt_text": "New Year\u2019s patrols in Pontotoc County run from 6 p.m. Dec. 30 through 11:59 p.m. Jan. 3. Troop F covers the county.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-30T22:12:11.882564+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 30, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
