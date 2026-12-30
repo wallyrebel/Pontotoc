@@ -1,0 +1,232 @@
+{
+  "title": "Pontotoc boys face Wheeler at 11:30 a.m. as Peggy Bain afternoon schedules conflict",
+  "excerpt": "Pontotoc and Wheeler agree on a Wednesday morning tipoff. Tishomingo County lists both Pontotoc and Pine Grove at 2:30 p.m.",
+  "locality": "Pontotoc High School boys basketball, Pontotoc, Mississippi, at the Peggy Bain Classic",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:phs:boys-basketball:2026-12-30:wheeler-morning-listing"
+  ],
+  "sources": [
+    {
+      "id": "game",
+      "title": "Dec. 30 Pontotoc vs. Wheeler game listing",
+      "url": "https://www.maxpreps.com/ms/basketball/game/pontotoc-vs-wheeler/12-30-2026/?c=0d88468b-3050-47e5-b602-bea3baec5e9a",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-30T15:06:03.717322+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/game/pontotoc-vs-wheeler/12-30-2026/?c=0d88468b-3050-47e5-b602-bea3baec5e9a",
+      "published_at": null
+    },
+    {
+      "id": "phs",
+      "title": "Pontotoc schedule",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-30T15:06:03.717322+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "whs",
+      "title": "Wheeler schedule",
+      "url": "https://www.maxpreps.com/ms/wheeler/wheeler-eagles/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-30T15:06:03.717322+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/wheeler/wheeler-eagles/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "tchs",
+      "title": "Tishomingo County schedule",
+      "url": "https://www.maxpreps.com/ms/iuka/tishomingo-county-braves/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-30T15:06:03.717322+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/iuka/tishomingo-county-braves/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "pine",
+      "title": "Pine Grove schedule",
+      "url": "https://www.maxpreps.com/ms/ripley/pine-grove-panthers/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-30T15:06:03.717322+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/ripley/pine-grove-panthers/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "network",
+      "title": "Pontotoc basketball listings",
+      "url": "https://www.watchnmsn.com/basketball/pontotoc",
+      "publisher": "North Mississippi Sports Network",
+      "role": "background",
+      "verified_at": "2026-12-30T15:06:03.717322+00:00",
+      "verification_url": "https://www.watchnmsn.com/basketball/pontotoc",
+      "published_at": null
+    },
+    {
+      "id": "stats",
+      "title": "Wheeler statistics against Saltillo",
+      "url": "https://www.maxpreps.com/ms/basketball/game/saltillo-vs-wheeler/12-29-2026/?c=e2f122c4-3a21-4dc9-baa9-3e24fc341d59&tab=Stats",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-30T15:06:03.717322+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/game/saltillo-vs-wheeler/12-29-2026/?c=e2f122c4-3a21-4dc9-baa9-3e24fc341d59&tab=Stats",
+      "published_at": null
+    },
+    {
+      "id": "beene",
+      "title": "Ashton Beene game log",
+      "url": "https://www.maxpreps.com/ms/wheeler/wheeler-eagles/athletes/ashton-beene/?careerid=cto01k4pf3j88",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-30T15:06:03.717322+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/wheeler/wheeler-eagles/athletes/ashton-beene/?careerid=cto01k4pf3j88",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc basketball fans checking the Peggy Bain Classic schedule have an earlier game to look for Wednesday. Both Pontotoc and Wheeler list an 11:30 a.m. boys game against each other on Dec. 30.",
+      "source_ids": [
+        "game",
+        "phs",
+        "whs"
+      ],
+      "evidence": "The dated game listing identifies the Peggy Bain event and both schools list the same 11:30 a.m. Central tipoff.",
+      "statistics": "Dec. 30 at 11:30 a.m. Central.",
+      "date_context": "Wednesday morning, Dec. 30, 2026. Times are Central and afternoon opponent remains uncertain.",
+      "locality": "Pontotoc High School boys basketball, Pontotoc, Mississippi, at the Peggy Bain Classic",
+      "identities": "Pontotoc Warriors and Wheeler Eagles. Tishomingo County and Pine Grove schedules."
+    },
+    {
+      "id": "f2",
+      "statement": "The afternoon schedule is less clear. Pontotoc\u2019s MaxPreps schedule and the North Mississippi Sports Network still list the Warriors against Tishomingo County at 2:30 p.m.",
+      "source_ids": [
+        "phs",
+        "network"
+      ],
+      "evidence": "Both pages list the Warriors and Braves for the same afternoon slot.",
+      "statistics": "Dec. 30 at 2:30 p.m.",
+      "date_context": "Wednesday morning, Dec. 30, 2026. Times are Central and afternoon opponent remains uncertain.",
+      "locality": "Pontotoc High School boys basketball, Pontotoc, Mississippi, at the Peggy Bain Classic",
+      "identities": "Pontotoc Warriors and Wheeler Eagles. Tishomingo County and Pine Grove schedules."
+    },
+    {
+      "id": "f3",
+      "statement": "Tishomingo County\u2019s MaxPreps schedule lists both Pontotoc and Pine Grove at that hour. Pine Grove\u2019s schedule also shows a 2:30 p.m. game against Tishomingo County. Fans planning a trip for the afternoon game should check with their school before leaving.",
+      "source_ids": [
+        "tchs",
+        "pine",
+        "phs"
+      ],
+      "evidence": "The two entries on Tishomingo County\u2019s schedule conflict. The lineup for that time remains unconfirmed.",
+      "statistics": "Two opponents shown at 2:30 p.m.",
+      "date_context": "Wednesday morning, Dec. 30, 2026. Times are Central and afternoon opponent remains uncertain.",
+      "locality": "Pontotoc High School boys basketball, Pontotoc, Mississippi, at the Peggy Bain Classic",
+      "identities": "Pontotoc Warriors and Wheeler Eagles. Tishomingo County and Pine Grove schedules."
+    },
+    {
+      "id": "f4",
+      "statement": "Wheeler comes into the morning game at 14\u20132 with 10 straight wins. The Eagles beat Saltillo 53\u201345 on Tuesday behind 23 points and 12 rebounds from senior Ashton Beene.",
+      "source_ids": [
+        "whs",
+        "stats",
+        "beene"
+      ],
+      "evidence": "Ten wins follow the Nov. 23 loss to Shannon. Wheeler\u2019s box score lists two offensive rebounds and 10 defensive rebounds for Beene. His player page verifies the name.",
+      "statistics": "14 wins, two losses. Score 53\u201345. Beene scored 23 and had 12 rebounds.",
+      "date_context": "Wednesday morning, Dec. 30, 2026. Times are Central and afternoon opponent remains uncertain.",
+      "locality": "Pontotoc High School boys basketball, Pontotoc, Mississippi, at the Peggy Bain Classic",
+      "identities": "Pontotoc Warriors and Wheeler Eagles. Tishomingo County and Pine Grove schedules."
+    },
+    {
+      "id": "f5",
+      "statement": "Pontotoc beat its last two opponents with posted final scores by single digits. The Warriors edged West Point 54\u201351 on Dec. 17 and beat Hamilton 69\u201361 on Dec. 22. The team\u2019s MaxPreps schedule did not show a result for Tuesday\u2019s game against Cordova as of Wednesday morning.",
+      "source_ids": [
+        "phs"
+      ],
+      "evidence": "The dated West Point and Hamilton finals appear before the Cordova listing, which shows no score. No result inferred for Cordova.",
+      "statistics": "Margins of three and eight. Dec. 29 result unavailable.",
+      "date_context": "Wednesday morning, Dec. 30, 2026. Times are Central and afternoon opponent remains uncertain.",
+      "locality": "Pontotoc High School boys basketball, Pontotoc, Mississippi, at the Peggy Bain Classic",
+      "identities": "Pontotoc Warriors and Wheeler Eagles. Tishomingo County and Pine Grove schedules."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc basketball fans checking the Peggy Bain Classic schedule have an earlier game to look for Wednesday. Both Pontotoc and Wheeler list an 11:30 a.m. boys game against each other on Dec. 30.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The afternoon schedule is less clear. Pontotoc\u2019s MaxPreps schedule and the North Mississippi Sports Network still list the Warriors against Tishomingo County at 2:30 p.m.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Tishomingo County\u2019s MaxPreps schedule lists both Pontotoc and Pine Grove at that hour. Pine Grove\u2019s schedule also shows a 2:30 p.m. game against Tishomingo County. Fans planning a trip for the afternoon game should check with their school before leaving.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Wheeler comes into the morning game at 14\u20132 with 10 straight wins. The Eagles beat Saltillo 53\u201345 on Tuesday behind 23 points and 12 rebounds from senior Ashton Beene.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Pontotoc beat its last two opponents with posted final scores by single digits. The Warriors edged West Point 54\u201351 on Dec. 17 and beat Hamilton 69\u201361 on Dec. 22. The team\u2019s MaxPreps schedule did not show a result for Tuesday\u2019s game against Cordova as of Wednesday morning.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-wheeler-boys-peggy-bain-tishomingo-county-schedule.png",
+    "sha256": "8b4a5c4e769a5d9072a7c99cd73d5800246eb9a5515a0736304c4a127ad7178b",
+    "alt_text": "Pontotoc and Wheeler list an 11:30 a.m. game. The 2:30 p.m. listings conflict.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-30T15:06:03.717322+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 30, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
