@@ -1,0 +1,250 @@
+{
+  "title": "Flu accounted for 7.15% of emergency visits in Pontotoc, Tippah and Union area",
+  "excerpt": "The three-county share rose from 5.77% in the week ending Dec. 12. Statewide, flu accounted for 4.37% of emergency visits the week ending Dec. 19.",
+  "locality": "Pontotoc County, Mississippi, in the three-county health service area with Union and Tippah counties. Statewide clinic figures are separate.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:cdc:2026-12-19:emergency-visits-respiratory",
+    "ms:pontotoc:msdh:2026-12-19:outpatient-illness"
+  ],
+  "sources": [
+    {
+      "id": "area",
+      "title": "Dec. 19 emergency department data for the three counties",
+      "url": "https://data.cdc.gov/resource/rdmq-nq56.json?fips=28115&week_end=2026-12-19T00%3A00%3A00.000",
+      "publisher": "Centers for Disease Control and Prevention",
+      "role": "event",
+      "verified_at": "2026-12-30T15:15:25.026713+00:00",
+      "verification_url": "https://data.cdc.gov/resource/rdmq-nq56.json?fips=28115&week_end=2026-12-19T00%3A00%3A00.000",
+      "published_at": null
+    },
+    {
+      "id": "state",
+      "title": "Dec. 19 Mississippi emergency department data",
+      "url": "https://data.cdc.gov/resource/rdmq-nq56.json?fips=28000&week_end=2026-12-19T00%3A00%3A00.000",
+      "publisher": "Centers for Disease Control and Prevention",
+      "role": "event",
+      "verified_at": "2026-12-30T15:15:25.026713+00:00",
+      "verification_url": "https://data.cdc.gov/resource/rdmq-nq56.json?fips=28000&week_end=2026-12-19T00%3A00%3A00.000",
+      "published_at": null
+    },
+    {
+      "id": "prior",
+      "title": "Dec. 12 area data",
+      "url": "https://data.cdc.gov/resource/rdmq-nq56.json?fips=28115&week_end=2026-12-12T00%3A00%3A00.000",
+      "publisher": "Centers for Disease Control and Prevention",
+      "role": "background",
+      "verified_at": "2026-12-30T15:15:25.026713+00:00",
+      "verification_url": "https://data.cdc.gov/resource/rdmq-nq56.json?fips=28115&week_end=2026-12-12T00%3A00%3A00.000",
+      "published_at": null
+    },
+    {
+      "id": "five",
+      "title": "Dec. 5 area data",
+      "url": "https://data.cdc.gov/resource/rdmq-nq56.json?fips=28115&week_end=2026-12-05T00%3A00%3A00.000",
+      "publisher": "Centers for Disease Control and Prevention",
+      "role": "background",
+      "verified_at": "2026-12-30T15:15:25.026713+00:00",
+      "verification_url": "https://data.cdc.gov/resource/rdmq-nq56.json?fips=28115&week_end=2026-12-05T00%3A00%3A00.000",
+      "published_at": null
+    },
+    {
+      "id": "nov",
+      "title": "Nov. 28 area data",
+      "url": "https://data.cdc.gov/resource/rdmq-nq56.json?fips=28115&week_end=2026-11-28T00%3A00%3A00.000",
+      "publisher": "Centers for Disease Control and Prevention",
+      "role": "background",
+      "verified_at": "2026-12-30T15:15:25.026713+00:00",
+      "verification_url": "https://data.cdc.gov/resource/rdmq-nq56.json?fips=28115&week_end=2026-11-28T00%3A00%3A00.000",
+      "published_at": null
+    },
+    {
+      "id": "method",
+      "title": "How CDC groups counties and measures trends",
+      "url": "https://data.cdc.gov/Public-Health-Surveillance/NSSP-Emergency-Department-Visit-Trajectories-by-St/rdmq-nq56",
+      "publisher": "Centers for Disease Control and Prevention",
+      "role": "background",
+      "verified_at": "2026-12-30T15:15:25.026713+00:00",
+      "verification_url": "https://data.cdc.gov/Public-Health-Surveillance/NSSP-Emergency-Department-Visit-Trajectories-by-St/rdmq-nq56",
+      "published_at": null
+    },
+    {
+      "id": "clinics",
+      "title": "Dec. 19 respiratory report, page 3",
+      "url": "https://www.msdh.ms.gov/resources/media/Respiratory%20Illness%20Report%202026%20week%2050.pdf",
+      "publisher": "Mississippi State Department of Health",
+      "role": "event",
+      "verified_at": "2026-12-30T15:15:25.026713+00:00",
+      "verification_url": "https://www.msdh.ms.gov/resources/media/Respiratory%20Illness%20Report%202026%20week%2050.pdf",
+      "published_at": null
+    },
+    {
+      "id": "map",
+      "title": "Public health district map",
+      "url": "https://mchbtvis.hrsa.gov/Narratives/FileView/ShowFile?AppFormUniqueId=9ab25daf-40e6-43cb-9308-eb25e4ea2d0e&dataId=803533",
+      "publisher": "Mississippi State Department of Health",
+      "role": "background",
+      "verified_at": "2026-12-30T15:15:25.026713+00:00",
+      "verification_url": "https://mchbtvis.hrsa.gov/Narratives/FileView/ShowFile?AppFormUniqueId=9ab25daf-40e6-43cb-9308-eb25e4ea2d0e&dataId=803533",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Flu accounted for 7.15% of emergency department visits in the area covering Pontotoc, Tippah and Union counties in the week ending Dec. 19, up from 5.77% a week earlier.",
+      "source_ids": [
+        "area",
+        "prior",
+        "method"
+      ],
+      "evidence": "The CDC records for the three counties share the same health service area and percentages. Figures are the weekly shares of visits.",
+      "statistics": "Dec. 19 flu 7.15%, Dec. 12 flu 5.77%.",
+      "date_context": "Weeks ending Nov. 28 to Dec. 19, 2026. CDC data version Dec. 23. Separate clinic tables checked Dec. 30.",
+      "locality": "Pontotoc County, Mississippi, in the three-county health service area with Union and Tippah counties. Statewide clinic figures are separate.",
+      "identities": "Centers for Disease Control and Prevention and Mississippi State Department of Health. No individual health data."
+    },
+    {
+      "id": "f2",
+      "statement": "The three-county share was 2.78 percentage points above Mississippi\u2019s 4.37%. Despite the one-week increase, the Centers for Disease Control and Prevention classified the local flu trend as unchanged.",
+      "source_ids": [
+        "area",
+        "state",
+        "method"
+      ],
+      "evidence": "The weekly percentage and the CDC trend over time are separate measures. The area flu trend field reads No Change.",
+      "statistics": "7.15 minus 4.37 equals 2.78 percentage points.",
+      "date_context": "Weeks ending Nov. 28 to Dec. 19, 2026. CDC data version Dec. 23. Separate clinic tables checked Dec. 30.",
+      "locality": "Pontotoc County, Mississippi, in the three-county health service area with Union and Tippah counties. Statewide clinic figures are separate.",
+      "identities": "Centers for Disease Control and Prevention and Mississippi State Department of Health. No individual health data."
+    },
+    {
+      "id": "f3",
+      "statement": "Respiratory syncytial virus accounted for a growing share of local emergency visits for a third straight week. The figure rose from 0.10% on Nov. 28 to 0.85% on Dec. 5, 1.19% on Dec. 12 and 1.30% on Dec. 19. CDC classified the local RSV trend as increasing.",
+      "source_ids": [
+        "area",
+        "prior",
+        "five",
+        "nov"
+      ],
+      "evidence": "The weekly RSV shares rose in each comparison and the trend classification is Increasing.",
+      "statistics": "Weeks ending Nov. 28 through Dec. 19 in order, 0.10%, 0.85%, 1.19%, 1.30%.",
+      "date_context": "Weeks ending Nov. 28 to Dec. 19, 2026. CDC data version Dec. 23. Separate clinic tables checked Dec. 30.",
+      "locality": "Pontotoc County, Mississippi, in the three-county health service area with Union and Tippah counties. Statewide clinic figures are separate.",
+      "identities": "Centers for Disease Control and Prevention and Mississippi State Department of Health. No individual health data."
+    },
+    {
+      "id": "f4",
+      "statement": "CDC groups the three counties based on where people seek care. The percentages reflect visits to participating emergency departments across the area. They do not measure how many Pontotoc County residents had either virus.",
+      "source_ids": [
+        "method",
+        "area"
+      ],
+      "evidence": "CDC reports the same data for each county in a health service area, drawn from facilities in that area.",
+      "statistics": "One health service area with three counties.",
+      "date_context": "Weeks ending Nov. 28 to Dec. 19, 2026. CDC data version Dec. 23. Separate clinic tables checked Dec. 30.",
+      "locality": "Pontotoc County, Mississippi, in the three-county health service area with Union and Tippah counties. Statewide clinic figures are separate.",
+      "identities": "Centers for Disease Control and Prevention and Mississippi State Department of Health. No individual health data."
+    },
+    {
+      "id": "f5",
+      "statement": "A separate Mississippi State Department of Health report tracks flu-like symptoms at participating outpatient clinics. Statewide, those symptoms accounted for 699 of 16,409 visits, or 4.3%, in the week ending Dec. 19. That was up from 4.1% the previous week.",
+      "source_ids": [
+        "clinics"
+      ],
+      "evidence": "The state\u2019s page 3 table of patients treated by reporting providers covers weeks 48 through 50. Page 4 describes outpatient visits.",
+      "statistics": "699 divided by 16,409 rounds to 4.3%. Dec. 12 was 4.1%.",
+      "date_context": "Weeks ending Nov. 28 to Dec. 19, 2026. CDC data version Dec. 23. Separate clinic tables checked Dec. 30.",
+      "locality": "Pontotoc County, Mississippi, in the three-county health service area with Union and Tippah counties. Statewide clinic figures are separate.",
+      "identities": "Centers for Disease Control and Prevention and Mississippi State Department of Health. No individual health data."
+    },
+    {
+      "id": "f6",
+      "statement": "The state report says flu-like illness increased in District II, which includes Pontotoc County. Its district table stops at Dec. 12, so the 8.2% shown there applies to that earlier week.",
+      "source_ids": [
+        "clinics",
+        "map"
+      ],
+      "evidence": "The Dec. 19 narrative on page 3 lists district 2 among those with increases. Table 2 ends with week 49, which Table 1 identifies as Dec. 12. The state map places Pontotoc in District II.",
+      "statistics": "District II 8.2% in week 49. No new district percentage asserted.",
+      "date_context": "Weeks ending Nov. 28 to Dec. 19, 2026. CDC data version Dec. 23. Separate clinic tables checked Dec. 30.",
+      "locality": "Pontotoc County, Mississippi, in the three-county health service area with Union and Tippah counties. Statewide clinic figures are separate.",
+      "identities": "Centers for Disease Control and Prevention and Mississippi State Department of Health. No individual health data."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Flu accounted for 7.15% of emergency department visits in the area covering Pontotoc, Tippah and Union counties in the week ending Dec. 19, up from 5.77% a week earlier.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The three-county share was 2.78 percentage points above Mississippi\u2019s 4.37%. Despite the one-week increase, the Centers for Disease Control and Prevention classified the local flu trend as unchanged.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Respiratory syncytial virus accounted for a growing share of local emergency visits for a third straight week. The figure rose from 0.10% on Nov. 28 to 0.85% on Dec. 5, 1.19% on Dec. 12 and 1.30% on Dec. 19. CDC classified the local RSV trend as increasing.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "CDC groups the three counties based on where people seek care. The percentages reflect visits to participating emergency departments across the area. They do not measure how many Pontotoc County residents had either virus.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "A separate Mississippi State Department of Health report tracks flu-like symptoms at participating outpatient clinics. Statewide, those symptoms accounted for 699 of 16,409 visits, or 4.3%, in the week ending Dec. 19. That was up from 4.1% the previous week.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "The state report says flu-like illness increased in District II, which includes Pontotoc County. Its district table stops at Dec. 12, so the 8.2% shown there applies to that earlier week.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-tippah-union-flu-emergency-visits-december-nineteen.png",
+    "sha256": "cabd6fcac68669ae70d64def2af35f249a9357ff8ab58f331b4a338212cbf7df",
+    "alt_text": "Flu accounted for 7.15% of emergency visits in the three-county area for the week ending Dec. 19, compared with 4.37% statewide.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-30T15:15:25.026713+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 30, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
