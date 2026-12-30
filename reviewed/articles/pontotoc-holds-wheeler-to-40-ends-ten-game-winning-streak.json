@@ -1,0 +1,217 @@
+{
+  "title": "Pontotoc holds Wheeler to a season-low 40 points, ends Eagles\u2019 10-game winning streak",
+  "excerpt": "The Warriors beat Wheeler 65\u201340 on Wednesday. The Eagles had averaged nearly 72 points in their first 16 games.",
+  "locality": "Pontotoc High School in Pontotoc, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:phs:boys-basketball:2026-12-30:wheeler-final"
+  ],
+  "sources": [
+    {
+      "id": "daily",
+      "title": "Mississippi boys finals, Dec. 30",
+      "url": "https://www.maxpreps.com/ms/basketball/scores/?date=12/30/2026",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-30T19:59:04.597222+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/scores/?date=12/30/2026",
+      "published_at": null
+    },
+    {
+      "id": "one",
+      "title": "1A Region 1 scoreboard and season totals",
+      "url": "https://www.maxpreps.com/ms/basketball/26-27/district/1a-region-1/?leagueid=de2fd78e-b499-4576-a239-0dc4d7985714",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-30T19:59:04.597222+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/26-27/district/1a-region-1/?leagueid=de2fd78e-b499-4576-a239-0dc4d7985714",
+      "published_at": null
+    },
+    {
+      "id": "pont",
+      "title": "Pontotoc schedule and individual results",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-30T19:59:04.597222+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "eagles",
+      "title": "Wheeler schedule and individual results",
+      "url": "https://www.maxpreps.com/ms/wheeler/wheeler-eagles/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-30T19:59:04.597222+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/wheeler/wheeler-eagles/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "next",
+      "title": "Columbus at Pontotoc, Jan. 5",
+      "url": "https://www.maxpreps.com/ms/basketball/game/columbus-vs-pontotoc/1-5-2027/?c=6108734f-0482-4d9f-ae52-c0f4ca80cefc",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-30T19:59:04.597222+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/game/columbus-vs-pontotoc/1-5-2027/?c=6108734f-0482-4d9f-ae52-c0f4ca80cefc",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc held Wheeler to its lowest point total of the boys basketball season Wednesday, beating the Eagles 65\u201340 to end their 10-game winning streak.",
+      "source_ids": [
+        "daily",
+        "one",
+        "eagles"
+      ],
+      "evidence": "The statewide and 1A Region 1 scoreboards list the final and link the Dec. 30 game sheet. The dated sheet and both schedules agree. Wheeler won 10 straight after losing to Shannon.",
+      "statistics": "Wheeler scored at least 46 in its first 16 games and 40 on Dec. 30.",
+      "date_context": "Dec. 30, 2026 result. Earlier games in November and December 2026. Upcoming game Jan. 5, 2027, Central time.",
+      "locality": "Pontotoc High School in Pontotoc, Mississippi",
+      "identities": "Pontotoc Warriors and Wheeler Eagles, Mississippi boys varsity basketball."
+    },
+    {
+      "id": "f2",
+      "statement": "Wheeler came in averaging nearly 72 points a game. The Eagles had scored 1,148 points in 16 games, according to the individual results posted on MaxPreps. Their previous low was 46 in a six-point win at Baldwyn on Dec. 5.",
+      "source_ids": [
+        "one",
+        "eagles"
+      ],
+      "evidence": "The 1A standings give Wheeler 1,188 points in 17 games. The game sheets add to the same total, including the 46\u201340 win at Baldwyn.",
+      "statistics": "1,188 minus 40 equals 1,148. Dividing by 16 gives 71.75.",
+      "date_context": "Dec. 30, 2026 result. Earlier games in November and December 2026. Upcoming game Jan. 5, 2027, Central time.",
+      "locality": "Pontotoc High School in Pontotoc, Mississippi",
+      "identities": "Pontotoc Warriors and Wheeler Eagles, Mississippi boys varsity basketball."
+    },
+    {
+      "id": "f3",
+      "statement": "The Eagles started their streak Nov. 24 against Holly Springs, a day after an 84\u201382 loss to Shannon. They beat Saltillo 53\u201345 on Tuesday for their 10th straight win. The loss to Pontotoc left Wheeler at 14\u20133.",
+      "source_ids": [
+        "one",
+        "eagles"
+      ],
+      "evidence": "Wheeler\u2019s schedule shows the Nov. 23 loss, Nov. 24 win and 10 consecutive wins through Dec. 29. Dated records and opponents\u2019 schedules agree.",
+      "statistics": "Wheeler entered at 14\u20132 and fell to 14\u20133.",
+      "date_context": "Dec. 30, 2026 result. Earlier games in November and December 2026. Upcoming game Jan. 5, 2027, Central time.",
+      "locality": "Pontotoc High School in Pontotoc, Mississippi",
+      "identities": "Pontotoc Warriors and Wheeler Eagles, Mississippi boys varsity basketball."
+    },
+    {
+      "id": "f4",
+      "statement": "The 25-point loss was Wheeler\u2019s widest of the season. The Eagles lost to Ripley 67\u201360 on Nov. 13 and to Shannon by two, a combined margin of nine points.",
+      "source_ids": [
+        "one",
+        "eagles"
+      ],
+      "evidence": "The only other losses in the 17-game Wheeler schedule came against Ripley and Shannon. Both were checked against the dated sheets and opponents\u2019 schedules.",
+      "statistics": "Seven plus two is nine.",
+      "date_context": "Dec. 30, 2026 result. Earlier games in November and December 2026. Upcoming game Jan. 5, 2027, Central time.",
+      "locality": "Pontotoc High School in Pontotoc, Mississippi",
+      "identities": "Pontotoc Warriors and Wheeler Eagles, Mississippi boys varsity basketball."
+    },
+    {
+      "id": "f5",
+      "statement": "Wheeler became the fourth opponent Pontotoc held under 45 points in the results posted on MaxPreps. The Warriors held Louisville to 34, Baldwyn to 41 and Lake Cormorant to 44.",
+      "source_ids": [
+        "pont",
+        "daily"
+      ],
+      "evidence": "Pontotoc results through the Wheeler game. All three November scores match both team schedules and dated games.",
+      "statistics": "34, 41, 44 and 40 points allowed.",
+      "date_context": "Dec. 30, 2026 result. Earlier games in November and December 2026. Upcoming game Jan. 5, 2027, Central time.",
+      "locality": "Pontotoc High School in Pontotoc, Mississippi",
+      "identities": "Pontotoc Warriors and Wheeler Eagles, Mississippi boys varsity basketball."
+    },
+    {
+      "id": "f6",
+      "statement": "Pontotoc is scheduled to host Columbus in a district game at 7:15 p.m. Tuesday, Jan. 5.",
+      "source_ids": [
+        "next",
+        "pont"
+      ],
+      "evidence": "The Jan. 5 game sheet and both schedules list Columbus at Pontotoc.",
+      "statistics": "7:15 p.m. Central.",
+      "date_context": "Dec. 30, 2026 result. Earlier games in November and December 2026. Upcoming game Jan. 5, 2027, Central time.",
+      "locality": "Pontotoc High School in Pontotoc, Mississippi",
+      "identities": "Pontotoc Warriors and Wheeler Eagles, Mississippi boys varsity basketball."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc held Wheeler to its lowest point total of the boys basketball season Wednesday, beating the Eagles 65\u201340 to end their 10-game winning streak.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Wheeler came in averaging nearly 72 points a game. The Eagles had scored 1,148 points in 16 games, according to the individual results posted on MaxPreps. Their previous low was 46 in a six-point win at Baldwyn on Dec. 5.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The Eagles started their streak Nov. 24 against Holly Springs, a day after an 84\u201382 loss to Shannon. They beat Saltillo 53\u201345 on Tuesday for their 10th straight win. The loss to Pontotoc left Wheeler at 14\u20133.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The 25-point loss was Wheeler\u2019s widest of the season. The Eagles lost to Ripley 67\u201360 on Nov. 13 and to Shannon by two, a combined margin of nine points.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Wheeler became the fourth opponent Pontotoc held under 45 points in the results posted on MaxPreps. The Warriors held Louisville to 34, Baldwyn to 41 and Lake Cormorant to 44.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Pontotoc is scheduled to host Columbus in a district game at 7:15 p.m. Tuesday, Jan. 5.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-holds-wheeler-to-40-ends-ten-game-winning-streak.png",
+    "sha256": "f3d355a057409c9a88d5f97264e996b63e5b659856b6d4b3be6cce6e0c758f5e",
+    "alt_text": "Pontotoc beat Wheeler 65\u201340 on Dec. 30 to end the Eagles\u2019 10-game winning streak.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-30T19:59:04.597222+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental edition on December 30, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
