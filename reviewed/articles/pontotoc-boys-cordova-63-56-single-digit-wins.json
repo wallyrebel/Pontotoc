@@ -1,0 +1,199 @@
+{
+  "title": "Pontotoc boys move to 7\u20131 in single-digit games with 63\u201356 win over Cordova",
+  "excerpt": "Pontotoc\u2019s boys beat West Point, Hamilton and Cordova by a combined 18 points. Lake Cormorant handed the Warriors their only single-digit loss through Dec. 29.",
+  "locality": "Pontotoc High School, Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:phs:boys-basketball:2026-12-29:cordova-final"
+  ],
+  "sources": [
+    {
+      "id": "final",
+      "title": "Dec. 29 Mississippi boys basketball finals",
+      "url": "https://www.maxpreps.com/ms/basketball/scores/?date=12/29/2026",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-30T22:13:19.293033+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/scores/?date=12/29/2026",
+      "published_at": null
+    },
+    {
+      "id": "schedule",
+      "title": "Pontotoc game results",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-30T22:13:19.293033+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "opp",
+      "title": "Cordova game results",
+      "url": "https://www.maxpreps.com/tn/cordova/cordova-wolves/basketball/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-30T22:13:19.293033+00:00",
+      "verification_url": "https://www.maxpreps.com/tn/cordova/cordova-wolves/basketball/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "lake",
+      "title": "Pontotoc at Lake Cormorant on Dec. 15",
+      "url": "https://www.maxpreps.com/ms/basketball/game/lake-cormorant-vs-pontotoc/12-15-2026/?c=03dd75d6-b274-4f06-866b-0cacb541b322",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-30T22:13:19.293033+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/game/lake-cormorant-vs-pontotoc/12-15-2026/?c=03dd75d6-b274-4f06-866b-0cacb541b322",
+      "published_at": null
+    },
+    {
+      "id": "germ",
+      "title": "Germantown at Cordova on Dec. 17",
+      "url": "https://www.maxpreps.com/tn/basketball/game/cordova-vs-germantown/12-17-2026/?c=debae2ee-86b1-4cfe-8a23-296d49469fd1",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-30T22:13:19.293033+00:00",
+      "verification_url": "https://www.maxpreps.com/tn/basketball/game/cordova-vs-germantown/12-17-2026/?c=debae2ee-86b1-4cfe-8a23-296d49469fd1",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc\u2019s boys won for the seventh time in eight games decided by single digits when they beat Cordova of Tennessee 63\u201356 on Tuesday, Dec. 29.",
+      "source_ids": [
+        "final",
+        "schedule",
+        "opp"
+      ],
+      "evidence": "The Dec. 29 statewide scoreboard, dated box score and both schedules agree. Reviewing the Warriors\u2019 first 16 finals gives eight margins under 10 points.",
+      "statistics": "Margins from Pontotoc\u2019s perspective were plus 5, 8, 7 and 4, minus 6, then plus 3, 8 and 7.",
+      "date_context": "Season results through Tuesday, Dec. 29, 2026, Central time.",
+      "locality": "Pontotoc High School, Pontotoc County, Mississippi",
+      "identities": "Pontotoc Warriors and Cordova Wolves in boys varsity basketball."
+    },
+    {
+      "id": "f2",
+      "statement": "The Cordova game was the third straight close win for the Warriors. They beat West Point by three, Hamilton by eight and Cordova by seven, a combined margin of 18 points, according to the results on MaxPreps.",
+      "source_ids": [
+        "schedule",
+        "final"
+      ],
+      "evidence": "The final three entries through Dec. 29 show wins of 54\u201351, 69\u201361 and 63\u201356. Each score matches the opponent\u2019s schedule and dated record.",
+      "statistics": "3 plus 8 plus 7 equals 18.",
+      "date_context": "Season results through Tuesday, Dec. 29, 2026, Central time.",
+      "locality": "Pontotoc High School, Pontotoc County, Mississippi",
+      "identities": "Pontotoc Warriors and Cordova Wolves in boys varsity basketball."
+    },
+    {
+      "id": "f3",
+      "statement": "The first four of Pontotoc\u2019s close wins came against Tupelo, Grissom, Ridgeland and Oxford. The Warriors won all four by eight points or fewer. The closest of those four was a 58\u201354 home win over Oxford on Dec. 8.",
+      "source_ids": [
+        "schedule"
+      ],
+      "evidence": "The first four such results came on Nov. 19 and 27 and Dec. 5 and 8. The other three winning margins were five, eight and seven.",
+      "statistics": "Four-point win over Oxford.",
+      "date_context": "Season results through Tuesday, Dec. 29, 2026, Central time.",
+      "locality": "Pontotoc High School, Pontotoc County, Mississippi",
+      "identities": "Pontotoc Warriors and Cordova Wolves in boys varsity basketball."
+    },
+    {
+      "id": "f4",
+      "statement": "Pontotoc had lost 63\u201357 at Lake Cormorant on Dec. 15, its only single-digit loss through the Cordova game. The two teams split their meetings. Pontotoc won the first one 55\u201344 on Nov. 7.",
+      "source_ids": [
+        "schedule",
+        "lake"
+      ],
+      "evidence": "The Dec. 15 sheet and Nov. 7 result show a split. The first margin was 11.",
+      "statistics": "Lake Cormorant won by six after losing by 11.",
+      "date_context": "Season results through Tuesday, Dec. 29, 2026, Central time.",
+      "locality": "Pontotoc High School, Pontotoc County, Mississippi",
+      "identities": "Pontotoc Warriors and Cordova Wolves in boys varsity basketball."
+    },
+    {
+      "id": "f5",
+      "statement": "Cordova came into Tuesday\u2019s game off a 49\u201347 loss to Germantown. The Wolves scored nine more points against Pontotoc, but the Warriors put up 14 more than Germantown did.",
+      "source_ids": [
+        "opp",
+        "germ",
+        "final"
+      ],
+      "evidence": "The last two completed Cordova results through Dec. 29 were losses to Germantown and Pontotoc. Both schedules and the game sheets agree.",
+      "statistics": "56 minus 47 is nine. 63 minus 49 is 14.",
+      "date_context": "Season results through Tuesday, Dec. 29, 2026, Central time.",
+      "locality": "Pontotoc High School, Pontotoc County, Mississippi",
+      "identities": "Pontotoc Warriors and Cordova Wolves in boys varsity basketball."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc\u2019s boys won for the seventh time in eight games decided by single digits when they beat Cordova of Tennessee 63\u201356 on Tuesday, Dec. 29.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Cordova game was the third straight close win for the Warriors. They beat West Point by three, Hamilton by eight and Cordova by seven, a combined margin of 18 points, according to the results on MaxPreps.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The first four of Pontotoc\u2019s close wins came against Tupelo, Grissom, Ridgeland and Oxford. The Warriors won all four by eight points or fewer. The closest of those four was a 58\u201354 home win over Oxford on Dec. 8.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Pontotoc had lost 63\u201357 at Lake Cormorant on Dec. 15, its only single-digit loss through the Cordova game. The two teams split their meetings. Pontotoc won the first one 55\u201344 on Nov. 7.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Cordova came into Tuesday\u2019s game off a 49\u201347 loss to Germantown. The Wolves scored nine more points against Pontotoc, but the Warriors put up 14 more than Germantown did.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-boys-cordova-63-56-single-digit-wins.png",
+    "sha256": "e3bd502bda70aa6b951cecf3c03f8b8dc48845c7645bfba7f5c43668902261b2",
+    "alt_text": "Pontotoc beat Cordova 63\u201356 to improve to 7\u20131 in games decided by single digits through Dec. 29.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-30T22:13:19.293033+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 30, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
