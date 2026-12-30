@@ -1,0 +1,163 @@
+{
+  "title": "South Pontotoc boys finish second in Gatlinburg after 45\u201333 loss to Community",
+  "excerpt": "South Pontotoc won twice to reach the Boys White final at the Smoky Mountain Winter Classic. Community held the Cougars to 33 points Wednesday.",
+  "locality": "South Pontotoc High School, Pontotoc County, Mississippi, playing in Gatlinburg, Tennessee",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:south:boys-basketball:2026-12-30:community-final"
+  ],
+  "sources": [
+    {
+      "id": "place",
+      "title": "Boys White final standings and medal games, pages 2\u20135",
+      "url": "https://basketball.exposureevents.com/263181/boyle-county-ky-b/documents/schedulestandingsbrackets?divisionteamid=5722550&divisionid=1352704",
+      "publisher": "Smoky Mountain Winter Classic",
+      "role": "event",
+      "verified_at": "2026-12-30T22:07:59.669007+00:00",
+      "verification_url": "https://basketball.exposureevents.com/263181/boyle-county-ky-b/documents/schedulestandingsbrackets?divisionteamid=5722550&divisionid=1352704",
+      "published_at": null
+    },
+    {
+      "id": "next",
+      "title": "South Pontotoc at Tishomingo County, Jan. 8",
+      "url": "https://www.maxpreps.com/ms/basketball/game/south-pontotoc-vs-tishomingo-county-iuka/1-8-2027/?c=0851cc32-9d88-4626-bb9a-e810c29a8715",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-30T22:07:59.669007+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/game/south-pontotoc-vs-tishomingo-county-iuka/1-8-2027/?c=0851cc32-9d88-4626-bb9a-e810c29a8715",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "South Pontotoc finished second in the Boys White bracket at the Smoky Mountain Winter Classic after Community of Tennessee beat the Cougars 45\u201333 in Wednesday\u2019s championship game in Gatlinburg.",
+      "source_ids": [
+        "place"
+      ],
+      "evidence": "Community is listed first in the final standings. The Game 7 score on the official bracket matches the tournament sheets published for both teams.",
+      "statistics": "Community 45, South Pontotoc 33.",
+      "date_context": "Dec. 28\u201330, 2026. Upcoming game Jan. 8, 2027, Central time.",
+      "locality": "South Pontotoc High School, Pontotoc County, Mississippi, playing in Gatlinburg, Tennessee",
+      "identities": "South Pontotoc Cougars and Community of Tennessee in the Boys White championship game."
+    },
+    {
+      "id": "f2",
+      "statement": "The Cougars held Community to 18 fewer points than it scored in the semifinals. But South Pontotoc, which scored 61 and 62 points in its first two games, managed just 33 in the final at Gatlinburg-Pittman Junior High.",
+      "source_ids": [
+        "place"
+      ],
+      "evidence": "Games 3 and 6 give the Cougars\u2019 totals. Community scored 63 in Game 5. The venue key identifies GP2.",
+      "statistics": "63 minus 45 is 18.",
+      "date_context": "Dec. 28\u201330, 2026. Upcoming game Jan. 8, 2027, Central time.",
+      "locality": "South Pontotoc High School, Pontotoc County, Mississippi, playing in Gatlinburg, Tennessee",
+      "identities": "South Pontotoc Cougars and Community of Tennessee in the Boys White championship game."
+    },
+    {
+      "id": "f3",
+      "statement": "South Pontotoc beat Crescent of South Carolina 61\u201354 on Monday and Powell County of Kentucky 62\u201353 on Tuesday. The Cougars finished the three-day tournament with 156 points, four more than their opponents combined.",
+      "source_ids": [
+        "place"
+      ],
+      "evidence": "The opening round and semifinal scores in the official bracket agree with both dated game sheets and the teams\u2019 schedules.",
+      "statistics": "61 plus 62 plus 33 is 156. The opponents scored 54, 53 and 45 for 152.",
+      "date_context": "Dec. 28\u201330, 2026. Upcoming game Jan. 8, 2027, Central time.",
+      "locality": "South Pontotoc High School, Pontotoc County, Mississippi, playing in Gatlinburg, Tennessee",
+      "identities": "South Pontotoc Cougars and Community of Tennessee in the Boys White championship game."
+    },
+    {
+      "id": "f4",
+      "statement": "The teams that lost to the two finalists on Tuesday met for third place Wednesday. Boyle County of Kentucky, which came within three points of Community in a 63\u201360 semifinal, beat Powell County 80\u201333.",
+      "source_ids": [
+        "place"
+      ],
+      "evidence": "The standings put Boyle County third. Games 5 and 8 establish the semifinal and placement scores.",
+      "statistics": "Community 63, Boyle County 60. Boyle County 80, Powell County 33.",
+      "date_context": "Dec. 28\u201330, 2026. Upcoming game Jan. 8, 2027, Central time.",
+      "locality": "South Pontotoc High School, Pontotoc County, Mississippi, playing in Gatlinburg, Tennessee",
+      "identities": "South Pontotoc Cougars and Community of Tennessee in the Boys White championship game."
+    },
+    {
+      "id": "f5",
+      "statement": "The Cougars are scheduled to visit Tishomingo County for a district game at 7:30 p.m. Central on Friday, Jan. 8.",
+      "source_ids": [
+        "next"
+      ],
+      "evidence": "The dated game listing and both schedules show South Pontotoc at Tishomingo County on Jan. 8.",
+      "statistics": "7:30 p.m. Central.",
+      "date_context": "Dec. 28\u201330, 2026. Upcoming game Jan. 8, 2027, Central time.",
+      "locality": "South Pontotoc High School, Pontotoc County, Mississippi, playing in Gatlinburg, Tennessee",
+      "identities": "South Pontotoc Cougars and Community of Tennessee in the Boys White championship game."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "South Pontotoc finished second in the Boys White bracket at the Smoky Mountain Winter Classic after Community of Tennessee beat the Cougars 45\u201333 in Wednesday\u2019s championship game in Gatlinburg.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Cougars held Community to 18 fewer points than it scored in the semifinals. But South Pontotoc, which scored 61 and 62 points in its first two games, managed just 33 in the final at Gatlinburg-Pittman Junior High.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "South Pontotoc beat Crescent of South Carolina 61\u201354 on Monday and Powell County of Kentucky 62\u201353 on Tuesday. The Cougars finished the three-day tournament with 156 points, four more than their opponents combined.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The teams that lost to the two finalists on Tuesday met for third place Wednesday. Boyle County of Kentucky, which came within three points of Community in a 63\u201360 semifinal, beat Powell County 80\u201333.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The Cougars are scheduled to visit Tishomingo County for a district game at 7:30 p.m. Central on Friday, Jan. 8.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/south-pontotoc-boys-community-gatlinburg-championship.png",
+    "sha256": "aa6741144f49fc53a0161f063aa7810ab39a048dca3f46aad13e85b3b72d6590",
+    "alt_text": "Community beat South Pontotoc 45\u201333 in the Boys White final. The Cougars went 2\u20131 in Gatlinburg.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-30T22:07:59.669007+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 30, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
