@@ -1,0 +1,200 @@
+{
+  "title": "COVID-19 accounted for 4.11% of emergency visits in Pontotoc, Tippah and Union counties",
+  "excerpt": "The three-county share was 4.11% for the week ending Dec. 26, compared with 2.28% statewide. CDC rated the local level very high.",
+  "locality": "Pontotoc, Tippah and Union counties, Mississippi, as one CDC health service area",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:cdc:hsa482:covid-ed-visits:2026-12-26"
+  ],
+  "sources": [
+    {
+      "id": "local",
+      "title": "Dec. 26 area report",
+      "url": "https://data.cdc.gov/resource/rdmq-nq56.json?fips=28115&week_end=2026-12-26T00%3A00%3A00.000",
+      "publisher": "Centers for Disease Control and Prevention",
+      "role": "event",
+      "verified_at": "2026-12-30T19:46:19.688779+00:00",
+      "verification_url": "https://data.cdc.gov/resource/rdmq-nq56.json?fips=28115&week_end=2026-12-26T00%3A00%3A00.000",
+      "published_at": null
+    },
+    {
+      "id": "state",
+      "title": "Dec. 26 statewide report",
+      "url": "https://data.cdc.gov/resource/rdmq-nq56.json?fips=28000&week_end=2026-12-26T00%3A00%3A00.000",
+      "publisher": "Centers for Disease Control and Prevention",
+      "role": "event",
+      "verified_at": "2026-12-30T19:46:19.688779+00:00",
+      "verification_url": "https://data.cdc.gov/resource/rdmq-nq56.json?fips=28000&week_end=2026-12-26T00%3A00%3A00.000",
+      "published_at": null
+    },
+    {
+      "id": "earlier",
+      "title": "Dec. 19 area figures",
+      "url": "https://data.cdc.gov/resource/rdmq-nq56.json?fips=28115&week_end=2026-12-19T00%3A00%3A00.000",
+      "publisher": "Centers for Disease Control and Prevention",
+      "role": "background",
+      "verified_at": "2026-12-30T19:46:19.688779+00:00",
+      "verification_url": "https://data.cdc.gov/resource/rdmq-nq56.json?fips=28115&week_end=2026-12-19T00%3A00%3A00.000",
+      "published_at": null
+    },
+    {
+      "id": "first",
+      "title": "Dec. 12 area figures",
+      "url": "https://data.cdc.gov/resource/rdmq-nq56.json?fips=28115&week_end=2026-12-12T00%3A00%3A00.000",
+      "publisher": "Centers for Disease Control and Prevention",
+      "role": "background",
+      "verified_at": "2026-12-30T19:46:19.688779+00:00",
+      "verification_url": "https://data.cdc.gov/resource/rdmq-nq56.json?fips=28115&week_end=2026-12-12T00%3A00%3A00.000",
+      "published_at": null
+    },
+    {
+      "id": "methods",
+      "title": "How CDC measures visits and estimates trends",
+      "url": "https://data.cdc.gov/api/views/rdmq-nq56.json",
+      "publisher": "Centers for Disease Control and Prevention",
+      "role": "background",
+      "verified_at": "2026-12-30T19:46:19.688779+00:00",
+      "verification_url": "https://data.cdc.gov/api/views/rdmq-nq56.json",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "COVID-19 accounted for 4.11% of emergency department visits in the area covering Pontotoc, Tippah and Union counties in the week ending Dec. 26, compared with 2.28% statewide, according to figures the Centers for Disease Control and Prevention released Wednesday.",
+      "source_ids": [
+        "local",
+        "state"
+      ],
+      "evidence": "The Dec. 30 data release reports the observed share of all emergency visits for COVID-19, for the three-county area and Mississippi.",
+      "statistics": "Area 4.11%, state 2.28%.",
+      "date_context": "Weeks ending Dec. 12, 19 and 26, 2026, in the Wednesday, Dec. 30 release.",
+      "locality": "Pontotoc, Tippah and Union counties, Mississippi, as one CDC health service area",
+      "identities": "CDC National Syndromic Surveillance Program. Participating emergency departments in the three-county area and Mississippi."
+    },
+    {
+      "id": "f2",
+      "statement": "The agency classified the level of COVID-19 emergency visits in the three counties as very high. Two weeks earlier, the local share was 2.09% and the level was moderate. It reached 2.88% in the week ending Dec. 19.",
+      "source_ids": [
+        "local",
+        "earlier",
+        "first"
+      ],
+      "evidence": "These are the observed weekly percentages and activity levels in the same Dec. 30 release.",
+      "statistics": "2.09%, 2.88% and 4.11%.",
+      "date_context": "Weeks ending Dec. 12, 19 and 26, 2026, in the Wednesday, Dec. 30 release.",
+      "locality": "Pontotoc, Tippah and Union counties, Mississippi, as one CDC health service area",
+      "identities": "CDC National Syndromic Surveillance Program. Participating emergency departments in the three-county area and Mississippi."
+    },
+    {
+      "id": "f3",
+      "statement": "A separate CDC measure asks whether the trend is changing. For the three counties, the agency reported no clear change in the trend, even as the weekly percentages rose. Statewide, CDC classified the level as moderate and the trend as increasing.",
+      "source_ids": [
+        "local",
+        "state",
+        "methods"
+      ],
+      "evidence": "The Dec. 26 area row says No Change and the statewide row says Increasing. The activity level and trajectory are separate fields.",
+      "statistics": "No additional figures.",
+      "date_context": "Weeks ending Dec. 12, 19 and 26, 2026, in the Wednesday, Dec. 30 release.",
+      "locality": "Pontotoc, Tippah and Union counties, Mississippi, as one CDC health service area",
+      "identities": "CDC National Syndromic Surveillance Program. Participating emergency departments in the three-county area and Mississippi."
+    },
+    {
+      "id": "f4",
+      "statement": "The distinction comes from how CDC calculates the trend. It smooths out weekly fluctuations and tests whether the direction of the change is statistically clear. The smoothed local estimate moved from 3.44% to 3.46% in the latest week.",
+      "source_ids": [
+        "local",
+        "earlier",
+        "methods"
+      ],
+      "evidence": "CDC uses the slope of a smoothed series and its confidence interval. The area estimates for Dec. 19 and 26 were almost unchanged.",
+      "statistics": "3.44% and 3.46%.",
+      "date_context": "Weeks ending Dec. 12, 19 and 26, 2026, in the Wednesday, Dec. 30 release.",
+      "locality": "Pontotoc, Tippah and Union counties, Mississippi, as one CDC health service area",
+      "identities": "CDC National Syndromic Surveillance Program. Participating emergency departments in the three-county area and Mississippi."
+    },
+    {
+      "id": "f5",
+      "statement": "The figures come from participating emergency departments. CDC groups the three counties into a single health service area based on where people seek care. The data cannot tell readers how many Pontotoc County residents had COVID-19 or how many were admitted to a hospital.",
+      "source_ids": [
+        "local",
+        "methods"
+      ],
+      "evidence": "The denominator is all emergency department visits reported for a service area. The same data appear under each county and do not provide admission counts or county infection totals.",
+      "statistics": "One area covering three counties.",
+      "date_context": "Weeks ending Dec. 12, 19 and 26, 2026, in the Wednesday, Dec. 30 release.",
+      "locality": "Pontotoc, Tippah and Union counties, Mississippi, as one CDC health service area",
+      "identities": "CDC National Syndromic Surveillance Program. Participating emergency departments in the three-county area and Mississippi."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "COVID-19 accounted for 4.11% of emergency department visits in the area covering Pontotoc, Tippah and Union counties in the week ending Dec. 26, compared with 2.28% statewide, according to figures the Centers for Disease Control and Prevention released Wednesday.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The agency classified the level of COVID-19 emergency visits in the three counties as very high. Two weeks earlier, the local share was 2.09% and the level was moderate. It reached 2.88% in the week ending Dec. 19.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "A separate CDC measure asks whether the trend is changing. For the three counties, the agency reported no clear change in the trend, even as the weekly percentages rose. Statewide, CDC classified the level as moderate and the trend as increasing.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The distinction comes from how CDC calculates the trend. It smooths out weekly fluctuations and tests whether the direction of the change is statistically clear. The smoothed local estimate moved from 3.44% to 3.46% in the latest week.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The figures come from participating emergency departments. CDC groups the three counties into a single health service area based on where people seek care. The data cannot tell readers how many Pontotoc County residents had COVID-19 or how many were admitted to a hospital.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-tippah-union-covid-emergency-visits-december-26.png",
+    "sha256": "eb09957c22596b4a15333b6e19ebc96fe135b4890b61a4f5959298fbd1297c8d",
+    "alt_text": "COVID-19 share of emergency visits for the week ending Dec. 26. Pontotoc, Tippah and Union together, 4.11%. Mississippi, 2.28%.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-30T19:46:19.688779+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental edition on December 30, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
