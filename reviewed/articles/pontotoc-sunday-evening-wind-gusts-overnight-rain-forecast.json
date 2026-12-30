@@ -1,0 +1,170 @@
+{
+  "title": "Pontotoc could see 32 mph gusts Sunday evening before heavier rain overnight",
+  "excerpt": "The National Weather Service projects about 0.68 inches of rain in Pontotoc from 6 p.m. Sunday to 6 a.m. Monday.",
+  "locality": "Pontotoc, Mississippi, at National Weather Service Memphis grid point 82,28",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:nws:2026-12-30:weekend-wind-rain-outlook"
+  ],
+  "sources": [
+    {
+      "id": "outlook",
+      "title": "Dec. 30 morning forecast discussion",
+      "url": "https://api.weather.gov/products/4cc5a5fe-61af-4b20-b139-654a6a708bb7",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-30T15:09:27.609476+00:00",
+      "verification_url": "https://api.weather.gov/products/4cc5a5fe-61af-4b20-b139-654a6a708bb7",
+      "published_at": "2026-12-30T11:23:00+00:00"
+    },
+    {
+      "id": "local",
+      "title": "Pontotoc forecast",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-30T15:09:27.609476+00:00",
+      "verification_url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "published_at": null
+    },
+    {
+      "id": "grid",
+      "title": "Local wind gusts and precipitation estimates",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-30T15:09:27.609476+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28",
+      "published_at": null
+    },
+    {
+      "id": "hour",
+      "title": "Hourly forecast for Pontotoc",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-30T15:09:27.609476+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Wind gusts in Pontotoc could reach 32 mph around 6 p.m. Sunday, Jan. 3, as rain moves into northeast Mississippi, according to the National Weather Service in Memphis.",
+      "source_ids": [
+        "grid",
+        "outlook",
+        "local"
+      ],
+      "evidence": "The Dec. 30 forecast for Pontotoc places the highest Sunday gust in the early evening. Memphis forecasters expect increasing wind and widespread rain.",
+      "statistics": "51.856 km/h at 00 UTC Jan. 4 is 32.2 mph at 6 p.m. Central Jan. 3.",
+      "date_context": "Wednesday, Dec. 30, 2026 morning forecast for Jan. 3\u20134, 2027. All times Central.",
+      "locality": "Pontotoc, Mississippi, at National Weather Service Memphis grid point 82,28",
+      "identities": "National Weather Service Memphis and the city of Pontotoc, Mississippi"
+    },
+    {
+      "id": "f2",
+      "statement": "Wednesday morning\u2019s forecast shows gusts building from about 24 mph at noon Sunday to 32 mph by early evening, then easing to about 26 mph at midnight. The forecast for sustained winds at 6 p.m. is 15 mph.",
+      "source_ids": [
+        "grid",
+        "hour"
+      ],
+      "evidence": "Separate gust and sustained wind forecasts for the same point.",
+      "statistics": "38.892, 51.856 and 42.596 km/h convert to about 24, 32 and 26 mph. Hourly wind at 6 p.m. is 15 mph.",
+      "date_context": "Wednesday, Dec. 30, 2026 morning forecast for Jan. 3\u20134, 2027. All times Central.",
+      "locality": "Pontotoc, Mississippi, at National Weather Service Memphis grid point 82,28",
+      "identities": "National Weather Service Memphis and the city of Pontotoc, Mississippi"
+    },
+    {
+      "id": "f3",
+      "statement": "The heaviest rain could come after the strongest gusts. The Weather Service projects about 0.23 inches of rain between 6 p.m. and midnight and another 0.45 inches from midnight to 6 a.m. Monday. That would put the overnight total near 0.68 inches.",
+      "source_ids": [
+        "grid",
+        "outlook"
+      ],
+      "evidence": "The midnight-to-dawn period has the highest precipitation estimate from Sunday noon through Monday noon. Totals are forecasts.",
+      "statistics": "The two six-hour estimates are 5.842 and 11.43 mm. Divide by 25.4 for 0.23 and 0.45 inches.",
+      "date_context": "Wednesday, Dec. 30, 2026 morning forecast for Jan. 3\u20134, 2027. All times Central.",
+      "locality": "Pontotoc, Mississippi, at National Weather Service Memphis grid point 82,28",
+      "identities": "National Weather Service Memphis and the city of Pontotoc, Mississippi"
+    },
+    {
+      "id": "f4",
+      "statement": "For people heading to work Monday, Jan. 4, the hourly chance of rain drops from 94% at midnight to 51% at 6 a.m. The timing and amounts could change as the system moves closer.",
+      "source_ids": [
+        "hour",
+        "outlook"
+      ],
+      "evidence": "The forecast has rain continuing into Monday morning as the system moves across the region.",
+      "statistics": "Jan. 4 at midnight 94%, at 6 a.m. 51%.",
+      "date_context": "Wednesday, Dec. 30, 2026 morning forecast for Jan. 3\u20134, 2027. All times Central.",
+      "locality": "Pontotoc, Mississippi, at National Weather Service Memphis grid point 82,28",
+      "identities": "National Weather Service Memphis and the city of Pontotoc, Mississippi"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Wind gusts in Pontotoc could reach 32 mph around 6 p.m. Sunday, Jan. 3, as rain moves into northeast Mississippi, according to the National Weather Service in Memphis.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Wednesday morning\u2019s forecast shows gusts building from about 24 mph at noon Sunday to 32 mph by early evening, then easing to about 26 mph at midnight. The forecast for sustained winds at 6 p.m. is 15 mph.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The heaviest rain could come after the strongest gusts. The Weather Service projects about 0.23 inches of rain between 6 p.m. and midnight and another 0.45 inches from midnight to 6 a.m. Monday. That would put the overnight total near 0.68 inches.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "For people heading to work Monday, Jan. 4, the hourly chance of rain drops from 94% at midnight to 51% at 6 a.m. The timing and amounts could change as the system moves closer.",
+      "fact_ids": [
+        "f4"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-sunday-evening-wind-gusts-overnight-rain-forecast.png",
+    "sha256": "29166d4ee085317d7e0568ab756258ed49b83ff3e32fa488edd114b2c5cdc691",
+    "alt_text": "Forecast gusts in Pontotoc increase from 24 mph at noon Sunday to 32 mph at 6 p.m., then ease to 26 mph at midnight.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-30T15:09:27.609476+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 30, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
