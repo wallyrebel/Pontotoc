@@ -1,0 +1,297 @@
+{
+  "title": "Ole Miss had 14 sacks in its last three games. USC threw 100 passes without giving up one",
+  "excerpt": "Houston\u2019s Will Echoles had a 10-yard sack in the Egg Bowl. Ole Miss faces USC on Thursday. Here\u2019s where to hear the game in northeast Mississippi.",
+  "locality": "Northeast Mississippi and statewide college football. Houston player and Tupelo and Oxford radio coverage for Pontotoc County.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ole-miss:football:2026-12-30:pass-rush-and-usc-protection"
+  ],
+  "sources": [
+    {
+      "id": "game",
+      "title": "Ole Miss game notes and broadcast details, Dec. 30",
+      "url": "https://olemisssports.com/news/2026/12/30/football-vs-usc-what-to-watch-for",
+      "publisher": "Ole Miss Athletics",
+      "role": "event",
+      "verified_at": "2026-12-31T01:55:34.328586+00:00",
+      "verification_url": "https://olemisssports.com/news/2026/12/30/football-vs-usc-what-to-watch-for",
+      "published_at": null
+    },
+    {
+      "id": "aff",
+      "title": "Ole Miss football radio affiliates",
+      "url": "https://olemisssports.com/sports/2018/7/20/sports-m-footbl-spec-rel-radio-affiliates-html",
+      "publisher": "Ole Miss Athletics",
+      "role": "background",
+      "verified_at": "2026-12-31T01:55:34.328586+00:00",
+      "verification_url": "https://olemisssports.com/sports/2018/7/20/sports-m-footbl-spec-rel-radio-affiliates-html",
+      "published_at": null
+    },
+    {
+      "id": "rebs",
+      "title": "Ole Miss season totals",
+      "url": "https://olemisssports.com/sports/football/stats/2026",
+      "publisher": "Ole Miss Athletics",
+      "role": "background",
+      "verified_at": "2026-12-31T01:55:34.328586+00:00",
+      "verification_url": "https://olemisssports.com/sports/football/stats/2026",
+      "published_at": null
+    },
+    {
+      "id": "usc",
+      "title": "USC season totals",
+      "url": "https://usctrojans.com/sports/football/stats/2026",
+      "publisher": "USC Athletics",
+      "role": "background",
+      "verified_at": "2026-12-31T01:55:34.328586+00:00",
+      "verification_url": "https://usctrojans.com/sports/football/stats/2026",
+      "published_at": null
+    },
+    {
+      "id": "ou",
+      "title": "Ole Miss vs. Oklahoma",
+      "url": "https://olemisssports.com/sports/football/stats/2026/oklahoma/boxscore/14819",
+      "publisher": "Ole Miss Athletics",
+      "role": "background",
+      "verified_at": "2026-12-31T01:55:34.328586+00:00",
+      "verification_url": "https://olemisssports.com/sports/football/stats/2026/oklahoma/boxscore/14819",
+      "published_at": null
+    },
+    {
+      "id": "wof",
+      "title": "Ole Miss vs. Wofford",
+      "url": "https://olemisssports.com/sports/football/stats/2026/wofford/boxscore/14820",
+      "publisher": "Ole Miss Athletics",
+      "role": "background",
+      "verified_at": "2026-12-31T01:55:34.328586+00:00",
+      "verification_url": "https://olemisssports.com/sports/football/stats/2026/wofford/boxscore/14820",
+      "published_at": null
+    },
+    {
+      "id": "egg",
+      "title": "Egg Bowl defensive statistics",
+      "url": "https://olemisssports.com/sports/football/stats/2026/mississippi-st-/boxscore/14821",
+      "publisher": "Ole Miss Athletics",
+      "role": "background",
+      "verified_at": "2026-12-31T01:55:34.328586+00:00",
+      "verification_url": "https://olemisssports.com/sports/football/stats/2026/mississippi-st-/boxscore/14821",
+      "published_at": null
+    },
+    {
+      "id": "hou",
+      "title": "Will Echoles, Ole Miss roster",
+      "url": "https://olemisssports.com/sports/football/roster/will-echoles/6465",
+      "publisher": "Ole Miss Athletics",
+      "role": "background",
+      "verified_at": "2026-12-31T01:55:34.328586+00:00",
+      "verification_url": "https://olemisssports.com/sports/football/roster/will-echoles/6465",
+      "published_at": null
+    },
+    {
+      "id": "ind",
+      "title": "USC vs. Indiana",
+      "url": "https://usctrojans.com/sports/football/stats/2026/indiana/boxscore/35262",
+      "publisher": "USC Athletics",
+      "role": "background",
+      "verified_at": "2026-12-31T01:55:34.328586+00:00",
+      "verification_url": "https://usctrojans.com/sports/football/stats/2026/indiana/boxscore/35262",
+      "published_at": null
+    },
+    {
+      "id": "mary",
+      "title": "USC vs. Maryland",
+      "url": "https://usctrojans.com/sports/football/stats/2026/maryland/boxscore/35256",
+      "publisher": "USC Athletics",
+      "role": "background",
+      "verified_at": "2026-12-31T01:55:34.328586+00:00",
+      "verification_url": "https://usctrojans.com/sports/football/stats/2026/maryland/boxscore/35256",
+      "published_at": null
+    },
+    {
+      "id": "ucla",
+      "title": "USC vs. UCLA",
+      "url": "https://usctrojans.com/sports/football/stats/2026/ucla/boxscore/35257",
+      "publisher": "USC Athletics",
+      "role": "background",
+      "verified_at": "2026-12-31T01:55:34.328586+00:00",
+      "verification_url": "https://usctrojans.com/sports/football/stats/2026/ucla/boxscore/35257",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Ole Miss had 14 sacks in its last three football games. In the same stretch of its schedule, Southern California threw 100 passes without giving up a sack.",
+      "source_ids": [
+        "game",
+        "ou",
+        "wof",
+        "egg",
+        "ind",
+        "mary",
+        "ucla"
+      ],
+      "evidence": "The two universities\u2019 six closing box scores show the Ole Miss defensive sacks and USC team passing attempts. The first tabulated team in each USC game is its opponent, credited with zero sacks in all three.",
+      "statistics": "Ole Miss 3 + 4 + 7 = 14. USC 42 + 35 + 23 = 100 attempts.",
+      "date_context": "Dec. 30 matchup analysis of final three 2026 regular-season games per team, before the Dec. 31 bowl in Las Vegas, Central time.",
+      "locality": "Northeast Mississippi and statewide college football. Houston player and Tupelo and Oxford radio coverage for Pontotoc County.",
+      "identities": "Ole Miss Rebels, USC Trojans, Houston native Will Echoles, Suntarine Perkins, WWMR and WOXF."
+    },
+    {
+      "id": "f2",
+      "statement": "The Rebels will get a chance to end that streak Thursday, Dec. 31, in the Las Vegas Bowl. Kickoff at Allegiant Stadium is set for 2:45 p.m. Central on ESPN.",
+      "source_ids": [
+        "game",
+        "ind",
+        "mary",
+        "ucla"
+      ],
+      "evidence": "The Dec. 30 preview lists Thursday, the site, TV network and Central time. USC allowed no sacks over its last three games.",
+      "statistics": "Dec. 31 at 2:45 p.m. Central.",
+      "date_context": "Dec. 30 matchup analysis of final three 2026 regular-season games per team, before the Dec. 31 bowl in Las Vegas, Central time.",
+      "locality": "Northeast Mississippi and statewide college football. Houston player and Tupelo and Oxford radio coverage for Pontotoc County.",
+      "identities": "Ole Miss Rebels, USC Trojans, Houston native Will Echoles, Suntarine Perkins, WWMR and WOXF."
+    },
+    {
+      "id": "f3",
+      "statement": "Half of those 14 sacks came in the Rebels\u2019 41\u201317 Egg Bowl win over Mississippi State. Defensive tackle Will Echoles of Houston, Mississippi, had a sack for a 10-yard loss and finished with two tackles for loss. Suntarine Perkins had three tackles for loss, including 1\u00bd sacks.",
+      "source_ids": [
+        "egg",
+        "hou",
+        "ou",
+        "wof"
+      ],
+      "evidence": "The Ole Miss defensive table records Echoles with 2 tackles for loss for 12 yards and 1 sack for 10. Perkins had 3 tackles for loss and shared one of his sacks. The roster lists Houston, Mississippi.",
+      "statistics": "Seven of 14 sacks. Echoles 1 for 10 and Perkins 1.5 for 12.",
+      "date_context": "Dec. 30 matchup analysis of final three 2026 regular-season games per team, before the Dec. 31 bowl in Las Vegas, Central time.",
+      "locality": "Northeast Mississippi and statewide college football. Houston player and Tupelo and Oxford radio coverage for Pontotoc County.",
+      "identities": "Ole Miss Rebels, USC Trojans, Houston native Will Echoles, Suntarine Perkins, WWMR and WOXF."
+    },
+    {
+      "id": "f4",
+      "statement": "Ole Miss had three sacks against Oklahoma and four against Wofford before getting seven in the Egg Bowl. Those three games accounted for nearly 44% of the Rebels\u2019 32 sacks in the regular season.",
+      "source_ids": [
+        "rebs",
+        "ou",
+        "wof",
+        "egg"
+      ],
+      "evidence": "The season totals agree with the sum of the defensive sacks from all 12 box scores.",
+      "statistics": "14 divided by 32 is 43.75%.",
+      "date_context": "Dec. 30 matchup analysis of final three 2026 regular-season games per team, before the Dec. 31 bowl in Las Vegas, Central time.",
+      "locality": "Northeast Mississippi and statewide college football. Houston player and Tupelo and Oxford radio coverage for Pontotoc County.",
+      "identities": "Ole Miss Rebels, USC Trojans, Houston native Will Echoles, Suntarine Perkins, WWMR and WOXF."
+    },
+    {
+      "id": "f5",
+      "statement": "USC attempted 42 passes against Indiana, 35 against Maryland and 23 against UCLA. The Trojans gave up 13 sacks in the entire regular season, one fewer than Ole Miss recorded in its last three games alone.",
+      "source_ids": [
+        "ind",
+        "mary",
+        "ucla",
+        "usc",
+        "rebs",
+        "game",
+        "ou",
+        "wof",
+        "egg"
+      ],
+      "evidence": "USC team attempts include all passers. The season stats and the Dec. 30 Ole Miss preview agree on sacks conceded.",
+      "statistics": "100 pass attempts. USC allowed 13 in 12 games.",
+      "date_context": "Dec. 30 matchup analysis of final three 2026 regular-season games per team, before the Dec. 31 bowl in Las Vegas, Central time.",
+      "locality": "Northeast Mississippi and statewide college football. Houston player and Tupelo and Oxford radio coverage for Pontotoc County.",
+      "identities": "Ole Miss Rebels, USC Trojans, Houston native Will Echoles, Suntarine Perkins, WWMR and WOXF."
+    },
+    {
+      "id": "f6",
+      "statement": "For Pontotoc County listeners, the Ole Miss football radio network lists WWMR at 102.9 FM in Tupelo and WOXF at 105.1 FM in Oxford. The school also offers live audio on its athletics website.",
+      "source_ids": [
+        "game",
+        "aff"
+      ],
+      "evidence": "The Dec. 30 preview directs readers to this network list. Both nearby affiliates and the online audio option are listed by the university.",
+      "statistics": "WWMR 102.9 FM and WOXF 105.1 FM.",
+      "date_context": "Dec. 30 matchup analysis of final three 2026 regular-season games per team, before the Dec. 31 bowl in Las Vegas, Central time.",
+      "locality": "Northeast Mississippi and statewide college football. Houston player and Tupelo and Oxford radio coverage for Pontotoc County.",
+      "identities": "Ole Miss Rebels, USC Trojans, Houston native Will Echoles, Suntarine Perkins, WWMR and WOXF."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Ole Miss had 14 sacks in its last three football games. In the same stretch of its schedule, Southern California threw 100 passes without giving up a sack.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The Rebels will get a chance to end that streak Thursday, Dec. 31, in the Las Vegas Bowl. Kickoff at Allegiant Stadium is set for 2:45 p.m. Central on ESPN.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Half of those 14 sacks came in the Rebels\u2019 41\u201317 Egg Bowl win over Mississippi State. Defensive tackle Will Echoles of Houston, Mississippi, had a sack for a 10-yard loss and finished with two tackles for loss. Suntarine Perkins had three tackles for loss, including 1\u00bd sacks.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Ole Miss had three sacks against Oklahoma and four against Wofford before getting seven in the Egg Bowl. Those three games accounted for nearly 44% of the Rebels\u2019 32 sacks in the regular season.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "USC attempted 42 passes against Indiana, 35 against Maryland and 23 against UCLA. The Trojans gave up 13 sacks in the entire regular season, one fewer than Ole Miss recorded in its last three games alone.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "For Pontotoc County listeners, the Ole Miss football radio network lists WWMR at 102.9 FM in Tupelo and WOXF at 105.1 FM in Oxford. The school also offers live audio on its athletics website.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ole-miss-pass-rush-usc-sack-free-las-vegas-bowl.png",
+    "sha256": "28e2cf235f7d0bc1454df3b7939fe49e97658de11871bd49d4c6fbcabde69041",
+    "alt_text": "Ole Miss had 14 sacks in its last three games. USC attempted 100 passes and allowed no sacks in its last three.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-31T01:55:34.328586+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f4",
+      "f5"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f3",
+      "f6"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental edition on December 30, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
