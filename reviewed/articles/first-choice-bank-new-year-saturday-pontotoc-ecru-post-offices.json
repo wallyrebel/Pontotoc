@@ -1,0 +1,213 @@
+{
+  "title": "First Choice Bank stays closed Saturday as Pontotoc and Ecru post offices reopen",
+  "excerpt": "Teller-assisted machines will also close Jan. 1 and 2. On Saturday the Ecru postal counter opens at 8 a.m. and Pontotoc\u2019s opens at 9.",
+  "locality": "Pontotoc and Ecru, Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:first-choice-bank:2027-01-01:new-year-teller-closures",
+    "ms:ecru:2026-12-31:saturday-postal-service-reminder"
+  ],
+  "sources": [
+    {
+      "id": "bank",
+      "title": "First Choice Bank\u2019s New Year\u2019s notice shared by the Town of Ecru",
+      "url": "https://www.facebook.com/1204361708550928/posts/1513951100925319",
+      "publisher": "First Choice Bank via Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-12-31T22:07:09.187610+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-12-31T17:11:56+00:00"
+    },
+    {
+      "id": "branches",
+      "title": "First Choice Bank offices in Mississippi",
+      "url": "https://api.fdic.gov/banks/locations?filters=STALP%3AMS+AND+NAME%3A%22First+Choice+Bank%22&fields=NAME%2COFFNAME%2CADDRESS%2CCITY%2CSTALP%2CZIP%2CCERT&limit=20&format=json",
+      "publisher": "Federal Deposit Insurance Corporation",
+      "role": "background",
+      "verified_at": "2026-12-31T22:07:09.187610+00:00",
+      "verification_url": "https://api.fdic.gov/banks/locations?filters=STALP%3AMS+AND+NAME%3A%22First+Choice+Bank%22&fields=NAME%2COFFNAME%2CADDRESS%2CCITY%2CSTALP%2CZIP%2CCERT&limit=20&format=json",
+      "published_at": null
+    },
+    {
+      "id": "town",
+      "title": "Dec. 31 postal reminder",
+      "url": "https://www.facebook.com/1204361708550928/posts/1513951704258592",
+      "publisher": "Town of Ecru",
+      "role": "event",
+      "verified_at": "2026-12-31T22:07:09.187610+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2026-12-31T17:12:16+00:00"
+    },
+    {
+      "id": "holiday",
+      "title": "USPS holiday operating schedule (PDF)",
+      "url": "https://about.usps.com/newsroom/national-releases/2026/1216-usps-announces-holiday-operating-schedule.pdf",
+      "publisher": "U.S. Postal Service",
+      "role": "background",
+      "verified_at": "2026-12-31T22:07:09.187610+00:00",
+      "verification_url": "https://about.usps.com/newsroom/national-releases/2026/1216-usps-announces-holiday-operating-schedule.pdf",
+      "published_at": null
+    },
+    {
+      "id": "ecru",
+      "title": "Ecru post office hours",
+      "url": "https://tools.usps.com/locations/details/1362019",
+      "publisher": "U.S. Postal Service",
+      "role": "background",
+      "verified_at": "2026-12-31T22:07:09.187610+00:00",
+      "verification_url": "https://tools.usps.com/locations/details/1362019",
+      "published_at": null
+    },
+    {
+      "id": "pont",
+      "title": "Pontotoc post office hours",
+      "url": "https://tools.usps.com/locations/home.htm?location=1378018",
+      "publisher": "U.S. Postal Service",
+      "role": "background",
+      "verified_at": "2026-12-31T22:07:09.187610+00:00",
+      "verification_url": "https://tools.usps.com/locations/home.htm?location=1378018",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Residents of Pontotoc and Ecru can mail a package at the post office Saturday morning, Jan. 2, but First Choice Bank won\u2019t offer teller service that day.",
+      "source_ids": [
+        "bank",
+        "branches",
+        "town",
+        "holiday",
+        "ecru",
+        "pont"
+      ],
+      "evidence": "The holiday announcements shared by Ecru on Dec. 31 give different Saturday schedules. The FDIC directory lists the three local bank offices. USPS lists Saturday morning retail hours in both towns.",
+      "statistics": "Saturday, Jan. 2, 2027.",
+      "date_context": "Dec. 31, 2026 notices for Friday, Jan. 1 and Saturday, Jan. 2, 2027. All times Central.",
+      "locality": "Pontotoc and Ecru, Pontotoc County, Mississippi",
+      "identities": "First Choice Bank, Town of Ecru, Federal Deposit Insurance Corporation and U.S. Postal Service"
+    },
+    {
+      "id": "f2",
+      "statement": "First Choice will close all its offices Friday for New Year\u2019s Day and keep them closed Saturday. The closure also applies to customers who normally use an interactive teller machine to speak with a bank employee. ATMs will remain available around the clock.",
+      "source_ids": [
+        "bank"
+      ],
+      "evidence": "The First Choice notice and its graphic specify both dates, the teller-assisted machines and continued access to ATMs.",
+      "statistics": "Jan. 1\u20132, 2027. ATM access 24 hours a day.",
+      "date_context": "Dec. 31, 2026 notices for Friday, Jan. 1 and Saturday, Jan. 2, 2027. All times Central.",
+      "locality": "Pontotoc and Ecru, Pontotoc County, Mississippi",
+      "identities": "First Choice Bank, Town of Ecru, Federal Deposit Insurance Corporation and U.S. Postal Service"
+    },
+    {
+      "id": "f3",
+      "statement": "The bank has two offices in Pontotoc, one at 19 S. Main St. and another on Highway 15 North. The Ecru branch is at 7670 Highway 15 North.",
+      "source_ids": [
+        "branches"
+      ],
+      "evidence": "FDIC institution 5006 lists main office 3342, West Pontotoc 206397 and Ecru 531907. The locations match the bank\u2019s own branch directory.",
+      "statistics": "Two offices in Pontotoc. 19 S. Main St. and Highway 15 North in Pontotoc. 7670 Highway 15 North in Ecru.",
+      "date_context": "Dec. 31, 2026 notices for Friday, Jan. 1 and Saturday, Jan. 2, 2027. All times Central.",
+      "locality": "Pontotoc and Ecru, Pontotoc County, Mississippi",
+      "identities": "First Choice Bank, Town of Ecru, Federal Deposit Insurance Corporation and U.S. Postal Service"
+    },
+    {
+      "id": "f4",
+      "statement": "The U.S. Postal Service will suspend regular mail delivery, counter service and blue box collections Friday. Regular delivery and retail service resume Saturday, according to the agency\u2019s holiday schedule.",
+      "source_ids": [
+        "town",
+        "holiday"
+      ],
+      "evidence": "The Dec. 31 Ecru reminder and its New Year\u2019s graphic agree with the USPS operating notice for Jan. 1 and 2. The federal notice also covers delivery and collection boxes.",
+      "statistics": "Jan. 1 and 2, 2027.",
+      "date_context": "Dec. 31, 2026 notices for Friday, Jan. 1 and Saturday, Jan. 2, 2027. All times Central.",
+      "locality": "Pontotoc and Ecru, Pontotoc County, Mississippi",
+      "identities": "First Choice Bank, Town of Ecru, Federal Deposit Insurance Corporation and U.S. Postal Service"
+    },
+    {
+      "id": "f5",
+      "statement": "Ecru\u2019s counter at 239 Main St. opens first, from 8 to 10 a.m. The Pontotoc post office at 305 Highway 15 North opens an hour later, from 9 to 11 a.m.",
+      "source_ids": [
+        "ecru",
+        "pont"
+      ],
+      "evidence": "The two facility-specific USPS listings give the Saturday retail windows and street addresses. These are counter hours, distinct from collection and lobby schedules.",
+      "statistics": "239 Main St., 8\u201310 a.m. and 305 Highway 15 North, 9\u201311 a.m. Central.",
+      "date_context": "Dec. 31, 2026 notices for Friday, Jan. 1 and Saturday, Jan. 2, 2027. All times Central.",
+      "locality": "Pontotoc and Ecru, Pontotoc County, Mississippi",
+      "identities": "First Choice Bank, Town of Ecru, Federal Deposit Insurance Corporation and U.S. Postal Service"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Residents of Pontotoc and Ecru can mail a package at the post office Saturday morning, Jan. 2, but First Choice Bank won\u2019t offer teller service that day.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "First Choice will close all its offices Friday for New Year\u2019s Day and keep them closed Saturday. The closure also applies to customers who normally use an interactive teller machine to speak with a bank employee. ATMs will remain available around the clock.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The bank has two offices in Pontotoc, one at 19 S. Main St. and another on Highway 15 North. The Ecru branch is at 7670 Highway 15 North.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The U.S. Postal Service will suspend regular mail delivery, counter service and blue box collections Friday. Regular delivery and retail service resume Saturday, according to the agency\u2019s holiday schedule.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Ecru\u2019s counter at 239 Main St. opens first, from 8 to 10 a.m. The Pontotoc post office at 305 Highway 15 North opens an hour later, from 9 to 11 a.m.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/first-choice-bank-new-year-saturday-pontotoc-ecru-post-offices.png",
+    "sha256": "1ff36960db8f5bb7a8ae395c4bbe5dc8b59041e03258afa2ec280f136d866e0b",
+    "alt_text": "Jan. 2 counter hours are 8 to 10 a.m. in Ecru and 9 to 11 a.m. in Pontotoc. First Choice Bank teller service is closed. ATMs remain available.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2026-12-31T22:07:09.187610+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2",
+      "f4",
+      "f5"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f5"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on December 31, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
