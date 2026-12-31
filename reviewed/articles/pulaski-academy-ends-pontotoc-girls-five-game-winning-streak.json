@@ -1,0 +1,199 @@
+{
+  "title": "Pulaski Academy ends Pontotoc girls\u2019 five-game winning streak, 61\u201333",
+  "excerpt": "Pontotoc went from a season-high 81 points Tuesday to a season-low 33 Wednesday. The Warriors host Terry at 3:45 p.m. Saturday.",
+  "locality": "Pontotoc, Mississippi. Girls basketball in Manila, Arkansas.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:phs:girls-basketball:2026-12-30:pulaski-academy-final-result"
+  ],
+  "sources": [
+    {
+      "id": "warriors",
+      "title": "Dec. 30 report on Pontotoc\u2019s loss",
+      "url": "https://www.maxpreps.com/news/ozOGx-QEMkua0QuooQ5Yhw/basketball-recap-tough-loss-for-pontotoc.htm",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-31T04:06:35.448345+00:00",
+      "verification_url": "https://www.maxpreps.com/news/ozOGx-QEMkua0QuooQ5Yhw/basketball-recap-tough-loss-for-pontotoc.htm",
+      "published_at": null
+    },
+    {
+      "id": "bruins",
+      "title": "Dec. 30 report on Pulaski Academy\u2019s win",
+      "url": "https://www.maxpreps.com/news/OA-efDTgdkCk8meDzRvEQg/basketball-recap-pulaski-academy-adds-another-dominant-win-to-its-ledger.htm",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-31T04:06:35.448345+00:00",
+      "verification_url": "https://www.maxpreps.com/news/OA-efDTgdkCk8meDzRvEQg/basketball-recap-pulaski-academy-adds-another-dominant-win-to-its-ledger.htm",
+      "published_at": null
+    },
+    {
+      "id": "phs",
+      "title": "Pontotoc results and schedule",
+      "url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-31T04:06:35.448345+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/pontotoc/pontotoc-warriors/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "pa",
+      "title": "Pulaski Academy results",
+      "url": "https://www.maxpreps.com/ar/little-rock/pulaski-academy-bruins/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-31T04:06:35.448345+00:00",
+      "verification_url": "https://www.maxpreps.com/ar/little-rock/pulaski-academy-bruins/basketball/girls/schedule/",
+      "published_at": null
+    },
+    {
+      "id": "terry",
+      "title": "Terry schedule",
+      "url": "https://www.maxpreps.com/ms/terry/terry-bulldogs/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-31T04:06:35.448345+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/terry/terry-bulldogs/basketball/girls/schedule/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "One night after scoring a season-high 81 points against Manila, Pontotoc\u2019s girls finished with a season-low 33 in a 61\u201333 loss to Pulaski Academy on Wednesday, Dec. 30.",
+      "source_ids": [
+        "warriors",
+        "bruins",
+        "phs"
+      ],
+      "evidence": "Dated final, both team reports and both schedules agree. Scoring extremes checked against all 16 Pontotoc results.",
+      "statistics": "Pontotoc scored 81 on Dec. 29 and 33 on Dec. 30. Pulaski Academy scored 61.",
+      "date_context": "Dec. 28\u201330, 2026. Results through Dec. 30. Next game Jan. 2, 2027.",
+      "locality": "Pontotoc, Mississippi. Girls basketball in Manila, Arkansas.",
+      "identities": "Pontotoc Warriors, Pulaski Academy Bruins, Manila, Forrest City, Mountain View, East Poinsett County, Muscle Shoals and Terry."
+    },
+    {
+      "id": "f2",
+      "statement": "The loss ended a five-game winning streak for the Warriors, who finished December at 13\u20133. Their previous low was 43 points in a Dec. 11 loss at Muscle Shoals.",
+      "source_ids": [
+        "warriors",
+        "phs"
+      ],
+      "evidence": "The Dec. 11 game was followed by wins over Lake Cormorant, West Point, Marion County, Forrest City and Manila.",
+      "statistics": "13 wins, three losses, five straight wins before Dec. 30.",
+      "date_context": "Dec. 28\u201330, 2026. Results through Dec. 30. Next game Jan. 2, 2027.",
+      "locality": "Pontotoc, Mississippi. Girls basketball in Manila, Arkansas.",
+      "identities": "Pontotoc Warriors, Pulaski Academy Bruins, Manila, Forrest City, Mountain View, East Poinsett County, Muscle Shoals and Terry."
+    },
+    {
+      "id": "f3",
+      "statement": "Pontotoc won its first two games in Manila, Arkansas, by a combined nine points. The Warriors beat Forrest City 52\u201347 on Monday and Manila 81\u201377 on Tuesday.",
+      "source_ids": [
+        "phs",
+        "warriors"
+      ],
+      "evidence": "The previous two final scores match opponents\u2019 schedules and game sheets. Both games were in the Manila tournament.",
+      "statistics": "Margins of five and four points.",
+      "date_context": "Dec. 28\u201330, 2026. Results through Dec. 30. Next game Jan. 2, 2027.",
+      "locality": "Pontotoc, Mississippi. Girls basketball in Manila, Arkansas.",
+      "identities": "Pontotoc Warriors, Pulaski Academy Bruins, Manila, Forrest City, Mountain View, East Poinsett County, Muscle Shoals and Terry."
+    },
+    {
+      "id": "f4",
+      "statement": "Pulaski Academy, of Little Rock, won all three of its games by at least 27 points. The Bruins beat East Poinsett County 69\u201317 and Mountain View 70\u201343 before the 28-point win over Pontotoc. They are 12\u20132.",
+      "source_ids": [
+        "pa",
+        "bruins"
+      ],
+      "evidence": "The three December scores match dated game sheets and opponent schedules.",
+      "statistics": "Margins of 52, 27 and 28. Twelve wins in 14 games.",
+      "date_context": "Dec. 28\u201330, 2026. Results through Dec. 30. Next game Jan. 2, 2027.",
+      "locality": "Pontotoc, Mississippi. Girls basketball in Manila, Arkansas.",
+      "identities": "Pontotoc Warriors, Pulaski Academy Bruins, Manila, Forrest City, Mountain View, East Poinsett County, Muscle Shoals and Terry."
+    },
+    {
+      "id": "f5",
+      "statement": "The Warriors return home Saturday, Jan. 2, to play Terry at 3:45 p.m.",
+      "source_ids": [
+        "phs",
+        "terry"
+      ],
+      "evidence": "Both schedules list Terry at Pontotoc on Jan. 2 at the same time.",
+      "statistics": "3:45 p.m. Central.",
+      "date_context": "Dec. 28\u201330, 2026. Results through Dec. 30. Next game Jan. 2, 2027.",
+      "locality": "Pontotoc, Mississippi. Girls basketball in Manila, Arkansas.",
+      "identities": "Pontotoc Warriors, Pulaski Academy Bruins, Manila, Forrest City, Mountain View, East Poinsett County, Muscle Shoals and Terry."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "One night after scoring a season-high 81 points against Manila, Pontotoc\u2019s girls finished with a season-low 33 in a 61\u201333 loss to Pulaski Academy on Wednesday, Dec. 30.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The loss ended a five-game winning streak for the Warriors, who finished December at 13\u20133. Their previous low was 43 points in a Dec. 11 loss at Muscle Shoals.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Pontotoc won its first two games in Manila, Arkansas, by a combined nine points. The Warriors beat Forrest City 52\u201347 on Monday and Manila 81\u201377 on Tuesday.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Pulaski Academy, of Little Rock, won all three of its games by at least 27 points. The Bruins beat East Poinsett County 69\u201317 and Mountain View 70\u201343 before the 28-point win over Pontotoc. They are 12\u20132.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The Warriors return home Saturday, Jan. 2, to play Terry at 3:45 p.m.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pulaski-academy-ends-pontotoc-girls-five-game-winning-streak.png",
+    "sha256": "a999d66df5840b33d0ae70094386cbbebff19a6ee4379bfa876547c01009576c",
+    "alt_text": "Pontotoc beat Forrest City 52\u201347 and Manila 81\u201377 before losing to Pulaski Academy 61\u201333.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-31T04:06:35.448345+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f5"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental edition on December 30, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
