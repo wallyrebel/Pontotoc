@@ -1,0 +1,222 @@
+{
+  "title": "Severe drought reached Pontotoc County on 18 weekly maps in 2026, up from zero in 2025",
+  "excerpt": "The whole county was in severe drought or worse on nine maps. The final assessment of 2026 puts 42.66% of Pontotoc County in severe drought.",
+  "locality": "Pontotoc County, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:usdm:2026-12-29:weekly-drought-assessment"
+  ],
+  "sources": [
+    {
+      "id": "map",
+      "title": "Dec. 29 Mississippi map released Dec. 31",
+      "url": "https://droughtmonitor.unl.edu/data/png/20261229/20261229_ms_text.png",
+      "publisher": "U.S. Drought Monitor",
+      "role": "event",
+      "verified_at": "2026-12-31T15:14:14.799031+00:00",
+      "verification_url": "https://droughtmonitor.unl.edu/data/png/20261229/20261229_ms_text.png",
+      "published_at": null
+    },
+    {
+      "id": "current",
+      "title": "2026 weekly area figures for Pontotoc County",
+      "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=28115&startdate=01/01/2026&enddate=12/31/2026&statisticsType=1",
+      "publisher": "U.S. Drought Monitor",
+      "role": "event",
+      "verified_at": "2026-12-31T15:14:14.799031+00:00",
+      "verification_url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=28115&startdate=01/01/2026&enddate=12/31/2026&statisticsType=1",
+      "published_at": null
+    },
+    {
+      "id": "previous",
+      "title": "2025 weekly area figures for Pontotoc County",
+      "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=28115&startdate=01/01/2025&enddate=12/31/2025&statisticsType=1",
+      "publisher": "U.S. Drought Monitor",
+      "role": "background",
+      "verified_at": "2026-12-31T15:14:14.799031+00:00",
+      "verification_url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=28115&startdate=01/01/2025&enddate=12/31/2025&statisticsType=1",
+      "published_at": null
+    },
+    {
+      "id": "levels",
+      "title": "Drought categories and weekly map schedule",
+      "url": "https://droughtmonitor.unl.edu/About/WhatistheUSDM.aspx",
+      "publisher": "U.S. Drought Monitor",
+      "role": "background",
+      "verified_at": "2026-12-31T15:14:14.799031+00:00",
+      "verification_url": "https://droughtmonitor.unl.edu/About/WhatistheUSDM.aspx",
+      "published_at": null
+    },
+    {
+      "id": "method",
+      "title": "How the monitor measures area in drought",
+      "url": "https://droughtmonitor.unl.edu/About/AbouttheData/StatisticsExplanation.aspx",
+      "publisher": "U.S. Drought Monitor",
+      "role": "background",
+      "verified_at": "2026-12-31T15:14:14.799031+00:00",
+      "verification_url": "https://droughtmonitor.unl.edu/About/AbouttheData/StatisticsExplanation.aspx",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Severe drought or worse reached at least part of Pontotoc County on 18 of the 52 weekly U.S. Drought Monitor maps dated in 2026. A year earlier, none of the 52 maps showed severe drought anywhere in the county.",
+      "source_ids": [
+        "map",
+        "current",
+        "previous",
+        "levels",
+        "method"
+      ],
+      "evidence": "Pontotoc News counted every Tuesday observation dated in each year for Pontotoc County, Mississippi. Both downloads include one prior December observation in effect Jan. 1, which was excluded. The state map confirms the final assessment date.",
+      "statistics": "FIPS 28115. Positive area at D2 or higher on 18 of 52 maps in 2026 and 0 of 52 in 2025.",
+      "date_context": "Tuesday assessment dates in calendar years 2025 and 2026. Final map valid Dec. 29, 2026 at 6 a.m. Central and released Thursday, Dec. 31.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "U.S. Drought Monitor and Pontotoc News analysis of county area statistics"
+    },
+    {
+      "id": "f2",
+      "statement": "The county saw two stretches of severe drought this year. The first lasted five weekly maps, from April 21 through May 19. The second began Oct. 6 and continued through the final 13 maps of the year.",
+      "source_ids": [
+        "current",
+        "method"
+      ],
+      "evidence": "Consecutive Tuesday dates with any positive area at or above D2 form two runs. No other 2026 dates reached D2.",
+      "statistics": "Five Tuesdays from April 21 through May 19, then 13 from Oct. 6 through Dec. 29.",
+      "date_context": "Tuesday assessment dates in calendar years 2025 and 2026. Final map valid Dec. 29, 2026 at 6 a.m. Central and released Thursday, Dec. 31.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "U.S. Drought Monitor and Pontotoc News analysis of county area statistics"
+    },
+    {
+      "id": "f3",
+      "statement": "The entire county was in severe drought or worse on nine maps. On Oct. 27, even the least affected parts of Pontotoc County were in extreme drought, one step above severe.",
+      "source_ids": [
+        "current",
+        "levels"
+      ],
+      "evidence": "The cumulative D2 column covers all of the county nine times. On Oct. 27 the cumulative D3 column also reaches 100%.",
+      "statistics": "Nine maps with D2 or higher at 100%. Oct. 27 had D3 at 100%.",
+      "date_context": "Tuesday assessment dates in calendar years 2025 and 2026. Final map valid Dec. 29, 2026 at 6 a.m. Central and released Thursday, Dec. 31.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "U.S. Drought Monitor and Pontotoc News analysis of county area statistics"
+    },
+    {
+      "id": "f4",
+      "statement": "By Nov. 17, exceptional drought, the most severe category, covered 22.75% of the county. That share held through Dec. 1. By Dec. 15, both exceptional and extreme drought had cleared the county.",
+      "source_ids": [
+        "current",
+        "levels"
+      ],
+      "evidence": "Exceptional drought reached its largest extent on Nov. 17, Nov. 24 and Dec. 1. D3 and D4 were zero on Dec. 15.",
+      "statistics": "D4 peaked at 22.75% on three consecutive maps. D3 and D4 fell to 0% by Dec. 15.",
+      "date_context": "Tuesday assessment dates in calendar years 2025 and 2026. Final map valid Dec. 29, 2026 at 6 a.m. Central and released Thursday, Dec. 31.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "U.S. Drought Monitor and Pontotoc News analysis of county area statistics"
+    },
+    {
+      "id": "f5",
+      "statement": "The final map, released Thursday, Dec. 31, shows severe drought still covering 42.66% of Pontotoc County as of Tuesday. The last three weekly maps all show that same share. Another 45.42% was in moderate drought, leaving 11.92% classified as abnormally dry.",
+      "source_ids": [
+        "map",
+        "current",
+        "method",
+        "levels"
+      ],
+      "evidence": "The map is labeled Dec. 29, released Dec. 31. The last three maps agree on D2. Subtraction separates moderate and abnormally dry areas from more severe categories.",
+      "statistics": "Dec. 15, 22 and 29 show 42.66% D2, with no D3. 88.08 minus 42.66 is 45.42. 100 minus 88.08 is 11.92.",
+      "date_context": "Tuesday assessment dates in calendar years 2025 and 2026. Final map valid Dec. 29, 2026 at 6 a.m. Central and released Thursday, Dec. 31.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "U.S. Drought Monitor and Pontotoc News analysis of county area statistics"
+    },
+    {
+      "id": "f6",
+      "statement": "Pontotoc News counted each map by the Tuesday it describes. The percentages measure the share of the county\u2019s area in each category. They don\u2019t show how many residents or farms experienced those conditions.",
+      "source_ids": [
+        "current",
+        "previous",
+        "method"
+      ],
+      "evidence": "County calculations use weekly map dates, filtering by calendar year, and the area percentage data series. It does not count people or farms.",
+      "statistics": "None asserted",
+      "date_context": "Tuesday assessment dates in calendar years 2025 and 2026. Final map valid Dec. 29, 2026 at 6 a.m. Central and released Thursday, Dec. 31.",
+      "locality": "Pontotoc County, Mississippi",
+      "identities": "U.S. Drought Monitor and Pontotoc News analysis of county area statistics"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Severe drought or worse reached at least part of Pontotoc County on 18 of the 52 weekly U.S. Drought Monitor maps dated in 2026. A year earlier, none of the 52 maps showed severe drought anywhere in the county.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The county saw two stretches of severe drought this year. The first lasted five weekly maps, from April 21 through May 19. The second began Oct. 6 and continued through the final 13 maps of the year.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The entire county was in severe drought or worse on nine maps. On Oct. 27, even the least affected parts of Pontotoc County were in extreme drought, one step above severe.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "By Nov. 17, exceptional drought, the most severe category, covered 22.75% of the county. That share held through Dec. 1. By Dec. 15, both exceptional and extreme drought had cleared the county.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The final map, released Thursday, Dec. 31, shows severe drought still covering 42.66% of Pontotoc County as of Tuesday. The last three weekly maps all show that same share. Another 45.42% was in moderate drought, leaving 11.92% classified as abnormally dry.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Pontotoc News counted each map by the Tuesday it describes. The percentages measure the share of the county\u2019s area in each category. They don\u2019t show how many residents or farms experienced those conditions.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-county-drought-2026-year-in-review.png",
+    "sha256": "2eaa19b1d41feefd98c852e4085e232d84a5508d65ac36138ac3b475a7c2636e",
+    "alt_text": "Severe drought or worse reached part of Pontotoc County on 18 maps in 2026. Five came in spring and 13 from October through December. None did in 2025.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-31T15:14:14.799031+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f3",
+      "f5"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 31, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
