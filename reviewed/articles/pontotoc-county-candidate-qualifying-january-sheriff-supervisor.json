@@ -1,0 +1,205 @@
+{
+  "title": "Pontotoc County candidates can start filing Jan. 4 for sheriff, supervisor and other offices",
+  "excerpt": "Independent candidates need at least 50 voter signatures for sheriff or 15 from their district for supervisor. Qualifying closes at 5 p.m. Feb. 1.",
+  "locality": "Pontotoc County, Mississippi, and its supervisor districts",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:2027-01-04:county-candidate-qualifying"
+  ],
+  "sources": [
+    {
+      "id": "calendar",
+      "title": "2027 Mississippi elections calendar, pages 1, 2, 6 and 10",
+      "url": "https://www.sos.ms.gov/content/documents/elections/2027%20Elections%20Calendar%20final.12.9.2026.pdf",
+      "publisher": "Mississippi Secretary of State",
+      "role": "event",
+      "verified_at": "2026-12-31T15:11:04.476318+00:00",
+      "verification_url": "https://www.sos.ms.gov/content/documents/elections/2027%20Elections%20Calendar%20final.12.9.2026.pdf",
+      "published_at": null
+    },
+    {
+      "id": "sheriff",
+      "title": "Sheriff requirements, forms and petitions",
+      "url": "https://www.sos.ms.gov/elections-and-voting/candidate-referenda-information/candidate-qualifying-forms/sheriff",
+      "publisher": "Mississippi Secretary of State",
+      "role": "background",
+      "verified_at": "2026-12-31T15:11:04.476318+00:00",
+      "verification_url": "https://www.sos.ms.gov/elections-and-voting/candidate-referenda-information/candidate-qualifying-forms/sheriff",
+      "published_at": null
+    },
+    {
+      "id": "supervisor",
+      "title": "Supervisor requirements, forms and petitions",
+      "url": "https://www.sos.ms.gov/elections-and-voting/candidate-referenda-information/candidate-qualifying-forms/supervisor",
+      "publisher": "Mississippi Secretary of State",
+      "role": "background",
+      "verified_at": "2026-12-31T15:11:04.476318+00:00",
+      "verification_url": "https://www.sos.ms.gov/elections-and-voting/candidate-referenda-information/candidate-qualifying-forms/supervisor",
+      "published_at": null
+    },
+    {
+      "id": "clerk",
+      "title": "Pontotoc County courthouse and circuit clerk directory",
+      "url": "https://www.firstcircuitcourt.ms.gov/courthouse-locations",
+      "publisher": "Mississippi First Circuit Court",
+      "role": "background",
+      "verified_at": "2026-12-31T15:11:04.476318+00:00",
+      "verification_url": "https://www.firstcircuitcourt.ms.gov/courthouse-locations",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Candidates for sheriff, supervisor and other Pontotoc County offices can start filing Monday, Jan. 4. Both party primary and independent candidates have until 5 p.m. Monday, Feb. 1, to qualify for the 2027 elections.",
+      "source_ids": [
+        "calendar",
+        "sheriff",
+        "supervisor"
+      ],
+      "evidence": "The state calendar opens county and county district qualifying Jan. 4 and closes both routes Feb. 1 at 5 p.m. Office guides identify sheriff as countywide and supervisor as a district office.",
+      "statistics": "Jan. 4 and Feb. 1, 2027 are Mondays. Deadline 5 p.m. Central.",
+      "date_context": "2027 Mississippi county election cycle. Filing Jan. 4 to Feb. 1, 2027, Central time. Primary Aug. 3 and general election Nov. 2.",
+      "locality": "Pontotoc County, Mississippi, and its supervisor districts",
+      "identities": "Mississippi Secretary of State, Pontotoc County circuit clerk, sheriff and county supervisor candidates"
+    },
+    {
+      "id": "f2",
+      "statement": "An independent candidate for sheriff needs more than three times as many signatures as an independent candidate for supervisor. Both races carry a $100 qualifying fee.",
+      "source_ids": [
+        "sheriff",
+        "supervisor"
+      ],
+      "evidence": "The two official filing guides set matching fees but different petition thresholds and geographic boundaries for independent candidates.",
+      "statistics": "Both offices have a $100 fee. 50 county signatures exceed three times 15 district signatures (45).",
+      "date_context": "2027 Mississippi county election cycle. Filing Jan. 4 to Feb. 1, 2027, Central time. Primary Aug. 3 and general election Nov. 2.",
+      "locality": "Pontotoc County, Mississippi, and its supervisor districts",
+      "identities": "Mississippi Secretary of State, Pontotoc County circuit clerk, sheriff and county supervisor candidates"
+    },
+    {
+      "id": "f3",
+      "statement": "At least 50 qualified voters from anywhere in Pontotoc County must sign an independent sheriff candidate\u2019s petition. For supervisor, the minimum is 15, and only qualified voters in the candidate\u2019s district count toward that total.",
+      "source_ids": [
+        "sheriff",
+        "supervisor"
+      ],
+      "evidence": "The independent candidate sections specify the minimum and electorate for each petition.",
+      "statistics": "Independent sheriff requires at least 50 qualified county electors. Supervisor requires at least 15 qualified district electors.",
+      "date_context": "2027 Mississippi county election cycle. Filing Jan. 4 to Feb. 1, 2027, Central time. Primary Aug. 3 and general election Nov. 2.",
+      "locality": "Pontotoc County, Mississippi, and its supervisor districts",
+      "identities": "Mississippi Secretary of State, Pontotoc County circuit clerk, sheriff and county supervisor candidates"
+    },
+    {
+      "id": "f4",
+      "statement": "Independent candidates for either office file their petition, a statement of intent and the fee with the county through the circuit clerk. Candidates seeking a party nomination submit the statement and $100 fee to their county party executive committee through the same clerk.",
+      "source_ids": [
+        "sheriff",
+        "supervisor"
+      ],
+      "evidence": "The Secretary of State lists the circuit clerk as the filing channel for both paths. Independent filings go to the county and party filings to the appropriate county party executive committee.",
+      "statistics": "$100 for either office and either route.",
+      "date_context": "2027 Mississippi county election cycle. Filing Jan. 4 to Feb. 1, 2027, Central time. Primary Aug. 3 and general election Nov. 2.",
+      "locality": "Pontotoc County, Mississippi, and its supervisor districts",
+      "identities": "Mississippi Secretary of State, Pontotoc County circuit clerk, sheriff and county supervisor candidates"
+    },
+    {
+      "id": "f5",
+      "statement": "The Pontotoc County circuit clerk\u2019s office can be reached at 662-489-3908. The county courthouse is at 11 Washington Street in Pontotoc.",
+      "source_ids": [
+        "clerk"
+      ],
+      "evidence": "The First Circuit Court directory lists the local courthouse street address and circuit clerk telephone separately from the mailing address.",
+      "statistics": "11 Washington Street, Pontotoc. Clerk phone 662-489-3908.",
+      "date_context": "2027 Mississippi county election cycle. Filing Jan. 4 to Feb. 1, 2027, Central time. Primary Aug. 3 and general election Nov. 2.",
+      "locality": "Pontotoc County, Mississippi, and its supervisor districts",
+      "identities": "Mississippi Secretary of State, Pontotoc County circuit clerk, sheriff and county supervisor candidates"
+    },
+    {
+      "id": "f6",
+      "statement": "Mississippi\u2019s election calendar sets the party primaries for Aug. 3 and the general election for Nov. 2.",
+      "source_ids": [
+        "calendar"
+      ],
+      "evidence": "Pages 6 and 10 of the calendar specify the August primary and November general election.",
+      "statistics": "Aug. 3 and Nov. 2, 2027.",
+      "date_context": "2027 Mississippi county election cycle. Filing Jan. 4 to Feb. 1, 2027, Central time. Primary Aug. 3 and general election Nov. 2.",
+      "locality": "Pontotoc County, Mississippi, and its supervisor districts",
+      "identities": "Mississippi Secretary of State, Pontotoc County circuit clerk, sheriff and county supervisor candidates"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Candidates for sheriff, supervisor and other Pontotoc County offices can start filing Monday, Jan. 4. Both party primary and independent candidates have until 5 p.m. Monday, Feb. 1, to qualify for the 2027 elections.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "An independent candidate for sheriff needs more than three times as many signatures as an independent candidate for supervisor. Both races carry a $100 qualifying fee.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "At least 50 qualified voters from anywhere in Pontotoc County must sign an independent sheriff candidate\u2019s petition. For supervisor, the minimum is 15, and only qualified voters in the candidate\u2019s district count toward that total.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Independent candidates for either office file their petition, a statement of intent and the fee with the county through the circuit clerk. Candidates seeking a party nomination submit the statement and $100 fee to their county party executive committee through the same clerk.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The Pontotoc County circuit clerk\u2019s office can be reached at 662-489-3908. The county courthouse is at 11 Washington Street in Pontotoc.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Mississippi\u2019s election calendar sets the party primaries for Aug. 3 and the general election for Nov. 2.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-county-candidate-qualifying-january-sheriff-supervisor.png",
+    "sha256": "eaf1536afc54683e54270345641f047a07234cdb16b4457a6a06c01e3d721792",
+    "alt_text": "Pontotoc County qualifying runs from Jan. 4 to 5 p.m. Feb. 1, 2027. Party primaries are Aug. 3 and the general election is Nov. 2.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-31T15:11:04.476318+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 31, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
