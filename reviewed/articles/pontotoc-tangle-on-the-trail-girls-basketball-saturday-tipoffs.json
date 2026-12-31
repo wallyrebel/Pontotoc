@@ -1,0 +1,238 @@
+{
+  "title": "Tangle on the Trail in Pontotoc features Starkville at 1:15 and Tupelo at 7:30 Saturday",
+  "excerpt": "Pontotoc hosts Terry at 3:45 p.m. Saturday at Tangle on the Trail. Olive Branch plays Guntersville at 6:15, and Leake Academy meets Tupelo at 7:30.",
+  "locality": "Pontotoc, Mississippi. Jan. 2 girls basketball showcase.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:phs:girls-basketball:2027-01-02:tangle-on-the-trail-schedule"
+  ],
+  "sources": [
+    {
+      "id": "leake",
+      "title": "Leake Academy girls schedule",
+      "url": "https://leakeacademy.org/girls-basketball/",
+      "publisher": "Leake Academy",
+      "role": "event",
+      "verified_at": "2026-12-31T01:52:15.098422+00:00",
+      "verification_url": "https://leakeacademy.org/girls-basketball/",
+      "published_at": null
+    },
+    {
+      "id": "stark",
+      "title": "Starkville vs. Tishomingo County",
+      "url": "https://www.maxpreps.com/ms/basketball/girls/game/starkville-vs-tishomingo-county-iuka/1-2-2027/?c=6d1ec4e5-c6d0-4178-ac2f-0cc179740325",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-31T01:52:15.098422+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/girls/game/starkville-vs-tishomingo-county-iuka/1-2-2027/?c=6d1ec4e5-c6d0-4178-ac2f-0cc179740325",
+      "published_at": null
+    },
+    {
+      "id": "watch",
+      "title": "Terry at Pontotoc broadcast",
+      "url": "https://www.nfhsnetwork.com/events/pontotoc-hs-pontotoc-ms/gam2eac609fdb",
+      "publisher": "NFHS Network",
+      "role": "event",
+      "verified_at": "2026-12-31T01:52:15.098422+00:00",
+      "verification_url": "https://www.nfhsnetwork.com/events/pontotoc-hs-pontotoc-ms/gam2eac609fdb",
+      "published_at": null
+    },
+    {
+      "id": "olive",
+      "title": "Guntersville vs. Olive Branch",
+      "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/guntersville-al-vs-olive-branch-ms/1-2-2027/?c=6e962d80-fb31-4a4e-9dbb-352b7ae59773",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-31T01:52:15.098422+00:00",
+      "verification_url": "https://www.maxpreps.com/inter-state/basketball/girls/game/guntersville-al-vs-olive-branch-ms/1-2-2027/?c=6e962d80-fb31-4a4e-9dbb-352b7ae59773",
+      "published_at": null
+    },
+    {
+      "id": "tupelo",
+      "title": "Tupelo vs. Leake Academy",
+      "url": "https://www.maxpreps.com/ms/basketball/girls/game/leake-academy-madden-vs-tupelo/1-2-2027/?c=d7afe800-b761-4572-9353-5377d3c75009",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-31T01:52:15.098422+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/girls/game/leake-academy-madden-vs-tupelo/1-2-2027/?c=d7afe800-b761-4572-9353-5377d3c75009",
+      "published_at": null
+    },
+    {
+      "id": "quit",
+      "title": "Quitman girls schedule",
+      "url": "https://www.quitmanpantherathletics.com/sport/basketball/girls",
+      "publisher": "Quitman High School",
+      "role": "event",
+      "verified_at": "2026-12-31T01:52:15.098422+00:00",
+      "verification_url": "https://www.quitmanpantherathletics.com/sport/basketball/girls",
+      "published_at": null
+    },
+    {
+      "id": "opening",
+      "title": "Leake Academy vs. Tishomingo County, Nov. 7",
+      "url": "https://www.maxpreps.com/ms/basketball/girls/game/leake-academy-madden-vs-tishomingo-county-iuka/11-7-2026/?c=84334bdc-9f49-4972-9d4d-04810c089a75",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-31T01:52:15.098422+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/basketball/girls/game/leake-academy-madden-vs-tishomingo-county-iuka/11-7-2026/?c=84334bdc-9f49-4972-9d4d-04810c089a75",
+      "published_at": null
+    },
+    {
+      "id": "braves",
+      "title": "Tishomingo County results",
+      "url": "https://www.maxpreps.com/ms/iuka/tishomingo-county-braves/basketball/girls/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-31T01:52:15.098422+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/iuka/tishomingo-county-braves/basketball/girls/schedule/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc hosts Terry at 3:45 p.m. Saturday, Jan. 2, in one of four confirmed girls basketball matchups at Tangle on the Trail. Fans can also see Tishomingo County and the team that handed the Braves their only loss of the season.",
+      "source_ids": [
+        "leake",
+        "stark",
+        "watch",
+        "olive",
+        "tupelo",
+        "braves",
+        "opening"
+      ],
+      "evidence": "The Leake schedule places the Jan. 2 girls event in Pontotoc. All four dated listings agree with the two teams\u2019 schedules in each pairing. The times are selected games, not the bounds of the entire event.",
+      "statistics": "Four confirmed tipoffs. First listed here is 1:15 p.m., last 7:30 p.m.",
+      "date_context": "Saturday Jan. 2, 2027, Central. Historical result Nov. 7, 2026 and standings through Dec. 30, 2026.",
+      "locality": "Pontotoc, Mississippi. Jan. 2 girls basketball showcase.",
+      "identities": "Pontotoc, Terry, Starkville, Tishomingo County, Guntersville, Olive Branch, Tupelo, Leake Academy and Quitman."
+    },
+    {
+      "id": "f2",
+      "statement": "Starkville and Tishomingo County are scheduled for 1:15 p.m. Central. The Braves had won 13 straight through Wednesday, Dec. 30, after losing their season opener.",
+      "source_ids": [
+        "stark",
+        "braves",
+        "opening",
+        "leake"
+      ],
+      "evidence": "Tishomingo County\u2019s 14 dated game sheets and opponents\u2019 schedules confirm an opening loss to Leake and 13 consecutive wins through Dec. 30.",
+      "statistics": "13 consecutive wins in 14 games.",
+      "date_context": "Saturday Jan. 2, 2027, Central. Historical result Nov. 7, 2026 and standings through Dec. 30, 2026.",
+      "locality": "Pontotoc, Mississippi. Jan. 2 girls basketball showcase.",
+      "identities": "Pontotoc, Terry, Starkville, Tishomingo County, Guntersville, Olive Branch, Tupelo, Leake Academy and Quitman."
+    },
+    {
+      "id": "f3",
+      "statement": "Leake Academy handed the Braves that loss, 65\u201354 on Nov. 7. Leake plays Tupelo at 7:30 p.m. Saturday, more than six hours after the Braves tip off.",
+      "source_ids": [
+        "opening",
+        "tupelo",
+        "leake"
+      ],
+      "evidence": "Leake and Tishomingo County schedules and the Nov. 7 game record agree. The calendar lists the site. Both teams in the evening pairing list the same time.",
+      "statistics": "Leake Academy 65, Tishomingo County 54. Tupelo vs. Leake at 7:30 p.m.",
+      "date_context": "Saturday Jan. 2, 2027, Central. Historical result Nov. 7, 2026 and standings through Dec. 30, 2026.",
+      "locality": "Pontotoc, Mississippi. Jan. 2 girls basketball showcase.",
+      "identities": "Pontotoc, Terry, Starkville, Tishomingo County, Guntersville, Olive Branch, Tupelo, Leake Academy and Quitman."
+    },
+    {
+      "id": "f4",
+      "statement": "Fans following from home can watch Terry at Pontotoc at 3:45 p.m. with an NFHS Network subscription. At 6:15 p.m., Olive Branch takes on Guntersville of Alabama.",
+      "source_ids": [
+        "watch",
+        "olive"
+      ],
+      "evidence": "The NFHS listing names Terry and Pontotoc and prompts viewers to subscribe. The dated interstate event lists Guntersville, Alabama, against Olive Branch at the Tangle.",
+      "statistics": "3:45 and 6:15 p.m. Central.",
+      "date_context": "Saturday Jan. 2, 2027, Central. Historical result Nov. 7, 2026 and standings through Dec. 30, 2026.",
+      "locality": "Pontotoc, Mississippi. Jan. 2 girls basketball showcase.",
+      "identities": "Pontotoc, Terry, Starkville, Tishomingo County, Guntersville, Olive Branch, Tupelo, Leake Academy and Quitman."
+    },
+    {
+      "id": "f5",
+      "statement": "The four matchups are a partial schedule. Quitman also lists a trip to Pontotoc for Tangle on the Trail on Jan. 2, but its school athletics calendar gives no opponent or tipoff time.",
+      "source_ids": [
+        "quit"
+      ],
+      "evidence": "The girls varsity calendar lists the Jan. 2 Tangle entry with two TBA fields and no named opponent.",
+      "statistics": "No Quitman start time asserted.",
+      "date_context": "Saturday Jan. 2, 2027, Central. Historical result Nov. 7, 2026 and standings through Dec. 30, 2026.",
+      "locality": "Pontotoc, Mississippi. Jan. 2 girls basketball showcase.",
+      "identities": "Pontotoc, Terry, Starkville, Tishomingo County, Guntersville, Olive Branch, Tupelo, Leake Academy and Quitman."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc hosts Terry at 3:45 p.m. Saturday, Jan. 2, in one of four confirmed girls basketball matchups at Tangle on the Trail. Fans can also see Tishomingo County and the team that handed the Braves their only loss of the season.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Starkville and Tishomingo County are scheduled for 1:15 p.m. Central. The Braves had won 13 straight through Wednesday, Dec. 30, after losing their season opener.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Leake Academy handed the Braves that loss, 65\u201354 on Nov. 7. Leake plays Tupelo at 7:30 p.m. Saturday, more than six hours after the Braves tip off.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Fans following from home can watch Terry at Pontotoc at 3:45 p.m. with an NFHS Network subscription. At 6:15 p.m., Olive Branch takes on Guntersville of Alabama.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The four matchups are a partial schedule. Quitman also lists a trip to Pontotoc for Tangle on the Trail on Jan. 2, but its school athletics calendar gives no opponent or tipoff time.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-tangle-on-the-trail-girls-basketball-saturday-tipoffs.png",
+    "sha256": "06d91f24ea698be3426e23f993bd105c690e68b801beeea47646822521968235",
+    "alt_text": "Selected Jan. 2 tipoffs in Pontotoc. Starkville at 1:15, Pontotoc at 3:45, Olive Branch at 6:15 and Tupelo at 7:30 p.m. Central.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2026-12-31T01:52:15.098422+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2",
+      "f3",
+      "f5"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental edition on December 30, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
