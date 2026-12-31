@@ -1,0 +1,239 @@
+{
+  "title": "Ecru or New Albany? Schedules disagree on site of North Pontotoc\u2019s Jan. 7 soccer games",
+  "excerpt": "The varsity girls play at 5 p.m. and the boys at 8. New Albany Schools lists Kitchens Field, while the NFHS Network lists Ecru for both matches.",
+  "locality": "Ecru and New Albany, Mississippi. Site of the Jan. 7 doubleheader is disputed.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:north-pontotoc:2027-01-07:new-albany-soccer-venue"
+  ],
+  "sources": [
+    {
+      "id": "girls",
+      "title": "Jan. 7 girls varsity match listing",
+      "url": "https://www.maxpreps.com/ms/soccer/girls/match/new-albany-vs-north-pontotoc-ecru/1-7-2027/?c=9b817373-9638-4f4d-a5f4-4246aa73e18e",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-31T15:21:52.395650+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/soccer/girls/match/new-albany-vs-north-pontotoc-ecru/1-7-2027/?c=9b817373-9638-4f4d-a5f4-4246aa73e18e",
+      "published_at": null
+    },
+    {
+      "id": "boys",
+      "title": "Jan. 7 boys varsity match listing",
+      "url": "https://www.maxpreps.com/ms/soccer/match/new-albany-vs-north-pontotoc-ecru/1-7-2027/?c=90a3ff79-10d0-4e22-9619-716bb05e6778",
+      "publisher": "MaxPreps",
+      "role": "event",
+      "verified_at": "2026-12-31T15:21:52.395650+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/soccer/match/new-albany-vs-north-pontotoc-ecru/1-7-2027/?c=90a3ff79-10d0-4e22-9619-716bb05e6778",
+      "published_at": null
+    },
+    {
+      "id": "school",
+      "title": "New Albany Schools calendar for January",
+      "url": "https://www.newalbanyschools.us/new-albany-schools-calendar/",
+      "publisher": "New Albany School District",
+      "role": "background",
+      "verified_at": "2026-12-31T15:21:52.395650+00:00",
+      "verification_url": "https://www.newalbanyschools.us/new-albany-schools-calendar/",
+      "published_at": null
+    },
+    {
+      "id": "calendar",
+      "title": "New Albany Schools soccer schedule (calendar file)",
+      "url": "https://calendar.google.com/calendar/ical/b5bq85k929k6bue359hscj7l5k@group.calendar.google.com/public/basic.ics",
+      "publisher": "New Albany School District",
+      "role": "background",
+      "verified_at": "2026-12-31T15:21:52.395650+00:00",
+      "verification_url": "https://calendar.google.com/calendar/ical/b5bq85k929k6bue359hscj7l5k@group.calendar.google.com/public/basic.ics",
+      "published_at": null
+    },
+    {
+      "id": "girlstv",
+      "title": "Girls broadcast schedule for Jan. 7",
+      "url": "https://www.nfhsnetwork.com/events/north-pontotoc-hs-ecru-ms/gama1f4380b47",
+      "publisher": "NFHS Network",
+      "role": "event",
+      "verified_at": "2026-12-31T15:21:52.395650+00:00",
+      "verification_url": "https://www.nfhsnetwork.com/events/north-pontotoc-hs-ecru-ms/gama1f4380b47",
+      "published_at": null
+    },
+    {
+      "id": "boystv",
+      "title": "Boys broadcast schedule for Jan. 7",
+      "url": "https://www.nfhsnetwork.com/events/north-pontotoc-hs-ecru-ms/gam2f3744cccf",
+      "publisher": "NFHS Network",
+      "role": "event",
+      "verified_at": "2026-12-31T15:21:52.395650+00:00",
+      "verification_url": "https://www.nfhsnetwork.com/events/north-pontotoc-hs-ecru-ms/gam2f3744cccf",
+      "published_at": null
+    },
+    {
+      "id": "office",
+      "title": "North Pontotoc High School athletics and office number",
+      "url": "https://www.pcsd.ms/schools/north-pontotoc-high-school/athletics/viking-boys-soccer",
+      "publisher": "Pontotoc County School District",
+      "role": "background",
+      "verified_at": "2026-12-31T15:21:52.395650+00:00",
+      "verification_url": "https://www.pcsd.ms/schools/north-pontotoc-high-school/athletics/viking-boys-soccer",
+      "published_at": null
+    },
+    {
+      "id": "results",
+      "title": "North Pontotoc boys results and district schedule",
+      "url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/soccer/winter/schedule/",
+      "publisher": "MaxPreps",
+      "role": "background",
+      "verified_at": "2026-12-31T15:21:52.395650+00:00",
+      "verification_url": "https://www.maxpreps.com/ms/ecru/north-pontotoc-vikings/soccer/winter/schedule/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "North Pontotoc and New Albany are scheduled to meet in district soccer Thursday, Jan. 7, with the varsity girls playing at 5 p.m. and the boys at 8. The published schedules agree on both kickoff times but differ on which team will host.",
+      "source_ids": [
+        "boys",
+        "girls",
+        "school",
+        "calendar"
+      ],
+      "evidence": "Both Jan. 7 MaxPreps match pages identify district contests at North Pontotoc. The New Albany district calendar and its public soccer subscription label the games as home contests for New Albany at the same times.",
+      "statistics": "Thursday, Jan. 7, 2027. Girls at 5 p.m., boys at 8 p.m. Central.",
+      "date_context": "As of Dec. 31, 2026. Previous meeting Dec. 8, 2026. Rematches Thursday, Jan. 7, 2027, Central time.",
+      "locality": "Ecru and New Albany, Mississippi. Site of the Jan. 7 doubleheader is disputed.",
+      "identities": "North Pontotoc High School Vikings, New Albany High School Bulldogs, New Albany Schools, NFHS Network and MaxPreps"
+    },
+    {
+      "id": "f2",
+      "statement": "New Albany Schools lists both games at Kitchens Field in New Albany. MaxPreps lists North Pontotoc as the home team, and the NFHS Network lists Ecru for both broadcasts.",
+      "source_ids": [
+        "school",
+        "calendar",
+        "boys",
+        "girls",
+        "girlstv",
+        "boystv"
+      ],
+      "evidence": "The school calendar marks Home-Kitchens Field. The two MaxPreps matchup records show New Albany away. Both NFHS listing pages specify Ecru, MS.",
+      "statistics": "Two varsity matches.",
+      "date_context": "As of Dec. 31, 2026. Previous meeting Dec. 8, 2026. Rematches Thursday, Jan. 7, 2027, Central time.",
+      "locality": "Ecru and New Albany, Mississippi. Site of the Jan. 7 doubleheader is disputed.",
+      "identities": "North Pontotoc High School Vikings, New Albany High School Bulldogs, New Albany Schools, NFHS Network and MaxPreps"
+    },
+    {
+      "id": "f3",
+      "statement": "The teams also met Dec. 8 in New Albany. The school district updated that calendar entry Dec. 7, the day before the games. Its entry for the Jan. 7 rematches still carries a May 12 revision date.",
+      "source_ids": [
+        "calendar",
+        "girls",
+        "boys",
+        "results"
+      ],
+      "evidence": "The district soccer calendar lists the December match at New Albany High School and two last-modified timestamps. The January entry predates the December revision. Neither entry settles the January site.",
+      "statistics": "December event last modified Dec. 7, 2026, at 19:23 UTC. January event last modified May 12, 2026, at 13:27 UTC.",
+      "date_context": "As of Dec. 31, 2026. Previous meeting Dec. 8, 2026. Rematches Thursday, Jan. 7, 2027, Central time.",
+      "locality": "Ecru and New Albany, Mississippi. Site of the Jan. 7 doubleheader is disputed.",
+      "identities": "North Pontotoc High School Vikings, New Albany High School Bulldogs, New Albany Schools, NFHS Network and MaxPreps"
+    },
+    {
+      "id": "f4",
+      "statement": "New Albany won the first boys game 4\u20133 in double overtime. The Bulldogs also won the girls game, 4\u20130.",
+      "source_ids": [
+        "results",
+        "girls",
+        "boys"
+      ],
+      "evidence": "The head-to-head tables list both Dec. 8 scores. North Pontotoc\u2019s boys schedule marks the loss as double overtime.",
+      "statistics": "Boys 4\u20133 in two overtimes. Girls 4\u20130.",
+      "date_context": "As of Dec. 31, 2026. Previous meeting Dec. 8, 2026. Rematches Thursday, Jan. 7, 2027, Central time.",
+      "locality": "Ecru and New Albany, Mississippi. Site of the Jan. 7 doubleheader is disputed.",
+      "identities": "North Pontotoc High School Vikings, New Albany High School Bulldogs, New Albany Schools, NFHS Network and MaxPreps"
+    },
+    {
+      "id": "f5",
+      "statement": "Families can check the location with North Pontotoc High School at 662-489-5612 before making the trip.",
+      "source_ids": [
+        "office",
+        "school",
+        "boys",
+        "girls"
+      ],
+      "evidence": "The school athletics page lists the main office phone in Ecru. No final venue is asserted.",
+      "statistics": "School phone 662-489-5612.",
+      "date_context": "As of Dec. 31, 2026. Previous meeting Dec. 8, 2026. Rematches Thursday, Jan. 7, 2027, Central time.",
+      "locality": "Ecru and New Albany, Mississippi. Site of the Jan. 7 doubleheader is disputed.",
+      "identities": "North Pontotoc High School Vikings, New Albany High School Bulldogs, New Albany Schools, NFHS Network and MaxPreps"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "North Pontotoc and New Albany are scheduled to meet in district soccer Thursday, Jan. 7, with the varsity girls playing at 5 p.m. and the boys at 8. The published schedules agree on both kickoff times but differ on which team will host.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "New Albany Schools lists both games at Kitchens Field in New Albany. MaxPreps lists North Pontotoc as the home team, and the NFHS Network lists Ecru for both broadcasts.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The teams also met Dec. 8 in New Albany. The school district updated that calendar entry Dec. 7, the day before the games. Its entry for the Jan. 7 rematches still carries a May 12 revision date.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "New Albany won the first boys game 4\u20133 in double overtime. The Bulldogs also won the girls game, 4\u20130.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Families can check the location with North Pontotoc High School at 662-489-5612 before making the trip.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/north-pontotoc-new-albany-soccer-january-venue-conflict.png",
+    "sha256": "db0af71958afd1992dc1dd37dae001fd1aedbde8c1cfd82e10c54159ace6b959",
+    "alt_text": "North Pontotoc and New Albany play Jan. 7 at 5 and 8 p.m. With the site in dispute, families can check with North Pontotoc at 662-489-5612.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-31T15:21:52.395650+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 31, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
