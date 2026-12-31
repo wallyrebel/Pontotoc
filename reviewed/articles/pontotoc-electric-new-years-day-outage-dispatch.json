@@ -1,0 +1,177 @@
+{
+  "title": "Pontotoc Electric closes New Year\u2019s Day. Here\u2019s how to report an outage",
+  "excerpt": "A dispatcher will take calls around the clock Friday. The Pontotoc holiday line also covers the weekend, and Bruce customers can use their regular number.",
+  "locality": "Pontotoc and Bruce, Mississippi",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:pepa:2027-01-01:new-years-closure"
+  ],
+  "sources": [
+    {
+      "id": "holiday",
+      "title": "New Year\u2019s Day closing and dispatch notice",
+      "url": "https://www.facebook.com/1527354935929168/posts/1891948179469840",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "event",
+      "verified_at": "2026-12-31T15:08:18.197925+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7nECOb1qN.rss",
+      "published_at": "2026-12-30T17:34:03+00:00"
+    },
+    {
+      "id": "offices",
+      "title": "Pontotoc and Bruce offices and holiday numbers",
+      "url": "https://pepa.com/contact/",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "background",
+      "verified_at": "2026-12-31T15:08:18.197925+00:00",
+      "verification_url": "https://pepa.com/contact/",
+      "published_at": null
+    },
+    {
+      "id": "outages",
+      "title": "Outage map and instructions for reporting a loss of power",
+      "url": "https://pepa.com/outages/",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "background",
+      "verified_at": "2026-12-31T15:08:18.197925+00:00",
+      "verification_url": "https://pepa.com/outages/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc Electric Power Association will close its offices Friday, Jan. 1, for New Year\u2019s Day. Customers in Pontotoc can report an outage or emergency at 662-489-6711 throughout the holiday.",
+      "source_ids": [
+        "holiday",
+        "offices"
+      ],
+      "evidence": "The Dec. 30 announcement specifies Friday, Jan. 1, 2027 and the Pontotoc emergency line. The accompanying red and white graphic confirms the New Year\u2019s Day closing. The office directory independently lists the same holiday line.",
+      "statistics": "Jan. 1, 2027. Pontotoc holiday dispatch 662-489-6711.",
+      "date_context": "Notice Wednesday, Dec. 30, 2026. Closure Friday, Jan. 1, 2027, Central time.",
+      "locality": "Pontotoc and Bruce, Mississippi",
+      "identities": "Pontotoc Electric Power Association, the electric cooperative serving Pontotoc and Bruce"
+    },
+    {
+      "id": "f2",
+      "statement": "That number also reaches dispatch after hours and on weekends. The regular business line for the office at 12 South Main Street is 662-489-3211. For Bruce customers, the number for both the office and holiday emergencies is 662-983-2727.",
+      "source_ids": [
+        "offices",
+        "holiday"
+      ],
+      "evidence": "Directory distinguishes the Pontotoc office phone from after-hours, weekend and holiday service. The Bruce office phone matches the holiday notice.",
+      "statistics": "12 South Main Street. Pontotoc office 662-489-3211. Bruce 662-983-2727.",
+      "date_context": "Notice Wednesday, Dec. 30, 2026. Closure Friday, Jan. 1, 2027, Central time.",
+      "locality": "Pontotoc and Bruce, Mississippi",
+      "identities": "Pontotoc Electric Power Association, the electric cooperative serving Pontotoc and Bruce"
+    },
+    {
+      "id": "f3",
+      "statement": "The co-op keeps a dispatcher on duty 24 hours a day, seven days a week. Even if a neighbor has already called, Pontotoc Electric asks customers to report the loss of power at their own address so crews know which homes are affected.",
+      "source_ids": [
+        "holiday",
+        "outages"
+      ],
+      "evidence": "Holiday notice confirms continuous dispatch. Outage FAQ explains why each location needs its own report.",
+      "statistics": "24 hours a day, seven days a week.",
+      "date_context": "Notice Wednesday, Dec. 30, 2026. Closure Friday, Jan. 1, 2027, Central time.",
+      "locality": "Pontotoc and Bruce, Mississippi",
+      "identities": "Pontotoc Electric Power Association, the electric cooperative serving Pontotoc and Bruce"
+    },
+    {
+      "id": "f4",
+      "statement": "Once the co-op has that report, it asks customers to leave the line open for others unless there\u2019s an emergency. Repeat calls can create several tickets for the same address. Customers can follow the outage map through the co-op\u2019s website.",
+      "source_ids": [
+        "outages"
+      ],
+      "evidence": "The FAQ on repeat calls describes duplicate tickets and blocked calls. The Outages page links to the customer map.",
+      "statistics": "None asserted",
+      "date_context": "Notice Wednesday, Dec. 30, 2026. Closure Friday, Jan. 1, 2027, Central time.",
+      "locality": "Pontotoc and Bruce, Mississippi",
+      "identities": "Pontotoc Electric Power Association, the electric cooperative serving Pontotoc and Bruce"
+    },
+    {
+      "id": "f5",
+      "statement": "Anyone who sees a fallen power line should stay away and call the co-op immediately. Pontotoc Electric warns against trying to pull anything off the line, even if it appears to be dead.",
+      "source_ids": [
+        "outages"
+      ],
+      "evidence": "The downed line FAQ directs people to stay away, report immediately and leave tangled objects alone.",
+      "statistics": "None asserted",
+      "date_context": "Notice Wednesday, Dec. 30, 2026. Closure Friday, Jan. 1, 2027, Central time.",
+      "locality": "Pontotoc and Bruce, Mississippi",
+      "identities": "Pontotoc Electric Power Association, the electric cooperative serving Pontotoc and Bruce"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc Electric Power Association will close its offices Friday, Jan. 1, for New Year\u2019s Day. Customers in Pontotoc can report an outage or emergency at 662-489-6711 throughout the holiday.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "That number also reaches dispatch after hours and on weekends. The regular business line for the office at 12 South Main Street is 662-489-3211. For Bruce customers, the number for both the office and holiday emergencies is 662-983-2727.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The co-op keeps a dispatcher on duty 24 hours a day, seven days a week. Even if a neighbor has already called, Pontotoc Electric asks customers to report the loss of power at their own address so crews know which homes are affected.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Once the co-op has that report, it asks customers to leave the line open for others unless there\u2019s an emergency. Repeat calls can create several tickets for the same address. Customers can follow the outage map through the co-op\u2019s website.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Anyone who sees a fallen power line should stay away and call the co-op immediately. Pontotoc Electric warns against trying to pull anything off the line, even if it appears to be dead.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-electric-new-years-day-outage-dispatch.png",
+    "sha256": "587500564cb2be72936d673aefbe5ae5ab66b3313fa92159969292127b0456e7",
+    "alt_text": "New Year\u2019s Day outage numbers are 662-489-6711 in Pontotoc and 662-983-2727 in Bruce. Dispatchers take calls around the clock.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-31T15:08:18.197925+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 31, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
