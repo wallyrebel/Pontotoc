@@ -1,0 +1,202 @@
+{
+  "title": "Pontotoc\u2019s Monday commute looks wetter as weekend rain shifts later",
+  "excerpt": "The chance of rain at 6 a.m. Monday rose from 51% to 77%. Pontotoc could see about 0.62 inches between Sunday evening and noon Monday.",
+  "locality": "Pontotoc, Mississippi, local forecast point",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:nws:2026-12-31:weekend-rain-timing"
+  ],
+  "sources": [
+    {
+      "id": "discussion",
+      "title": "Dec. 31 morning forecast discussion for the Mid-South",
+      "url": "https://api.weather.gov/products/21c01697-8fed-4868-b78e-93198da047f6",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2026-12-31T15:16:26.587330+00:00",
+      "verification_url": "https://api.weather.gov/products/21c01697-8fed-4868-b78e-93198da047f6",
+      "published_at": "2026-12-31T11:19:00+00:00"
+    },
+    {
+      "id": "local",
+      "title": "Pontotoc forecast and current conditions",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-31T15:16:26.587330+00:00",
+      "verification_url": "https://forecast.weather.gov/MapClick.php?lat=34.247&lon=-88.999",
+      "published_at": null
+    },
+    {
+      "id": "hour",
+      "title": "Hourly forecast for Pontotoc",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-31T15:16:26.587330+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast/hourly",
+      "published_at": null
+    },
+    {
+      "id": "grid",
+      "title": "Pontotoc rainfall projections",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2026-12-31T15:16:26.587330+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28",
+      "published_at": null
+    },
+    {
+      "id": "earlier",
+      "title": "Wednesday\u2019s forecast for the Monday commute",
+      "url": "https://pontotocnews.com/pontotoc-news/pontotoc-sunday-evening-wind-gusts-overnight-rain-forecast/",
+      "publisher": "Pontotoc News",
+      "role": "background",
+      "verified_at": "2026-12-31T15:16:26.587330+00:00",
+      "verification_url": "https://pontotocnews.com/pontotoc-news/pontotoc-sunday-evening-wind-gusts-overnight-rain-forecast/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The chance of rain in Pontotoc at 6 a.m. Monday, Jan. 4, has climbed from 51% to 77% in Thursday morning\u2019s forecast. The National Weather Service now expects widespread rain to arrive later Sunday evening than it projected a day earlier.",
+      "source_ids": [
+        "discussion",
+        "hour",
+        "earlier"
+      ],
+      "evidence": "Memphis forecasters report a later arrival. The archived Dec. 30 hourly forecast and published local coverage show 51% at 6 a.m. Monday. The Dec. 31 point forecast shows 77% at that hour.",
+      "statistics": "Jan. 4 at 6 a.m. Central rose from 51% to 77%.",
+      "date_context": "Thursday morning, Dec. 31, 2026 forecast for Jan. 1 through Jan. 4, 2027. Times Central.",
+      "locality": "Pontotoc, Mississippi, local forecast point",
+      "identities": "National Weather Service Memphis forecast office and Pontotoc News"
+    },
+    {
+      "id": "f2",
+      "statement": "For travelers heading home Sunday, the chance of rain is just 7% at 3 p.m. At 6 p.m. it rises to 54%, down from 82% in Wednesday\u2019s forecast. By midnight, the chance reaches 97%. Thunderstorms are possible overnight.",
+      "source_ids": [
+        "hour",
+        "local",
+        "discussion"
+      ],
+      "evidence": "The local forecast places thunderstorm potential after midnight. Previous comparison is from the archived hourly NWS Dec. 30 point data. Thursday\u2019s Memphis discussion reports a later onset of widespread rain.",
+      "statistics": "Jan. 3 at 3 p.m. and 6 p.m. Central 7% and 54%. Previous 6 p.m. estimate 82% from the archived Dec. 30 grid. Midnight starting Monday 97%.",
+      "date_context": "Thursday morning, Dec. 31, 2026 forecast for Jan. 1 through Jan. 4, 2027. Times Central.",
+      "locality": "Pontotoc, Mississippi, local forecast point",
+      "identities": "National Weather Service Memphis forecast office and Pontotoc News"
+    },
+    {
+      "id": "f3",
+      "statement": "Most of the rain is expected after midnight. The forecast calls for about 0.08 inches between 6 p.m. Sunday and midnight, 0.41 inches over the next six hours and another 0.13 inches by noon Monday. That would bring the total for those 18 hours to about 0.62 inches.",
+      "source_ids": [
+        "grid",
+        "local"
+      ],
+      "evidence": "The three consecutive six-hour periods start at 00, 06 and 12 UTC Jan. 4. These are point projections and could change.",
+      "statistics": "2.032, 10.414 and 3.302 mm divided by 25.4 are 0.08, 0.41 and 0.13 inches. Sum 0.62 inches over 18 hours.",
+      "date_context": "Thursday morning, Dec. 31, 2026 forecast for Jan. 1 through Jan. 4, 2027. Times Central.",
+      "locality": "Pontotoc, Mississippi, local forecast point",
+      "identities": "National Weather Service Memphis forecast office and Pontotoc News"
+    },
+    {
+      "id": "f4",
+      "statement": "Pontotoc should get a dry start to 2027, with a temperature near 38 degrees at midnight on New Year\u2019s Eve and a high near 59 on Friday. The first round of weekend showers could arrive late Friday night.",
+      "source_ids": [
+        "hour",
+        "local",
+        "discussion"
+      ],
+      "evidence": "Local forecast for the turn of the year and Friday high. Memphis discussion distinguishes scattered light showers from the later cold front.",
+      "statistics": "Midnight entering Jan. 1 is 38 degrees Fahrenheit with a 0% rain chance. Friday high 59.",
+      "date_context": "Thursday morning, Dec. 31, 2026 forecast for Jan. 1 through Jan. 4, 2027. Times Central.",
+      "locality": "Pontotoc, Mississippi, local forecast point",
+      "identities": "National Weather Service Memphis forecast office and Pontotoc News"
+    },
+    {
+      "id": "f5",
+      "statement": "The chance of showers is 46% at both midnight and 6 a.m. Saturday, Jan. 2. It drops to 30% by noon. The Weather Service expects little accumulation from those showers.",
+      "source_ids": [
+        "hour",
+        "discussion",
+        "local"
+      ],
+      "evidence": "Local hourly values for Saturday and light rainfall expected from the first system. Local narrative forecast calls for less than one tenth of an inch in each period.",
+      "statistics": "Jan. 2 at midnight 46%, at 6 a.m. 46%, at noon 30%.",
+      "date_context": "Thursday morning, Dec. 31, 2026 forecast for Jan. 1 through Jan. 4, 2027. Times Central.",
+      "locality": "Pontotoc, Mississippi, local forecast point",
+      "identities": "National Weather Service Memphis forecast office and Pontotoc News"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The chance of rain in Pontotoc at 6 a.m. Monday, Jan. 4, has climbed from 51% to 77% in Thursday morning\u2019s forecast. The National Weather Service now expects widespread rain to arrive later Sunday evening than it projected a day earlier.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "For travelers heading home Sunday, the chance of rain is just 7% at 3 p.m. At 6 p.m. it rises to 54%, down from 82% in Wednesday\u2019s forecast. By midnight, the chance reaches 97%. Thunderstorms are possible overnight.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Most of the rain is expected after midnight. The forecast calls for about 0.08 inches between 6 p.m. Sunday and midnight, 0.41 inches over the next six hours and another 0.13 inches by noon Monday. That would bring the total for those 18 hours to about 0.62 inches.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Pontotoc should get a dry start to 2027, with a temperature near 38 degrees at midnight on New Year\u2019s Eve and a high near 59 on Friday. The first round of weekend showers could arrive late Friday night.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The chance of showers is 46% at both midnight and 6 a.m. Saturday, Jan. 2. It drops to 30% by noon. The Weather Service expects little accumulation from those showers.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-rain-chances-sunday-evening-monday-commute.png",
+    "sha256": "c8f8040fab1152bd82f1c61f696586f5fa9a84b973505aa63f16c0e43586e083",
+    "alt_text": "Pontotoc rain chances climb from 7% at 3 p.m. Sunday to 97% at midnight. The chance is 77% at 6 a.m. Monday.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2026-12-31T15:16:26.587330+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on December 31, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
