@@ -1,0 +1,197 @@
+{
+  "title": "Mississippi sweet potato truck shipments top 31 million pounds, more than double last year\u2019s pace",
+  "excerpt": "USDA listed 10.8 million pounds under Dec. 26, nearly three-quarters of Mississippi\u2019s reported December volume. The data cover refrigerated trucks statewide.",
+  "locality": "Statewide Mississippi shipment records with context for Pontotoc County sweet potato growers and the MSU branch.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:usda:sweet-potatoes:2026-12-26:truck-volume"
+  ],
+  "sources": [
+    {
+      "id": "data",
+      "title": "USDA refrigerated truck records for Mississippi sweet potatoes, 2025 and 2026",
+      "url": "https://agtransport.usda.gov/resource/rfpn-7etz.json?%24where=origin%3D%27Mississippi%27+AND+commodity%3D%27Sweet+Potatoes%27+AND+mode%3D%27TRUCK%27+AND+date+between+%272025-01-01T00%3A00%3A00%27+and+%272026-12-31T00%3A00%3A00%27&%24order=date+desc",
+      "publisher": "U.S. Department of Agriculture",
+      "role": "event",
+      "verified_at": "2027-01-01T22:18:24.534458+00:00",
+      "verification_url": "https://agtransport.usda.gov/resource/rfpn-7etz.json?%24where=origin%3D%27Mississippi%27+AND+commodity%3D%27Sweet+Potatoes%27+AND+mode%3D%27TRUCK%27+AND+date+between+%272025-01-01T00%3A00%3A00%27+and+%272026-12-31T00%3A00%3A00%27&%24order=date+desc",
+      "published_at": null
+    },
+    {
+      "id": "notes",
+      "title": "How USDA collects and revises shipment data",
+      "url": "https://agtransport.usda.gov/Truck/Refrigerated-Truck-Volumes/rfpn-7etz/about_data",
+      "publisher": "U.S. Department of Agriculture",
+      "role": "background",
+      "verified_at": "2027-01-01T22:18:24.534458+00:00",
+      "verification_url": "https://agtransport.usda.gov/Truck/Refrigerated-Truck-Volumes/rfpn-7etz/about_data",
+      "published_at": null
+    },
+    {
+      "id": "local",
+      "title": "Sweet potato research and planting stock at the Pontotoc station",
+      "url": "https://www.msstate.edu/newsroom/article/2026/11/keeping-thanksgiving-sweet-msus-mafes-pontotoc-experiment-station-receives",
+      "publisher": "Mississippi State University",
+      "role": "background",
+      "verified_at": "2027-01-01T22:18:24.534458+00:00",
+      "verification_url": "https://www.msstate.edu/newsroom/article/2026/11/keeping-thanksgiving-sweet-msus-mafes-pontotoc-experiment-station-receives",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Mississippi shippers moved a reported 14.44 million pounds of sweet potatoes by refrigerated truck in December. Nearly three-quarters of that total appears under one date in U.S. Department of Agriculture records.",
+      "source_ids": [
+        "data",
+        "notes"
+      ],
+      "evidence": "Dec. 26 is 1,080 of 1,444 units. The USDA record is in units of 10,000 pounds. Reporting dates and reported volume only.",
+      "statistics": "10.8 million divided by 14.44 million is 74.79%.",
+      "date_context": "USDA data refreshed Dec. 31, 2026. Season labels and reporting dates through Dec. 26, 2026 and Dec. 27, 2025. Accessed Jan. 1, 2027.",
+      "locality": "Statewide Mississippi shipment records with context for Pontotoc County sweet potato growers and the MSU branch.",
+      "identities": "USDA Agricultural Marketing Service, USDA transportation data and Mississippi State University."
+    },
+    {
+      "id": "f2",
+      "statement": "USDA listed 10.8 million pounds under Dec. 26. The three earlier December entries together totaled 3.64 million pounds. The agency recorded 1.48 million pounds each on Dec. 5 and Dec. 12, then 680,000 on Dec. 19.",
+      "source_ids": [
+        "data",
+        "notes"
+      ],
+      "evidence": "Filtered rows 1080, 148, 148 and 68. Cross-checked Dec. 26 against the Dec. 31 USDA movement table, page 623, which shows 270 units of 40,000 pounds.",
+      "statistics": "1,080 times 10,000 equals 10,800,000. The other 364 units total 3,640,000 pounds.",
+      "date_context": "USDA data refreshed Dec. 31, 2026. Season labels and reporting dates through Dec. 26, 2026 and Dec. 27, 2025. Accessed Jan. 1, 2027.",
+      "locality": "Statewide Mississippi shipment records with context for Pontotoc County sweet potato growers and the MSU branch.",
+      "identities": "USDA Agricultural Marketing Service, USDA transportation data and Mississippi State University."
+    },
+    {
+      "id": "f3",
+      "statement": "Dec. 26 was the largest of the 16 entries for the state\u2019s 2026 sweet potato season through year\u2019s end. The records give a reporting date but do not say how much of that volume left packing houses on that particular Saturday.",
+      "source_ids": [
+        "data",
+        "notes"
+      ],
+      "evidence": "USDA defines the date field as reporting date. Sixteen Mississippi truck entries carry the 2026 season label, all on Saturdays from Sept. 12 to Dec. 26. No single-day loading claim.",
+      "statistics": "16 entries. Maximum 1,080 units.",
+      "date_context": "USDA data refreshed Dec. 31, 2026. Season labels and reporting dates through Dec. 26, 2026 and Dec. 27, 2025. Accessed Jan. 1, 2027.",
+      "locality": "Statewide Mississippi shipment records with context for Pontotoc County sweet potato growers and the MSU branch.",
+      "identities": "USDA Agricultural Marketing Service, USDA transportation data and Mississippi State University."
+    },
+    {
+      "id": "f4",
+      "statement": "For the season through Dec. 26, Mississippi\u2019s reported volume reached about 31.22 million pounds. That was more than double the 14.10 million pounds recorded through Dec. 27 in the previous season. Both dates were the last Saturdays of their respective years.",
+      "source_ids": [
+        "data",
+        "notes"
+      ],
+      "evidence": "Total the USDA 2026 marketing season rows through the final December report, then the 2025 season rows through the prior December. Totals agree with page 623\u2019s rounded comparisons of 780 and 353 in 40,000-pound units.",
+      "statistics": "31,215,040 pounds and 14,101,480 pounds. Ratio about 2.21.",
+      "date_context": "USDA data refreshed Dec. 31, 2026. Season labels and reporting dates through Dec. 26, 2026 and Dec. 27, 2025. Accessed Jan. 1, 2027.",
+      "locality": "Statewide Mississippi shipment records with context for Pontotoc County sweet potato growers and the MSU branch.",
+      "identities": "USDA Agricultural Marketing Service, USDA transportation data and Mississippi State University."
+    },
+    {
+      "id": "f5",
+      "statement": "The figures cover Mississippi as a whole. USDA collects the reports at shipping points, counts loads moving within the state as well as across state lines and revises its figures as more information comes in. Some shipments go unreported.",
+      "source_ids": [
+        "data",
+        "notes"
+      ],
+      "evidence": "USDA methodology describes incomplete coverage, intrastate and interstate shipping and revisions. State origin and district are both Mississippi.",
+      "statistics": "None asserted.",
+      "date_context": "USDA data refreshed Dec. 31, 2026. Season labels and reporting dates through Dec. 26, 2026 and Dec. 27, 2025. Accessed Jan. 1, 2027.",
+      "locality": "Statewide Mississippi shipment records with context for Pontotoc County sweet potato growers and the MSU branch.",
+      "identities": "USDA Agricultural Marketing Service, USDA transportation data and Mississippi State University."
+    },
+    {
+      "id": "f6",
+      "statement": "Pontotoc County\u2019s role in the crop starts well before shipment. Mississippi State University\u2019s Pontotoc Ridge-Flatwoods Branch produces sweet potato slips, the young plants growers across the Southeast use to start a crop.",
+      "source_ids": [
+        "local"
+      ],
+      "evidence": "MSU identifies the Pontotoc branch as a source of sweet potato tissue cultures and slips for growers throughout the Southeast. No local volume is inferred.",
+      "statistics": "None asserted.",
+      "date_context": "USDA data refreshed Dec. 31, 2026. Season labels and reporting dates through Dec. 26, 2026 and Dec. 27, 2025. Accessed Jan. 1, 2027.",
+      "locality": "Statewide Mississippi shipment records with context for Pontotoc County sweet potato growers and the MSU branch.",
+      "identities": "USDA Agricultural Marketing Service, USDA transportation data and Mississippi State University."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Mississippi shippers moved a reported 14.44 million pounds of sweet potatoes by refrigerated truck in December. Nearly three-quarters of that total appears under one date in U.S. Department of Agriculture records.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "USDA listed 10.8 million pounds under Dec. 26. The three earlier December entries together totaled 3.64 million pounds. The agency recorded 1.48 million pounds each on Dec. 5 and Dec. 12, then 680,000 on Dec. 19.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Dec. 26 was the largest of the 16 entries for the state\u2019s 2026 sweet potato season through year\u2019s end. The records give a reporting date but do not say how much of that volume left packing houses on that particular Saturday.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "For the season through Dec. 26, Mississippi\u2019s reported volume reached about 31.22 million pounds. That was more than double the 14.10 million pounds recorded through Dec. 27 in the previous season. Both dates were the last Saturdays of their respective years.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The figures cover Mississippi as a whole. USDA collects the reports at shipping points, counts loads moving within the state as well as across state lines and revises its figures as more information comes in. Some shipments go unreported.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Pontotoc County\u2019s role in the crop starts well before shipment. Mississippi State University\u2019s Pontotoc Ridge-Flatwoods Branch produces sweet potato slips, the young plants growers across the Southeast use to start a crop.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-sweet-potato-truck-volume-december-26.png",
+    "sha256": "423ae99f3a75e43bb4e101db093203f9a3120322960f1695314e34d6141f5cb2",
+    "alt_text": "Mississippi sweet potato truck volume by USDA reporting date in December 2026. The Dec. 26 entry was 10.8 million pounds.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2027-01-01T22:18:24.534458+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f4",
+      "f5"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f5"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on January 1, 2027. Publish after authenticated preflight and editorial review."
+  }
+}
