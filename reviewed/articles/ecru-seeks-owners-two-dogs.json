@@ -1,0 +1,116 @@
+{
+  "title": "Town of Ecru seeks owners of two dogs pictured in New Year\u2019s Day notice",
+  "excerpt": "Town photos show a tan dog with white markings and a dark, curly-coated dog. Anyone who recognizes them can message the Town of Ecru privately.",
+  "locality": "Town of Ecru, Pontotoc County, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ecru:2027-01-01:two-found-dogs"
+  ],
+  "sources": [
+    {
+      "id": "town",
+      "title": "Town of Ecru notice and photos of both dogs",
+      "url": "https://www.facebook.com/1204361708550928/posts/1515152320805197",
+      "publisher": "Town of Ecru",
+      "role": "event",
+      "verified_at": "2027-01-01T19:39:59.247133+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7mX75E8w6.rss",
+      "published_at": "2027-01-01T16:40:52+00:00"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "The Town of Ecru asked for help on New Year\u2019s Day finding the owners of two dogs that showed up at a home.",
+      "source_ids": [
+        "town"
+      ],
+      "evidence": "Town feed and matching public post. The town asks whether anyone is missing the two dogs and says they showed up at a house.",
+      "statistics": "Two dogs.",
+      "date_context": "Town notice published Friday, Jan. 1, 2027 at 10:40 a.m. Central. Exact discovery time and reason for the dogs\u2019 arrival are unconfirmed.",
+      "locality": "Town of Ecru, Pontotoc County, Mississippi.",
+      "identities": "Town of Ecru and two dogs pictured in the Jan. 1 notice."
+    },
+    {
+      "id": "f2",
+      "statement": "One dog in the town\u2019s photos has a tan coat, dark markings around the eyes and muzzle, a white stripe down the face and white on the chest and paws. The other has a dark, curly coat.",
+      "source_ids": [
+        "town"
+      ],
+      "evidence": "Inspected all three images in the original feed. The tan dog appears twice. The other photograph shows a dark dog with a curly coat. Visual identifiers only.",
+      "statistics": "Two distinct dogs.",
+      "date_context": "Town notice published Friday, Jan. 1, 2027 at 10:40 a.m. Central. Exact discovery time and reason for the dogs\u2019 arrival are unconfirmed.",
+      "locality": "Town of Ecru, Pontotoc County, Mississippi.",
+      "identities": "Town of Ecru and two dogs pictured in the Jan. 1 notice."
+    },
+    {
+      "id": "f3",
+      "statement": "Anyone who recognizes either dog can send a private message to the Town of Ecru\u2019s Facebook page. The town said it would put the sender in touch with the person caring for the dogs.",
+      "source_ids": [
+        "town"
+      ],
+      "evidence": "The notice invites information by private message to the town page and says the town will connect respondents with the caretaker.",
+      "statistics": "None asserted.",
+      "date_context": "Town notice published Friday, Jan. 1, 2027 at 10:40 a.m. Central. Exact discovery time and reason for the dogs\u2019 arrival are unconfirmed.",
+      "locality": "Town of Ecru, Pontotoc County, Mississippi.",
+      "identities": "Town of Ecru and two dogs pictured in the Jan. 1 notice."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "The Town of Ecru asked for help on New Year\u2019s Day finding the owners of two dogs that showed up at a home.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "One dog in the town\u2019s photos has a tan coat, dark markings around the eyes and muzzle, a white stripe down the face and white on the chest and paws. The other has a dark, curly coat.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Anyone who recognizes either dog can send a private message to the Town of Ecru\u2019s Facebook page. The town said it would put the sender in touch with the person caring for the dogs.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ecru-seeks-owners-two-dogs.png",
+    "sha256": "0e34b1ab39c4c6f688d3ab51f49960d8ef4b6f8cd8b5e5a4ee8bd22a873fc9c2",
+    "alt_text": "Town of Ecru seeks information about a tan dog with a white facial stripe and a dark, curly-coated dog. Send a private message to the town\u2019s Facebook page.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2027-01-01T19:39:59.247133+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental edition on January 1, 2027. Publish after authenticated preflight and editorial review."
+  }
+}
