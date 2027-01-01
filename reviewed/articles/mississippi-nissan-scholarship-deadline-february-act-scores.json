@@ -1,0 +1,247 @@
+{
+  "title": "First February ACT scores due 15 days after Mississippi\u2019s Nissan Scholarship deadline",
+  "excerpt": "Pontotoc County seniors have until March 1 to submit all documents. The first scores from the Feb. 27 ACT are due March 16 for both online and paper tests.",
+  "locality": "Pontotoc County, Mississippi seniors eligible to compete in the statewide program.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:nissan-scholarship:2027-03-01:complete-application-deadline"
+  ],
+  "sources": [
+    {
+      "id": "scholar",
+      "title": "Nissan Scholarship requirements and application",
+      "url": "https://www.msfinancialaid.org/programs/niss-nissan-scholarship/",
+      "publisher": "Mississippi Office of Student Financial Aid",
+      "role": "event",
+      "verified_at": "2027-01-01T22:12:47.338828+00:00",
+      "verification_url": "https://www.msfinancialaid.org/programs/niss-nissan-scholarship/",
+      "published_at": null
+    },
+    {
+      "id": "rules",
+      "title": "Nissan Scholarship rules and document list, pages 1\u20133 (PDF)",
+      "url": "https://www.msfinancialaid.org/wp-content/uploads/2026/03/APA_Part621_NISS_May2025_Text_FINAL.pdf",
+      "publisher": "Mississippi Office of Student Financial Aid",
+      "role": "background",
+      "verified_at": "2027-01-01T22:12:47.338828+00:00",
+      "verification_url": "https://www.msfinancialaid.org/wp-content/uploads/2026/03/APA_Part621_NISS_May2025_Text_FINAL.pdf",
+      "published_at": null
+    },
+    {
+      "id": "scores",
+      "title": "ACT score release dates for paper and online exams",
+      "url": "https://www.act.org/content/act/en/products-and-services/the-act/scores.html",
+      "publisher": "ACT",
+      "role": "background",
+      "verified_at": "2027-01-01T22:12:47.338828+00:00",
+      "verification_url": "https://www.act.org/content/act/en/products-and-services/the-act/scores.html",
+      "published_at": null
+    },
+    {
+      "id": "registration",
+      "title": "National ACT dates and registration deadlines",
+      "url": "https://www.act.org/content/act/en/products-and-services/the-act/registration/test-dates.html",
+      "publisher": "ACT",
+      "role": "background",
+      "verified_at": "2027-01-01T22:12:47.338828+00:00",
+      "verification_url": "https://www.act.org/content/act/en/products-and-services/the-act/registration/test-dates.html",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County seniors who need a qualifying score for Mississippi\u2019s Nissan Scholarship can\u2019t count on the Feb. 27 ACT. The state must receive the complete application by March 1, and the first scores from that test are due March 16.",
+      "source_ids": [
+        "scholar",
+        "scores",
+        "rules"
+      ],
+      "evidence": "The state deadline applies to all documents, including the score record. Part 621, sections VII and IX. ACT lists March 16 for both formats of the Feb. 27 national test.",
+      "statistics": "March 1 deadline. Feb. 27 exam. March 16 initial release.",
+      "date_context": "Reviewed Jan. 1, 2027. The annual March 1 application cutoff is compared with the 2026\u201327 national ACT schedule for Jan. 22 registration, Feb. 27 testing and March 16 initial release.",
+      "locality": "Pontotoc County, Mississippi seniors eligible to compete in the statewide program.",
+      "identities": "Mississippi Office of Student Financial Aid, Nissan Scholarship program and ACT."
+    },
+    {
+      "id": "f2",
+      "statement": "That puts the first results 15 days past the deadline for both paper and online tests. Regular registration for the February exam runs through Jan. 22.",
+      "source_ids": [
+        "scores",
+        "registration",
+        "scholar"
+      ],
+      "evidence": "ACT national calendar and score release table match for the February administration. March 16 minus March 1 is 15 calendar days.",
+      "statistics": "Jan. 22 regular registration deadline. 15 days.",
+      "date_context": "Reviewed Jan. 1, 2027. The annual March 1 application cutoff is compared with the 2026\u201327 national ACT schedule for Jan. 22 registration, Feb. 27 testing and March 16 initial release.",
+      "locality": "Pontotoc County, Mississippi seniors eligible to compete in the statewide program.",
+      "identities": "Mississippi Office of Student Financial Aid, Nissan Scholarship program and ACT."
+    },
+    {
+      "id": "f3",
+      "statement": "Students can use a national ACT score of 20 or higher, including an ACT superscore, or an SAT score of at least 1030. The state excludes residual ACT scores.",
+      "source_ids": [
+        "scholar",
+        "rules"
+      ],
+      "evidence": "Program eligibility list specifies national test, ACT and SAT thresholds, accepted superscores and excluded residual scores. Part 621 section II allows the SAT equivalent.",
+      "statistics": "ACT 20 or SAT 1030.",
+      "date_context": "Reviewed Jan. 1, 2027. The annual March 1 application cutoff is compared with the 2026\u201327 national ACT schedule for Jan. 22 registration, Feb. 27 testing and March 16 initial release.",
+      "locality": "Pontotoc County, Mississippi seniors eligible to compete in the statewide program.",
+      "identities": "Mississippi Office of Student Financial Aid, Nissan Scholarship program and ACT."
+    },
+    {
+      "id": "f4",
+      "statement": "The scholarship covers full tuition and required fees and includes a book allowance. The state says one or two students typically win each year. In a close decision between similarly scored applicants, the rules give preference to students from Hinds, Madison or Rankin County.",
+      "source_ids": [
+        "scholar",
+        "rules"
+      ],
+      "evidence": "Program FAQ and award section, rules III and VI.D. Availability varies with funding. The three-county preference applies to similar scores and does not limit statewide eligibility.",
+      "statistics": "Typically one or two recipients.",
+      "date_context": "Reviewed Jan. 1, 2027. The annual March 1 application cutoff is compared with the 2026\u201327 national ACT schedule for Jan. 22 registration, Feb. 27 testing and March 16 initial release.",
+      "locality": "Pontotoc County, Mississippi seniors eligible to compete in the statewide program.",
+      "identities": "Mississippi Office of Student Financial Aid, Nissan Scholarship program and ACT."
+    },
+    {
+      "id": "f5",
+      "statement": "Applicants must be graduating from a Mississippi high school and have lived in the state as legal residents for at least a year before applying. They must plan to enroll full time as first-time freshmen at a Mississippi public community college or university for a first associate or bachelor\u2019s degree.",
+      "source_ids": [
+        "scholar",
+        "rules"
+      ],
+      "evidence": "State initial eligibility list and Part 621 sections I and II.",
+      "statistics": "One year of state residency.",
+      "date_context": "Reviewed Jan. 1, 2027. The annual March 1 application cutoff is compared with the 2026\u201327 national ACT schedule for Jan. 22 registration, Feb. 27 testing and March 16 initial release.",
+      "locality": "Pontotoc County, Mississippi seniors eligible to compete in the statewide program.",
+      "identities": "Mississippi Office of Student Financial Aid, Nissan Scholarship program and ACT."
+    },
+    {
+      "id": "f6",
+      "statement": "The state requires a cumulative GPA of at least 2.5 on a 4.0 scale after seven semesters. Seniors must show financial need and document leadership through at least three extracurricular activities in high school.",
+      "source_ids": [
+        "scholar",
+        "rules"
+      ],
+      "evidence": "State program eligibility and Part 621 sections II.D, II.F and II.G. Activities in grades 9\u201312 are documented in the r\u00e9sum\u00e9 and transcript.",
+      "statistics": "2.5 of 4.0 after seven semesters. Three or more activities.",
+      "date_context": "Reviewed Jan. 1, 2027. The annual March 1 application cutoff is compared with the 2026\u201327 national ACT schedule for Jan. 22 registration, Feb. 27 testing and March 16 initial release.",
+      "locality": "Pontotoc County, Mississippi seniors eligible to compete in the statewide program.",
+      "identities": "Mississippi Office of Student Financial Aid, Nissan Scholarship program and ACT."
+    },
+    {
+      "id": "f7",
+      "statement": "The application checklist includes a r\u00e9sum\u00e9, a high school transcript with grades through December and a signed essay of up to 200 words explaining how the student\u2019s college major and career plans would support Mississippi\u2019s automotive industry. The rules also call for a college transcript from students taking advanced placement courses.",
+      "source_ids": [
+        "rules",
+        "scholar"
+      ],
+      "evidence": "Rules VII.B, E and F plus the state program essay guidance. The transcript is to show grades through December and the test score.",
+      "statistics": "200 words maximum.",
+      "date_context": "Reviewed Jan. 1, 2027. The annual March 1 application cutoff is compared with the 2026\u201327 national ACT schedule for Jan. 22 registration, Feb. 27 testing and March 16 initial release.",
+      "locality": "Pontotoc County, Mississippi seniors eligible to compete in the statewide program.",
+      "identities": "Mississippi Office of Student Financial Aid, Nissan Scholarship program and ACT."
+    },
+    {
+      "id": "f8",
+      "statement": "Students can start the online application through the state\u2019s scholarship page. They must also complete the Free Application for Federal Student Aid. The state counts the FAFSA as one of two required proofs of residency and lists a Mississippi driver\u2019s license as the other preferred document.",
+      "source_ids": [
+        "scholar",
+        "rules"
+      ],
+      "evidence": "New applicant instructions and Part 621 section VII require an online application, FAFSA and two proofs of residency. The program lists alternate documents.",
+      "statistics": "Two proofs of residency.",
+      "date_context": "Reviewed Jan. 1, 2027. The annual March 1 application cutoff is compared with the 2026\u201327 national ACT schedule for Jan. 22 registration, Feb. 27 testing and March 16 initial release.",
+      "locality": "Pontotoc County, Mississippi seniors eligible to compete in the statewide program.",
+      "identities": "Mississippi Office of Student Financial Aid, Nissan Scholarship program and ACT."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County seniors who need a qualifying score for Mississippi\u2019s Nissan Scholarship can\u2019t count on the Feb. 27 ACT. The state must receive the complete application by March 1, and the first scores from that test are due March 16.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "That puts the first results 15 days past the deadline for both paper and online tests. Regular registration for the February exam runs through Jan. 22.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Students can use a national ACT score of 20 or higher, including an ACT superscore, or an SAT score of at least 1030. The state excludes residual ACT scores.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The scholarship covers full tuition and required fees and includes a book allowance. The state says one or two students typically win each year. In a close decision between similarly scored applicants, the rules give preference to students from Hinds, Madison or Rankin County.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Applicants must be graduating from a Mississippi high school and have lived in the state as legal residents for at least a year before applying. They must plan to enroll full time as first-time freshmen at a Mississippi public community college or university for a first associate or bachelor\u2019s degree.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "The state requires a cumulative GPA of at least 2.5 on a 4.0 scale after seven semesters. Seniors must show financial need and document leadership through at least three extracurricular activities in high school.",
+      "fact_ids": [
+        "f6"
+      ]
+    },
+    {
+      "text": "The application checklist includes a r\u00e9sum\u00e9, a high school transcript with grades through December and a signed essay of up to 200 words explaining how the student\u2019s college major and career plans would support Mississippi\u2019s automotive industry. The rules also call for a college transcript from students taking advanced placement courses.",
+      "fact_ids": [
+        "f7"
+      ]
+    },
+    {
+      "text": "Students can start the online application through the state\u2019s scholarship page. They must also complete the Free Application for Federal Student Aid. The state counts the FAFSA as one of two required proofs of residency and lists a Mississippi driver\u2019s license as the other preferred document.",
+      "fact_ids": [
+        "f8"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-nissan-scholarship-deadline-february-act-scores.png",
+    "sha256": "93fc1b50ceed743b7e8fe460ffb0537cc768c4047bfa99280f58fbbfc77e591b",
+    "alt_text": "Nissan Scholarship materials are due March 1. ACT lists March 16 as the first score release for the Feb. 27 national exam.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2027-01-01T22:12:47.338828+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on January 1, 2027. Publish after authenticated preflight and editorial review."
+  }
+}
