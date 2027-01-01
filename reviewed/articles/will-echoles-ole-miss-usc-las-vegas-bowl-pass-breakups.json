@@ -1,0 +1,236 @@
+{
+  "title": "Houston\u2019s Will Echoles breaks up two passes as Ole Miss beats USC 35\u201324 in Las Vegas",
+  "excerpt": "Echoles and Jaylon Braxton broke up consecutive passes at the Ole Miss 23 before Joshua Dye scored his second touchdown of the Las Vegas Bowl.",
+  "locality": "Northeast Mississippi and Las Vegas, Nevada. Houston High School alumnus Will Echoles played for Ole Miss.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ole-miss:2026-12-31:usc-las-vegas-bowl-final"
+  ],
+  "sources": [
+    {
+      "id": "book",
+      "title": "Las Vegas Bowl game book and play-by-play (PDF)",
+      "url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/olemisssports.com/stats/football/2026/pdf/20261231064419-48288.pdf",
+      "publisher": "Ole Miss Athletics",
+      "role": "event",
+      "verified_at": "2027-01-01T01:37:12.723127+00:00",
+      "verification_url": "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/olemisssports.com/stats/football/2026/pdf/20261231064419-48288.pdf",
+      "published_at": null
+    },
+    {
+      "id": "rebels",
+      "title": "Ole Miss scoring and defensive statistics",
+      "url": "https://olemisssports.com/sports/football/stats/2026/usc/boxscore/16652",
+      "publisher": "Ole Miss Athletics",
+      "role": "event",
+      "verified_at": "2027-01-01T01:37:12.723127+00:00",
+      "verification_url": "https://olemisssports.com/sports/football/stats/2026/usc/boxscore/16652",
+      "published_at": null
+    },
+    {
+      "id": "trojans",
+      "title": "USC box score",
+      "url": "https://usctrojans.com/sports/football/stats/2026/ole-miss/boxscore/35796",
+      "publisher": "USC Athletics",
+      "role": "event",
+      "verified_at": "2027-01-01T01:37:12.723127+00:00",
+      "verification_url": "https://usctrojans.com/sports/football/stats/2026/ole-miss/boxscore/35796",
+      "published_at": null
+    },
+    {
+      "id": "recap",
+      "title": "Ole Miss game report",
+      "url": "https://olemisssports.com/news/2026/12/31/no-21-football-claims-las-vegas-bowl-victory-over-no-12-usc-35-24",
+      "publisher": "Ole Miss Athletics",
+      "role": "event",
+      "verified_at": "2027-01-01T01:37:12.723127+00:00",
+      "verification_url": "https://olemisssports.com/news/2026/12/31/no-21-football-claims-las-vegas-bowl-victory-over-no-12-usc-35-24",
+      "published_at": null
+    },
+    {
+      "id": "notes",
+      "title": "Ole Miss postgame notes",
+      "url": "https://olemisssports.com/news/2026/12/31/football-postgame-notes-vs-usc",
+      "publisher": "Ole Miss Athletics",
+      "role": "event",
+      "verified_at": "2027-01-01T01:37:12.723127+00:00",
+      "verification_url": "https://olemisssports.com/news/2026/12/31/football-postgame-notes-vs-usc",
+      "published_at": null
+    },
+    {
+      "id": "roster",
+      "title": "Ole Miss football roster",
+      "url": "https://olemisssports.com/sports/football/roster",
+      "publisher": "Ole Miss Athletics",
+      "role": "background",
+      "verified_at": "2027-01-01T01:37:12.723127+00:00",
+      "verification_url": "https://olemisssports.com/sports/football/roster",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Houston\u2019s Will Echoles broke up two passes in the second half of the Las Vegas Bowl on Thursday, including one on third down at the Ole Miss 23 that helped set up the Rebels\u2019 last touchdown in a 35\u201324 win over Southern California.",
+      "source_ids": [
+        "book",
+        "rebels",
+        "trojans",
+        "recap",
+        "roster"
+      ],
+      "evidence": "The final play and both team box scores show Ole Miss 35, USC 24. The Dec. 31 Ole Miss recap confirms the winner despite a reversed host schedule label. The roster lists Houston, Mississippi. Both breakups appear on page 10 of the game book.",
+      "statistics": "Two pass breakups, third down at the 23. Final 35\u201324.",
+      "date_context": "Thursday, Dec. 31, 2026 at Allegiant Stadium in Las Vegas. Times are game clock readings.",
+      "locality": "Northeast Mississippi and Las Vegas, Nevada. Houston High School alumnus Will Echoles played for Ole Miss.",
+      "identities": "Ole Miss Rebels, USC Trojans, Will Echoles, Jayden Maiava, Trent Mosley, Jaylon Braxton, Joshua Dye, Trinidad Chambliss, Deuce Alexander, Waymond Jordan, Suntarine Perkins and Blake Purchase"
+    },
+    {
+      "id": "f2",
+      "statement": "Ole Miss led 28\u201324 when USC faced third-and-4 with just over 11 minutes left. Echoles, a defensive tackle and one of the Rebels\u2019 captains, broke up Jayden Maiava\u2019s pass intended for Trent Mosley. Jaylon Braxton broke up the fourth-down pass.",
+      "source_ids": [
+        "book",
+        "notes",
+        "roster"
+      ],
+      "evidence": "Page 10 lists the third-down breakup at 11:12 and the fourth-down incompletion at 11:08. The Ole Miss notes list Echoles among the captains.",
+      "statistics": "28\u201324, third-and-4, 11:12 left in the fourth quarter.",
+      "date_context": "Thursday, Dec. 31, 2026 at Allegiant Stadium in Las Vegas. Times are game clock readings.",
+      "locality": "Northeast Mississippi and Las Vegas, Nevada. Houston High School alumnus Will Echoles played for Ole Miss.",
+      "identities": "Ole Miss Rebels, USC Trojans, Will Echoles, Jayden Maiava, Trent Mosley, Jaylon Braxton, Joshua Dye, Trinidad Chambliss, Deuce Alexander, Waymond Jordan, Suntarine Perkins and Blake Purchase"
+    },
+    {
+      "id": "f3",
+      "statement": "The Rebels took over with 11:03 left and went 77 yards in four plays. Joshua Dye scored from 3 yards out with 9:34 to go. He also ran 67 yards for a touchdown with 35 seconds left in the first half, cutting USC\u2019s lead to 17\u201314 after the extra point.",
+      "source_ids": [
+        "book",
+        "rebels",
+        "trojans"
+      ],
+      "evidence": "The fourth-quarter change of possession and the scoring summaries agree on field position, drive length, touchdown times and both Dye runs.",
+      "statistics": "11:03 and 9:34 remaining. Four plays, 77 yards. Runs of 3 and 67 yards. 35 seconds, 17\u201314.",
+      "date_context": "Thursday, Dec. 31, 2026 at Allegiant Stadium in Las Vegas. Times are game clock readings.",
+      "locality": "Northeast Mississippi and Las Vegas, Nevada. Houston High School alumnus Will Echoles played for Ole Miss.",
+      "identities": "Ole Miss Rebels, USC Trojans, Will Echoles, Jayden Maiava, Trent Mosley, Jaylon Braxton, Joshua Dye, Trinidad Chambliss, Deuce Alexander, Waymond Jordan, Suntarine Perkins and Blake Purchase"
+    },
+    {
+      "id": "f4",
+      "statement": "It took Ole Miss just 10 seconds to erase USC\u2019s last lead. Jordan\u2019s 3-yard run and the extra point put the Trojans up 24\u201321 with 6:53 left in the third quarter. On the Rebels\u2019 first play, Trinidad Chambliss hit Deuce Alexander for a 75-yard touchdown.",
+      "source_ids": [
+        "book",
+        "trojans",
+        "rebels"
+      ],
+      "evidence": "Both team scoring summaries give USC the lead at 6:53 and list a one-play, 75-yard answer at 6:43.",
+      "statistics": "24\u201321, 6:53 to 6:43. Touchdowns of 3 and 75 yards.",
+      "date_context": "Thursday, Dec. 31, 2026 at Allegiant Stadium in Las Vegas. Times are game clock readings.",
+      "locality": "Northeast Mississippi and Las Vegas, Nevada. Houston High School alumnus Will Echoles played for Ole Miss.",
+      "identities": "Ole Miss Rebels, USC Trojans, Will Echoles, Jayden Maiava, Trent Mosley, Jaylon Braxton, Joshua Dye, Trinidad Chambliss, Deuce Alexander, Waymond Jordan, Suntarine Perkins and Blake Purchase"
+    },
+    {
+      "id": "f5",
+      "statement": "Echoles\u2019 first breakup came on USC\u2019s first drive after the Rebels took the lead for good. On the next two plays, Suntarine Perkins stopped Waymond Jordan for a 2-yard loss and Blake Purchase sacked Maiava for a loss of 3. USC punted. Purchase finished with both Ole Miss sacks.",
+      "source_ids": [
+        "book",
+        "rebels"
+      ],
+      "evidence": "The USC drive following the 75-yard touchdown shows Echoles on first down at the Ole Miss 37, Perkins on second, Purchase on third and the fourth-down punt. The defensive table credits Purchase with two sacks for 11 yards.",
+      "statistics": "Second-half losses of 2 and 3 yards. Two sacks.",
+      "date_context": "Thursday, Dec. 31, 2026 at Allegiant Stadium in Las Vegas. Times are game clock readings.",
+      "locality": "Northeast Mississippi and Las Vegas, Nevada. Houston High School alumnus Will Echoles played for Ole Miss.",
+      "identities": "Ole Miss Rebels, USC Trojans, Will Echoles, Jayden Maiava, Trent Mosley, Jaylon Braxton, Joshua Dye, Trinidad Chambliss, Deuce Alexander, Waymond Jordan, Suntarine Perkins and Blake Purchase"
+    },
+    {
+      "id": "f6",
+      "statement": "Chambliss completed 18 of 30 passes for 345 yards, three touchdowns and two interceptions. Alexander caught six passes for 164 yards. Dye gained 124 yards on 11 carries. Both teams finished 9\u20134.",
+      "source_ids": [
+        "book",
+        "recap",
+        "trojans",
+        "rebels"
+      ],
+      "evidence": "The passing, rushing and receiving rows match in both box scores. The game book and the Ole Miss report give both final records.",
+      "statistics": "18 of 30, 345 yards, three touchdowns and two interceptions. Six catches for 164 yards. 11 rushes for 124 yards. Both 9\u20134.",
+      "date_context": "Thursday, Dec. 31, 2026 at Allegiant Stadium in Las Vegas. Times are game clock readings.",
+      "locality": "Northeast Mississippi and Las Vegas, Nevada. Houston High School alumnus Will Echoles played for Ole Miss.",
+      "identities": "Ole Miss Rebels, USC Trojans, Will Echoles, Jayden Maiava, Trent Mosley, Jaylon Braxton, Joshua Dye, Trinidad Chambliss, Deuce Alexander, Waymond Jordan, Suntarine Perkins and Blake Purchase"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Houston\u2019s Will Echoles broke up two passes in the second half of the Las Vegas Bowl on Thursday, including one on third down at the Ole Miss 23 that helped set up the Rebels\u2019 last touchdown in a 35\u201324 win over Southern California.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Ole Miss led 28\u201324 when USC faced third-and-4 with just over 11 minutes left. Echoles, a defensive tackle and one of the Rebels\u2019 captains, broke up Jayden Maiava\u2019s pass intended for Trent Mosley. Jaylon Braxton broke up the fourth-down pass.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The Rebels took over with 11:03 left and went 77 yards in four plays. Joshua Dye scored from 3 yards out with 9:34 to go. He also ran 67 yards for a touchdown with 35 seconds left in the first half, cutting USC\u2019s lead to 17\u201314 after the extra point.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "It took Ole Miss just 10 seconds to erase USC\u2019s last lead. Jordan\u2019s 3-yard run and the extra point put the Trojans up 24\u201321 with 6:53 left in the third quarter. On the Rebels\u2019 first play, Trinidad Chambliss hit Deuce Alexander for a 75-yard touchdown.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Echoles\u2019 first breakup came on USC\u2019s first drive after the Rebels took the lead for good. On the next two plays, Suntarine Perkins stopped Waymond Jordan for a 2-yard loss and Blake Purchase sacked Maiava for a loss of 3. USC punted. Purchase finished with both Ole Miss sacks.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Chambliss completed 18 of 30 passes for 345 yards, three touchdowns and two interceptions. Alexander caught six passes for 164 yards. Dye gained 124 yards on 11 carries. Both teams finished 9\u20134.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/will-echoles-ole-miss-usc-las-vegas-bowl-pass-breakups.png",
+    "sha256": "27afec2305d280a45b8639fcdd02150ea4fc29abbfef076762f4074ae66c8964",
+    "alt_text": "Ole Miss beat USC 35\u201324. Will Echoles broke up two passes and Joshua Dye ran for 124 yards and two touchdowns.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2027-01-01T01:37:12.723127+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental edition on December 31, 2026. Publish after authenticated preflight and editorial review."
+  }
+}
