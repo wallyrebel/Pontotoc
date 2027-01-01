@@ -1,0 +1,208 @@
+{
+  "title": "Tupelo\u2019s 2026 precipitation fell 14.12 inches short of normal. Rain is likely Sunday night in Pontotoc",
+  "excerpt": "December precipitation came within a hundredth of an inch of normal in Tupelo. Pontotoc could get a half to three-quarters of an inch Sunday night.",
+  "locality": "Tupelo station in Lee County, Pontotoc County drought area and city of Pontotoc forecast, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:tupelo:2026-12-31:year-end-precipitation",
+    "ms:pontotoc:2027-01-01:weekend-front-outlook"
+  ],
+  "sources": [
+    {
+      "id": "climate",
+      "title": "Dec. 31 climate report for Tupelo",
+      "url": "https://api.weather.gov/products/83b6deaa-2bff-4d88-b6fa-48339902d7ab",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2027-01-01T15:08:49.385417+00:00",
+      "verification_url": "https://api.weather.gov/products/83b6deaa-2bff-4d88-b6fa-48339902d7ab",
+      "published_at": "2027-01-01T07:40:00+00:00"
+    },
+    {
+      "id": "county",
+      "title": "Pontotoc County drought coverage by week (CSV)",
+      "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=28115&startdate=01/01/2026&enddate=12/31/2026&statisticsType=1",
+      "publisher": "U.S. Drought Monitor",
+      "role": "background",
+      "verified_at": "2027-01-01T15:08:49.385417+00:00",
+      "verification_url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=28115&startdate=01/01/2026&enddate=12/31/2026&statisticsType=1",
+      "published_at": null
+    },
+    {
+      "id": "discussion",
+      "title": "Jan. 1 Mid-South forecast discussion",
+      "url": "https://api.weather.gov/products/357654cd-9fde-409e-8275-b5305ea6ffe8",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2027-01-01T15:08:49.385417+00:00",
+      "verification_url": "https://api.weather.gov/products/357654cd-9fde-409e-8275-b5305ea6ffe8",
+      "published_at": "2027-01-01T11:38:00+00:00"
+    },
+    {
+      "id": "forecast",
+      "title": "Latest forecast for Pontotoc",
+      "url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "publisher": "National Weather Service",
+      "role": "background",
+      "verified_at": "2027-01-01T15:08:49.385417+00:00",
+      "verification_url": "https://api.weather.gov/gridpoints/MEG/82,28/forecast",
+      "published_at": "2027-01-01T11:15:32+00:00"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "December brought almost exactly a normal month\u2019s worth of precipitation to Tupelo, but the northeast Mississippi city still ended 2026 more than a foot short of its annual average. In neighboring Pontotoc County, nearly nine-tenths of the land was in drought on the year\u2019s final U.S. Drought Monitor map.",
+      "source_ids": [
+        "climate",
+        "county"
+      ],
+      "evidence": "The Dec. 31 report puts December 0.01 inch above normal and the calendar year 14.12 inches below. The Dec. 29 D1 or worse figure was 88.08% in county 28115.",
+      "statistics": "December +0.01 inch, year \u221214.12 inches. Drought covered 88.08% of the county.",
+      "date_context": "Dec. 29 drought map, Dec. 31 year-end climate report issued Jan. 1, 2027 and Friday morning forecast for Jan. 2\u20134. Central time.",
+      "locality": "Tupelo station in Lee County, Pontotoc County drought area and city of Pontotoc forecast, Mississippi.",
+      "identities": "National Weather Service Memphis and U.S. Drought Monitor"
+    },
+    {
+      "id": "f2",
+      "statement": "The National Weather Service reported Friday that Tupelo recorded 43.62 inches of precipitation for the year, about 76% of the 1991\u20132020 average of 57.74 inches. That was 13.24 inches less than Tupelo received in 2025.",
+      "source_ids": [
+        "climate"
+      ],
+      "evidence": "The annual line compares 43.62 inches with a 57.74 normal and 56.86 a year earlier. Dividing by normal gives 75.55%. Subtracting from 56.86 gives 13.24.",
+      "statistics": "2026 total 43.62 inches, 1991\u20132020 normal 57.74, 2025 total 56.86.",
+      "date_context": "Dec. 29 drought map, Dec. 31 year-end climate report issued Jan. 1, 2027 and Friday morning forecast for Jan. 2\u20134. Central time.",
+      "locality": "Tupelo station in Lee County, Pontotoc County drought area and city of Pontotoc forecast, Mississippi.",
+      "identities": "National Weather Service Memphis and U.S. Drought Monitor"
+    },
+    {
+      "id": "f3",
+      "statement": "December accounted for 5.95 inches, just a hundredth of an inch above normal. The previous December, Tupelo recorded only 1.21 inches. Those totals come from the Tupelo station.",
+      "source_ids": [
+        "climate"
+      ],
+      "evidence": "The Dec. 31 month-to-date line compares the Tupelo station\u2019s observed 5.95 inches with 5.94 normal and 1.21 a year ago. No county rainfall total is inferred.",
+      "statistics": "December totals 5.95 inches in 2026 and 1.21 in 2025.",
+      "date_context": "Dec. 29 drought map, Dec. 31 year-end climate report issued Jan. 1, 2027 and Friday morning forecast for Jan. 2\u20134. Central time.",
+      "locality": "Tupelo station in Lee County, Pontotoc County drought area and city of Pontotoc forecast, Mississippi.",
+      "identities": "National Weather Service Memphis and U.S. Drought Monitor"
+    },
+    {
+      "id": "f4",
+      "statement": "The Drought Monitor measures how much area falls into each category. As of Tuesday, Dec. 29, 88.08% of Pontotoc County was in at least moderate drought. That included 42.66% of the county in severe drought.",
+      "source_ids": [
+        "county"
+      ],
+      "evidence": "The county\u2019s cumulative D1 and D2 percentages are nested. The D3 and D4 figures were zero.",
+      "statistics": "88.08% in D1 or worse including 42.66% in D2.",
+      "date_context": "Dec. 29 drought map, Dec. 31 year-end climate report issued Jan. 1, 2027 and Friday morning forecast for Jan. 2\u20134. Central time.",
+      "locality": "Tupelo station in Lee County, Pontotoc County drought area and city of Pontotoc forecast, Mississippi.",
+      "identities": "National Weather Service Memphis and U.S. Drought Monitor"
+    },
+    {
+      "id": "f5",
+      "statement": "Pontotoc\u2019s best chance for a soaking this weekend comes Sunday night. The weather service\u2019s Friday morning forecast gives the city a 50% chance of showers Saturday, Jan. 2, with less than a tenth of an inch possible during the day.",
+      "source_ids": [
+        "forecast",
+        "discussion"
+      ],
+      "evidence": "The Memphis discussion contrasts light Saturday totals and a wetter frontal passage. The Pontotoc forecast gives local daytime amounts and probabilities.",
+      "statistics": "Saturday 50%, less than 0.10 inch.",
+      "date_context": "Dec. 29 drought map, Dec. 31 year-end climate report issued Jan. 1, 2027 and Friday morning forecast for Jan. 2\u20134. Central time.",
+      "locality": "Tupelo station in Lee County, Pontotoc County drought area and city of Pontotoc forecast, Mississippi.",
+      "identities": "National Weather Service Memphis and U.S. Drought Monitor"
+    },
+    {
+      "id": "f6",
+      "statement": "A cold front approaching from the west could bring a half to three-quarters of an inch Sunday night. Forecasters put the chance of rain at 90% that night, with thunderstorms possible after midnight. Wind gusts could reach 30 mph Sunday and continue into Monday, when the chance of showers is 80%.",
+      "source_ids": [
+        "forecast",
+        "discussion"
+      ],
+      "evidence": "The discussion describes the frontal approach. The local Sunday night period runs from 6 p.m. to 6 a.m. and includes storms after midnight. The Sunday, overnight and Monday periods all list 30 mph gusts.",
+      "statistics": "0.50 to 0.75 inch possible Sunday night, 90% rain chance then and 80% Monday. Gusts to 30 mph.",
+      "date_context": "Dec. 29 drought map, Dec. 31 year-end climate report issued Jan. 1, 2027 and Friday morning forecast for Jan. 2\u20134. Central time.",
+      "locality": "Tupelo station in Lee County, Pontotoc County drought area and city of Pontotoc forecast, Mississippi.",
+      "identities": "National Weather Service Memphis and U.S. Drought Monitor"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "December brought almost exactly a normal month\u2019s worth of precipitation to Tupelo, but the northeast Mississippi city still ended 2026 more than a foot short of its annual average. In neighboring Pontotoc County, nearly nine-tenths of the land was in drought on the year\u2019s final U.S. Drought Monitor map.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The National Weather Service reported Friday that Tupelo recorded 43.62 inches of precipitation for the year, about 76% of the 1991\u20132020 average of 57.74 inches. That was 13.24 inches less than Tupelo received in 2025.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "December accounted for 5.95 inches, just a hundredth of an inch above normal. The previous December, Tupelo recorded only 1.21 inches. Those totals come from the Tupelo station.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The Drought Monitor measures how much area falls into each category. As of Tuesday, Dec. 29, 88.08% of Pontotoc County was in at least moderate drought. That included 42.66% of the county in severe drought.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Pontotoc\u2019s best chance for a soaking this weekend comes Sunday night. The weather service\u2019s Friday morning forecast gives the city a 50% chance of showers Saturday, Jan. 2, with less than a tenth of an inch possible during the day.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "A cold front approaching from the west could bring a half to three-quarters of an inch Sunday night. Forecasters put the chance of rain at 90% that night, with thunderstorms possible after midnight. Wind gusts could reach 30 mph Sunday and continue into Monday, when the chance of showers is 80%.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/tupelo-precipitation-deficit-pontotoc-weekend-rain.png",
+    "sha256": "07489c25aef89758666407770a66dbfb760e664afd3f692376cb939d483c04ba",
+    "alt_text": "Tupelo received 43.62 inches of precipitation in 2026, 14.12 inches below normal. December\u2019s 5.95 inches was 0.01 above normal.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2027-01-01T15:08:49.385417+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2",
+      "f5",
+      "f6"
+    ],
+    "excerpt_fact_ids": [
+      "f3",
+      "f5",
+      "f6"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on January 1, 2027. Publish after authenticated preflight and editorial review."
+  }
+}
