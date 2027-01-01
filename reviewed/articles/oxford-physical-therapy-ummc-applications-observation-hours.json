@@ -1,0 +1,234 @@
+{
+  "title": "UMMC plans 35 physical therapy seats in Oxford. Applicants need observation hours in 2027",
+  "excerpt": "Applications are set to open in June. At least eight of the 40 required hours must come this year. The Oxford expansion still needs approval.",
+  "locality": "Oxford and Jackson, Mississippi. Regional education options for students in Pontotoc County.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ummc:oxford:2027:dpt-first-application-cycle"
+  ],
+  "sources": [
+    {
+      "id": "dpt",
+      "title": "Oxford application date and approval status",
+      "url": "https://www.umc.edu/shrp/Physical%20Therapy/Physical-Therapy.html",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "event",
+      "verified_at": "2027-01-01T15:19:52.253795+00:00",
+      "verification_url": "https://www.umc.edu/shrp/Physical%20Therapy/Physical-Therapy.html",
+      "published_at": null
+    },
+    {
+      "id": "ptox",
+      "title": "Plans for 35 physical therapy seats in Oxford",
+      "url": "https://www.umc.edu/News/News_Articles/2026/06/PT-Nursing-Oxford.html",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "event",
+      "verified_at": "2027-01-01T15:19:52.253795+00:00",
+      "verification_url": "https://www.umc.edu/News/News_Articles/2026/06/PT-Nursing-Oxford.html",
+      "published_at": null
+    },
+    {
+      "id": "Top-Stories",
+      "title": "UMMC\u2019s Dec. 28 review of 2026",
+      "url": "https://www.umc.edu/news/News_Articles/2026/12/Top-Stories.html",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "event",
+      "verified_at": "2027-01-01T15:19:52.253795+00:00",
+      "verification_url": "https://www.umc.edu/news/News_Articles/2026/12/Top-Stories.html",
+      "published_at": null
+    },
+    {
+      "id": "dptacc",
+      "title": "Physical therapy accreditation information",
+      "url": "https://www.umc.edu/shrp/Physical%20Therapy/Doctoral%20PT%20Degree/Degree%20and%20Accreditation.html",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "background",
+      "verified_at": "2027-01-01T15:19:52.253795+00:00",
+      "verification_url": "https://www.umc.edu/shrp/Physical%20Therapy/Doctoral%20PT%20Degree/Degree%20and%20Accreditation.html",
+      "published_at": null
+    },
+    {
+      "id": "dptadm",
+      "title": "Observation and academic requirements",
+      "url": "https://www.umc.edu/shrp/Physical%20Therapy/Doctoral%20Degree%20Admissions/Admission%20Requirements.html",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "background",
+      "verified_at": "2027-01-01T15:19:52.253795+00:00",
+      "verification_url": "https://www.umc.edu/shrp/Physical%20Therapy/Doctoral%20Degree%20Admissions/Admission%20Requirements.html",
+      "published_at": null
+    },
+    {
+      "id": "dptapply",
+      "title": "Application steps and verification deadline",
+      "url": "https://www.umc.edu/shrp/Physical%20Therapy/Doctoral%20Degree%20Admissions/Admission%20Application%20Procedure.html",
+      "publisher": "University of Mississippi Medical Center",
+      "role": "background",
+      "verified_at": "2027-01-01T15:19:52.253795+00:00",
+      "verification_url": "https://www.umc.edu/shrp/Physical%20Therapy/Doctoral%20Degree%20Admissions/Admission%20Application%20Procedure.html",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Students who plan to apply this year for one of 35 proposed physical therapy seats in Oxford need to spend at least eight hours observing physical therapists in 2027. Even applicants who have already logged 40 hours in previous years need time in a clinic this year.",
+      "source_ids": [
+        "dpt",
+        "ptox",
+        "dptadm",
+        "dptapply"
+      ],
+      "evidence": "The Oxford application opens in June 2027. UMMC plans 35 seats. At least eight of the 40 observation hours must fall in the application year before the deadline.",
+      "statistics": "35 planned seats, 40 hours total and at least eight in 2027 for this cycle.",
+      "date_context": "UMMC\u2019s Dec. 28, 2026 retrospective and program information checked Jan. 1, 2027. Application year 2027, proposed entry summer 2028.",
+      "locality": "Oxford and Jackson, Mississippi. Regional education options for students in Pontotoc County.",
+      "identities": "University of Mississippi Medical Center, School of Health Related Professions, Commission on Accreditation in Physical Therapy Education and PTCAS"
+    },
+    {
+      "id": "f2",
+      "statement": "The University of Mississippi Medical Center plans to open applications in June for its first Doctor of Physical Therapy class in Oxford. The three-year program would start in summer 2028, pending approval from the Commission on Accreditation in Physical Therapy Education.",
+      "source_ids": [
+        "dpt",
+        "dptacc",
+        "ptox"
+      ],
+      "evidence": "The department specifies June 2027 applications, three years of full-time study and a summer 2028 expansion contingent on CAPTE approval. The accreditation page identifies the commission.",
+      "statistics": "June 2027 applications and a proposed summer 2028 start. Three years of study.",
+      "date_context": "UMMC\u2019s Dec. 28, 2026 retrospective and program information checked Jan. 1, 2027. Application year 2027, proposed entry summer 2028.",
+      "locality": "Oxford and Jackson, Mississippi. Regional education options for students in Pontotoc County.",
+      "identities": "University of Mississippi Medical Center, School of Health Related Professions, Commission on Accreditation in Physical Therapy Education and PTCAS"
+    },
+    {
+      "id": "f3",
+      "statement": "UMMC highlighted the Oxford expansion in its Dec. 28 review of the year. The new seats would be in addition to 50 in Jackson, giving students from Pontotoc County a closer option for the degree.",
+      "source_ids": [
+        "Top-Stories",
+        "ptox",
+        "dpt"
+      ],
+      "evidence": "The annual review includes the north Mississippi expansion and links to the June announcement, which lists both class sizes. Oxford is closer to Pontotoc County than Jackson.",
+      "statistics": "35 proposed in Oxford in addition to 50 in Jackson.",
+      "date_context": "UMMC\u2019s Dec. 28, 2026 retrospective and program information checked Jan. 1, 2027. Application year 2027, proposed entry summer 2028.",
+      "locality": "Oxford and Jackson, Mississippi. Regional education options for students in Pontotoc County.",
+      "identities": "University of Mississippi Medical Center, School of Health Related Professions, Commission on Accreditation in Physical Therapy Education and PTCAS"
+    },
+    {
+      "id": "f4",
+      "statement": "Applicants arrange their own visits. UMMC counts up to 20 hours at any one site toward the 40-hour requirement, so students need at least two clinics or physical therapy departments. No more than 20 hours can come from internships.",
+      "source_ids": [
+        "dptapply",
+        "dptadm"
+      ],
+      "evidence": "Both admissions pages specify the minimum number of settings and the separate caps for a single site and for internships. Students schedule their own hours.",
+      "statistics": "At least two sites, maximum 20 hours per site and 20 total from internships.",
+      "date_context": "UMMC\u2019s Dec. 28, 2026 retrospective and program information checked Jan. 1, 2027. Application year 2027, proposed entry summer 2028.",
+      "locality": "Oxford and Jackson, Mississippi. Regional education options for students in Pontotoc County.",
+      "identities": "University of Mississippi Medical Center, School of Health Related Professions, Commission on Accreditation in Physical Therapy Education and PTCAS"
+    },
+    {
+      "id": "f5",
+      "statement": "For each visit, students should record the date, hours, therapist\u2019s name and license number, along with the clinic\u2019s name, address and phone number. UMMC asks for those details in the online application system, PTCAS.",
+      "source_ids": [
+        "dptadm",
+        "dptapply"
+      ],
+      "evidence": "The department lists the observation documentation students must enter for each site in PTCAS.",
+      "statistics": "None asserted",
+      "date_context": "UMMC\u2019s Dec. 28, 2026 retrospective and program information checked Jan. 1, 2027. Application year 2027, proposed entry summer 2028.",
+      "locality": "Oxford and Jackson, Mississippi. Regional education options for students in Pontotoc County.",
+      "identities": "University of Mississippi Medical Center, School of Health Related Professions, Commission on Accreditation in Physical Therapy Education and PTCAS"
+    },
+    {
+      "id": "f6",
+      "statement": "The application deadline is Oct. 1 of the year before enrollment. For the proposed first Oxford class, that means Oct. 1, 2027. Students must finish the observation hours before the deadline. UMMC says it may pass over applications that PTCAS hasn\u2019t verified by then.",
+      "source_ids": [
+        "dptapply",
+        "dpt",
+        "dptadm"
+      ],
+      "evidence": "The standing deadline is Oct. 1 in the year before entry, which is 2027 for a 2028 start. The procedure page warns that unverified applications may not be considered.",
+      "statistics": "Oct. 1, 2027 for summer 2028 entry.",
+      "date_context": "UMMC\u2019s Dec. 28, 2026 retrospective and program information checked Jan. 1, 2027. Application year 2027, proposed entry summer 2028.",
+      "locality": "Oxford and Jackson, Mississippi. Regional education options for students in Pontotoc County.",
+      "identities": "University of Mississippi Medical Center, School of Health Related Professions, Commission on Accreditation in Physical Therapy Education and PTCAS"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Students who plan to apply this year for one of 35 proposed physical therapy seats in Oxford need to spend at least eight hours observing physical therapists in 2027. Even applicants who have already logged 40 hours in previous years need time in a clinic this year.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The University of Mississippi Medical Center plans to open applications in June for its first Doctor of Physical Therapy class in Oxford. The three-year program would start in summer 2028, pending approval from the Commission on Accreditation in Physical Therapy Education.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "UMMC highlighted the Oxford expansion in its Dec. 28 review of the year. The new seats would be in addition to 50 in Jackson, giving students from Pontotoc County a closer option for the degree.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Applicants arrange their own visits. UMMC counts up to 20 hours at any one site toward the 40-hour requirement, so students need at least two clinics or physical therapy departments. No more than 20 hours can come from internships.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "For each visit, students should record the date, hours, therapist\u2019s name and license number, along with the clinic\u2019s name, address and phone number. UMMC asks for those details in the online application system, PTCAS.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "The application deadline is Oct. 1 of the year before enrollment. For the proposed first Oxford class, that means Oct. 1, 2027. Students must finish the observation hours before the deadline. UMMC says it may pass over applications that PTCAS hasn\u2019t verified by then.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/oxford-physical-therapy-ummc-applications-observation-hours.png",
+    "sha256": "44bad7614f599ba68659867203ed80d2c9603420c9597b17802c0e24a2cfc899",
+    "alt_text": "UMMC\u2019s proposed Oxford class would take applications from June to Oct. 1, 2027. At least eight of 40 observation hours must fall in 2027 before the deadline.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2027-01-01T15:19:52.253795+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on January 1, 2027. Publish after authenticated preflight and editorial review."
+  }
+}
