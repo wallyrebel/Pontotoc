@@ -1,0 +1,197 @@
+{
+  "title": "UMMC nursing calendar lists May 15 deadline for high school seniors seeking early entry",
+  "excerpt": "The nursing calendar lists Jan. 1 to May 15 for seniors applying in 2027. A separate page still gives fall dates for college freshmen.",
+  "locality": "Pontotoc County high school seniors considering Mississippi partner colleges and UMMC\u2019s Jackson nursing program.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:ummc:2027-01-01:traditional-bsn-freshman-early-entry-calendar"
+  ],
+  "sources": [
+    {
+      "id": "sndue0",
+      "title": "Nursing deadlines for seniors applying in 2027 and later",
+      "url": "https://www.umc.edu/son/Prospective%20Students/Application-Deadlines.html",
+      "publisher": "University of Mississippi Medical Center School of Nursing",
+      "role": "event",
+      "verified_at": "2027-01-01T15:18:49.935896+00:00",
+      "verification_url": "https://www.umc.edu/son/Prospective%20Students/Application-Deadlines.html",
+      "published_at": null
+    },
+    {
+      "id": "feeapply",
+      "title": "Separate Freshman Early Entry instructions and program contact",
+      "url": "https://www.umc.edu/son/Degree%20Programs/Early-Entry/Freshman%20Early-Entry/FEE-Application-Instructions.html",
+      "publisher": "University of Mississippi Medical Center School of Nursing",
+      "role": "event",
+      "verified_at": "2027-01-01T15:18:49.935896+00:00",
+      "verification_url": "https://www.umc.edu/son/Degree%20Programs/Early-Entry/Freshman%20Early-Entry/FEE-Application-Instructions.html",
+      "published_at": null
+    },
+    {
+      "id": "feeadm",
+      "title": "Admission criteria, participating colleges and retention rules",
+      "url": "https://www.umc.edu/son/Degree%20Programs/Early-Entry/Freshman%20Early-Entry/FEE-Admission-Information.html",
+      "publisher": "University of Mississippi Medical Center School of Nursing",
+      "role": "background",
+      "verified_at": "2027-01-01T15:18:49.935896+00:00",
+      "verification_url": "https://www.umc.edu/son/Degree%20Programs/Early-Entry/Freshman%20Early-Entry/FEE-Admission-Information.html",
+      "published_at": null
+    },
+    {
+      "id": "early",
+      "title": "How Freshman Early Entry works",
+      "url": "https://www.umc.edu/son/Degree%20Programs/Early-Entry/Freshman%20Early-Entry/Freshman-Early-Entry-Home.html",
+      "publisher": "University of Mississippi Medical Center School of Nursing",
+      "role": "background",
+      "verified_at": "2027-01-01T15:18:49.935896+00:00",
+      "verification_url": "https://www.umc.edu/son/Degree%20Programs/Early-Entry/Freshman%20Early-Entry/Freshman-Early-Entry-Home.html",
+      "published_at": null
+    },
+    {
+      "id": "contactson",
+      "title": "School of Nursing advising and application contacts",
+      "url": "https://www.umc.edu/son/Contact%20Us.html",
+      "publisher": "University of Mississippi Medical Center School of Nursing",
+      "role": "background",
+      "verified_at": "2027-01-01T15:18:49.935896+00:00",
+      "verification_url": "https://www.umc.edu/son/Contact%20Us.html",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County students graduating this spring have a Jan. 1 to May 15 application window for early entry to nursing school, according to the University of Mississippi Medical Center\u2019s calendar for 2027 applicants.",
+      "source_ids": [
+        "sndue0"
+      ],
+      "evidence": "The bachelor\u2019s deadline table gives this window specifically for qualifying high school seniors applying in 2027 or later. It is a calendar listing, not a verified portal opening.",
+      "statistics": "Jan. 1 to May 15 for 2027 applicants.",
+      "date_context": "Checked Friday, Jan. 1, 2027. The senior window is listed as Jan. 1\u2013May 15. The separate undated instructions describe college freshmen.",
+      "locality": "Pontotoc County high school seniors considering Mississippi partner colleges and UMMC\u2019s Jackson nursing program.",
+      "identities": "UMMC School of Nursing, University of Mississippi, Mississippi State University, Millsaps College and Tougaloo College"
+    },
+    {
+      "id": "f2",
+      "statement": "A separate set of instructions on the school\u2019s website still tells students to apply between July 1 and Nov. 1 of their freshman year in college. The deadline table specifically directs students applying in 2027 or later to apply in their last semester of high school. Waiting until July would put a senior past the May date on that calendar.",
+      "source_ids": [
+        "feeapply",
+        "sndue0"
+      ],
+      "evidence": "The instructions describe a July opening and November deadline for college freshmen. The table specifically identifies the high school timeline for 2027 and later. The two schedules were visible Jan. 1.",
+      "statistics": "July 1 to Nov. 1 in the separate instructions. The calendar lists May 15.",
+      "date_context": "Checked Friday, Jan. 1, 2027. The senior window is listed as Jan. 1\u2013May 15. The separate undated instructions describe college freshmen.",
+      "locality": "Pontotoc County high school seniors considering Mississippi partner colleges and UMMC\u2019s Jackson nursing program.",
+      "identities": "UMMC School of Nursing, University of Mississippi, Mississippi State University, Millsaps College and Tougaloo College"
+    },
+    {
+      "id": "f3",
+      "statement": "The Freshman Early Entry program offers a way to reserve a spot in the traditional Bachelor of Science in Nursing program. Students who finish the required courses and meet the school\u2019s continuing requirements can enter without competing again for a seat. The offer applies only to the Jackson campus.",
+      "source_ids": [
+        "early",
+        "feeadm"
+      ],
+      "evidence": "The school limits this pathway to its traditional Jackson degree. It guarantees a place conditional on prerequisite completion and continued eligibility.",
+      "statistics": "None asserted",
+      "date_context": "Checked Friday, Jan. 1, 2027. The senior window is listed as Jan. 1\u2013May 15. The separate undated instructions describe college freshmen.",
+      "locality": "Pontotoc County high school seniors considering Mississippi partner colleges and UMMC\u2019s Jackson nursing program.",
+      "identities": "UMMC School of Nursing, University of Mississippi, Mississippi State University, Millsaps College and Tougaloo College"
+    },
+    {
+      "id": "f4",
+      "statement": "The calendar says seniors need acceptance at the University of Mississippi, Mississippi State University, Millsaps College or Tougaloo College. The school also requires a minimum high school grade point average of 3.5 on a 4.0 scale and an ACT superscore of at least 25.",
+      "source_ids": [
+        "sndue0",
+        "feeadm"
+      ],
+      "evidence": "Both lists identify the four partners and minimum scores. The admissions page supplies the full name of Millsaps College and GPA scale.",
+      "statistics": "Four colleges, 3.5 of 4.0 and ACT superscore of 25.",
+      "date_context": "Checked Friday, Jan. 1, 2027. The senior window is listed as Jan. 1\u2013May 15. The separate undated instructions describe college freshmen.",
+      "locality": "Pontotoc County high school seniors considering Mississippi partner colleges and UMMC\u2019s Jackson nursing program.",
+      "identities": "UMMC School of Nursing, University of Mississippi, Mississippi State University, Millsaps College and Tougaloo College"
+    },
+    {
+      "id": "f5",
+      "statement": "Students can ask the School of Nursing to confirm which dates apply before making plans. The school offers advising appointments for prospective students and lists 601-984-1080 for questions about an application already on file. The early entry instructions also include an email link for program questions.",
+      "source_ids": [
+        "contactson",
+        "feeapply"
+      ],
+      "evidence": "The contact page offers pre-admission advising on deadlines and routes current application questions to Enrollment Management. The application instructions include a program contact link.",
+      "statistics": "Office of Enrollment Management, 601-984-1080.",
+      "date_context": "Checked Friday, Jan. 1, 2027. The senior window is listed as Jan. 1\u2013May 15. The separate undated instructions describe college freshmen.",
+      "locality": "Pontotoc County high school seniors considering Mississippi partner colleges and UMMC\u2019s Jackson nursing program.",
+      "identities": "UMMC School of Nursing, University of Mississippi, Mississippi State University, Millsaps College and Tougaloo College"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County students graduating this spring have a Jan. 1 to May 15 application window for early entry to nursing school, according to the University of Mississippi Medical Center\u2019s calendar for 2027 applicants.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "A separate set of instructions on the school\u2019s website still tells students to apply between July 1 and Nov. 1 of their freshman year in college. The deadline table specifically directs students applying in 2027 or later to apply in their last semester of high school. Waiting until July would put a senior past the May date on that calendar.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The Freshman Early Entry program offers a way to reserve a spot in the traditional Bachelor of Science in Nursing program. Students who finish the required courses and meet the school\u2019s continuing requirements can enter without competing again for a seat. The offer applies only to the Jackson campus.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The calendar says seniors need acceptance at the University of Mississippi, Mississippi State University, Millsaps College or Tougaloo College. The school also requires a minimum high school grade point average of 3.5 on a 4.0 scale and an ACT superscore of at least 25.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Students can ask the School of Nursing to confirm which dates apply before making plans. The school offers advising appointments for prospective students and lists 601-984-1080 for questions about an application already on file. The early entry instructions also include an email link for program questions.",
+      "fact_ids": [
+        "f5"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ummc-nursing-early-entry-high-school-seniors-may-deadline.png",
+    "sha256": "87f9b9d43ce83670c948ef08672d7647c9e88e7497e53e7fb69bafccb0aac20d",
+    "alt_text": "UMMC lists Jan. 1 to May 15 for high school seniors, a 3.5 GPA and an ACT superscore of 25 for early entry to its Jackson nursing program.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2027-01-01T15:18:49.935896+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f3"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on January 1, 2027. Publish after authenticated preflight and editorial review."
+  }
+}
