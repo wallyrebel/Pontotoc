@@ -1,0 +1,231 @@
+{
+  "title": "Mississippi lawmakers convene Jan. 5. Requests to draft general bills are due Jan. 13",
+  "excerpt": "Five districts include parts of Pontotoc County. The Legislature sets Jan. 13 for most general bill drafting requests and Jan. 18 for introductions.",
+  "locality": "Pontotoc County, Mississippi. Three House districts and two Senate districts cover portions of the county.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:legislature:2027-01-05:regular-session-drafting-deadlines"
+  ],
+  "sources": [
+    {
+      "id": "dates",
+      "title": "2027 session timetable and exceptions (PDF)",
+      "url": "https://billstatus.ls.state.ms.us/htms/timetable2027.pdf",
+      "publisher": "Mississippi Legislature",
+      "role": "event",
+      "verified_at": "2027-01-01T22:21:53.279043+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/htms/timetable2027.pdf",
+      "published_at": null
+    },
+    {
+      "id": "house",
+      "title": "Mississippi House roster, pages 1, 6 and 9 (PDF)",
+      "url": "https://billstatus.ls.state.ms.us/members/h_roster.pdf",
+      "publisher": "Mississippi House of Representatives",
+      "role": "background",
+      "verified_at": "2027-01-01T22:21:53.279043+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/members/h_roster.pdf",
+      "published_at": null
+    },
+    {
+      "id": "senate",
+      "title": "Mississippi Senate roster, pages 2 and 7 (PDF)",
+      "url": "https://billstatus.ls.state.ms.us/members/s_roster.pdf",
+      "publisher": "Mississippi Senate",
+      "role": "background",
+      "verified_at": "2027-01-01T22:21:53.279043+00:00",
+      "verification_url": "https://billstatus.ls.state.ms.us/members/s_roster.pdf",
+      "published_at": null
+    },
+    {
+      "id": "phones",
+      "title": "Capitol switchboard and docket room numbers",
+      "url": "https://www.legislature.ms.gov/contact/",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2027-01-01T22:21:53.279043+00:00",
+      "verification_url": "https://www.legislature.ms.gov/contact/",
+      "published_at": null
+    },
+    {
+      "id": "watch",
+      "title": "Watch the House and Senate online",
+      "url": "https://www.legislature.ms.gov/webcastmenu/",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2027-01-01T22:21:53.279043+00:00",
+      "verification_url": "https://www.legislature.ms.gov/webcastmenu/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc County residents who want a state lawmaker to propose a bill have a short window to make their case. Mississippi\u2019s regular legislative session opens at noon Tuesday, Jan. 5, and lawmakers generally have until 6 p.m. Jan. 13 to request a draft of a general bill.",
+      "source_ids": [
+        "dates"
+      ],
+      "evidence": "Opening line, ninth day and triple-asterisk footnote of the official 2027 timetable. Deadline applies to requests by members.",
+      "statistics": "Noon Jan. 5 and 6 p.m. Jan. 13.",
+      "date_context": "The 2027 regular session opens Tuesday, Jan. 5 at noon Central. All timetable dates refer to the 2027 regular session and are distinct from the December 2026 special session.",
+      "locality": "Pontotoc County, Mississippi. Three House districts and two Senate districts cover portions of the county.",
+      "identities": "Mississippi Legislature, Steve Massengill, Beth Luther Waldo, Perry Bailey, Kathy L. Chism and Benjamin Suber."
+    },
+    {
+      "id": "f2",
+      "statement": "Three House districts and two Senate districts include parts of Pontotoc County. In the House, Steve Massengill represents District 13, Beth Luther Waldo represents District 15 and Perry Bailey represents District 23. The Senate districts are Kathy L. Chism\u2019s District 3 and Benjamin Suber\u2019s District 8.",
+      "source_ids": [
+        "house",
+        "senate"
+      ],
+      "evidence": "Inspected House roster images on pages 1, 6 and 9 and Senate listings on pages 2 and 7. Cross-checked names and districts in the January Pontotoc cooperative directory, page 17.",
+      "statistics": "Three House districts, 13, 15 and 23. Two Senate districts, 3 and 8.",
+      "date_context": "The 2027 regular session opens Tuesday, Jan. 5 at noon Central. All timetable dates refer to the 2027 regular session and are distinct from the December 2026 special session.",
+      "locality": "Pontotoc County, Mississippi. Three House districts and two Senate districts cover portions of the county.",
+      "identities": "Mississippi Legislature, Steve Massengill, Beth Luther Waldo, Perry Bailey, Kathy L. Chism and Benjamin Suber."
+    },
+    {
+      "id": "f3",
+      "statement": "During the regular session, callers can reach representatives and senators through the Capitol switchboard at 601-359-3770.",
+      "source_ids": [
+        "phones"
+      ],
+      "evidence": "Legislature contact page assigns this number to senators and representatives during the regular session.",
+      "statistics": "601-359-3770.",
+      "date_context": "The 2027 regular session opens Tuesday, Jan. 5 at noon Central. All timetable dates refer to the 2027 regular session and are distinct from the December 2026 special session.",
+      "locality": "Pontotoc County, Mississippi. Three House districts and two Senate districts cover portions of the county.",
+      "identities": "Mississippi Legislature, Steve Massengill, Beth Luther Waldo, Perry Bailey, Kathy L. Chism and Benjamin Suber."
+    },
+    {
+      "id": "f4",
+      "statement": "The Jan. 13 deadline also applies to requests to draft constitutional amendments. Lawmakers have until Monday, Jan. 18, to introduce general bills and proposed constitutional amendments. A chamber\u2019s Rules Committee can authorize a late drafting request before then if an emergency arises after the Jan. 13 cutoff.",
+      "source_ids": [
+        "dates"
+      ],
+      "evidence": "Timetable days 9 and 14 and footnote on emergency conditions arising after the drafting deadline.",
+      "statistics": "Jan. 13 to Jan. 18.",
+      "date_context": "The 2027 regular session opens Tuesday, Jan. 5 at noon Central. All timetable dates refer to the 2027 regular session and are distinct from the December 2026 special session.",
+      "locality": "Pontotoc County, Mississippi. Three House districts and two Senate districts cover portions of the county.",
+      "identities": "Mississippi Legislature, Steve Massengill, Beth Luther Waldo, Perry Bailey, Kathy L. Chism and Benjamin Suber."
+    },
+    {
+      "id": "f5",
+      "statement": "The first major committee deadline comes Feb. 2. By then, House committees must report the general bills and constitutional amendments they want to advance from the House, and Senate committees face the same deadline for proposals that started in the Senate.",
+      "source_ids": [
+        "dates"
+      ],
+      "evidence": "Day 29 is the deadline for committees to report general bills and constitutional amendments originating in their own chamber.",
+      "statistics": "Feb. 2.",
+      "date_context": "The 2027 regular session opens Tuesday, Jan. 5 at noon Central. All timetable dates refer to the 2027 regular session and are distinct from the December 2026 special session.",
+      "locality": "Pontotoc County, Mississippi. Three House districts and two Senate districts cover portions of the county.",
+      "identities": "Mississippi Legislature, Steve Massengill, Beth Luther Waldo, Perry Bailey, Kathy L. Chism and Benjamin Suber."
+    },
+    {
+      "id": "f6",
+      "statement": "Appropriation and revenue bills follow a separate schedule. Lawmakers have until 6 p.m. Feb. 22 to request those drafts. The timetable also excludes local and private bills and measures to restore voting rights from the Jan. 18 deadline.",
+      "source_ids": [
+        "dates"
+      ],
+      "evidence": "Day 49 and the number sign note specify 6 p.m. for appropriation and revenue requests. The single-asterisk note lists exceptions to the introduction deadline.",
+      "statistics": "6 p.m. Feb. 22.",
+      "date_context": "The 2027 regular session opens Tuesday, Jan. 5 at noon Central. All timetable dates refer to the 2027 regular session and are distinct from the December 2026 special session.",
+      "locality": "Pontotoc County, Mississippi. Three House districts and two Senate districts cover portions of the county.",
+      "identities": "Mississippi Legislature, Steve Massengill, Beth Luther Waldo, Perry Bailey, Kathy L. Chism and Benjamin Suber."
+    },
+    {
+      "id": "f7",
+      "statement": "To check the status of a proposal, call the House docket room at 601-359-3360 or the Senate docket room at 601-359-3229. The Legislature also posts separate webcasts for each chamber.",
+      "source_ids": [
+        "phones",
+        "watch"
+      ],
+      "evidence": "Contact page lists House and Senate docket numbers for questions about measures. Webcast menu lists both chambers.",
+      "statistics": "House 601-359-3360. Senate 601-359-3229.",
+      "date_context": "The 2027 regular session opens Tuesday, Jan. 5 at noon Central. All timetable dates refer to the 2027 regular session and are distinct from the December 2026 special session.",
+      "locality": "Pontotoc County, Mississippi. Three House districts and two Senate districts cover portions of the county.",
+      "identities": "Mississippi Legislature, Steve Massengill, Beth Luther Waldo, Perry Bailey, Kathy L. Chism and Benjamin Suber."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc County residents who want a state lawmaker to propose a bill have a short window to make their case. Mississippi\u2019s regular legislative session opens at noon Tuesday, Jan. 5, and lawmakers generally have until 6 p.m. Jan. 13 to request a draft of a general bill.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Three House districts and two Senate districts include parts of Pontotoc County. In the House, Steve Massengill represents District 13, Beth Luther Waldo represents District 15 and Perry Bailey represents District 23. The Senate districts are Kathy L. Chism\u2019s District 3 and Benjamin Suber\u2019s District 8.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "During the regular session, callers can reach representatives and senators through the Capitol switchboard at 601-359-3770.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The Jan. 13 deadline also applies to requests to draft constitutional amendments. Lawmakers have until Monday, Jan. 18, to introduce general bills and proposed constitutional amendments. A chamber\u2019s Rules Committee can authorize a late drafting request before then if an emergency arises after the Jan. 13 cutoff.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "The first major committee deadline comes Feb. 2. By then, House committees must report the general bills and constitutional amendments they want to advance from the House, and Senate committees face the same deadline for proposals that started in the Senate.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Appropriation and revenue bills follow a separate schedule. Lawmakers have until 6 p.m. Feb. 22 to request those drafts. The timetable also excludes local and private bills and measures to restore voting rights from the Jan. 18 deadline.",
+      "fact_ids": [
+        "f6"
+      ]
+    },
+    {
+      "text": "To check the status of a proposal, call the House docket room at 601-359-3360 or the Senate docket room at 601-359-3229. The Legislature also posts separate webcasts for each chamber.",
+      "fact_ids": [
+        "f7"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-lawmakers-mississippi-session-january-bill-deadlines.png",
+    "sha256": "729851c7250e842e24419afd89a5baeaa9fc84a32499d985f7fe1eaa7446bb89",
+    "alt_text": "The Mississippi Legislature opens Jan. 5. General bill drafts must usually be requested by 6 p.m. Jan. 13, with bills introduced by Jan. 18.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2027-01-01T22:21:53.279043+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f4"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on January 1, 2027. Publish after authenticated preflight and editorial review."
+  }
+}
