@@ -1,0 +1,234 @@
+{
+  "title": "Ole Miss rallies past Oklahoma, Mississippi State wins at Missouri in women\u2019s SEC openers",
+  "excerpt": "The Rebels scored 33 in the fourth quarter. Ingomar\u2019s Macie Phifer put the Bulldogs ahead just before halftime and finished with eight points.",
+  "locality": "Oxford, Mississippi, and Columbia, Missouri. Statewide roundup with an Ingomar connection for northeast Mississippi readers.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:olemiss:womens-basketball:oklahoma:2026-12-31:final",
+    "ms:msstate:womens-basketball:missouri:2026-12-31:final"
+  ],
+  "sources": [
+    {
+      "id": "rebels",
+      "title": "Ole Miss game report and next opponent",
+      "url": "https://olemisssports.com/news/2026/12/31/womens-basketball-womens-basketball-takes-down-no-22-oklahoma-in-sec-opener",
+      "publisher": "Ole Miss Athletics",
+      "role": "event",
+      "verified_at": "2027-01-01T15:04:03.370191+00:00",
+      "verification_url": "https://olemisssports.com/news/2026/12/31/womens-basketball-womens-basketball-takes-down-no-22-oklahoma-in-sec-opener",
+      "published_at": null
+    },
+    {
+      "id": "score",
+      "title": "Oklahoma at Ole Miss box score",
+      "url": "https://olemisssports.com/sports/womens-basketball/stats/2026-27/oklahoma/boxscore/16375",
+      "publisher": "Ole Miss Athletics",
+      "role": "event",
+      "verified_at": "2027-01-01T15:04:03.370191+00:00",
+      "verification_url": "https://olemisssports.com/sports/womens-basketball/stats/2026-27/oklahoma/boxscore/16375",
+      "published_at": null
+    },
+    {
+      "id": "sooners",
+      "title": "Oklahoma\u2019s fourth-quarter shooting breakdown",
+      "url": "https://soonersports.com/news/2026/12/31/womens-basketball-sooners-drop-top-25-test-at-ole-miss",
+      "publisher": "Oklahoma Athletics",
+      "role": "event",
+      "verified_at": "2027-01-01T15:04:03.370191+00:00",
+      "verification_url": "https://soonersports.com/news/2026/12/31/womens-basketball-sooners-drop-top-25-test-at-ole-miss",
+      "published_at": null
+    },
+    {
+      "id": "state",
+      "title": "Mississippi State game report and Sunday tipoff",
+      "url": "https://hailstate.com/news/2026/12/31/womens-basketball-four-bulldogs-finish-in-double-figures-in-sec-opening-win-at-missouri",
+      "publisher": "Mississippi State Athletics",
+      "role": "event",
+      "verified_at": "2027-01-01T15:04:03.370191+00:00",
+      "verification_url": "https://hailstate.com/news/2026/12/31/womens-basketball-four-bulldogs-finish-in-double-figures-in-sec-opening-win-at-missouri",
+      "published_at": null
+    },
+    {
+      "id": "book",
+      "title": "Mississippi State at Missouri game book (PDF)",
+      "url": "https://static.hailstate.com/custompages/stats/wbk/202627/ms1231.pdf",
+      "publisher": "Mississippi State Athletics",
+      "role": "event",
+      "verified_at": "2027-01-01T15:04:03.370191+00:00",
+      "verification_url": "https://static.hailstate.com/custompages/stats/wbk/202627/ms1231.pdf",
+      "published_at": null
+    },
+    {
+      "id": "roster",
+      "title": "Macie Phifer\u2019s player profile",
+      "url": "https://hailstate.com/sports/womens-basketball/roster/macie-phifer/13050",
+      "publisher": "Mississippi State Athletics",
+      "role": "background",
+      "verified_at": "2027-01-01T15:04:03.370191+00:00",
+      "verification_url": "https://hailstate.com/sports/womens-basketball/roster/macie-phifer/13050",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Ole Miss scored more points in the fourth quarter than it did in the second and third combined to beat Oklahoma 85\u201377 in Oxford on Thursday. Mississippi State won its women\u2019s basketball SEC opener on the road, beating Missouri 81\u201369 in Columbia.",
+      "source_ids": [
+        "rebels",
+        "score",
+        "state",
+        "book"
+      ],
+      "evidence": "The Dec. 31 opening games ended in wins for both Mississippi teams. Ole Miss scored 12 and 16 in the middle quarters, then 33 in the fourth.",
+      "statistics": "33 against 28 combined. Finals 85\u201377 and 81\u201369.",
+      "date_context": "Thursday, Dec. 31, 2026 games. Sunday, Jan. 3, 2027 schedule. Central time.",
+      "locality": "Oxford, Mississippi, and Columbia, Missouri. Statewide roundup with an Ingomar connection for northeast Mississippi readers.",
+      "identities": "Ole Miss, Oklahoma, Mississippi State, Missouri, Jada Richard, Jade Tillman, Aaliyah Chavez, Macie Phifer, Madison Francis, Favour Nwaedozi, Texas A&M and Tennessee"
+    },
+    {
+      "id": "f2",
+      "statement": "Both Mississippi teams went to halftime with 36 points. For the Rebels, that meant a tie. For the Bulldogs, it meant a one-point lead thanks to a layup by former Ingomar High School player Macie Phifer with five seconds left in the half.",
+      "source_ids": [
+        "score",
+        "book",
+        "roster"
+      ],
+      "evidence": "The Oxford lines add to 36 each. The Columbia game book shows Phifer scoring the final basket of the second period at 0:05. Her team biography lists Ingomar.",
+      "statistics": "36\u201336 in Oxford and 36\u201335 in Columbia.",
+      "date_context": "Thursday, Dec. 31, 2026 games. Sunday, Jan. 3, 2027 schedule. Central time.",
+      "locality": "Oxford, Mississippi, and Columbia, Missouri. Statewide roundup with an Ingomar connection for northeast Mississippi readers.",
+      "identities": "Ole Miss, Oklahoma, Mississippi State, Missouri, Jada Richard, Jade Tillman, Aaliyah Chavez, Macie Phifer, Madison Francis, Favour Nwaedozi, Texas A&M and Tennessee"
+    },
+    {
+      "id": "f3",
+      "statement": "Oklahoma led by 11 late in the third quarter and still had a 57\u201352 lead heading into the fourth. The Rebels missed just three shots from the floor the rest of the way. They made 10 of 13 field goals and 10 of 11 free throws to outscore the Sooners 33\u201320 in the final period.",
+      "source_ids": [
+        "sooners",
+        "score"
+      ],
+      "evidence": "Oklahoma\u2019s notes give the third-quarter margin and both shooting lines for the last quarter. The box score confirms the period totals.",
+      "statistics": "11-point lead, then 57\u201352. Ole Miss went 10 for 13 and 10 for 11 in a 33\u201320 quarter.",
+      "date_context": "Thursday, Dec. 31, 2026 games. Sunday, Jan. 3, 2027 schedule. Central time.",
+      "locality": "Oxford, Mississippi, and Columbia, Missouri. Statewide roundup with an Ingomar connection for northeast Mississippi readers.",
+      "identities": "Ole Miss, Oklahoma, Mississippi State, Missouri, Jada Richard, Jade Tillman, Aaliyah Chavez, Macie Phifer, Madison Francis, Favour Nwaedozi, Texas A&M and Tennessee"
+    },
+    {
+      "id": "f4",
+      "statement": "Jada Richard led Ole Miss with 21 points. Jade Tillman made four of her five 3-point attempts and finished with 19. Oklahoma\u2019s Aaliyah Chavez hit six 3-pointers on her way to a game-high 23 points.",
+      "source_ids": [
+        "score"
+      ],
+      "evidence": "The player lines for Richard, Tillman and Chavez give the scoring totals and outside shooting.",
+      "statistics": "21 for Richard, 19 and 4 of 5 for Tillman, 23 and six threes for Chavez.",
+      "date_context": "Thursday, Dec. 31, 2026 games. Sunday, Jan. 3, 2027 schedule. Central time.",
+      "locality": "Oxford, Mississippi, and Columbia, Missouri. Statewide roundup with an Ingomar connection for northeast Mississippi readers.",
+      "identities": "Ole Miss, Oklahoma, Mississippi State, Missouri, Jada Richard, Jade Tillman, Aaliyah Chavez, Macie Phifer, Madison Francis, Favour Nwaedozi, Texas A&M and Tennessee"
+    },
+    {
+      "id": "f5",
+      "statement": "In Columbia, the Bulldogs scored 48 points in the paint to Missouri\u2019s 22. Madison Francis had 21 points and 11 rebounds, and Favour Nwaedozi added 11 points and 12 rebounds. Phifer finished with eight points and five rebounds, three of them on the offensive end.",
+      "source_ids": [
+        "book",
+        "state"
+      ],
+      "evidence": "The final game book lists paint scoring and the individual rebounding splits. State\u2019s recap confirms all three scoring totals.",
+      "statistics": "Paint 48\u201322. Francis 21 and 11, Nwaedozi 11 and 12, Phifer 8 and 5 with 3 offensive rebounds.",
+      "date_context": "Thursday, Dec. 31, 2026 games. Sunday, Jan. 3, 2027 schedule. Central time.",
+      "locality": "Oxford, Mississippi, and Columbia, Missouri. Statewide roundup with an Ingomar connection for northeast Mississippi readers.",
+      "identities": "Ole Miss, Oklahoma, Mississippi State, Missouri, Jada Richard, Jade Tillman, Aaliyah Chavez, Macie Phifer, Madison Francis, Favour Nwaedozi, Texas A&M and Tennessee"
+    },
+    {
+      "id": "f6",
+      "statement": "Both teams play again Sunday, Jan. 3. Mississippi State hosts Texas A&M at 2 p.m., and Ole Miss travels to Tennessee.",
+      "source_ids": [
+        "state",
+        "rebels"
+      ],
+      "evidence": "Both programs list their Jan. 3 conference games with State at home and Ole Miss on the road. State confirms the tipoff in its game report.",
+      "statistics": "Jan. 3, 2027. State tips at 2 p.m. Central.",
+      "date_context": "Thursday, Dec. 31, 2026 games. Sunday, Jan. 3, 2027 schedule. Central time.",
+      "locality": "Oxford, Mississippi, and Columbia, Missouri. Statewide roundup with an Ingomar connection for northeast Mississippi readers.",
+      "identities": "Ole Miss, Oklahoma, Mississippi State, Missouri, Jada Richard, Jade Tillman, Aaliyah Chavez, Macie Phifer, Madison Francis, Favour Nwaedozi, Texas A&M and Tennessee"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Ole Miss scored more points in the fourth quarter than it did in the second and third combined to beat Oklahoma 85\u201377 in Oxford on Thursday. Mississippi State won its women\u2019s basketball SEC opener on the road, beating Missouri 81\u201369 in Columbia.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Both Mississippi teams went to halftime with 36 points. For the Rebels, that meant a tie. For the Bulldogs, it meant a one-point lead thanks to a layup by former Ingomar High School player Macie Phifer with five seconds left in the half.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Oklahoma led by 11 late in the third quarter and still had a 57\u201352 lead heading into the fourth. The Rebels missed just three shots from the floor the rest of the way. They made 10 of 13 field goals and 10 of 11 free throws to outscore the Sooners 33\u201320 in the final period.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Jada Richard led Ole Miss with 21 points. Jade Tillman made four of her five 3-point attempts and finished with 19. Oklahoma\u2019s Aaliyah Chavez hit six 3-pointers on her way to a game-high 23 points.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "In Columbia, the Bulldogs scored 48 points in the paint to Missouri\u2019s 22. Madison Francis had 21 points and 11 rebounds, and Favour Nwaedozi added 11 points and 12 rebounds. Phifer finished with eight points and five rebounds, three of them on the offensive end.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Both teams play again Sunday, Jan. 3. Mississippi State hosts Texas A&M at 2 p.m., and Ole Miss travels to Tennessee.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/ole-miss-fourth-quarter-oklahoma-mississippi-state-missouri-sec-wins.png",
+    "sha256": "3a612cb1d3dacebb3771189365e2df192ef97f38bf724d12603123ed0ab0221c",
+    "alt_text": "Ole Miss beat Oklahoma 85\u201377 at home. Mississippi State won 81\u201369 at Missouri in the women\u2019s SEC openers.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2027-01-01T15:04:03.370191+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2",
+      "f3",
+      "f5"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3",
+      "f5"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on January 1, 2027. Publish after authenticated preflight and editorial review."
+  }
+}
