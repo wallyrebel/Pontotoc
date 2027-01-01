@@ -1,0 +1,127 @@
+{
+  "title": "Pontotoc Electric seeks slow-cooker recipes with five ingredients or fewer",
+  "excerpt": "Readers can share recipes in the comments on Pontotoc Electric\u2019s Jan. 1 Facebook post for possible publication in Today in Mississippi.",
+  "locality": "Pontotoc Electric Power Association service area, including Pontotoc, Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:pepa:2027-01-01:slow-cooker-recipe-call"
+  ],
+  "sources": [
+    {
+      "id": "call",
+      "title": "Pontotoc Electric\u2019s Jan. 1 recipe request and comment section",
+      "url": "https://www.facebook.com/1527354935929168/posts/1894716872526304",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "event",
+      "verified_at": "2027-01-01T22:09:17.313247+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vh7nECOb1qN.rss",
+      "published_at": "2027-01-01T18:14:03+00:00"
+    },
+    {
+      "id": "issue",
+      "title": "January 2027 edition of Today in Mississippi, page 18",
+      "url": "https://pepa.com/my-cooperative/today-in-mississippi-magazine/january-2027/",
+      "publisher": "Pontotoc Electric Power Association",
+      "role": "background",
+      "verified_at": "2027-01-01T22:09:17.313247+00:00",
+      "verification_url": "https://pepa.com/my-cooperative/today-in-mississippi-magazine/january-2027/",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Have a slow-cooker supper that takes five ingredients or fewer? Pontotoc Electric Power Association is asking readers to share their recipes for a chance to appear in a future issue of Today in Mississippi.",
+      "source_ids": [
+        "call"
+      ],
+      "evidence": "The Jan. 1 co-op post solicits slow cooker recipes with at most five ingredients for possible use in upcoming issues. The accompanying graphic marks National Slow Cooker Month.",
+      "statistics": "Five ingredients at most.",
+      "date_context": "Posted Jan. 1, 2027 at 12:14 p.m. Central. January 2027 Pontotoc magazine edition. No submission deadline stated.",
+      "locality": "Pontotoc Electric Power Association service area, including Pontotoc, Mississippi.",
+      "identities": "Pontotoc Electric Power Association and Today in Mississippi."
+    },
+    {
+      "id": "f2",
+      "statement": "To submit one, leave the recipe in the comments on Pontotoc Electric\u2019s Jan. 1 Facebook post, linked below. The co-op gave no deadline and did not say how many recipes it would choose.",
+      "source_ids": [
+        "call"
+      ],
+      "evidence": "The original Facebook post directs submissions to its comment section. Neither the full saved text nor the image gives a deadline or a selection count.",
+      "statistics": "Jan. 1 request.",
+      "date_context": "Posted Jan. 1, 2027 at 12:14 p.m. Central. January 2027 Pontotoc magazine edition. No submission deadline stated.",
+      "locality": "Pontotoc Electric Power Association service area, including Pontotoc, Mississippi.",
+      "identities": "Pontotoc Electric Power Association and Today in Mississippi."
+    },
+    {
+      "id": "f3",
+      "statement": "For ideas, turn to page 18 of the magazine\u2019s January edition. It features an apple-Dijon pork roast, Buffalo chicken chili and cube steak. Those recipes use longer ingredient lists than the ones Pontotoc Electric is seeking from readers.",
+      "source_ids": [
+        "issue",
+        "call"
+      ],
+      "evidence": "Inspected printed page 18 in the January 2027 Pontotoc edition. The three recipes each list more than five ingredients even without optional items. These are examples in the current issue, separate from the new request.",
+      "statistics": "Page 18. Three recipes.",
+      "date_context": "Posted Jan. 1, 2027 at 12:14 p.m. Central. January 2027 Pontotoc magazine edition. No submission deadline stated.",
+      "locality": "Pontotoc Electric Power Association service area, including Pontotoc, Mississippi.",
+      "identities": "Pontotoc Electric Power Association and Today in Mississippi."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Have a slow-cooker supper that takes five ingredients or fewer? Pontotoc Electric Power Association is asking readers to share their recipes for a chance to appear in a future issue of Today in Mississippi.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "To submit one, leave the recipe in the comments on Pontotoc Electric\u2019s Jan. 1 Facebook post, linked below. The co-op gave no deadline and did not say how many recipes it would choose.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "For ideas, turn to page 18 of the magazine\u2019s January edition. It features an apple-Dijon pork roast, Buffalo chicken chili and cube steak. Those recipes use longer ingredient lists than the ones Pontotoc Electric is seeking from readers.",
+      "fact_ids": [
+        "f3"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-electric-slow-cooker-recipes-five-ingredients.png",
+    "sha256": "333f9e6e5389e748e8a1ec084284a68656e43ad0464e66cbdc1239a01a30ea53",
+    "alt_text": "Pontotoc Electric asks readers to comment on its Jan. 1 Facebook post with slow-cooker recipes using five ingredients or fewer.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News afternoon desk",
+    "reviewed_at": "2027-01-01T22:09:17.313247+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News afternoon edition on January 1, 2027. Publish after authenticated preflight and editorial review."
+  }
+}
