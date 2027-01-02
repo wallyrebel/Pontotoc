@@ -1,0 +1,194 @@
+{
+  "title": "Tupelo recorded 97 days at 90 degrees or hotter in its third-warmest year",
+  "excerpt": "Tupelo hit 100 degrees twice in 2026. The station logged 19 more days at or above 90 than in 2025, even as December brought more freezes.",
+  "locality": "Tupelo station, Lee County, neighboring Pontotoc County in northeast Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:tupelo:nws:2026:annual-temperature-ranking"
+  ],
+  "sources": [
+    {
+      "id": "annual",
+      "title": "Tupelo\u2019s annual climate report for 2026",
+      "url": "https://api.weather.gov/products/20a9b6bc-8583-42f0-8198-1e6724d39ccc",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2027-01-02T14:59:51.794068+00:00",
+      "verification_url": "https://api.weather.gov/products/20a9b6bc-8583-42f0-8198-1e6724d39ccc",
+      "published_at": "2027-01-01T21:46:00+00:00"
+    },
+    {
+      "id": "rank",
+      "title": "Mid-South climate rankings and Tupelo graphic",
+      "url": "https://www.facebook.com/373092268193391/posts/1619278906908048",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2027-01-02T14:59:51.794068+00:00",
+      "verification_url": "https://fetchrss.com/feed/1vcaujD2G3c21vdUpJ5VAA1j.rss",
+      "published_at": "2027-01-02T01:03:27+00:00"
+    },
+    {
+      "id": "dec",
+      "title": "Tupelo\u2019s December temperature report",
+      "url": "https://api.weather.gov/products/2e55f127-5cb4-4070-980a-c6181243b0eb",
+      "publisher": "National Weather Service Memphis",
+      "role": "event",
+      "verified_at": "2027-01-02T14:59:51.794068+00:00",
+      "verification_url": "https://api.weather.gov/products/2e55f127-5cb4-4070-980a-c6181243b0eb",
+      "published_at": "2027-01-01T21:24:00+00:00"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Tupelo reached 90 degrees on 97 days in 2026, nearly four weeks more than usual. The National Weather Service ranked it the third-warmest year in the city\u2019s records, which go back to 1930.",
+      "source_ids": [
+        "annual",
+        "rank"
+      ],
+      "evidence": "The annual report lists 97 days with highs of at least 90 against a normal of 70. The Tupelo panel of Friday evening\u2019s four-city recap gives the rank and Jan. 1, 1930 start. The caption corroborates the rank.",
+      "statistics": "97 minus 70 equals 27 extra days, one short of four weeks. Third warmest.",
+      "date_context": "Calendar year 2026 and December 2026. Reports released Jan. 1, 2027, Central time.",
+      "locality": "Tupelo station, Lee County, neighboring Pontotoc County in northeast Mississippi.",
+      "identities": "National Weather Service Memphis"
+    },
+    {
+      "id": "f2",
+      "statement": "The readings come from Tupelo in neighboring Lee County. The weather service\u2019s Memphis office reported Friday that the station averaged 65 degrees for the year, a degree warmer than in 2025 and 1.4 degrees above the 1991\u20132020 average.",
+      "source_ids": [
+        "annual",
+        "rank"
+      ],
+      "evidence": "The station and date are in the annual report. The Tupelo image confirms the mean and departure. The data describe a nearby station, not a Pontotoc County measurement.",
+      "statistics": "2026 mean 65.0\u00b0F, 2025 mean 64.0\u00b0F and normal 63.6\u00b0F.",
+      "date_context": "Calendar year 2026 and December 2026. Reports released Jan. 1, 2027, Central time.",
+      "locality": "Tupelo station, Lee County, neighboring Pontotoc County in northeast Mississippi.",
+      "identities": "National Weather Service Memphis"
+    },
+    {
+      "id": "f3",
+      "statement": "The difference between the two years shows up in how often it got hot. The highest reading was 100 degrees in both years. In 2026, Tupelo hit that mark on Aug. 17 and Sept. 5. It logged 19 more days at or above 90 than it did in 2025.",
+      "source_ids": [
+        "annual"
+      ],
+      "evidence": "The highest-temperature row gives two 2026 dates and a 100-degree high for 2025. The days at or above 90 row lists 97 and 78.",
+      "statistics": "100\u00b0F each year. 97 minus 78 equals 19 days.",
+      "date_context": "Calendar year 2026 and December 2026. Reports released Jan. 1, 2027, Central time.",
+      "locality": "Tupelo station, Lee County, neighboring Pontotoc County in northeast Mississippi.",
+      "identities": "National Weather Service Memphis"
+    },
+    {
+      "id": "f4",
+      "statement": "Daytime highs ran further above normal than overnight lows. The average high for the year was 76.5 degrees, 2.2 degrees above normal. The average low was 53.5 degrees, seven-tenths of a degree above normal.",
+      "source_ids": [
+        "annual"
+      ],
+      "evidence": "The average maximum and minimum rows show departures against the same 30-year period.",
+      "statistics": "High 76.5\u00b0F, departure +2.2\u00b0F. Low 53.5\u00b0F, departure +0.7\u00b0F.",
+      "date_context": "Calendar year 2026 and December 2026. Reports released Jan. 1, 2027, Central time.",
+      "locality": "Tupelo station, Lee County, neighboring Pontotoc County in northeast Mississippi.",
+      "identities": "National Weather Service Memphis"
+    },
+    {
+      "id": "f5",
+      "statement": "Tupelo still had 56 days when the temperature fell to freezing or below, one more than in 2025. The lowest reading of the year was 13 degrees on Jan. 27.",
+      "source_ids": [
+        "annual"
+      ],
+      "evidence": "The annual minimum and days with minimums at or below 32 are station figures.",
+      "statistics": "56 days versus 55. Minimum 13\u00b0F.",
+      "date_context": "Calendar year 2026 and December 2026. Reports released Jan. 1, 2027, Central time.",
+      "locality": "Tupelo station, Lee County, neighboring Pontotoc County in northeast Mississippi.",
+      "identities": "National Weather Service Memphis"
+    },
+    {
+      "id": "f6",
+      "statement": "December alone accounted for 18 of those freezes, up from 12 the previous December. Lows averaged 35.5 degrees, slightly below normal, but afternoon highs averaged 58.5 degrees, nearly 3 degrees above normal. That left the month as a whole 1.1 degrees warmer than normal.",
+      "source_ids": [
+        "dec",
+        "annual"
+      ],
+      "evidence": "December counted 18 days with lows at or below 32. Its average minimum was 0.8 degree below normal and maximum 2.9 above. The monthly mean was 47.0 against 45.9.",
+      "statistics": "18 versus 12 days. Average low 35.5\u00b0F and high 58.5\u00b0F. Mean 1.1\u00b0F above normal.",
+      "date_context": "Calendar year 2026 and December 2026. Reports released Jan. 1, 2027, Central time.",
+      "locality": "Tupelo station, Lee County, neighboring Pontotoc County in northeast Mississippi.",
+      "identities": "National Weather Service Memphis"
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Tupelo reached 90 degrees on 97 days in 2026, nearly four weeks more than usual. The National Weather Service ranked it the third-warmest year in the city\u2019s records, which go back to 1930.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "The readings come from Tupelo in neighboring Lee County. The weather service\u2019s Memphis office reported Friday that the station averaged 65 degrees for the year, a degree warmer than in 2025 and 1.4 degrees above the 1991\u20132020 average.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The difference between the two years shows up in how often it got hot. The highest reading was 100 degrees in both years. In 2026, Tupelo hit that mark on Aug. 17 and Sept. 5. It logged 19 more days at or above 90 than it did in 2025.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Daytime highs ran further above normal than overnight lows. The average high for the year was 76.5 degrees, 2.2 degrees above normal. The average low was 53.5 degrees, seven-tenths of a degree above normal.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Tupelo still had 56 days when the temperature fell to freezing or below, one more than in 2025. The lowest reading of the year was 13 degrees on Jan. 27.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "December alone accounted for 18 of those freezes, up from 12 the previous December. Lows averaged 35.5 degrees, slightly below normal, but afternoon highs averaged 58.5 degrees, nearly 3 degrees above normal. That left the month as a whole 1.1 degrees warmer than normal.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/tupelo-third-warmest-year-97-days-at-90-degrees.png",
+    "sha256": "e465828c1e073ae996ce91235ef6deefa50c36e8550337d71f334b1830b0060e",
+    "alt_text": "Tupelo had 97 days at or above 90\u00b0F in 2026 compared with 78 in 2025 and a long-term average of 70.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2027-01-02T14:59:51.794068+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f3",
+      "f6"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on January 2, 2027. Publish after authenticated preflight and editorial review."
+  }
+}
