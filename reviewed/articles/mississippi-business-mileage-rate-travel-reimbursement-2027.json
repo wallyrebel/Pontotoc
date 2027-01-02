@@ -1,0 +1,262 @@
+{
+  "title": "IRS business mileage rate rises to 76.5 cents. What applies to Mississippi travel?",
+  "excerpt": "A 200-mile business trip counts for $1 more in expenses under the new IRS rate. Mississippi gives local boards a separate role in setting travel pay.",
+  "locality": "Pontotoc business owners and local and state employees in Mississippi.",
+  "schema_version": 1,
+  "event_keys": [
+    "us:irs:2027-01-01:standard-mileage-rates",
+    "ms:official-travel:2027-01-01:federal-mileage-update"
+  ],
+  "sources": [
+    {
+      "id": "release",
+      "title": "New mileage rates effective Jan. 1",
+      "url": "https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-76-point-5-cents-per-mile-for-2027",
+      "publisher": "Internal Revenue Service",
+      "role": "event",
+      "verified_at": "2027-01-02T15:10:10.476384+00:00",
+      "verification_url": "https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-76-point-5-cents-per-mile-for-2027",
+      "published_at": null
+    },
+    {
+      "id": "notice",
+      "title": "Notice 2027-2, pages 3 and 4 (PDF)",
+      "url": "https://www.irs.gov/pub/irs-drop/n-27-02.pdf",
+      "publisher": "Internal Revenue Service",
+      "role": "event",
+      "verified_at": "2027-01-02T15:10:10.476384+00:00",
+      "verification_url": "https://www.irs.gov/pub/irs-drop/n-27-02.pdf",
+      "published_at": null
+    },
+    {
+      "id": "prior",
+      "title": "Mileage table for both halves of 2026",
+      "url": "https://www.irs.gov/tax-professionals/standard-mileage-rates",
+      "publisher": "Internal Revenue Service",
+      "role": "background",
+      "verified_at": "2027-01-02T15:10:10.476384+00:00",
+      "verification_url": "https://www.irs.gov/tax-professionals/standard-mileage-rates",
+      "published_at": null
+    },
+    {
+      "id": "gsa",
+      "title": "Federal travel reimbursement rates beginning Jan. 1",
+      "url": "https://www.gsa.gov/travel/mileage-reimbursements",
+      "publisher": "U.S. General Services Administration",
+      "role": "event",
+      "verified_at": "2027-01-02T15:10:10.476384+00:00",
+      "verification_url": "https://www.gsa.gov/travel/mileage-reimbursements",
+      "published_at": null
+    },
+    {
+      "id": "law",
+      "title": "Mississippi travel provisions, pages 1 and 2 (PDF)",
+      "url": "https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing%2C%20Travel%20and%20Fleet%20Home/Marketing%2C%20Travel%2C%20Card%20Program/Links/Travel/HB%20653/HB0653SG.pdf",
+      "publisher": "Mississippi Legislature",
+      "role": "background",
+      "verified_at": "2027-01-02T15:10:10.476384+00:00",
+      "verification_url": "https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing%2C%20Travel%20and%20Fleet%20Home/Marketing%2C%20Travel%2C%20Card%20Program/Links/Travel/HB%20653/HB0653SG.pdf",
+      "published_at": null
+    },
+    {
+      "id": "guide",
+      "title": "Mississippi travel office and rate memo",
+      "url": "https://www.dfa.ms.gov/travel",
+      "publisher": "Mississippi Department of Finance and Administration",
+      "role": "background",
+      "verified_at": "2027-01-02T15:10:10.476384+00:00",
+      "verification_url": "https://www.dfa.ms.gov/travel",
+      "published_at": null
+    },
+    {
+      "id": "memo",
+      "title": "State mileage memo dated July 1, 2026 (PDF)",
+      "url": "https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing%2C%20Travel%20and%20Fleet%20Home/Marketing%2C%20Travel%2C%20Card%20Program/Links/Travel/Hotels%2C%20Meals%2C%20Miles%20%26%20Reimbursements/Mileage%20Rate%20Mid-Year%20Increase%202026.pdf",
+      "publisher": "Mississippi Department of Finance and Administration",
+      "role": "background",
+      "verified_at": "2027-01-02T15:10:10.476384+00:00",
+      "verification_url": "https://www.dfa.ms.gov/sites/default/files/Office%20of%20Purchasing%2C%20Travel%20and%20Fleet%20Home/Marketing%2C%20Travel%2C%20Card%20Program/Links/Travel/Hotels%2C%20Meals%2C%20Miles%20%26%20Reimbursements/Mileage%20Rate%20Mid-Year%20Increase%202026.pdf",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "A Pontotoc business owner using the IRS standard mileage rate for 200 qualifying miles can count $153 in vehicle expenses for a trip made Friday, Jan. 1. The same trip on Thursday, Dec. 31, would have counted for $152.",
+      "source_ids": [
+        "release",
+        "notice",
+        "prior"
+      ],
+      "evidence": "The IRS raised the optional business rate from 76 cents to 76.5 cents as of Jan. 1. This is a hypothetical comparison for the same number of eligible miles.",
+      "statistics": "200 times $0.765 is $153. At $0.76 it was $152.",
+      "date_context": "IRS release dated Dec. 28, 2026. Calendar-year change Friday, Jan. 1, 2027. State travel page checked Saturday, Jan. 2, Central time.",
+      "locality": "Pontotoc business owners and local and state employees in Mississippi.",
+      "identities": "Internal Revenue Service, General Services Administration and Mississippi Department of Finance and Administration."
+    },
+    {
+      "id": "f2",
+      "statement": "That dollar is the change in the expense calculation. How much an employer pays a driver is a separate question, and Mississippi has different rules for state and local government travel.",
+      "source_ids": [
+        "release",
+        "law",
+        "gsa"
+      ],
+      "evidence": "The tax release describes an optional expense calculation. Sections 25-3-41(1) and (2) cover separate public reimbursement rules.",
+      "statistics": "Difference in expenses is $1.",
+      "date_context": "IRS release dated Dec. 28, 2026. Calendar-year change Friday, Jan. 1, 2027. State travel page checked Saturday, Jan. 2, Central time.",
+      "locality": "Pontotoc business owners and local and state employees in Mississippi.",
+      "identities": "Internal Revenue Service, General Services Administration and Mississippi Department of Finance and Administration."
+    },
+    {
+      "id": "f3",
+      "statement": "The IRS announced the new business rate of 76.5 cents per mile on Dec. 28. Drivers tallying their 2026 business mileage have two rates to keep straight. The rate was 72.5 cents through June 30 and 76 cents from July through December.",
+      "source_ids": [
+        "release",
+        "prior"
+      ],
+      "evidence": "The IRS release IR-2026-155 is dated Dec. 28, 2026. The historical table confirms both periods. No publishing time is supplied.",
+      "statistics": "72.5, 76 and 76.5 cents per business mile in successive periods.",
+      "date_context": "IRS release dated Dec. 28, 2026. Calendar-year change Friday, Jan. 1, 2027. State travel page checked Saturday, Jan. 2, Central time.",
+      "locality": "Pontotoc business owners and local and state employees in Mississippi.",
+      "identities": "Internal Revenue Service, General Services Administration and Mississippi Department of Finance and Administration."
+    },
+    {
+      "id": "f4",
+      "statement": "The medical rate moved the other way. For 200 qualifying medical miles, the calculation fell from $47 in the second half of 2026 to $45 in January as the rate dropped from 23.5 cents to 22.5 cents. The charitable rate stayed at 14 cents a mile.",
+      "source_ids": [
+        "notice",
+        "release",
+        "prior"
+      ],
+      "evidence": "Page four of the notice gives the two rates. The IRS historical table lists 23.5 and 14 for July through December. No individual eligibility is assumed.",
+      "statistics": "200 times $0.235 is $47 and 200 times $0.225 is $45. Charity remains at 14 cents.",
+      "date_context": "IRS release dated Dec. 28, 2026. Calendar-year change Friday, Jan. 1, 2027. State travel page checked Saturday, Jan. 2, Central time.",
+      "locality": "Pontotoc business owners and local and state employees in Mississippi.",
+      "identities": "Internal Revenue Service, General Services Administration and Mississippi Department of Finance and Administration."
+    },
+    {
+      "id": "f5",
+      "statement": "For state employees using their own cars on authorized official travel, Mississippi ties reimbursement to the federal travel rate. Vehicle availability matters. The Mississippi Department of Finance and Administration\u2019s travel page still linked Saturday morning to a July 2026 memo explaining the two rates.",
+      "source_ids": [
+        "law",
+        "memo",
+        "guide"
+      ],
+      "evidence": "Page one of the state law points to federal travel reimbursement. Inspected the linked July 1, 2026 memo and its two rows for vehicle availability. The table in that memo predates the January federal update.",
+      "statistics": "Two circumstances in the July 1, 2026 memo.",
+      "date_context": "IRS release dated Dec. 28, 2026. Calendar-year change Friday, Jan. 1, 2027. State travel page checked Saturday, Jan. 2, Central time.",
+      "locality": "Pontotoc business owners and local and state employees in Mississippi.",
+      "identities": "Internal Revenue Service, General Services Administration and Mississippi Department of Finance and Administration."
+    },
+    {
+      "id": "f6",
+      "statement": "The federal schedule effective Jan. 1 lists 76.5 cents per mile when no government car is available. If the agency authorized a government car and one was available but the driver chose a personal car, the federal rate is 22.5 cents.",
+      "source_ids": [
+        "gsa"
+      ],
+      "evidence": "The GSA personal automobile rows distinguish no government vehicle available from an authorized and available government car declined by the traveler.",
+      "statistics": "Federal rates $0.765 and $0.225 per mile.",
+      "date_context": "IRS release dated Dec. 28, 2026. Calendar-year change Friday, Jan. 1, 2027. State travel page checked Saturday, Jan. 2, Central time.",
+      "locality": "Pontotoc business owners and local and state employees in Mississippi.",
+      "identities": "Internal Revenue Service, General Services Administration and Mississippi Department of Finance and Administration."
+    },
+    {
+      "id": "f7",
+      "statement": "City and county employees in Pontotoc should check the rate their own governing board has approved. The state law sets a base of 20 cents per mile for authorized local government travel in a private vehicle and lets the board raise it up to the state rate.",
+      "source_ids": [
+        "law"
+      ],
+      "evidence": "Section 25-3-41(2) on pages one and two gives the base and discretionary ceiling. No specific Pontotoc city or county rate is asserted.",
+      "statistics": "20-cent base with locally authorized increases permitted up to the state limit.",
+      "date_context": "IRS release dated Dec. 28, 2026. Calendar-year change Friday, Jan. 1, 2027. State travel page checked Saturday, Jan. 2, Central time.",
+      "locality": "Pontotoc business owners and local and state employees in Mississippi.",
+      "identities": "Internal Revenue Service, General Services Administration and Mississippi Department of Finance and Administration."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "A Pontotoc business owner using the IRS standard mileage rate for 200 qualifying miles can count $153 in vehicle expenses for a trip made Friday, Jan. 1. The same trip on Thursday, Dec. 31, would have counted for $152.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "That dollar is the change in the expense calculation. How much an employer pays a driver is a separate question, and Mississippi has different rules for state and local government travel.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The IRS announced the new business rate of 76.5 cents per mile on Dec. 28. Drivers tallying their 2026 business mileage have two rates to keep straight. The rate was 72.5 cents through June 30 and 76 cents from July through December.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "The medical rate moved the other way. For 200 qualifying medical miles, the calculation fell from $47 in the second half of 2026 to $45 in January as the rate dropped from 23.5 cents to 22.5 cents. The charitable rate stayed at 14 cents a mile.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "For state employees using their own cars on authorized official travel, Mississippi ties reimbursement to the federal travel rate. Vehicle availability matters. The Mississippi Department of Finance and Administration\u2019s travel page still linked Saturday morning to a July 2026 memo explaining the two rates.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "The federal schedule effective Jan. 1 lists 76.5 cents per mile when no government car is available. If the agency authorized a government car and one was available but the driver chose a personal car, the federal rate is 22.5 cents.",
+      "fact_ids": [
+        "f6"
+      ]
+    },
+    {
+      "text": "City and county employees in Pontotoc should check the rate their own governing board has approved. The state law sets a base of 20 cents per mile for authorized local government travel in a private vehicle and lets the board raise it up to the state rate.",
+      "fact_ids": [
+        "f7"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-business-mileage-rate-travel-reimbursement-2027.png",
+    "sha256": "c1331841ce952f7cda22fc540bc2e2c0abbfbf4c309e74c645ab2c268113bae7",
+    "alt_text": "The 2027 IRS rates are 76.5 cents per business mile, 22.5 cents per medical mile and 14 cents per charitable mile.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2027-01-02T15:10:10.476384+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f3",
+      "f5",
+      "f6",
+      "f7"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f7"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on January 2, 2027. Publish after authenticated preflight and editorial review."
+  }
+}
