@@ -1,0 +1,275 @@
+{
+  "title": "Pontotoc\u2019s Channing Lane has set up 24 Blue Mountain 3-pointers in 13 starts",
+  "excerpt": "All five of Lane\u2019s assists in the last two games of December led to 3-pointers. Blue Mountain heads to New Orleans for two conference games next week.",
+  "locality": "Pontotoc, Mississippi, hometown of Blue Mountain Christian sophomore Channing Lane.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:pontotoc:channing-lane:2026-12-30:freed-hardeman-assist-breakdown"
+  ],
+  "sources": [
+    {
+      "id": "box",
+      "title": "Dec. 30 box score and play-by-play",
+      "url": "https://bmcusports.com/sports/womens-basketball/stats/2026-27/freed-hardeman-university-tenn-/boxscore/5891",
+      "publisher": "Blue Mountain Christian University",
+      "role": "event",
+      "verified_at": "2027-01-02T15:04:10.190544+00:00",
+      "verification_url": "https://bmcusports.com/sports/womens-basketball/stats/2026-27/freed-hardeman-university-tenn-/boxscore/5891",
+      "published_at": null
+    },
+    {
+      "id": "schedule",
+      "title": "Blue Mountain schedule with each game\u2019s play-by-play",
+      "url": "https://bmcusports.com/sports/womens-basketball/schedule/2026-27",
+      "publisher": "Blue Mountain Christian University",
+      "role": "background",
+      "verified_at": "2027-01-02T15:04:10.190544+00:00",
+      "verification_url": "https://bmcusports.com/sports/womens-basketball/schedule/2026-27",
+      "published_at": null
+    },
+    {
+      "id": "season",
+      "title": "Team and player shooting and assist totals",
+      "url": "https://bmcusports.com/sports/womens-basketball/stats/2026-27",
+      "publisher": "Blue Mountain Christian University",
+      "role": "background",
+      "verified_at": "2027-01-02T15:04:10.190544+00:00",
+      "verification_url": "https://bmcusports.com/sports/womens-basketball/stats/2026-27",
+      "published_at": null
+    },
+    {
+      "id": "bio",
+      "title": "Channing Lane\u2019s roster profile",
+      "url": "https://bmcusports.com/sports/womens-basketball/roster/channing-lane/4459",
+      "publisher": "Blue Mountain Christian University",
+      "role": "background",
+      "verified_at": "2027-01-02T15:04:10.190544+00:00",
+      "verification_url": "https://bmcusports.com/sports/womens-basketball/roster/channing-lane/4459",
+      "published_at": null
+    },
+    {
+      "id": "previous",
+      "title": "Dec. 17 game against Tennessee Southern",
+      "url": "https://bmcusports.com/sports/womens-basketball/stats/2026-27/university-of-tennessee-southern/boxscore/5890",
+      "publisher": "Blue Mountain Christian University",
+      "role": "background",
+      "verified_at": "2027-01-02T15:04:10.190544+00:00",
+      "verification_url": "https://bmcusports.com/sports/womens-basketball/stats/2026-27/university-of-tennessee-southern/boxscore/5890",
+      "published_at": null
+    },
+    {
+      "id": "host",
+      "title": "Freed-Hardeman\u2019s game book",
+      "url": "https://gofhulions.com/sports/womens-basketball/stats/2026-27/blue-mountain-university/boxscore/9828",
+      "publisher": "Freed-Hardeman University",
+      "role": "event",
+      "verified_at": "2027-01-02T15:04:10.190544+00:00",
+      "verification_url": "https://gofhulions.com/sports/womens-basketball/stats/2026-27/blue-mountain-university/boxscore/9828",
+      "published_at": null
+    },
+    {
+      "id": "xula",
+      "title": "Jan. 7 conference game",
+      "url": "https://xulagold.com/sports/womens-basketball/schedule/2026-27",
+      "publisher": "Xavier University of Louisiana",
+      "role": "background",
+      "verified_at": "2027-01-02T15:04:10.190544+00:00",
+      "verification_url": "https://xulagold.com/sports/womens-basketball/schedule/2026-27",
+      "published_at": null
+    },
+    {
+      "id": "loyola",
+      "title": "Jan. 9 conference game",
+      "url": "https://loyolawolfpack.com/sports/womens-basketball/schedule/2026-27",
+      "publisher": "Loyola University New Orleans",
+      "role": "background",
+      "verified_at": "2027-01-02T15:04:10.190544+00:00",
+      "verification_url": "https://loyolawolfpack.com/sports/womens-basketball/schedule/2026-27",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Pontotoc\u2019s Channing Lane has made six 3-pointers for Blue Mountain Christian this season. In her 13 starts, she has set up four times that many for her teammates.",
+      "source_ids": [
+        "bio",
+        "season",
+        "schedule",
+        "box"
+      ],
+      "evidence": "The roster lists Lane\u2019s hometown as Pontotoc, Mississippi. The season table shows six made threes. The 13 starting game logs through the Dec. 30 game show 24 assists on threes.",
+      "statistics": "6 made and 24 assisted in starts. 24 divided by 6 equals 4.",
+      "date_context": "2026\u201327 season through Dec. 30, 2026. Jan. 7 and 9, 2027 games in Central time.",
+      "locality": "Pontotoc, Mississippi, hometown of Blue Mountain Christian sophomore Channing Lane.",
+      "identities": "Channing Lane, Blue Mountain Christian University women\u2019s basketball, Freed-Hardeman, Tennessee Southern, Xavier and Loyola."
+    },
+    {
+      "id": "f2",
+      "statement": "A Pontotoc News review of the Toppers\u2019 play-by-play records found that 24 of Lane\u2019s 43 assists as a starter led to 3-pointers. Another 12 led to layups and seven to two-point jumpers. Those baskets accounted for 110 points.",
+      "source_ids": [
+        "schedule",
+        "season",
+        "box"
+      ],
+      "evidence": "Matched every Lane assist to the preceding made basket in the 13 linked game books from Oct. 29 through Dec. 30. Blue Mountain box score IDs 5880, 5993 and 5881 through 5891. Each count matches the individual game total.",
+      "statistics": "24 times 3 plus 19 times 2 equals 110 points across 43 assists.",
+      "date_context": "2026\u201327 season through Dec. 30, 2026. Jan. 7 and 9, 2027 games in Central time.",
+      "locality": "Pontotoc, Mississippi, hometown of Blue Mountain Christian sophomore Channing Lane.",
+      "identities": "Channing Lane, Blue Mountain Christian University women\u2019s basketball, Freed-Hardeman, Tennessee Southern, Xavier and Loyola."
+    },
+    {
+      "id": "f3",
+      "statement": "Dominique Collins and Isabella Aversa each hit six of those 3-pointers. Together they made half of the threes Lane assisted in her starts.",
+      "source_ids": [
+        "schedule",
+        "box",
+        "season"
+      ],
+      "evidence": "The 24 play-by-play entries for made 3-pointers credit Collins six times, Aversa six, Taylor four, Hodum three, Foote and Williams twice each and Finley once.",
+      "statistics": "12 of 24.",
+      "date_context": "2026\u201327 season through Dec. 30, 2026. Jan. 7 and 9, 2027 games in Central time.",
+      "locality": "Pontotoc, Mississippi, hometown of Blue Mountain Christian sophomore Channing Lane.",
+      "identities": "Channing Lane, Blue Mountain Christian University women\u2019s basketball, Freed-Hardeman, Tennessee Southern, Xavier and Loyola."
+    },
+    {
+      "id": "f4",
+      "statement": "Lane\u2019s last five assists of December all came on 3-pointers. The sophomore set up Collins, Keyauna Foote and Brooklyn Hodum against Tennessee Southern on Dec. 17.",
+      "source_ids": [
+        "previous",
+        "box",
+        "bio",
+        "schedule"
+      ],
+      "evidence": "The last two games on the December schedule have three and two Lane assists. The Dec. 17 game book credits threes by Collins, Foote and Hodum in that order.",
+      "statistics": "Five assists in two games.",
+      "date_context": "2026\u201327 season through Dec. 30, 2026. Jan. 7 and 9, 2027 games in Central time.",
+      "locality": "Pontotoc, Mississippi, hometown of Blue Mountain Christian sophomore Channing Lane.",
+      "identities": "Channing Lane, Blue Mountain Christian University women\u2019s basketball, Freed-Hardeman, Tennessee Southern, Xavier and Loyola."
+    },
+    {
+      "id": "f5",
+      "statement": "In Wednesday\u2019s 74\u201352 loss at Freed-Hardeman, Lane found McKenzie Williams for Blue Mountain\u2019s first basket with 8:20 left in the first quarter. She set up Aversa for a fast-break 3 with 8:16 left in the third. Lane also had four rebounds, three on the offensive end, and blocked a shot.",
+      "source_ids": [
+        "box",
+        "host",
+        "schedule"
+      ],
+      "evidence": "Both schools\u2019 game books show 3\u20134 after Williams\u2019 three and 28\u201341 after Aversa\u2019s. Lane\u2019s row lists three offensive rebounds, one defensive rebound and a block.",
+      "statistics": "Dec. 30 final 74\u201352. Two assists, four rebounds, one block.",
+      "date_context": "2026\u201327 season through Dec. 30, 2026. Jan. 7 and 9, 2027 games in Central time.",
+      "locality": "Pontotoc, Mississippi, hometown of Blue Mountain Christian sophomore Channing Lane.",
+      "identities": "Channing Lane, Blue Mountain Christian University women\u2019s basketball, Freed-Hardeman, Tennessee Southern, Xavier and Loyola."
+    },
+    {
+      "id": "f6",
+      "statement": "Lane has 44 assists in 14 games. The tally by shot type leaves out her one assist off the bench in the Oct. 26 opener at Tougaloo.",
+      "source_ids": [
+        "season",
+        "schedule"
+      ],
+      "evidence": "The cumulative table lists 44 assists, 14 games and 13 starts. Box 5879 shows a single assist and no starting marker for Lane. The opening box lacks the sequence needed for the shot analysis.",
+      "statistics": "44 minus 1 equals 43.",
+      "date_context": "2026\u201327 season through Dec. 30, 2026. Jan. 7 and 9, 2027 games in Central time.",
+      "locality": "Pontotoc, Mississippi, hometown of Blue Mountain Christian sophomore Channing Lane.",
+      "identities": "Channing Lane, Blue Mountain Christian University women\u2019s basketball, Freed-Hardeman, Tennessee Southern, Xavier and Loyola."
+    },
+    {
+      "id": "f7",
+      "statement": "Blue Mountain plays two conference games in New Orleans next week. The Toppers visit Xavier University of Louisiana at 5:30 p.m. Thursday, Jan. 7, and Loyola at noon Saturday, Jan. 9.",
+      "source_ids": [
+        "schedule",
+        "xula",
+        "loyola"
+      ],
+      "evidence": "The three official schedules agree on the pairings, city, conference designations and local start times.",
+      "statistics": "Jan. 7 at 5:30 p.m. and Jan. 9 at noon.",
+      "date_context": "2026\u201327 season through Dec. 30, 2026. Jan. 7 and 9, 2027 games in Central time.",
+      "locality": "Pontotoc, Mississippi, hometown of Blue Mountain Christian sophomore Channing Lane.",
+      "identities": "Channing Lane, Blue Mountain Christian University women\u2019s basketball, Freed-Hardeman, Tennessee Southern, Xavier and Loyola."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Pontotoc\u2019s Channing Lane has made six 3-pointers for Blue Mountain Christian this season. In her 13 starts, she has set up four times that many for her teammates.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "A Pontotoc News review of the Toppers\u2019 play-by-play records found that 24 of Lane\u2019s 43 assists as a starter led to 3-pointers. Another 12 led to layups and seven to two-point jumpers. Those baskets accounted for 110 points.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "Dominique Collins and Isabella Aversa each hit six of those 3-pointers. Together they made half of the threes Lane assisted in her starts.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Lane\u2019s last five assists of December all came on 3-pointers. The sophomore set up Collins, Keyauna Foote and Brooklyn Hodum against Tennessee Southern on Dec. 17.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "In Wednesday\u2019s 74\u201352 loss at Freed-Hardeman, Lane found McKenzie Williams for Blue Mountain\u2019s first basket with 8:20 left in the first quarter. She set up Aversa for a fast-break 3 with 8:16 left in the third. Lane also had four rebounds, three on the offensive end, and blocked a shot.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Lane has 44 assists in 14 games. The tally by shot type leaves out her one assist off the bench in the Oct. 26 opener at Tougaloo.",
+      "fact_ids": [
+        "f6"
+      ]
+    },
+    {
+      "text": "Blue Mountain plays two conference games in New Orleans next week. The Toppers visit Xavier University of Louisiana at 5:30 p.m. Thursday, Jan. 7, and Loyola at noon Saturday, Jan. 9.",
+      "fact_ids": [
+        "f7"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/pontotoc-channing-lane-blue-mountain-three-point-assists.png",
+    "sha256": "ac3a7a8b84b237fc13a8603a04eb7e35d05bd18df7647945520d0640b3ed7e23",
+    "alt_text": "In 13 starts, Channing Lane set up 24 threes, 12 layups and seven two-point jumpers for a total of 110 points.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News morning desk",
+    "reviewed_at": "2027-01-02T15:04:10.190544+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f4",
+      "f5",
+      "f7"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News morning edition on January 2, 2027. Publish after authenticated preflight and editorial review."
+  }
+}
