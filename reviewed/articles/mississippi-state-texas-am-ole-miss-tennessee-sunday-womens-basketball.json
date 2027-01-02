@@ -1,0 +1,246 @@
+{
+  "title": "Mississippi State hosts Texas A&M at 2 Sunday, Ole Miss visits Tennessee at 4",
+  "excerpt": "How to watch both SEC women\u2019s basketball games Jan. 3 and how Tennessee beat Texas A&M by 21 despite matching the Aggies on two-pointers and free throws.",
+  "locality": "Mississippi statewide women\u2019s college basketball and viewing information for Pontotoc County readers.",
+  "schema_version": 1,
+  "event_keys": [
+    "ms:msstate:womens-basketball:texas-am:2027-01-03:preview",
+    "ms:olemiss:womens-basketball:tennessee:2027-01-03:preview"
+  ],
+  "sources": [
+    {
+      "id": "aggreport",
+      "title": "Texas A&M\u2019s SEC opener and trip to Starkville",
+      "url": "https://12thman.com/news/2026/12/31/womens-basketball-tennessee",
+      "publisher": "Texas A&M Athletics",
+      "role": "event",
+      "verified_at": "2027-01-02T01:48:16.163946+00:00",
+      "verification_url": "https://12thman.com/news/2026/12/31/womens-basketball-tennessee",
+      "published_at": null
+    },
+    {
+      "id": "volreport",
+      "title": "Tennessee\u2019s win and ESPN broadcast information",
+      "url": "https://utsports.com/news/2026/12/31/womens-basketball-lady-vols-open-sec-play-with-96-75-win-at-am",
+      "publisher": "Tennessee Athletics",
+      "role": "event",
+      "verified_at": "2027-01-02T01:48:16.163946+00:00",
+      "verification_url": "https://utsports.com/news/2026/12/31/womens-basketball-lady-vols-open-sec-play-with-96-75-win-at-am",
+      "published_at": null
+    },
+    {
+      "id": "volbox",
+      "title": "Tennessee at Texas A&M, Dec. 31 box score",
+      "url": "https://utsports.com/sports/womens-basketball/stats/2026-27/texas-am/boxscore/30225",
+      "publisher": "Tennessee Athletics",
+      "role": "background",
+      "verified_at": "2027-01-02T01:48:16.163946+00:00",
+      "verification_url": "https://utsports.com/sports/womens-basketball/stats/2026-27/texas-am/boxscore/30225",
+      "published_at": null
+    },
+    {
+      "id": "msureport",
+      "title": "Mississippi State\u2019s home opener in SEC play and how to watch",
+      "url": "https://hailstate.com/news/2026/12/31/womens-basketball-four-bulldogs-finish-in-double-figures-in-sec-opening-win-at-missouri",
+      "publisher": "Mississippi State Athletics",
+      "role": "background",
+      "verified_at": "2027-01-02T01:48:16.163946+00:00",
+      "verification_url": "https://hailstate.com/news/2026/12/31/womens-basketball-four-bulldogs-finish-in-double-figures-in-sec-opening-win-at-missouri",
+      "published_at": null
+    },
+    {
+      "id": "pmmsw",
+      "title": "Mississippi State schedule and home record",
+      "url": "https://hailstate.com/sports/womens-basketball/schedule",
+      "publisher": "Mississippi State Athletics",
+      "role": "background",
+      "verified_at": "2027-01-02T01:48:16.163946+00:00",
+      "verification_url": "https://hailstate.com/sports/womens-basketball/schedule",
+      "published_at": null
+    },
+    {
+      "id": "pmolew",
+      "title": "Ole Miss schedule and Central tipoff time",
+      "url": "https://olemisssports.com/sports/womens-basketball/schedule",
+      "publisher": "Ole Miss Athletics",
+      "role": "background",
+      "verified_at": "2027-01-02T01:48:16.163946+00:00",
+      "verification_url": "https://olemisssports.com/sports/womens-basketball/schedule",
+      "published_at": null
+    },
+    {
+      "id": "ombox",
+      "title": "Oklahoma at Ole Miss box score",
+      "url": "https://olemisssports.com/sports/womens-basketball/stats/2026-27/oklahoma/boxscore/16375",
+      "publisher": "Ole Miss Athletics",
+      "role": "background",
+      "verified_at": "2027-01-02T01:48:16.163946+00:00",
+      "verification_url": "https://olemisssports.com/sports/womens-basketball/stats/2026-27/oklahoma/boxscore/16375",
+      "published_at": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "statement": "Mississippi State and Ole Miss will face the two teams that played each other in College Station on New Year\u2019s Eve. In that game, Tennessee and Texas A&M made the same number of two-point baskets and free throws. Tennessee still won by 21.",
+      "source_ids": [
+        "aggreport",
+        "volreport",
+        "volbox",
+        "pmmsw",
+        "pmolew"
+      ],
+      "evidence": "The Jan. 3 opponents met in College Station Dec. 31. Tennessee made 35 field goals including 11 threes, Texas A&M made 28 including four threes. Both made 15 foul shots.",
+      "statistics": "24 two-point makes and 15 free throws each. 96 minus 75 equals 21.",
+      "date_context": "Sunday, Jan. 3, 2027. Times Central. Dec. 31, 2026 games and records through Jan. 1, 2027.",
+      "locality": "Mississippi statewide women\u2019s college basketball and viewing information for Pontotoc County readers.",
+      "identities": "Mississippi State Bulldogs, Ole Miss Rebels, Texas A&M Aggies, Tennessee Lady Vols and Kailyn Gilbert."
+    },
+    {
+      "id": "f2",
+      "statement": "Mississippi State gets the first game Sunday, Jan. 3. The Bulldogs host Texas A&M at 2 p.m. Central in Starkville on SEC Network+. Ole Miss visits Tennessee in Knoxville at 4 p.m. Central on ESPN.",
+      "source_ids": [
+        "aggreport",
+        "volreport",
+        "msureport",
+        "pmmsw",
+        "pmolew"
+      ],
+      "evidence": "Both schedules confirm sites and times. Mississippi State specifies SECN+. Tennessee lists ESPN at 5 p.m. Eastern, matching the Ole Miss schedule at 4 p.m. Central.",
+      "statistics": "Jan. 3 at 2 and 4 p.m. Central.",
+      "date_context": "Sunday, Jan. 3, 2027. Times Central. Dec. 31, 2026 games and records through Jan. 1, 2027.",
+      "locality": "Mississippi statewide women\u2019s college basketball and viewing information for Pontotoc County readers.",
+      "identities": "Mississippi State Bulldogs, Ole Miss Rebels, Texas A&M Aggies, Tennessee Lady Vols and Kailyn Gilbert."
+    },
+    {
+      "id": "f3",
+      "statement": "The entire difference in Tennessee\u2019s 96\u201375 win came from beyond the arc. The Lady Vols hit 11 of 27 attempts from three-point range. The Aggies made four of 12. Each team scored 48 points on two-pointers and 15 at the foul line.",
+      "source_ids": [
+        "volbox",
+        "aggreport"
+      ],
+      "evidence": "Team totals yield 24 two-point baskets apiece. Three-point scoring was 33 to 12, accounting for the full margin.",
+      "statistics": "11 of 27 vs. 4 of 12. Each side scored 48 plus 15 inside the arc and at the line.",
+      "date_context": "Sunday, Jan. 3, 2027. Times Central. Dec. 31, 2026 games and records through Jan. 1, 2027.",
+      "locality": "Mississippi statewide women\u2019s college basketball and viewing information for Pontotoc County readers.",
+      "identities": "Mississippi State Bulldogs, Ole Miss Rebels, Texas A&M Aggies, Tennessee Lady Vols and Kailyn Gilbert."
+    },
+    {
+      "id": "f4",
+      "statement": "Tennessee took 20 more shots from the floor than Texas A&M. The Lady Vols grabbed 17 offensive rebounds to the Aggies\u2019 nine and committed nine turnovers to Texas A&M\u2019s 22.",
+      "source_ids": [
+        "volbox"
+      ],
+      "evidence": "The official team totals show 75 and 55 field goal attempts. Offensive rebounds and turnovers checked in the same rows.",
+      "statistics": "20 more attempts. Offensive rebounds 17 to 9. Turnovers 9 to 22.",
+      "date_context": "Sunday, Jan. 3, 2027. Times Central. Dec. 31, 2026 games and records through Jan. 1, 2027.",
+      "locality": "Mississippi statewide women\u2019s college basketball and viewing information for Pontotoc County readers.",
+      "identities": "Mississippi State Bulldogs, Ole Miss Rebels, Texas A&M Aggies, Tennessee Lady Vols and Kailyn Gilbert."
+    },
+    {
+      "id": "f5",
+      "statement": "Mississippi State takes a seven-game winning streak and an 8\u20130 home record into its first SEC game in Starkville this season. Texas A&M\u2019s Kailyn Gilbert scored 30 points against Tennessee on 12-of-19 shooting and added seven assists.",
+      "source_ids": [
+        "pmmsw",
+        "msureport",
+        "aggreport",
+        "volbox"
+      ],
+      "evidence": "Mississippi State schedule shows W7 and 8\u20130 at home. Texas A&M recap identifies Gilbert, and her line in the official box shows 30 points and seven assists.",
+      "statistics": "Seven wins in a row, eight at home. Gilbert made 12 of 19 shots for 30 points and had seven assists.",
+      "date_context": "Sunday, Jan. 3, 2027. Times Central. Dec. 31, 2026 games and records through Jan. 1, 2027.",
+      "locality": "Mississippi statewide women\u2019s college basketball and viewing information for Pontotoc County readers.",
+      "identities": "Mississippi State Bulldogs, Ole Miss Rebels, Texas A&M Aggies, Tennessee Lady Vols and Kailyn Gilbert."
+    },
+    {
+      "id": "f6",
+      "statement": "Ole Miss is 13\u20132 overall but has played just two true road games, winning one. The Rebels made seven of 13 three-point attempts Thursday in their 85\u201377 home win over Oklahoma.",
+      "source_ids": [
+        "pmolew",
+        "ombox"
+      ],
+      "evidence": "Ole Miss lists 13 wins and two losses overall with a 1\u20131 away record and neutral games counted separately. The Dec. 31 box score gives the three-point and final totals.",
+      "statistics": "13\u20132 overall, 1\u20131 away, 7 of 13 threes. Final 85\u201377.",
+      "date_context": "Sunday, Jan. 3, 2027. Times Central. Dec. 31, 2026 games and records through Jan. 1, 2027.",
+      "locality": "Mississippi statewide women\u2019s college basketball and viewing information for Pontotoc County readers.",
+      "identities": "Mississippi State Bulldogs, Ole Miss Rebels, Texas A&M Aggies, Tennessee Lady Vols and Kailyn Gilbert."
+    }
+  ],
+  "paragraphs": [
+    {
+      "text": "Mississippi State and Ole Miss will face the two teams that played each other in College Station on New Year\u2019s Eve. In that game, Tennessee and Texas A&M made the same number of two-point baskets and free throws. Tennessee still won by 21.",
+      "fact_ids": [
+        "f1"
+      ]
+    },
+    {
+      "text": "Mississippi State gets the first game Sunday, Jan. 3. The Bulldogs host Texas A&M at 2 p.m. Central in Starkville on SEC Network+. Ole Miss visits Tennessee in Knoxville at 4 p.m. Central on ESPN.",
+      "fact_ids": [
+        "f2"
+      ]
+    },
+    {
+      "text": "The entire difference in Tennessee\u2019s 96\u201375 win came from beyond the arc. The Lady Vols hit 11 of 27 attempts from three-point range. The Aggies made four of 12. Each team scored 48 points on two-pointers and 15 at the foul line.",
+      "fact_ids": [
+        "f3"
+      ]
+    },
+    {
+      "text": "Tennessee took 20 more shots from the floor than Texas A&M. The Lady Vols grabbed 17 offensive rebounds to the Aggies\u2019 nine and committed nine turnovers to Texas A&M\u2019s 22.",
+      "fact_ids": [
+        "f4"
+      ]
+    },
+    {
+      "text": "Mississippi State takes a seven-game winning streak and an 8\u20130 home record into its first SEC game in Starkville this season. Texas A&M\u2019s Kailyn Gilbert scored 30 points against Tennessee on 12-of-19 shooting and added seven assists.",
+      "fact_ids": [
+        "f5"
+      ]
+    },
+    {
+      "text": "Ole Miss is 13\u20132 overall but has played just two true road games, winning one. The Rebels made seven of 13 three-point attempts Thursday in their 85\u201377 home win over Oklahoma.",
+      "fact_ids": [
+        "f6"
+      ]
+    }
+  ],
+  "image": {
+    "path": "reviewed/assets/mississippi-state-texas-am-ole-miss-tennessee-sunday-womens-basketball.png",
+    "sha256": "e9739268a3dc34c9a1fc06b059c18b0af0d9558800680b1b7dfb4afbd0553afc",
+    "alt_text": "Sunday, Jan. 3. Texas A&M at Mississippi State at 2 p.m. Central on SEC Network+. Ole Miss at Tennessee at 4 p.m. on ESPN.",
+    "credit": "Pontotoc News original graphic",
+    "rights": "owned",
+    "rights_reference": "Original typeset data graphic by the Pontotoc News desk. No third-party photograph, artwork or logo."
+  },
+  "review": {
+    "reviewer": "Pontotoc News supplemental desk",
+    "reviewed_at": "2027-01-02T01:48:16.163946+00:00",
+    "decision": "publish",
+    "checks": {
+      "dates": true,
+      "locality": true,
+      "identities": true,
+      "statistics": true,
+      "source_support": true,
+      "coherent_prose": true,
+      "no_invented_quotes_or_context": true,
+      "public_facts_only": true,
+      "no_allegations_or_private_sensitive_material": true,
+      "image_rights": true
+    },
+    "headline_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "excerpt_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "submission": {
+    "kind": "assistant_review",
+    "publish_intent": true,
+    "reference": "Authorized Pontotoc News supplemental edition on January 1, 2027. Publish after authenticated preflight and editorial review."
+  }
+}
